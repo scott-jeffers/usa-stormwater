@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.22 — 2026-12-02: Rhode Island DOT and Sheridan, WY
+
+- Added RIDOT Rhode Island Standard Details: 78 sheets covering underdrains, headwalls, manholes, catch basins, castings, ditches and erosion control, titled from the book's bookmarks.
+- Added City of Sheridan, WY standard details: 11 erosion control, storm inlet and storm manhole sheets. The sheets carry no text, so titles come from the book's section list.
+- New states: RI, WY.
+
 ## 2026.12.21 — 2026-12-02: New Jersey, Indiana and Connecticut DOTs
 
 - Added NJDOT Standard Roadway Construction Details: 20 erosion control and drainage sheets, placed by the book's table of contents.

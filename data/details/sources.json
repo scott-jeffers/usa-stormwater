@@ -1987,6 +1987,46 @@
    "terms_checked": "2026-12-02",
    "pilot": false,
    "detail_types": []
+  },
+  {
+   "id": "ridot",
+   "name": "RIDOT Rhode Island Standard Details (drainage, structures, castings, ditches and erosion control)",
+   "owner": "Rhode Island Department of Transportation",
+   "kind": "state_dot",
+   "state": "RI",
+   "url": "https://www.dot.ri.gov/documents/doingbusiness/RIDOT_Std_Details.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard details referenced by state regulation and published for designers; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.dot.ri.gov/documents/doingbusiness/RIDOT_Std_Details.pdf",
+    "mode": "outline",
+    "re": "^(?P<num>[1-689]\\.\\d+\\.\\d+[A-Z]?)\\s+(?P<title>.+)$",
+    "depth": 1,
+    "filter": false
+   }
+  },
+  {
+   "id": "sheridan-wy",
+   "name": "City of Sheridan Standard Details (erosion control, storm inlets and storm manholes)",
+   "owner": "City of Sheridan, Wyoming",
+   "kind": "city",
+   "state": "WY",
+   "url": "https://www.sheridanwy.gov//UserFiles/DBFiles/server_14895975/201907/15873363/2016_standard_specifications_details_only.pdf",
+   "page": "https://www.sheridanwy.gov/government/public_works/engineering",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard details published for street and utility construction; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": []
   }
  ]
 }

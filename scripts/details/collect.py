@@ -1667,7 +1667,33 @@ def ad_ctdot():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot}
+def ad_sheridan():
+    """Sheridan, WY standard details book: bookmarks give drawing numbers only ('DWG 02720-2.01a'); the sheets carry
+    no text, so titles come from the book's section list."""
+    src = SOURCES["sheridan-wy"]
+    url = src["url"]
+    path = book("sheridan-wy", url, "standard-details.pdf")
+    names = {"01560": "Temporary Erosion Control", "02480": "Erosion Control Blanket", "02720": "Storm Drain Inlets",
+             "02722-STRM": "Storm Manholes"}
+    ol, _ = outline(path)
+    groups = {}
+    for d, t, pg in ol:
+        m = re.match(r"^DWG (\d{5}(?:-STRM)?)-?(\S*)$", t.strip())
+        if m and m.group(1) in names:
+            groups.setdefault(m.group(1), []).append((t.strip()[4:], pg))
+    out = []
+    for g, sheets in groups.items():
+        for i, (num, pg) in enumerate(sheets, start=1):
+            title = names[g] + (f" (sheet {i} of {len(sheets)})" if len(sheets) > 1 else "")
+            it = book_item(num, title, src["page"], url, path, pg, pg)
+            it["drainage"] = True
+            if g in ("01560", "02480"):
+                it["type"] = "erosion_control"
+            out.append(it)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot, "sheridan-wy": ad_sheridan}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:
