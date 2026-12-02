@@ -7,7 +7,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 
 | # | Topic key | Status | Records | Where to look first |
 |---|---|---|---|---|
-| 1 | catch_basin_cleaning | todo | 7 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
+| 1 | catch_basin_cleaning | todo | 9 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
 | 2 | trash_capture | todo | 7 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
 | 3 | funding | todo | 8 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 3 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
@@ -16,9 +16,9 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 7 | incentives | todo | 5 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
 | 8 | buyouts | todo | 3 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
 | 9 | flooding | todo | 3 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
-| 10 | program_costs | todo | 3 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
+| 10 | program_costs | todo | 4 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
 | 11 | partnerships | todo | 3 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
-| 12 | idde | todo | 2 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
+| 12 | idde | todo | 4 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
 | 13 | outreach | todo | 3 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
 | 14 | street_sweeping | todo | 9 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
 | 15 | leaf_collection | todo | 5 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
@@ -37,6 +37,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **street_sweeping and leaf_collection (2026-12-02):** added the Wisconsin USGS leaf and street cleaning study and the national crediting survey. Still wanted: city programs reporting tons and cost per curb mile (Minneapolis, Seattle), and Florida or North Carolina programs using mass-based credit.
 - **trash_capture (2026-12-02, now 7):** added San José bag ordinance, the national bag-policy study and Baltimore's trash wheels. Still wanted: a city device program with cost per acre (Oakland, Los Angeles), and DC's Anacostia trash results.
 - **funding (2026-12-02, now 8):** added the Pennsylvania Supreme Court West Chester ruling (charge is a tax) and EPA's New England fee-adoption study. Still wanted: newer national fee surveys, Philadelphia parcel billing, and how utilities in other states have survived legal challenges.
+- **idde (2026-12-02, now 4):** added Boston (with costs) and New York City. Still wanted: cost per outfall screened, a small-town IDDE program, and the CWP guidance's national benchmarks.
 
 ## Rules for each batch
 
