@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.4 — 2026-12-02: Georgia DOT, Oakland and Boston (1,081 details)
+
+- **Georgia DOT:** 107 drainage construction standards and details (headwalls, catch basins, manholes, drop inlets, safety grates, edge drains, flumes and erosion control). Titles come from GDOT's own document library; each links to its own PDF and to its page in the 2025 Construction Standards and Details book. Traffic signal and ITS sheets are left out.
+- **City of Oakland:** the 19 green stormwater infrastructure details of Appendix F (October 2025): bioretention in parking lanes, bulbouts and medians, sloped and walled sections, inlets, tree wells and designer notes.
+- **City of Boston:** 33 green infrastructure standards (G series): curb cut inlets, splash pads, trench drains, porous asphalt and concrete sections, forebays, stone diaphragms, bioretention and bioswale sections, infiltration trenches, weirs, check dams and planting. Most are published as CAD (ZIP) only, so they have no preview yet.
+- The library now holds 1,081 details from 23 publishers in 14 states and DC.
+
 ## 2026.12.3 — 2026-12-02: DDOT green infrastructure standards (920 details)
 
 - **District Department of Transportation (DC):** the 40 sheets of Standard Drawings 621 from the 2014 Green Infrastructure Standards: pervious concrete, porous asphalt and permeable pavers; bioretention in open areas, planters with and without step-out zones and curb extensions; edge treatments; curb cuts with splash pads and trench drains; overflow risers and underdrain connections; check dams; and tree spaces with expanded soil volume. The library now holds 920 details from 20 publishers in 13 states and DC.

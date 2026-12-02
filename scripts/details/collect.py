@@ -87,9 +87,9 @@ TYPES = [
     ("manhole", r"manhole step|\bsteps?\b(?![ -]out)|ladder rung"),
     ("trash_capture", r"gross solids|wall opening details|trash (capture|screen|rack)|inclined screen|linear radial"),
     ("detention_storage", r"detention (pipe|structure|vault|tank)|flow control (structure|device)|shear gate|cmp detention"),
-    ("pretreatment", r"sedimentation (maintenance hole|manhole)|forebay|pretreatment|presettling"),
+    ("pretreatment", r"sedimentation (maintenance hole|manhole)|forebay|pretreatment|presettling|stone diaphragm"),
     ("catch_basin", r"catch basin (extension|top slab)|catch basin.*risers"),
-    ("curb_inlet", r"curb cut|gutter depression"),
+    ("curb_inlet", r"curb cut|gutter depression|splash pad"),
     ("grate_inlet", r"grated line drain|line drain|bridge drain"),
     ("underdrain", r"shoulder drain"),
     ("swale", r"overside drain|downdrain"),
@@ -104,6 +104,11 @@ TYPES = [
     ("bioretention", r"bioretention|bioinfiltration|bio-?swale|rain garden|planter|biofilt|plant spacing|planting template|facility configuration|configuration cross section|curtain liner|full liner|site configuration|\bbasin (un)?lined|sloped basin|check dam (infiltration|lined|partial)|basin check dam"),
     ("green_street", r"curb extension|street tree|stormwater tree|green street|bumpout|carriage walk|tree trench|stormwater trench|tree pit|drop-in"),
     ("infiltration_misc", r"infiltration column|infiltration practice"),
+    ("frame_grate", r"safety grates?|bicycle-safe grate|beehive grate"),
+    ("underdrain", r"edgedrain"),
+    ("catch_basin", r"cast basins|drain basin"),
+    ("green_street", r"tree well"),
+    ("bioretention", r"curb for green infrastructure"),
     ("pond", r"detention pond|retention pond|wet pond|water quality basin"),
     ("planting", r"\bplanting\b|landscape plug"),
     ("pretreatment", r"pollution structure|water quality - misc"),
@@ -609,7 +614,84 @@ def ad_ddot():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot}
+def fetch_json(url: str):
+    host = urllib.parse.urlparse(url).netloc
+    if host in refused or not allowed(url):
+        raise Refused(f"{host} refused or disallowed")
+    time.sleep(DELAY)
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json;odata=nometadata"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read())
+
+
+def ad_gdot():
+    page = "https://mydocs.dot.ga.gov/info/gdotpubs/ConstructionStandardsAndDetails/Forms/AllItems.aspx"
+    url = "https://mydocs.dot.ga.gov/info/gdotpubs/ConstructionStandardsAndDetails/00-2025%20CSD%20BOOK_00-2025.pdf"
+    path = book("gdot", url, "book-2025-csd.pdf")
+    api = "https://mydocs.dot.ga.gov/info/gdotpubs/_api/web/GetFolderByServerRelativeUrl('/info/gdotpubs/ConstructionStandardsAndDetails')/Files?$expand=ListItemAllFields&$top=3000"
+    meta = {}
+    for f in fetch_json(api)["value"]:
+        li = f.get("ListItemAllFields") or {}
+        num = (li.get("dnumber") or li.get("Title") or "").strip().upper()
+        if num and li.get("doctitle"):
+            meta[num] = (li["doctitle"].strip(), li.get("Path"))
+    ol, n = outline(path)
+    tops = [(t.strip().upper(), pg) for d, t, pg in ol if d == 0]
+    out = []
+    for i, (num, pg) in enumerate(tops):
+        if num not in meta or re.match(r"^(ITS|TS)-", num):
+            continue  # traffic signal and ITS sheets are not drainage
+        last = tops[i + 1][1] - 1 if i + 1 < len(tops) else pg
+        title, own = meta[num]
+        files = [{"url": own, "format": "pdf"}] if own else []
+        out.append(book_item(num, title, page, url, path, pg, max(pg, min(last, pg + 2)), files))
+    return out
+
+
+def ad_oakland():
+    url = "https://www.oaklandca.gov/files/assets/city/v/1/public-works/documents/watershed/app-f-gsi-details_10242025_final.pdf"
+    page = "https://www.oaklandca.gov/Public-Safety-Streets/Engineering-Public-Infrastructure-Permits/Standard-Details-for-Public-Works-Construction"
+    path = book("oakland", url, "book-gsi-details-2025.pdf")
+    ol, n = outline(path)
+    leaves = [(t, pg) for d, t, pg in ol if re.match(r"^GI-\d+[A-Z]?\s", t)]
+    out = []
+    for i, (t, pg) in enumerate(leaves):
+        m = re.match(r"^(GI-\d+[A-Z]?)\s+(.+)$", t)
+        nxt = leaves[i + 1][1] - 1 if i + 1 < len(leaves) else n
+        it = book_item(m.group(1), m.group(2).replace("Slopped", "Sloped").strip(), page, url, path, pg, max(pg, nxt))
+        if m.group(1) == "GI-1":
+            it["type"] = "bioretention"  # designer notes for the bioretention set
+        out.append(it)
+    return out
+
+
+def ad_boston():
+    page = "https://www.boston.gov/departments/public-works/public-works-design-standards"
+    s = text_of(fetch(page))
+    by = {}
+    for h, label in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>', s, re.S):
+        label = html.unescape(re.sub(r"<[^>]+>", "", label)).strip()
+        m = re.match(r"^(G\.\d{3})\s*-?\s*(.+?)\s*(\((?:Zip|zip|pdf)\))?$", label)
+        if not m:
+            continue
+        num, title = m.group(1), m.group(2).strip()
+        h = urllib.parse.urljoin(page, html.unescape(h))
+        fmt = "pdf" if h.lower().endswith(".pdf") else "zip"
+        e = by.setdefault(num, {"number": num, "title": title, "page_url": page, "files": []})
+        if fmt == "pdf" and len(title) > len(e["title"]):
+            e["title"] = title
+        if not any(f["url"] == h for f in e["files"]):
+            e["files"].append({"url": h, "format": fmt})
+    out = []
+    for e in by.values():
+        if re.search(r"light pole|fence|tree protection", e["title"], re.I):
+            continue
+        e["files"].sort(key=lambda f: f["format"] != "pdf")
+        out.append(e)
+    return sorted(out, key=lambda e: e["number"])
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
@@ -725,6 +807,8 @@ def reclassify():
     for e in cat["entries"]:
         if e["source"] == "mndot" and re.match(r"^8\d{3}$", e.get("number") or ""):
             continue  # traffic and railing plates, not drainage
+        if e["source"] == "gdot" and re.match(r"^(ITS|TS)-", e.get("number") or ""):
+            continue
         e["title"] = clean_title(e["title"])
         if not e.get("type_fixed"):
             e["detail_type"] = classify(e["title"])
