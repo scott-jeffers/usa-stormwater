@@ -225,11 +225,11 @@ def pdf_preview_and_text(pdf_path: str, out_id: str, page: int = 1):
         base = os.path.join(td, "p")
         subprocess.run(["pdftoppm", "-r", "90", "-png", "-f", str(page), "-l", str(page), "-singlefile", pdf_path, base], check=True, capture_output=True)
         im = Image.open(base + ".png").convert("L")
-        w = 1400
+        w = 400  # browse thumbnail only: the owner's PDF is the readable copy
         if im.width > w:
             im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
         out = os.path.join(PREV, f"{out_id}.webp")
-        im.save(out, "WEBP", quality=62, method=6)
+        im.save(out, "WEBP", quality=40, method=6)
     txt = subprocess.run(["pdftotext", "-layout", "-f", str(page), "-l", str(page), pdf_path, "-"], capture_output=True).stdout.decode("utf-8", "ignore")
     return os.path.relpath(out, os.path.join(ROOT, "public")), txt
 

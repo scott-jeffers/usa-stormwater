@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.6 — 2026-12-02: smaller thumbnails
+
+- **Details previews are now 400 px browse thumbnails** (about 12 KB each, 13 MB for the whole library instead of 50 MB). They show what kind of detail a sheet is; selecting one opens the owner's own drawing, at the exact page when the sheet is part of a book. The collector makes thumbnails at this size, and a test keeps them at or under 400 px and 40 KB so the library can grow to tens of thousands of details without bloating the repository.
+
 ## 2026.12.5 — 2026-12-02: Tacoma (1,151 details)
 
 - **City of Tacoma:** 61 green stormwater infrastructure plans, typical details and homeowner figures (soil quality and depth options, bioretention sections with and without underdrains and liners, walled bioretention with and without parking, curb bulbouts and curb cuts, forebays, presettling cells, overflow and outlet control structures, boulder weirs, planting zones, rain gardens, dispersion trenches, splash blocks and permeable driveways), plus 9 storm sewer plans.

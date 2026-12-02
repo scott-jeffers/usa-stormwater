@@ -26,6 +26,8 @@ export default async function DetailPage({ params }: { params: Promise<{ id: str
   const clause = DETAIL_TYPE_CLAUSE[d.detail_type];
   const same = all.filter((x) => x.detail_type === d.detail_type && x.id !== d.id && x.source !== d.source).slice(0, 8);
   const links = downloadLinks(d);
+  // the thumbnail opens the owner's drawing (the exact page when it sits in a book), never our copy
+  const ownerPdf = d.files.find((f) => !f.error && f.format === "pdf")?.url ?? d.page_url;
   const params_ = Object.entries(d.parameters ?? {});
   return (
     <main className="w-data mx-auto space-y-6">
@@ -40,9 +42,9 @@ export default async function DetailPage({ params }: { params: Promise<{ id: str
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <figure className="space-y-2">
           {d.preview ? (
-            <a href={d.preview} className="block overflow-hidden rounded-lg border border-edge bg-white">
+            <a href={ownerPdf} className="block max-w-[400px] overflow-hidden rounded-lg border border-edge bg-white" title="Open the owner's drawing">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={d.preview} alt={`Preview of ${d.number ?? ""} ${d.title} from ${s.owner}`} className="h-auto w-full" />
+              <img src={d.preview} width={400} alt={`Thumbnail of ${d.number ?? ""} ${d.title} from ${s.owner}; opens the owner's drawing`} className="h-auto w-full" />
             </a>
           ) : (
             <div className="flex aspect-[4/3] items-center justify-center rounded-lg border border-edge bg-surface-muted p-6 text-center text-sm text-fg-secondary">
@@ -50,7 +52,7 @@ export default async function DetailPage({ params }: { params: Promise<{ id: str
             </div>
           )}
           <figcaption className="text-xs text-fg-muted">
-            Source: <a href={d.page_url} className="underline">{s.name}</a>, retrieved {d.retrieved}. Preview for reference only; download the current drawing from the owner.
+            Source: <a href={d.page_url} className="underline">{s.name}</a>, retrieved {d.retrieved}. Thumbnail for browsing only; select it to open the owner&rsquo;s current drawing.
           </figcaption>
         </figure>
         <aside className="space-y-5 text-sm">

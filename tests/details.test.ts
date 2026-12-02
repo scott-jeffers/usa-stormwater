@@ -33,6 +33,17 @@ test("license levels: link-only entries show no preview; listed previews exist; 
   }
 });
 
+test("thumbnails stay small: at most 400 px wide and 40 KB", async () => {
+  const { readdirSync, statSync, readFileSync: rf } = await import("node:fs");
+  for (const f of readdirSync("public/details/previews")) {
+    const p = `public/details/previews/${f}`;
+    assert.ok(statSync(p).size <= 40 * 1024, `${f} is over 40 KB`);
+    const b = rf(p);
+    // WebP VP8 (lossy) frame header: width is the 14-bit value at byte 26
+    if (b.toString("ascii", 12, 16) === "VP8 ") assert.ok((b.readUInt16LE(26) & 0x3fff) <= 400, `${f} is wider than 400 px`);
+  }
+});
+
 test("every preview file on disk belongs to a catalog entry", async () => {
   const { readdirSync } = await import("node:fs");
   const ids = new Set(raw.entries.map((e) => e.id));
