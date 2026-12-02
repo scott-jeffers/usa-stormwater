@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.23 — 2026-12-02: Sorting fixes
+
+- Twenty sheets that were filed under Other now have a type: rock filter dams, construction access, topsoil stabilization and slopewalls under erosion control; combination drains and draintile under underdrains; pipe collars, branch connections and anchors under culverts and pipe.
+- Removed a stale duplicate INDOT source record left over from an earlier refused attempt.
+
 ## 2026.12.22 — 2026-12-02: Rhode Island DOT and Sheridan, WY
 
 - Added RIDOT Rhode Island Standard Details: 78 sheets covering underdrains, headwalls, manholes, catch basins, castings, ditches and erosion control, titled from the book's bookmarks.

@@ -208,6 +208,9 @@ TYPES = [
     ("grate_inlet", r"\bdi cap|block drop"),
     ("swale", r"\bgutter\b"),
     ("erosion_control", r"concrete washout|sandbag|turbidity curtain|stilling well|stone outlet"),
+    ("erosion_control", r"rock filter dam|construction access|topsoil stabilization|slopewall"),
+    ("underdrain", r"combination drain|draintile"),
+    ("culvert", r"connecting collar|branch connections|concrete anchor|storm sewer construction|storm drain connection|structure anchor"),
 ]
 
 
