@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.1 — 2026-12-02: details library grows to 670
+
+- **Four more publishers:** Caltrans (98 sheets of the 2025 Standard Plans, the whole D drainage series plus temporary erosion control), North Carolina DOT (99 roadway standard drawings: pipe installation, end sections, endwalls, catch basins, drop inlets, grates, ditches and riprap), Seattle Public Utilities (65 Standard Plans in the 200 sewer and drainage series, including bioretention curb cuts and flow control) and Colorado DOT (26 M-Standards for ditches, culverts, inlets, manholes, subsurface drains and the M-208 erosion control sheets). The library now holds 670 details from 15 publishers in 9 states.
+- **Combined books.** These publishers issue one PDF for the whole set. The collector reads the book's bookmarks and table of contents, makes one entry per sheet, and links to that page of the owner's book (and to the owner's single-sheet file where there is one).
+- **New detail types:** trash capture and gross solids removal (Caltrans GSRDs), and detention pipes, vaults and flow control. Classification rules were reviewed by hand again; 7 details remain "other."
+
 ## 2026.12.0 — 2026-12-02: standard details library (pilot)
 
 - **New standard details library** (/details/): 373 standard stormwater details from Florida DOT, Maryland SHA, Minnesota DOT, Washington State DOT, Portland Environmental Services and the Philadelphia Water Department, plus 9 link-only manufacturer and Texas DOT entries. Each detail has its own page with a preview (where the publisher's terms allow), links to the owner's PDF and CAD files, the model manual clause it carries out, values read automatically from the drawing (marked as not yet checked), and the same kind of detail from other publishers. Filters by type, publisher kind, state and text.

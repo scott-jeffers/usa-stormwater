@@ -33,7 +33,7 @@ export interface DetailSource {
 
 export interface ParamHit { value: number | string; context: string }
 
-export interface DetailFile { url: string; format: string; sha256?: string; bytes?: number; retrieved?: string; pages?: number; error?: string }
+export interface DetailFile { url: string; format: string; sha256?: string; bytes?: number; retrieved?: string; pages?: number; error?: string; book_page?: number }
 
 export interface DetailEntry {
   id: string;
@@ -77,6 +77,8 @@ export const DETAIL_TYPE_LABEL: Record<string, string> = {
   biofiltration: "Biofiltration (manufactured)",
   subsurface_chamber: "Subsurface chambers (manufactured)",
   pretreatment: "Pretreatment and sedimentation structures",
+  trash_capture: "Trash capture and gross solids removal",
+  detention_storage: "Detention pipes, vaults and flow control",
   sand_filter: "Sand filters",
   disconnection: "Downspout disconnection",
   other: "Other",
@@ -107,6 +109,8 @@ export const DETAIL_TYPE_CLAUSE: Record<string, string> = {
   biofiltration: "6.11",
   subsurface_chamber: "7.10",
   pretreatment: "7.1",
+  trash_capture: "7.1",
+  detention_storage: "7.10",
   sand_filter: "6.8",
   disconnection: "3.8.2",
 };
@@ -154,5 +158,11 @@ export function loadDetails(): DetailEntry[] {
 export function downloadLinks(e: DetailEntry): Array<{ label: string; href: string; owner: boolean }> {
   return e.files
     .filter((f) => !f.error)
-    .map((f) => ({ label: `${f.format.toUpperCase()}${f.bytes ? ` (${Math.max(1, Math.round(f.bytes / 1024))} KB)` : ""}`, href: f.url, owner: true }));
+    .map((f) => ({
+      label: f.book_page
+        ? `PDF, ${f.pages && f.pages > 1 ? `pages ${f.book_page}–${f.book_page + f.pages - 1}` : `page ${f.book_page}`} of the full standard plans book`
+        : `${f.format.toUpperCase()}${f.bytes ? ` (${Math.max(1, Math.round(f.bytes / 1024))} KB)` : ""}`,
+      href: f.url,
+      owner: true,
+    }));
 }

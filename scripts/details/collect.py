@@ -85,7 +85,20 @@ def text_of(b: bytes) -> str:
 TYPES = [
     ("other", r"fresh air inlet"),
     ("manhole", r"\bstep\b|ladder rung"),
-    ("pretreatment", r"sedimentation (maintenance hole|manhole)|forebay|pretreatment"),
+    ("trash_capture", r"gross solids|wall opening details|trash (capture|screen|rack)|inclined screen|linear radial"),
+    ("detention_storage", r"detention (pipe|structure|vault|tank)|flow control (structure|device)|shear gate|cmp detention"),
+    ("pretreatment", r"sedimentation (maintenance hole|manhole)|forebay|pretreatment|presettling"),
+    ("catch_basin", r"catch basin (extension|top slab)|catch basin.*risers"),
+    ("curb_inlet", r"curb cut|gutter depression"),
+    ("grate_inlet", r"grated line drain|line drain|bridge drain"),
+    ("underdrain", r"shoulder drain"),
+    ("swale", r"overside drain|downdrain"),
+    ("energy_dissipation", r"gabion"),
+    ("manhole", r"junction structure|ladder|drop connection"),
+    ("cleanout_observation", r"clean ?out"),
+    ("outlet_structure", r"outlet trap"),
+    ("culvert", r"coupl|positive joints|standard and positive|undercrossing|trench detail|pipe bedding"),
+    ("frame_grate", r"\bframes?\b|grate details|grates and frames|vane grates"),
     ("sand_filter", r"sand filter|media filter"),
     ("disconnection", r"downspout"),
     ("bioretention", r"bioretention|bioinfiltration|bio-?swale|rain garden|planter|biofilt|plant spacing|planting template|facility configuration|configuration cross section|curtain liner|full liner|site configuration|\bbasin (un)?lined|sloped basin|check dam (infiltration|lined|partial)|basin check dam"),
@@ -317,7 +330,185 @@ def ad_mndot():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot}
+# ---------------- Book adapters: one PDF holds many sheets ----------------
+# The owner's book is downloaded once (kept in the gitignored originals folder);
+# each sheet becomes an entry linking to the owner's book at that page.
+
+def book(sid: str, url: str, name: str) -> str:
+    path = os.path.join(ORIG, sid, name)
+    if not os.path.exists(path):
+        data = fetch(url)
+        if not data.startswith(b"%PDF"):
+            raise RuntimeError(f"{url} is not a PDF")
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "wb") as f:
+            f.write(data)
+    return path
+
+
+def outline(path: str):
+    import logging
+    import pypdf
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
+    r = pypdf.PdfReader(path)
+    out = []
+
+    def walk(o, d=0):
+        for x in o:
+            if isinstance(x, list):
+                walk(x, d + 1)
+            else:
+                try:
+                    out.append((d, x.title.strip(), r.get_destination_page_number(x) + 1))
+                except Exception:
+                    pass
+    walk(r.outline)
+    return out, len(r.pages)
+
+
+def page_texts(path: str, first: int, last: int) -> list:
+    t = subprocess.run(["pdftotext", "-layout", "-f", str(first), "-l", str(last), path, "-"], capture_output=True).stdout.decode("utf-8", "ignore")
+    return t.split("\f")
+
+
+def norm(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+
+
+def book_item(number, title, page_url, url, path, first, last, files=None):
+    return {"number": number, "title": title, "page_url": page_url, "files": files or [], "book": {"url": url, "path": path, "first": first, "last": last}}
+
+
+def ad_caltrans():
+    page = SOURCES["caltrans"]["url"]
+    url = "https://dot.ca.gov/-/media/dot-media/programs/design/documents/2025-standard-plans-locked.pdf"
+    path = book("caltrans", url, "book-2025-standard-plans.pdf")
+    titles = {}
+    for t in page_texts(path, 1, 26):
+        pending = ""
+        for line in t.splitlines():
+            m = re.match(r"^\s*(.+?)\s*\.{2,}\s*([A-Z]{1,3}\d{1,3}[A-Z]?)\s*\.{2,}", line)
+            if m:
+                # a title that wraps puts its first part on the line before, and the rest indented
+                title = m.group(1).strip("() ")
+                if pending and line.startswith("  "):
+                    title = pending + " " + title
+                titles.setdefault(m.group(2), re.sub(r"\s+", " ", title))
+                pending = ""
+            elif re.match(r"^[A-Z0-9][A-Za-z0-9 ,.'\"&()/-]{8,}$", line.strip()) and ".." not in line and not line.startswith(" "):
+                pending = line.strip()
+            else:
+                pending = ""
+    ol, _ = outline(path)
+    out = []
+    for d, t, pg in ol:
+        m = re.match(r"^2025__([a-z]{1,3})0*(\d{1,3})([a-z]?)$", t)
+        if d != 1 or not m:
+            continue
+        code = f"{m.group(1).upper()}{m.group(2)}{m.group(3).upper()}"
+        if code in titles and m.group(1) in ("d", "t"):
+            it = book_item(code, titles[code].strip("() "), page, url, path, pg, pg)
+            it["drainage"] = m.group(1) == "d"  # the whole D series is drainage
+            out.append(it)
+    return out
+
+
+def ad_seattle():
+    page = "https://www.seattle.gov/utilities/construction-resources/standards-and-guidelines/standard-specs-and-plans"
+    url = "https://www.seattle.gov/documents/Departments/SPU/construction-resources/standards-guidelines/specifications-plans/2026-Standard-Plans.pdf"
+    path = book("seattle-spu", url, "book-2026-standard-plans.pdf")
+    toc = {}
+    for t in page_texts(path, 1, 8):
+        prev = None
+        for line in t.splitlines():
+            m = re.match(r"^(?:\S.{0,24}?\s{2,})?\s*(\S.*?)\s{2,}(\d{3}[a-z]?)\s*$", line)
+            if m:
+                title = m.group(1).strip()
+                if prev and not re.search(r"\d{3}[a-z]?\s*$", prev) and prev.strip() and len(prev) - len(prev.lstrip()) > 20:
+                    pass
+                toc[m.group(2)] = title
+            elif prev is not None and toc and line.strip() and len(line) - len(line.lstrip()) > 25:
+                pass
+            prev = line
+    ol, n = outline(path)
+    starts = {}
+    for d, t, pg in ol:
+        nt = norm(t)
+        for num, title in toc.items():
+            if num not in starts and norm(title) == nt:
+                starts[num] = pg
+    out = []
+    order = sorted(starts.items(), key=lambda kv: kv[1])
+    for i, (num, pg) in enumerate(order):
+        if not num.startswith("2"):
+            continue
+        nxt = order[i + 1][1] - 1 if i + 1 < len(order) else pg
+        out.append(book_item(num, toc[num], page, url, path, pg, max(pg, min(nxt, pg + 3))))
+    return out
+
+
+def ad_cdot():
+    page = "https://www.codot.gov/business/designsupport/mstandards/2019-m-standard-plans-by-section"
+    url = "https://www.codot.gov/business/designsupport/mstandards/assets/2019-m-standard-files/web-2019-m-standards-originals-ada-7-7-2026.pdf"
+    path = book("cdot", url, "book-2019-m-standards.pdf")
+    s = text_of(fetch(page))
+    owner = {}
+    for h, label in re.findall(r'href="([^"]+)"[^>]*>\s*(M-\d{3}-\d+)\s*<', s):
+        owner.setdefault(label, urllib.parse.urljoin(page, html.unescape(h)))
+    ol, n = outline(path)
+    tops = [(t, pg) for d, t, pg in ol if d == 0]
+    out = []
+    for i, (t, pg) in enumerate(tops):
+        m = re.match(r"^\d+\s+(M-\d{3}-\d+)\s+(.+)$", t)
+        if not m:
+            continue
+        last = tops[i + 1][1] - 1 if i + 1 < len(tops) else n
+        num, title = m.group(1), m.group(2).strip()
+        kids = [(kt, kp) for d, kt, kp in ol if d == 1 and pg <= kp <= last]
+        if num.startswith("M-208") and kids:
+            for j, (kt, kp) in enumerate(kids):
+                km = re.match(r"^\d+\s+(\d{7,})\s+(.+)$", kt)
+                if not km:
+                    continue
+                klast = kids[j + 1][1] - 1 if j + 1 < len(kids) else last
+                out.append(book_item(f"{num} ({km.group(1)})", km.group(2).strip(), page, url, path, kp, max(kp, klast)))
+            continue
+        files = [{"url": owner[num], "format": "pdf"}] if num in owner else []
+        out.append(book_item(num, title, page, url, path, pg, max(pg, last), files))
+    return out
+
+
+def ad_ncdot():
+    page = SOURCES["ncdot"]["url"]
+    base = "https://connect.ncdot.gov/resources/Specifications/2024StandardRdwyDrawings/"
+    idx = book("ncdot", base + "2024%20Index.pdf", "book-index.pdf")
+    titles = {}
+    for t in page_texts(idx, 1, 40):
+        for line in t.splitlines():
+            m = re.match(r"^\s*(\d{3}\.\d{2})\s{2,}(\S.+?)\s*$", line)
+            if m:
+                titles.setdefault(m.group(1), m.group(2))
+    out = []
+    for fname, name in (("Division%203%20combined.pdf", "book-div3.pdf"), ("80601_84072.pdf", "book-80601_84072.pdf"), ("84601_87604.pdf", "book-84601_87604.pdf")):
+        url = base + fname
+        path = book("ncdot", url, name)
+        ol, n = outline(path)
+        firsts = {}
+        for d, t, pg in ol:
+            m = re.match(r"^0?(\d{3})(\d{2})(\d{2})", t)
+            if m:
+                std = f"{m.group(1)}.{m.group(2)}"
+                firsts[std] = min(firsts.get(std, pg), pg)
+        order = sorted(firsts.items(), key=lambda kv: kv[1])
+        for i, (std, pg) in enumerate(order):
+            if std not in titles:
+                continue
+            last = order[i + 1][1] - 1 if i + 1 < len(order) else n
+            out.append(book_item(std, titles[std], page, url, path, pg, max(pg, last)))
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
@@ -338,7 +529,7 @@ def build(source_ids):
             report[sid] = f"refused: {e}"
             continue
         if src["kind"] == "state_dot":
-            items = [i for i in items if KEEP.search(i["title"] or "")]
+            items = [i for i in items if i.get("drainage") or KEEP.search(i["title"] or "")]
         n_ok = n_prev = 0
         stopped = False
         for it in items:
@@ -353,8 +544,24 @@ def build(source_ids):
             e.update({"id": eid, "source": sid, "number": it["number"], "title": clean_title(it["title"]), "detail_type": classify(it["title"]), "state": src["state"], "page_url": it["page_url"], "license_level": src["license_level"]})
             files = []
             text = ""
+            bk = it.get("book")
+            if bk:
+                b = bk
+                rec = {"url": f"{b['url']}#page={b['first']}", "format": "pdf", "pages": b["last"] - b["first"] + 1, "book_page": b["first"], "retrieved": TODAY}
+                if src["license_level"] <= 2:
+                    try:
+                        prev, txt = pdf_preview_and_text(b["path"], eid, b["first"])
+                        e["preview"] = "/" + prev.replace(os.sep, "/")
+                        text += txt + "\n".join(page_texts(b["path"], b["first"] + 1, b["last"])) if b["last"] > b["first"] else txt
+                        n_prev += 1
+                    except Exception as ex:
+                        rec["preview_error"] = str(ex)[:160]
+                files.append(rec)
             for f in it["files"]:
                 rec = {"url": f["url"], "format": f["format"]}
+                if bk:
+                    files.insert(0, rec)  # the owner's own sheet link, listed first; not downloaded
+                    continue
                 if f["format"] != "pdf" and os.environ.get("DETAILS_CAD") != "1":
                     files.append(rec)  # CAD files are linked, not downloaded, until a converter is available
                     continue
