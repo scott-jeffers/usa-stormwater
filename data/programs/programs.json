@@ -11659,7 +11659,7 @@
     {
       "id": "fema-loss-avoidance-buyouts-drainage",
       "title": "FEMA loss avoidance studies: what buyouts and drainage projects returned in real floods",
-      "summary": "FEMA's loss avoidance studies compare damages in an actual flood with what would have happened without the project. Buyouts returned more than their cost where floods kept coming (2.12 in eastern Missouri in 2008, 1.46 over eight floods in Birmingham), while North Carolina's buyouts and elevations recovered 77–87% of their cost in Hurricane Matthew alone and six California drainage projects about 98% in one flood.",
+      "summary": "FEMA's loss avoidance studies compare damages in actual floods with what would have happened without the project. Buyouts returned more than their cost where floods kept coming (2.12 in eastern Missouri in 2008, 1.46 over eight floods in Birmingham), but 0.56 to 0.87 in Georgia, Tillamook and North Carolina's Hurricane Matthew area so far, and six California drainage projects about 0.98 in one flood.",
       "kind": "study",
       "topics": [
         "buyouts",
@@ -11667,11 +11667,13 @@
       ],
       "evidence": "calculated",
       "place": {
-        "name": "Missouri, Alabama, North Carolina and northern California",
+        "name": "Missouri, Alabama, Georgia, North Carolina, Oregon and northern California",
         "states": [
           "MO",
           "AL",
+          "GA",
           "NC",
+          "OR",
           "CA"
         ],
         "level": "multi_state"
@@ -11713,6 +11715,22 @@
             "cite": {
               "source": "fema-lav-ca",
               "at": "case study page"
+            }
+          },
+          {
+            "label": "Tillamook, Oregon: six acquisitions and three elevations (1997–2007)",
+            "value": "$4.7 million (2009 dollars)",
+            "cite": {
+              "source": "fema-lav-or",
+              "at": "case study page"
+            }
+          },
+          {
+            "label": "Georgia: 29 projects, mostly acquisition and demolition, 172 buildings in five metro Atlanta and north Georgia counties",
+            "value": "$48,885,368 (2010 dollars)",
+            "cite": {
+              "source": "gema-lav",
+              "at": "study page"
             }
           }
         ]
@@ -11757,6 +11775,22 @@
             "source": "fema-lav-mo",
             "at": "case study page"
           }
+        },
+        {
+          "label": "Tillamook: losses avoided in floods since completion, including January 2009",
+          "value": "$3.1 million; return 0.66",
+          "cite": {
+            "source": "fema-lav-or",
+            "at": "case study page"
+          }
+        },
+        {
+          "label": "Georgia: losses avoided in all floods since completion, including September 2009",
+          "value": "$27,426,369; return 56%",
+          "cite": {
+            "source": "gema-lav",
+            "at": "study page"
+          }
         }
       ],
       "lessons": [
@@ -11797,6 +11831,20 @@
           "publisher": "Federal Emergency Management Agency",
           "date": "2008",
           "url": "https://fema.gov/case-study/loss-avoidance-study-northern-california-flood-control-mitigation"
+        },
+        {
+          "id": "fema-lav-or",
+          "title": "Loss Avoidance Study: Oregon Property Acquisition and Structure Elevation",
+          "publisher": "Federal Emergency Management Agency",
+          "date": "2009",
+          "url": "https://fema.gov/case-study/loss-avoidance-study-oregon-property-acquisition-and-structure-elevation-0"
+        },
+        {
+          "id": "gema-lav",
+          "title": "Loss Avoidance Study (Georgia inland flooding)",
+          "publisher": "Georgia Emergency Management and Homeland Security Agency",
+          "date": "2010",
+          "url": "https://gema.georgia.gov/node/251"
         }
       ],
       "related": {
@@ -11813,7 +11861,7 @@
         "status": "second_read",
         "by": "second read",
         "date": "2026-12-02",
-        "notes": "All figures confirmed on the four pages. The pages are undated; source dates are the dollar or event years."
+        "notes": "All figures confirmed on the four pages. The pages are undated; source dates are the dollar or event years. Oregon and Georgia figures quoted directly from their pages."
       },
       "metrics": [
         {
@@ -11860,6 +11908,28 @@
           "cite": {
             "source": "fema-lav-ca",
             "at": "case study page"
+          }
+        },
+        {
+          "metric": "benefit_cost_ratio",
+          "label": "Tillamook, OR buyouts and elevations, floods to 2009",
+          "value": 0.66,
+          "basis": "stated",
+          "note": "All floods since completion",
+          "cite": {
+            "source": "fema-lav-or",
+            "at": "case study page"
+          }
+        },
+        {
+          "metric": "benefit_cost_ratio",
+          "label": "Georgia buyouts, floods to 2009",
+          "value": 0.56,
+          "basis": "stated",
+          "note": "Reported as 56%, all floods since completion",
+          "cite": {
+            "source": "gema-lav",
+            "at": "study page"
           }
         }
       ],
