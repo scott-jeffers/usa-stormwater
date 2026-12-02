@@ -2,6 +2,15 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.8 — 2026-12-02: five queued libraries catalogued (1,285 detail sheets)
+
+- **Maryland Department of the Environment:** 52 standard erosion and sediment control details (2011), PDF and DWG.
+- **City of Edmonds (WA):** 33 LID storm details (SD-600 series): rain gardens, bioretention with and without underdrains, overflow structures, porous asphalt, pervious concrete and permeable pavers, dispersion trenches and splash blocks, downspout infiltration, planting zones, soil quality and a detention tank, PDF and DWG.
+- **Wake County (NC):** 31 sediment and erosion control details, PDF and CAD.
+- **Town of Concord (MA):** 12 erosion and sedimentation control details.
+- **Southeast Metro Stormwater Authority (CO):** 6 permanent water quality standard detail sets (bioretention, grass buffer, grass swale, extended detention basin, sand filter, general details).
+- Details from erosion-control-only libraries are filed under erosion and sediment control. The collector now encodes links that contain spaces. These five no longer appear in the not-yet-catalogued list.
+
 ## 2026.12.7 — 2026-12-02: one design library
 
 - **The design archive and the standard details library are now one design library** (/details/). A single search covers the 1,151 standard detail sheets and the 955 drawings printed in 128 design manuals, with one list of types and filters for source (detail sheets or manual figures), publisher and state. Manual figures open the manual's PDF at their page. Filters can be set in a link, for example `/details/?type=bioretention&origin=figure`, and program records now link to the matching type.

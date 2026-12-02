@@ -56,7 +56,13 @@ def allowed(url: str) -> bool:
     return _robots[base].can_fetch(UA, url)
 
 
+def safe_url(url: str) -> str:
+    """Percent-encode spaces and other characters some sites leave raw in their links."""
+    return urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
+
+
 def fetch(url: str) -> bytes:
+    url = safe_url(url)
     host = urllib.parse.urlparse(url).netloc
     if host in refused:
         raise Refused(f"{host} refused earlier ({refused[host]})")
@@ -113,12 +119,14 @@ TYPES = [
     ("catch_basin", r"cast basins|drain basin"),
     ("green_street", r"tree well"),
     ("bioretention", r"curb for green infrastructure"),
-    ("pond", r"detention pond|retention pond|wet pond|water quality basin"),
+    ("pond", r"detention pond|retention pond|wet pond|water quality basin|extended detention basin"),
+    ("permeable_pavement", r"paver interface"),
+    ("bioretention", r"landscape interface"),
     ("planting", r"\bplanting\b|landscape plug"),
     ("pretreatment", r"pollution structure|water quality - misc"),
     ("outlet_structure", r"water level control"),
     ("cleanout_observation", r"inspection well|monitoring well"),
-    ("swale", r"grass channel|bioslope|paved gutter|letdown"),
+    ("swale", r"grass channel|grass buffer|bioslope|paved gutter|letdown"),
     ("planting", r"^tree (in|with|space)|covered soil volume|soil rooting volume"),
     ("permeable_pavement", r"pervious concrete"),
     ("energy_dissipation", r"scour protection"),
@@ -713,7 +721,85 @@ def ad_tacoma():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma}
+def page_links(page: str):
+    """(absolute href, visible label) for every link on a page, in order."""
+    s = text_of(fetch(page))
+    return [(safe_url(urllib.parse.urljoin(page, html.unescape(h).strip())), html.unescape(re.sub(r"<[^>]+>", "", l)).strip()) for h, l in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>', s, re.S)]
+
+
+def ad_edmonds():
+    page = SOURCES["edmonds"]["url"]
+    out, cur = [], None
+    for h, label in page_links(page):
+        m = re.match(r"^(SD-\d+[A-Z]?)\s*:\s*(.+)$", label)
+        ext = h.lower().rsplit(".", 1)[-1] if "." in h.rsplit("/", 1)[-1] else ""
+        if m and ext == "pdf":
+            cur = {"number": m.group(1), "title": m.group(2).strip(), "page_url": page, "files": [{"url": h, "format": "pdf"}]}
+            out.append(cur)
+        elif cur and ext == "dwg" and not any(f["format"] == "dwg" for f in cur["files"]):
+            cur["files"].append({"url": h, "format": "dwg"})
+    return out
+
+
+def ad_mde_esc():
+    page = SOURCES["mde-esc"]["url"]
+    by = {}
+    for h, label in page_links(page):
+        name = urllib.parse.unquote(h.rsplit("/", 1)[-1])
+        m = re.match(r"^([A-H]-\d+(?:-\d+)?)[ _]+(.+)\.(pdf|dwg)$", name, re.I)
+        if not m:
+            continue
+        e = by.setdefault(m.group(1), {"number": m.group(1), "title": re.sub(r"[-_ ]*(Model|Mirror|Layout\d?)\b", "", m.group(2)).replace("_", " ").strip(" -"), "page_url": page, "files": []})
+        if not any(f["url"] == h for f in e["files"]):
+            e["files"].append({"url": h, "format": m.group(3).lower()})
+    for e in by.values():
+        e["files"].sort(key=lambda f: f["format"] != "pdf")
+    for e in by.values():
+        e["type"] = "erosion_control"  # construction-phase details only
+    return list(by.values())
+
+
+def ad_wake():
+    page = SOURCES["wake-esc"]["url"]
+    by = {}
+    for h, label in page_links(page):
+        ext = h.lower().rsplit(".", 1)[-1]
+        if ext not in ("pdf", "zip") or not label or "s3fs-public/documents" not in h:
+            continue
+        e = by.setdefault(label, {"number": None, "title": label, "page_url": page, "files": []})
+        if not any(f["url"] == h for f in e["files"]):
+            e["files"].append({"url": h, "format": ext})
+    for e in by.values():
+        e["files"].sort(key=lambda f: f["format"] != "pdf")
+    for e in by.values():
+        e["type"] = "erosion_control"  # construction-phase details only
+    return list(by.values())
+
+
+def ad_concord():
+    page = SOURCES["concord-esc"]["url"]
+    out = []
+    for h, label in page_links(page):
+        m = re.match(r"^EC-\s*(\d+)\s+(.+?)\s*\(PDF\)$", label)
+        if m and "DocumentCenter" in h:
+            out.append({"number": f"EC-{m.group(1)}", "title": m.group(2).strip(), "page_url": page, "files": [{"url": h, "format": "pdf"}]})
+    for e in out:
+        e["type"] = "erosion_control"  # construction-phase details only
+    return out
+
+
+def ad_semswa():
+    page = SOURCES["semswa"]["url"]
+    out = []
+    for h, label in page_links(page):
+        if not h.lower().split("?")[0].endswith(".pdf") or "/files/" not in h or re.search(r"specification", label, re.I):
+            continue
+        title = re.sub(r"\s*\((January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\)\s*$", "", label).strip()
+        out.append({"number": None, "title": title, "page_url": page, "files": [{"url": h, "format": "pdf"}]})
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
