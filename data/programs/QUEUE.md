@@ -12,7 +12,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 3 | funding | done 2026-12-02 | 12 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 7 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
 | 5 | salt_reduction | todo | 7 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
-| 6 | gi_retrofits | todo | 8 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
+| 6 | gi_retrofits | done 2026-12-02 | 10 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
 | 7 | incentives | todo | 6 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
 | 8 | buyouts | todo | 5 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
 | 9 | flooding | todo | 7 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
@@ -49,6 +49,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **private_bmp_maintenance (2026-12-02, now 7):** added Seattle's inspection-frequency study (compliance by site type) and the Minnesota pond phosphorus work (MPCA, LimnoTech, University of Minnesota MN 2023-25). Montgomery County MD and Charlotte annual reports were checked but the parts read give inspection counts, not pass/fail rates. Still wanted: a county program reporting the share of facilities deficient at inspection, maintenance agreements or escrow, and costs from Appendix D of MN 2023-25.
 - **salt_reduction (2026-12-02, now 7):** added the USGS Essex County, NY study (measured chloride under three application rates, 2019–2022) and the Clear Roads synthesis of savings from pre-wetting, anti-icing, calibration and MDSS. Still wanted: a multi-year stream recovery after a program (the Essex study found legacy groundwater salt delays it), liability-relief laws beyond New Hampshire, and costs of brine conversion for a city.
 - **private_bmp_maintenance (2026-12-02, still 7):** St. Mary's County MD (FY2024) gives 874 triennial inspections and 16 violation notices among 1,309 BMPs but no pass/fail share, so no record yet.
+- **gi_retrofits (2026-12-02, done at 10):** added NYC's 2025 green infrastructure report (17,583 assets, 3,063 acres, CSO milestones and spending) and NRDC's brief on Philadelphia's private retrofit grants (cost per greened acre public vs private). Long-term maintenance cost studies (WRF whole-life cost) remain a gap; Headwaters Economics' 2022 table is RSMeans unit costs, not program results.
 - **flooding (2026-12-02, now 7):** added Atlanta's Historic Fourth Ward Park. NC State's real-time control pond retrofits (Wilson, Hendersonville) are being monitored but had no published results as of June 2026; revisit.
 
 ## Rules for each batch
