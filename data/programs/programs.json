@@ -5104,6 +5104,202 @@
       },
       "quotes": [],
       "added": "2026-12-02"
+    },
+    {
+      "id": "vdot-bmp-maintenance-costs",
+      "title": "Virginia DOT: what stormwater BMP maintenance actually costs",
+      "summary": "An analysis of Virginia DOT's maintenance records for 2018–2020 found routine BMP maintenance averaged about $375 a task and non-routine work about $812, but a major repair about $63,000. Ponds and wetlands cost most to keep up, about $1,100 a year, and preventive maintenance cut the need for big repairs.",
+      "kind": "study",
+      "topics": [
+        "private_bmp_maintenance",
+        "program_costs"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Virginia Department of Transportation",
+        "states": [
+          "VA"
+        ],
+        "level": "state"
+      },
+      "period": "2018–2020",
+      "driver": "VDOT's MS4 permit and Chesapeake Bay TMDL obligations",
+      "scale": "VDOT's statewide BMP inventory",
+      "what_they_did": "University of Virginia researchers analysed VDOT's stormwater maintenance tracking database by district and practice type, separating routine, non-routine and major repair work.",
+      "cost": {
+        "summary": "Routine work about $375 a task; non-routine about $812; major repairs about $63,000.",
+        "figures": [
+          {
+            "label": "Routine maintenance",
+            "value": "about $375 per task (basins about $400)",
+            "cite": {
+              "source": "asce-2024",
+              "at": "Article"
+            }
+          },
+          {
+            "label": "Non-routine maintenance",
+            "value": "about $812 per task (infiltration practices about $1,123)",
+            "cite": {
+              "source": "asce-2024",
+              "at": "Article"
+            }
+          },
+          {
+            "label": "Major repair",
+            "value": "about $63,000 per case",
+            "cite": {
+              "source": "asce-2024",
+              "at": "Article"
+            }
+          },
+          {
+            "label": "Annual upkeep, basin practices (ponds, wetlands, extended detention)",
+            "value": "about $1,100 a year",
+            "cite": {
+              "source": "asce-2024",
+              "at": "Article"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Effect of preventive maintenance",
+          "value": "Appeared to greatly reduce non-routine and major repairs",
+          "cite": {
+            "source": "asce-2024",
+            "at": "Article"
+          }
+        }
+      ],
+      "lessons": [
+        "Budget routine maintenance every year; skipping it turns $400 tasks into $63,000 repairs.",
+        "Use controlled vocabularies and one task per work order so costs can be analysed later."
+      ],
+      "caveats": [
+        "Preliminary results, summarized by ASCE; the journal paper (Dong, Nelson, Cummins and Goodall) has details.",
+        "DOT roadside BMPs; private site costs may differ."
+      ],
+      "sources": [
+        {
+          "id": "asce-2024",
+          "title": "Leveraging existing data to analyze stormwater BMP maintenance costs (Leslie Connelly)",
+          "publisher": "ASCE Civil Engineering Source",
+          "date": "2024-02-27",
+          "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2024/02/27/leveraging-existing-data-to-analyze-stormwater-bmp-maintenance-costs"
+        }
+      ],
+      "related": {
+        "practices": [
+          "wet_pond",
+          "extended_detention",
+          "constructed_wetland",
+          "bioretention",
+          "permeable_pavement"
+        ],
+        "programs": [
+          "wa-sam-bmp-maintenance",
+          "fairfax-private-bmp-inspection"
+        ],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "From ASCE's summary of the journal paper; confirm in the paper."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "austin-scm-inspection",
+      "title": "Austin, Texas: inspecting 9,500 stormwater control measures",
+      "summary": "Austin inspects a third of its roughly 8,400 private stormwater controls each year and nearly all of its 1,100 city-maintained ones. In FY2022 it inspected 2,825 private facilities and issued 590 notices of violation.",
+      "kind": "program",
+      "topics": [
+        "private_bmp_maintenance"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "City of Austin",
+        "states": [
+          "TX"
+        ],
+        "level": "municipality"
+      },
+      "period": "FY2022",
+      "driver": "Austin's TPDES MS4 permit and Barton Springs Zone protections",
+      "scale": "8,439 private and 1,101 city-maintained controls",
+      "what_they_did": "Watershed Protection inspects private ponds and other controls on a three-year cycle and city-maintained controls yearly, issues notices of violation for deficiencies, and inspects every control in the sensitive Barton Springs Zone every year under operating permits.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Private controls inspected",
+          "value": "2,825 of 8,439 (34%; goal 33%)",
+          "cite": {
+            "source": "atx-fy22",
+            "at": "MCM 1, Structural Controls"
+          }
+        },
+        {
+          "label": "City-maintained controls inspected",
+          "value": "1,013 of 1,101 (92%; goal 90%)",
+          "cite": {
+            "source": "atx-fy22",
+            "at": "MCM 1, Structural Controls"
+          }
+        },
+        {
+          "label": "Barton Springs Zone controls inspected",
+          "value": "all 686 (329 city, 357 private)",
+          "cite": {
+            "source": "atx-fy22",
+            "at": "MCM 1, Structural Controls"
+          }
+        },
+        {
+          "label": "Notices of violation",
+          "value": "590 (47 in the Barton Springs Zone)",
+          "cite": {
+            "source": "atx-fy22",
+            "at": "MCM 1, Structural Controls"
+          }
+        }
+      ],
+      "lessons": [
+        "A three-year cycle for private facilities and a yearly one for public facilities is a workable split for a large inventory.",
+        "Inspect every facility yearly where the water resource is most sensitive."
+      ],
+      "caveats": [
+        "The report does not give the share found deficient or how violations were resolved."
+      ],
+      "sources": [
+        {
+          "id": "atx-fy22",
+          "title": "City of Austin MS4 Annual Report FY22",
+          "publisher": "City of Austin Watershed Protection Department",
+          "date": "2022",
+          "url": "https://www.austintexas.gov/sites/default/files/files/Watershed/MS4/City%20of%20Austin%20MS4%20Annual%20Report%20FY22.pdf"
+        }
+      ],
+      "related": {
+        "programs": [
+          "fairfax-private-bmp-inspection",
+          "ceds-greater-baltimore-bmp-survey"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; page markers missing, so citations name the section."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
     }
   ]
 }
