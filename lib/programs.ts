@@ -23,6 +23,10 @@ export const TOPICS = {
   private_bmp_maintenance: "Private BMP inspection and maintenance",
   gi_retrofits: "Green infrastructure retrofits",
   flooding: "Flooding and resilience",
+  buyouts: "Flood buyouts and acquisition",
+  salt_reduction: "Winter salt and chloride reduction",
+  program_costs: "MS4 program costs and staffing",
+  partnerships: "Public-private partnerships and credit trading",
 } as const;
 export type Topic = keyof typeof TOPICS;
 
