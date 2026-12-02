@@ -16,10 +16,10 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 7 | incentives | todo | 5 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
 | 8 | buyouts | todo | 1 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
 | 9 | flooding | todo | 1 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
-| 10 | program_costs | todo | 1 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
+| 10 | program_costs | todo | 3 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
 | 11 | partnerships | todo | 2 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
-| 12 | idde | todo | 0 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
-| 13 | outreach | todo | 0 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
+| 12 | idde | todo | 2 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
+| 13 | outreach | todo | 2 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
 | 14 | street_sweeping | todo | 6 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
 | 15 | leaf_collection | todo | 2 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
 
@@ -32,6 +32,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **salt_reduction (2026-12-02, 3 records):** Minnesota, Madison and New Hampshire. Still wanted: a measured before-and-after chloride study tied to a program, Clear Roads research on equipment savings, and liability-relief laws in other states (Minnesota, Vermont bills).
 - **gi_retrofits and incentives (2026-12-02, 3 records):** Philadelphia, Portland downspouts, DC RiverSmart Homes. Still wanted: Philadelphia costs per greened acre (later sections of the Year 10 plan), Seattle RainWise, Milwaukee MMSD, NYC DEP, measured long-term GI performance (International BMP Database summaries) and participation rates per mailing for rebate programs.
 - **buyouts and partnerships (2026-12-02, 3 records):** Charlotte-Mecklenburg buyouts, Prince George's CBP3, DC credit market. Still wanted: OpenFEMA-based buyout cost and avoided-loss studies, Harris County and Cedar Rapids, county-wide stormwater authorities in Pennsylvania, and the Prince George's county phase 1 report with cost per acre.
+- **idde, program_costs and outreach (2026-12-02, 5 records):** Cambridge IDDE, California spending, NH cost model, Kitsap Mutt Mitt, WSU behavior-change review. Still wanted: IDDE results with outfalls screened and cost per connection fixed (NYC, Boston), the Massachusetts cost memo, Southern California outreach evaluations, and measured pet waste studies (the Poop Fairy campaign paper).
 
 ## Rules for each batch
 
