@@ -9,7 +9,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 |---|---|---|---|---|
 | 1 | catch_basin_cleaning | done 2026-12-02 | 10 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
 | 2 | trash_capture | done 2026-12-02 | 12 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
-| 3 | funding | todo | 9 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
+| 3 | funding | done 2026-12-02 | 12 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 5 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
 | 5 | salt_reduction | todo | 5 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
 | 6 | gi_retrofits | todo | 8 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
@@ -45,6 +45,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **street_sweeping (2026-12-02, now 12):** added Florida Maintenance Matters (cost per lb), Seattle effectiveness study and Minnesota city costs. Nearly complete; one more city program with tons and costs per mile would round it out.
 - **salt_reduction (2026-12-02, now 5):** added Maryland's strategy. Measured instream recovery after a salt program is still missing; check USGS and Twin Cities TMDL progress reports.
 - **trash_capture (2026-12-02, done at 12):** added Oakland's compliance memo (credits by year and the cost of the next permit), the Bay Area-wide demonstration project (4,003 devices), DC's Anacostia trash results and the Caltrans gross solids removal device pilot (measured capture and cost per acre). The Anacostia TMDL's DC target load was not in the sources read; add it from the 2010 TMDL report when the DC record is second-read. A city device program in Los Angeles with cost per acre is still missing.
+- **funding (2026-12-02, done at 12):** added three court rulings that, with Pennsylvania's, show how state tests differ: Georgia (Homewood, 2025: a fee, and no taking after Sheetz), Michigan (Platt v. Ann Arbor, 2024: survives Bolt) and Roanoke, VA (federal, 2017, affirmed 2019). Philadelphia's parcel billing was looked at but the public rate documents give no counts of credited parcels or acres; a newer national fee survey (WKU after 2019, Black & Veatch after 2018) was not found online.
 - **flooding (2026-12-02, now 7):** added Atlanta's Historic Fourth Ward Park. NC State's real-time control pond retrofits (Wilson, Hendersonville) are being monitored but had no published results as of June 2026; revisit.
 
 ## Rules for each batch
