@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.3 — 2026-12-02: DDOT green infrastructure standards (920 details)
+
+- **District Department of Transportation (DC):** the 40 sheets of Standard Drawings 621 from the 2014 Green Infrastructure Standards: pervious concrete, porous asphalt and permeable pavers; bioretention in open areas, planters with and without step-out zones and curb extensions; edge treatments; curb cuts with splash pads and trench drains; overflow risers and underdrain connections; check dams; and tree spaces with expanded soil volume. The library now holds 920 details from 20 publishers in 13 states and DC.
+- Check dams drawn for inside bioretention and permeable pavement are filed under bioretention, not construction erosion control. The New York City publications portal also refused automated access; NYC DEP's green infrastructure details remain marked for collection by hand.
+
 ## 2026.12.2 — 2026-12-02: green infrastructure and four more publishers (880 details)
 
 - **Philadelphia Water GSI Typical Details:** 53 green stormwater infrastructure sheets (tree trenches, planters, bumpouts, rain gardens, green inlets, domed risers, slow-release orifices, infiltration columns, observation wells, planting), one entry per sheet of the owner's book.

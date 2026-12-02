@@ -374,7 +374,7 @@
     "infiltration_basin",
     "green_street"
    ],
-   "automated_download": "Refused (HTTP 403) to the collector on 2026-12-01; collect by hand."
+   "automated_download": "Refused (HTTP 403) on 2026-12-01, and the city publications portal (a860-gpp.nyc.gov) refused on 2026-12-02; collect by hand."
   },
   {
    "id": "seattle-spu",
@@ -574,6 +574,28 @@
     "outlet_structure"
    ],
    "automated_download": "Refused (HTTP 403) on 2026-12-02; not retried."
+  },
+  {
+   "id": "ddot-gi",
+   "name": "DDOT Green Infrastructure Standards (2014), Standard Drawings 621",
+   "owner": "District Department of Transportation",
+   "kind": "state_dot",
+   "state": "DC",
+   "url": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/publication/attachments/2014-0421-DDOT%20Green%20Infrastructure%20Standards.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "District government standards published for public-right-of-way projects; no copying restriction found in the document.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "permeable_pavement",
+    "bioretention",
+    "green_street",
+    "outlet_structure"
+   ],
+   "automated_download": "Collected from the owner's combined standards book; each sheet links to its page in the book."
   }
  ]
 }

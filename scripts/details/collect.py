@@ -84,7 +84,7 @@ def text_of(b: bytes) -> str:
 # Ordered rules: the first match wins. Reviewed by hand against the pilot catalog (2026-12-02).
 TYPES = [
     ("other", r"fresh air inlet"),
-    ("manhole", r"\bstep\b|ladder rung"),
+    ("manhole", r"manhole step|\bsteps?\b(?![ -]out)|ladder rung"),
     ("trash_capture", r"gross solids|wall opening details|trash (capture|screen|rack)|inclined screen|linear radial"),
     ("detention_storage", r"detention (pipe|structure|vault|tank)|flow control (structure|device)|shear gate|cmp detention"),
     ("pretreatment", r"sedimentation (maintenance hole|manhole)|forebay|pretreatment|presettling"),
@@ -110,6 +110,7 @@ TYPES = [
     ("outlet_structure", r"water level control"),
     ("cleanout_observation", r"inspection well|monitoring well"),
     ("swale", r"grass channel|bioslope|paved gutter|letdown"),
+    ("planting", r"^tree (in|with|space)|covered soil volume|soil rooting volume"),
     ("permeable_pavement", r"pervious concrete"),
     ("energy_dissipation", r"scour protection"),
     ("culvert", r"diaphragm|anti-seep|diagonal placed drain|outlets, drains and sewers"),
@@ -591,7 +592,24 @@ def ad_phila_gsi():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi}
+def ad_ddot():
+    src = SOURCES["ddot-gi"]
+    path = book("ddot-gi", src["url"], "book-2014-gi-standards.pdf")
+    ol, n = outline(path)
+    leaves = [(t, pg) for d, t, pg in ol if d == 2 and re.match(r"^621\.\d{2}\s", t)]
+    out = []
+    for i, (t, pg) in enumerate(leaves):
+        m = re.match(r"^(621\.\d{2})\s+(.+)$", t)
+        nxt = leaves[i + 1][1] - 1 if i + 1 < len(leaves) else pg
+        it = book_item(m.group(1), re.sub(r"\s+", " ", m.group(2)).strip(), "https://ddot.dc.gov/page/green-infrastructure-standards", src["url"], path, pg, max(pg, min(nxt, pg + 1)))
+        it["drainage"] = True
+        if m.group(1).startswith("621.6"):
+            it["type"] = "bioretention"  # permanent check dams inside bioretention and permeable pavement, not construction controls
+        out.append(it)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
@@ -624,7 +642,9 @@ def build(source_ids):
                 stopped = True
                 break
             e = entries.get(eid, {})
-            e.update({"id": eid, "source": sid, "number": it["number"], "title": clean_title(it["title"]), "detail_type": classify(it["title"]), "state": src["state"], "page_url": it["page_url"], "license_level": src["license_level"]})
+            if it.get("type"):
+                e["type_fixed"] = True
+            e.update({"id": eid, "source": sid, "number": it["number"], "title": clean_title(it["title"]), "detail_type": it.get("type") or classify(it["title"]), "state": src["state"], "page_url": it["page_url"], "license_level": src["license_level"]})
             files = []
             text = ""
             bk = it.get("book")
@@ -706,7 +726,8 @@ def reclassify():
         if e["source"] == "mndot" and re.match(r"^8\d{3}$", e.get("number") or ""):
             continue  # traffic and railing plates, not drainage
         e["title"] = clean_title(e["title"])
-        e["detail_type"] = classify(e["title"])
+        if not e.get("type_fixed"):
+            e["detail_type"] = classify(e["title"])
         keep.append(e)
     cat["entries"] = keep
     json.dump(cat, open(CATALOG, "w"), indent=1)
