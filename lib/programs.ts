@@ -43,6 +43,7 @@ export const KINDS = {
   program: "Program",
   study: "Study",
   crediting_method: "Crediting method",
+  court_ruling: "Court ruling",
 } as const;
 
 const isoish = z.string().regex(/^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/, { message: "Use YYYY, YYYY-MM or YYYY-MM-DD" });
