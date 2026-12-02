@@ -1,0 +1,133 @@
+{
+  "checked_at": "2026-12-01",
+  "note": "Program results curated by hand: what agencies tried, what it cost and what it achieved, each figure tied to a page or table of its source. Records marked to_check have not yet been read against the source PDF by a person. The reports belong to the agencies that publish them; the atlas links to them and hosts no copies.",
+  "programs": [
+    {
+      "id": "chesapeake-street-cleaning-credits",
+      "title": "Chesapeake Bay street sweeping and storm drain cleaning credits",
+      "summary": "An expert panel turned the sweeping research into credits states can count toward the Bay TMDL. Advanced sweepers run twice a week earn about 10% phosphorus and 21% sediment removal from the swept lanes; mechanical broom sweepers earn almost nothing. Storm drain and catch basin cleaning is credited by the weight of material removed.",
+      "kind": "crediting_method",
+      "topics": ["street_sweeping", "catch_basin_cleaning"],
+      "evidence": "calculated",
+      "place": { "name": "Chesapeake Bay watershed", "states": ["DE", "DC", "MD", "NY", "PA", "VA", "WV"], "level": "multi_state" },
+      "period": "Report 2015; reviews studies to 2015",
+      "driver": "Chesapeake Bay TMDL and MS4 permits in the Bay states",
+      "scale": "Applies to every MS4 in the six Bay states and DC",
+      "what_they_did": "A Chesapeake Bay Program panel reviewed sweeper studies and modelling and set annual removal credits by sweeper type and number of passes a year, counting one curb-lane mile swept as one impervious acre treated. For storm drain cleaning it set a mass-based credit: weigh the material removed, convert wet weight to dry, and multiply by nutrient factors.",
+      "cost": null,
+      "results": [
+        { "label": "Advanced sweeper, 2 passes a week (~100 a year)", "value": "21% TSS, 4% TN, 10% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
+        { "label": "Advanced sweeper, 1 pass a week (~50 a year)", "value": "16% TSS, 3% TN, 8% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
+        { "label": "Advanced sweeper, 1 pass every 4 weeks (~10 a year)", "value": "6% TSS, 1% TN, 3% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
+        { "label": "Mechanical broom, 2 passes a week", "value": "1% TSS, 0% TN, 0% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
+        { "label": "Storm drain cleaning: dry-weight factor", "value": "0.7 for wet sediment, 0.2 for wet organic matter", "note": "Default when no local data", "cite": { "source": "cbp-2015", "at": "pp. 44–45" } },
+        { "label": "Storm drain cleaning: nutrient content", "value": "Sediment 0.06% P, 0.27% N; leaf litter 0.12% P, 1.11% N", "note": "Localities may use their own sampled values", "cite": { "source": "cbp-2015", "at": "Table 20, p. 45" } }
+      ],
+      "lessons": [
+        "Sweeper type matters more than frequency: advanced (regenerative air or vacuum) sweepers earn credit, mechanical brooms essentially do not.",
+        "Parked cars sharply reduce what a sweeper picks up; parking rules on sweeping days matter.",
+        "Tree canopy drives the organic and nutrient load, so leafy streets are where sweeping pays most.",
+        "Catch basin and storm drain cleaning can earn credit just by weighing what is hauled away, which most crews can start doing now."
+      ],
+      "caveats": [
+        "None of the sweeper studies since 2006 detected a change in storm drain water quality; the credits come from modelling.",
+        "The panel itself calls the water quality benefit of sweeping modest.",
+        "The note under Table 20 gives multipliers (0.006 TP, 0.027 TN) that do not match the table's percentages; check which applies before using the storm drain factors."
+      ],
+      "quotes": [
+        { "text": "Mechanical broom sweepers have little or no water quality benefit", "source": "cbp-2015", "at": "p. 4" }
+      ],
+      "sources": [
+        { "id": "cbp-2015", "title": "Recommendations of the Expert Panel to Define Removal Rates for Street Cleaning Practices (final report)", "publisher": "Chesapeake Bay Program", "date": "2015-09-18", "url": "https://www.chesapeakebay.net/files/documents/final_street_cleaning_expert_panel_report.pdf" },
+        { "id": "mn-survey", "title": "Survey of street sweeping crediting approaches", "publisher": "Minnesota Stormwater Manual (MPCA)", "date": "2026", "url": "https://stormwater.pca.state.mn.us/Survey_of_street_sweeping_crediting_approaches" }
+      ],
+      "related": { "practices": [], "manual_clauses": [], "programs": ["prior-lake-sweeping-study"] },
+      "check": { "status": "to_check", "by": null, "date": null, "notes": "Figures read from the PDF text by machine; confirm against the table pages, especially Table 20." },
+      "added": "2026-12-01"
+    },
+    {
+      "id": "prior-lake-sweeping-study",
+      "title": "Prior Lake, Minnesota: sweeping frequency and tree canopy study",
+      "summary": "Three years of measured sweeper loads in Prior Lake showed that leafy streets yield more than twice the phosphorus of open ones, and that spring and October sweeping recover phosphorus for under $100 a pound against a $270 average.",
+      "kind": "study",
+      "topics": ["street_sweeping", "leaf_collection"],
+      "evidence": "measured",
+      "place": { "name": "City of Prior Lake", "states": ["MN"], "level": "municipality" },
+      "period": "2010–2013",
+      "driver": "Nutrient loads to lakes; funded with EPA Section 319 money through the Minnesota Pollution Control Agency",
+      "scale": "Nine residential routes, 392 sweeping operations sampled",
+      "what_they_did": "The city and the University of Minnesota swept nine routes at three tree-canopy levels and three frequencies (1, 2 or 4 times every four weeks) with one regenerative air sweeper, then sampled every load for solids, phosphorus and nitrogen.",
+      "cost": {
+        "summary": "Sweeping cost a median of about $21 a mile. Phosphorus cost $270 a pound on average, falling below $100 a pound in spring and fall.",
+        "figures": [
+          { "label": "Median sweeping cost", "value": "$21.42 per mile", "note": "Model: $60 per hour plus $5.25 per mile", "cite": { "source": "prior-lake-2014", "at": "pp. 37–38" } },
+          { "label": "Average cost of phosphorus recovered", "value": "$270 per lb", "cite": { "source": "prior-lake-2014", "at": "p. 38" } },
+          { "label": "Lowest cost observed", "value": "about $41 per lb", "note": "High-canopy route in October", "cite": { "source": "prior-lake-2014", "at": "p. 39" } }
+        ]
+      },
+      "results": [
+        { "label": "Phosphorus recovered, low / medium / high canopy", "value": "4.1 / 8.1 / 9.8 lb per curb-mile", "note": "Cumulative over the study", "cite": { "source": "prior-lake-2014", "at": "p. 24" } },
+        { "label": "Solids recovered a year", "value": "1,748 to 7,251 lb per curb-mile", "note": "Low canopy swept monthly to high canopy swept weekly", "cite": { "source": "prior-lake-2014", "at": "Table 2, p. 25" } },
+        { "label": "Share of solids from March and April sweeping", "value": "about one third", "cite": { "source": "prior-lake-2014", "at": "p. 27" } },
+        { "label": "Leaf litter in October", "value": "3 to 8 times other months", "cite": { "source": "prior-lake-2014", "at": "pp. 29–30" } }
+      ],
+      "lessons": [
+        "Time sweeping to spring cleanup and the fall leaf drop; that is when each pound of phosphorus is cheapest.",
+        "Target high-canopy streets first.",
+        "One spring pass may not clear the winter's sand and grit.",
+        "Leaves carry most of the nitrogen and much of the phosphorus, so sweeping and leaf collection work as one program."
+      ],
+      "caveats": [
+        "One city, deciduous trees, at most 19% canopy and one sweeper model; streets with more canopy may yield more.",
+        "Measures what the sweeper picked up, not the change in runoff quality."
+      ],
+      "quotes": [],
+      "sources": [
+        { "id": "prior-lake-2014", "title": "User Support Manual: Estimating Nutrient Removal by Enhanced Street Sweeping (Kalinosky, Baker, Hobbie, Bintner and Buyarski)", "publisher": "University of Minnesota and City of Prior Lake, for the Minnesota Pollution Control Agency", "date": "2014-09", "url": "https://stormwater.pca.state.mn.us/sites/stormwater/files/Prior_Lake_Street-Sweeping-Study_final-9-24-2014.pdf" }
+      ],
+      "related": { "practices": [], "manual_clauses": [], "programs": ["chesapeake-street-cleaning-credits"] },
+      "check": { "status": "to_check", "by": null, "date": null, "notes": "Figures read from the PDF text by machine; confirm against the pages cited." },
+      "added": "2026-12-01"
+    },
+    {
+      "id": "sf-bay-mrp-trash",
+      "title": "San Francisco Bay Area: trash load reduction under the regional permit",
+      "summary": "Bay Area cities were required to cut trash from storm drains 100% by mid-2025. 43 of 67 reached it on time, mostly by installing certified full trash capture devices; estimated trash loads fell by about 85% from 2009.",
+      "kind": "program",
+      "topics": ["trash_capture", "street_sweeping"],
+      "evidence": "reported",
+      "place": { "name": "San Francisco Bay Region (Municipal Regional Permit)", "states": ["CA"], "level": "regional" },
+      "period": "2009–2025",
+      "driver": "Municipal Regional Stormwater Permit, Order R2-2022-0018",
+      "scale": "67 cities and counties with the June 2025 deadline, plus a few with later ones; 113,000 acres brought to low trash generation",
+      "what_they_did": "Permittees mapped every area by trash generation (low to very high), then controlled the worst areas with certified full trash capture devices (about 65% of the controlled area) or with other measures such as source controls, enhanced sweeping, receptacles, enforcement and cleanups, checked by on-land visual assessments.",
+      "cost": null,
+      "results": [
+        { "label": "Permittees reporting 100% reduction by June 30, 2025", "value": "43 of 67", "cite": { "source": "sfbrwqcb-2025", "at": "Reported Trash Reduction Achieved" } },
+        { "label": "Area moved to low trash generation", "value": "about 113,000 acres", "cite": { "source": "sfbrwqcb-2025", "at": "Discussion" } },
+        { "label": "Estimated trash load", "value": "about 2,000,000 gal/yr (2009) to about 310,000 gal/yr (2025)", "cite": { "source": "sfbrwqcb-2025", "at": "Discussion" } },
+        { "label": "Area still uncontrolled", "value": "about 14,000 acres moderate and 4,600 acres high generation", "cite": { "source": "sfbrwqcb-2025", "at": "Discussion" } },
+        { "label": "Permittees over 60% reduction without capture devices", "value": "10", "cite": { "source": "sfbrwqcb-2025", "at": "Trash Control Methods" } }
+      ],
+      "lessons": [
+        "Mapping trash generation first lets a city spend on the few areas that produce most of the trash.",
+        "Capture devices need a maintenance budget: clogged inlet screens overflow and cause local flooding.",
+        "Non-device measures can work but must be shown with repeated visual assessments; when one city paused them, its reported reduction dropped.",
+        "Encampments and illegal dumping are the hardest remaining sources and need partners beyond the stormwater program.",
+        "After the deadline the job becomes keeping 100%, which is an operations budget, not a capital one."
+      ],
+      "caveats": [
+        "Results are reported by permittees and summarised by the regulator; loads are estimated from generation maps, not measured in creeks.",
+        "The staff report gives no cost figures; see the permittees' annual reports for those."
+      ],
+      "quotes": [],
+      "sources": [
+        { "id": "sfbrwqcb-2025", "title": "Staff summary report, Item 8: Municipal Regional Stormwater Permit trash load reduction status", "publisher": "San Francisco Bay Regional Water Quality Control Board", "date": "2025-12-10", "url": "https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2025/December/8_ssr.pdf" },
+        { "id": "epa-tfw", "title": "Trash Free Waters: San Francisco Bay Area Trash Capture Demonstration Project", "publisher": "U.S. EPA", "date": "2026", "url": "https://www.epa.gov/node/253743" }
+      ],
+      "related": { "practices": ["manufactured_treatment"], "manual_clauses": [], "programs": [] },
+      "check": { "status": "to_check", "by": null, "date": null, "notes": "The report has no page numbers; citations name its sections. The 85% figure is computed from the two load estimates." },
+      "added": "2026-12-01"
+    }
+  ]
+}

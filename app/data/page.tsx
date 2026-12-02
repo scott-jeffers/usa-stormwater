@@ -36,6 +36,8 @@ const FILES = [
   { href: "/data/schema.json", name: "schema.json", what: "Record shape and API endpoints." },
   { href: "/data/archive/drawings.csv", name: "archive/drawings.csv", what: "Standard drawings found in the atlas manuals (design archive), with practice, kind and a link to the PDF page." },
   { href: "/data/archive/examples.csv", name: "archive/examples.csv", what: "Worked design examples, sample plans and plan checklists in the atlas manuals (design archive)." },
+  { href: "/data/programs/programs.json", name: "programs/programs.json", what: "Program results: what agencies tried (sweeping, catch basin cleaning, trash control and more), cost, results, evidence level and sources." },
+  { href: "/data/programs/results.csv", name: "programs/results.csv", what: "One row per reported result or cost figure in the program records, with its source and page." },
   { href: "/data/model-manual.md", name: "model-manual.md", what: "The draft model manual, as Markdown." },
 ];
 
