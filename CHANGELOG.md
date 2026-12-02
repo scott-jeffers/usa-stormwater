@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.25 — 2026-12-02: San Diego, Saint Paul and Little Rock
+
+- Added City of San Diego Standard Drawings, 2021 edition: 84 drainage and stormwater sheets (SDD, regional D series and SDSW bioretention details), placed by the book's bookmarks.
+- Added City of Saint Paul Standard Plates, sewers and appurtenances: 25 catch basin, storm manhole, casting, pipe and temporary sediment control plates. Sanitary-only plates were left out.
+- Added City of Little Rock Standard Details (2015): 13 inlet, junction box, headwall, frame and cover, sub-drain, backfill and riprap sheets, titled from the index sheet.
+- A few more sheet types are sorted (sub-drains, spillways, curb outlets, bioretention liners).
+
 ## 2026.12.24 — 2026-12-02: Burlington, VT and Lenexa, KS
 
 - Added City of Burlington Stormwater Standard Details (D-2-BURL), a single combined sheet.

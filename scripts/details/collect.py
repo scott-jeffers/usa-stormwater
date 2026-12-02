@@ -209,7 +209,10 @@ TYPES = [
     ("swale", r"\bgutter\b"),
     ("erosion_control", r"concrete washout|sandbag|turbidity curtain|stilling well|stone outlet"),
     ("erosion_control", r"rock filter dam|construction access|topsoil stabilization|slopewall"),
-    ("underdrain", r"combination drain|draintile"),
+    ("underdrain", r"combination drain|draintile|sub-?drain"),
+    ("outlet_structure", r"spillway|curb outlet"),
+    ("bioretention", r"pvc liner"),
+    ("culvert", r"^storm sewer \d"),
     ("culvert", r"connecting collar|branch connections|concrete anchor|storm sewer construction|storm drain connection|structure anchor"),
 ]
 
@@ -1721,7 +1724,43 @@ def ad_lenexa():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot, "sheridan-wy": ad_sheridan, "lenexa": ad_lenexa}
+def ad_littlerock():
+    """Little Rock, AR standard details book: bookmarks carry drawing numbers ('PW-26-Layout1'); titles come from the
+    index sheet. Drawings that run over several pages become one entry."""
+    src = SOURCES["little-rock"]
+    url = src["url"]
+    path = book("little-rock", url, "standard-details.pdf")
+    titles = {}
+    for line in page_texts(path, 2, 2)[0].splitlines():
+        m = re.match(r"^\s*(.+?)\s{2,}(PW-\d+[A-Z]?)\s*$", line)
+        if m:
+            titles[m.group(2)] = m.group(1).strip()
+    ol, _ = outline(path)
+    pages = {}
+    for d, t, pg in ol:
+        m = re.match(r"^(PW-\d+[A-Z]?)-(\w+)", t.strip())
+        if not m:
+            continue
+        code = m.group(1)
+        if code == "PW-1":
+            code = "PW-1A" if "SQUARE" in m.group(2).upper() else "PW-1B"
+        if code not in titles and code + "A" in titles:
+            code += "A"
+        elif code not in titles and code[-1].isalpha() and code[:-1] in titles:
+            code = code[:-1]
+        pages.setdefault(code, []).append(pg)
+    out = []
+    for code, pgs in pages.items():
+        t = titles.get(code)
+        if not t or not STORMY.search(t) or NOT_STORM.search(t):
+            continue
+        it = book_item(code, smart_title(t), src["page"], url, path, min(pgs), max(pgs))
+        it["drainage"] = True
+        out.append(it)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot, "sheridan-wy": ad_sheridan, "lenexa": ad_lenexa, "little-rock": ad_littlerock}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:

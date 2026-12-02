@@ -2046,6 +2046,69 @@
    "terms_checked": "2026-12-02",
    "pilot": false,
    "detail_types": []
+  },
+  {
+   "id": "little-rock",
+   "name": "City of Little Rock Standard Details, Street and Drainage Facilities (2015)",
+   "owner": "City of Little Rock, Arkansas, Public Works",
+   "kind": "city",
+   "state": "AR",
+   "url": "https://www.littlerock.gov/!userfiles/editor/docs/public-works/civil/CLR%202015%20Standard%20Details%20Complete%20Set.pdf",
+   "page": "https://www.littlerock.gov/!userfiles/editor/docs/public-works/civil/CLR%202015%20Standard%20Details%20Complete%20Set.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard details published for street and drainage improvements; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": []
+  },
+  {
+   "id": "san-diego",
+   "name": "City of San Diego Standard Drawings, 2021 Edition (drainage and stormwater sections)",
+   "owner": "City of San Diego, Engineering and Capital Projects Department",
+   "kind": "city",
+   "state": "CA",
+   "url": "https://www.sandiego.gov/sites/default/files/standard_drawings_2021_edition.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard drawings published for download for public works construction; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.sandiego.gov/sites/default/files/standard_drawings_2021_edition.pdf",
+    "mode": "outline",
+    "re": "^(?P<num>(?:SDD|SDSW|D)-\\d+[A-Z]?)\\s+(?P<title>.+)$",
+    "depth": 1,
+    "filter": false
+   }
+  },
+  {
+   "id": "st-paul",
+   "name": "City of Saint Paul Standard Plates, Sewers and Appurtenances (2000 series)",
+   "owner": "City of Saint Paul, Minnesota, Public Works",
+   "kind": "city",
+   "state": "MN",
+   "url": "https://www.stpaul.gov/departments/public-works/standard-plates/sewers-appurtenances-2000-series",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard plates published for public works construction; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.stpaul.gov/departments/public-works/standard-plates/sewers-appurtenances-2000-series"
+    ],
+    "rows": true,
+    "exclude": "sanitary|service|sandrock|tunnel|standpipe|house|lateral|water|easement|abandon|v\\.c\\.p"
+   }
   }
  ]
 }
