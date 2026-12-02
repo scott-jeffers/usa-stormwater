@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.29 — 2026-12-02: MMSD green infrastructure plan templates
+
+- Added the Milwaukee Metropolitan Sewerage District Green Infrastructure Standard Specifications and Plan Templates typical details (2017): 28 sheets covering bioretention and bioswales (plans, sections, overflow, cleanout, observation well, plant spacing), anti-seep collar, trench drain, splash pad, pretreatment basin, filter strip, permeable pavers, pervious concrete and porous asphalt, rain gardens, stormwater trees, native landscaping and soil amendment.
+- Titles come from the report's bookmarks; the last sheet stops before the specifications appendix.
+
 ## 2026.12.28 — 2026-12-02: Tucson / Pima County green stormwater details
 
 - Added the City of Tucson and Pima County Regional Flood Control District Green Stormwater Infrastructure and Low Impact Development Standard Details (February 2022): 17 details for stormwater harvesting basins, domed overflows, curb openings, flush curb inlets, bioretention, infiltration trenches, sediment traps, vegetated swales, check dams, one-rock dams, Zuni bowls, sheet flow spreaders, cisterns, traffic-circle and chicane basins and tree planting.
