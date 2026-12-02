@@ -7074,6 +7074,225 @@
         "notes": "Manual-page figures confirmed; the spent lime work is a proposal, not an ongoing study (corrected). The report’s Villa Park dredging finding was read once, from Section 1.3."
       },
       "added": "2026-12-02"
+    },
+    {
+      "id": "usgs-essex-county-salt-rates",
+      "title": "USGS: three deicing rates on New York state highways in the Adirondacks",
+      "summary": "USGS and New York State DOT compared ordinary salting with a sand-salt mix and with lighter, more frequent salting on three Essex County highway reaches from 2019 to 2022. The sand-salt reach got nearly three times less chloride in 2022 with no clear loss in winter road conditions, but chloride in its runoff was not significantly lower, and legacy salt in groundwater kept feeding the streams.",
+      "kind": "study",
+      "topics": [
+        "salt_reduction"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "Essex County, New York (Routes 73 and 86)",
+        "states": [
+          "NY"
+        ],
+        "level": "state"
+      },
+      "period": "2019–2022",
+      "driver": "Road salt in Adirondack streams and groundwater; study done in cooperation with the New York State Department of Transportation",
+      "scale": "Three state highway reaches, each with upstream and downstream stream sites and wells",
+      "what_they_did": "NYSDOT salted a control reach as usual (90 to 360 lb per lane mile), applied a sand-salt mixture on Treatment A (about 50:50 at 250 lb per lane mile, then 90:10 sand to salt at 750 lb per lane mile), and applied salt about 10% lighter but more often on Treatment B. USGS measured chloride in highway runoff, streams and groundwater, ran electromagnetic surveys and logged pavement conditions.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Chloride applied, Treatment A vs other reaches, 2022",
+          "value": "\"nearly three times less chloride\"",
+          "note": "Table 6: 5,370 lb vs 14,978 lb (control) and 18,204 lb (Treatment B)",
+          "cite": {
+            "source": "usgs-2025-5062",
+            "at": "Results; Table 6"
+          }
+        },
+        {
+          "label": "Median stream chloride, downstream vs upstream",
+          "value": "control 5.12 vs 0.47 mg/L; Treatment A 0.73 vs 0.28 mg/L; Treatment B 21.9 vs 0.3 mg/L",
+          "cite": {
+            "source": "usgs-2025-5062",
+            "at": "Table 7"
+          }
+        },
+        {
+          "label": "Runoff chloride at the sand-salt reach, 2022",
+          "value": "not substantially lower than at the other reaches (p > 0.05)",
+          "cite": {
+            "source": "usgs-2025-5062",
+            "at": "Results, highway runoff; fig. 5B"
+          }
+        },
+        {
+          "label": "Pavement snow or ice, winter 2022",
+          "value": "Treatment B 10.4%, control 14.2%, Treatment A 14.8% of observations",
+          "cite": {
+            "source": "usgs-2025-5062",
+            "at": "Results, highway runoff"
+          }
+        },
+        {
+          "label": "Chloride balance, Treatment B watershed",
+          "value": "more chloride exported by the stream than applied in each water year; legacy groundwater may be an additional source",
+          "cite": {
+            "source": "usgs-2025-5062",
+            "at": "Results, chloride storage and transport"
+          }
+        }
+      ],
+      "lessons": [
+        "Cutting salt with sand reduced chloride applied without clearly worsening pavement conditions, at least for one winter of good data.",
+        "Lighter but more frequent salting can end up using more salt in total.",
+        "Groundwater stores years of salt; expect a lag before streams respond, and collect baseline data before changing practice."
+      ],
+      "caveats": [
+        "Three reaches over three winters; the authors call for longer studies with baseline monitoring.",
+        "Many Treatment A applications in 2022 may not have been recorded, so the applied amounts are uncertain; winter 2021 pavement data were incomplete.",
+        "Sand has its own costs (cleanup, sediment in streams), which the study did not assess."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "usgs-2025-5062",
+          "title": "An Evaluation of the Effects of Different Deicing Salt Application Rates on Three Watersheds in Essex County, New York (SIR 2025-5062; Gutchess and others)",
+          "publisher": "U.S. Geological Survey, with the New York State Department of Transportation",
+          "date": "2025-11-25",
+          "url": "https://pubs.usgs.gov/publication/sir20255062"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "nh-green-snowpro",
+          "wisconsin-brine-study",
+          "madison-road-salt"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed. The \"three times\" is the report's wording; Table 6 gives about 2.8 times less than control and 3.4 times less than Treatment B. The 50:50 mix ran through 2019–20 in the methods but through December 2020 in Table 6."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "clear-roads-application-methods-synthesis",
+      "title": "Clear Roads: what winter maintenance practices save in salt",
+      "summary": "A Clear Roads pooled-fund synthesis reviewed published studies and interviewed 26 winter maintenance agencies on how to apply less material. Pre-wetting salt typically cuts use 25–30%, deicing after snow falls can take five times the material of anti-icing, and calibrated spreaders and decision support systems saved agencies millions a year.",
+      "kind": "study",
+      "topics": [
+        "salt_reduction",
+        "program_costs"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "United States and Canada (state DOTs, cities and counties)",
+        "states": [],
+        "level": "national"
+      },
+      "period": "1996–2018",
+      "driver": "Clear Roads Pooled Fund (TPF-5(218)), led by Minnesota DOT",
+      "scale": "Literature review plus interviews with 16 state DOT staff from 15 states, 8 city and county staff, Ontario and Norway",
+      "what_they_did": "Researchers synthesized studies on materials (chlorides, acetates, agro-based products, abrasives) and methods (anti-icing, deicing, pre-wetting, sanding, plowing) and interviewed maintenance staff, to support a guidebook on choosing application rates.",
+      "cost": {
+        "summary": "Agencies credited precision spreader controls and maintenance decision support systems with savings of hundreds of thousands to millions of dollars a year.",
+        "figures": [
+          {
+            "label": "Precision spreader controls",
+            "value": "$1.2 million/year (WSDOT), $500,000 (Nova Scotia), $3 million/year or 10% of costs (Michigan DOT)",
+            "cite": {
+              "source": "clear-roads-cr15-01",
+              "at": "p. 22"
+            }
+          },
+          {
+            "label": "Maintenance decision support system, Indiana 2008–09",
+            "value": "188,274 tons and $9,978,536 saved, normalized for winter severity",
+            "cite": {
+              "source": "clear-roads-cr15-01",
+              "at": "p. 22"
+            }
+          },
+          {
+            "label": "Full cost of salt, Twin Cities",
+            "value": "up to $1,026/ton against a $73/ton direct cost",
+            "cite": {
+              "source": "clear-roads-cr15-01",
+              "at": "p. 6"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Pre-wetting, typical salt saving",
+          "value": "25–30%",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "p. 16"
+          }
+        },
+        {
+          "label": "Pretreated salt vs dry salt",
+          "value": "about 15% lower application rate",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "p. 16"
+          }
+        },
+        {
+          "label": "Deicing vs anti-icing",
+          "value": "deicing often needs 5 times or more material",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "p. 18"
+          }
+        },
+        {
+          "label": "Case studies of combined changes",
+          "value": "73% salt reduction (plowing and training, Otterburn Park, QC); 70% (zero-velocity spreaders with pre-wetting, Coshocton County, OH)",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "pp. 18, 25"
+          }
+        }
+      ],
+      "lessons": [
+        "Calibrate spreaders first; it is the cheapest step toward less salt.",
+        "Pre-wet salt unless conditions allow dry application, and anti-ice ahead of storms instead of deicing after.",
+        "Decision support systems (road weather sensors, GPS, MDSS) have reported benefit-cost ratios of about 1.3 to 8.7."
+      ],
+      "caveats": [
+        "A synthesis of others' studies and interviews; the report made no field measurements, and savings vary by climate and level of service.",
+        "Savings are in material and cost; water quality was not measured."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "clear-roads-cr15-01",
+          "title": "Synthesis of Material Application Methodologies for Winter Operations (CR15-01; Du, Akin, Bergner, Xu and Shi)",
+          "publisher": "Clear Roads Pooled Fund Study (Minnesota DOT, lead state)",
+          "date": "2019-04",
+          "url": "https://depts.washington.edu/trac/bulkdisk/pdf/FR_CR.15-01_7-28-19.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "minnesota-smart-salting",
+          "wisconsin-brine-study",
+          "usgs-essex-county-salt-rates"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed against the report (pp. 6, 16, 18, 22, 25, 28)."
+      },
+      "added": "2026-12-02"
     }
   ]
 }
