@@ -20,8 +20,8 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 11 | partnerships | todo | 2 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
 | 12 | idde | todo | 2 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
 | 13 | outreach | todo | 2 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
-| 14 | street_sweeping | todo | 7 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
-| 15 | leaf_collection | todo | 3 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
+| 14 | street_sweeping | todo | 9 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
+| 15 | leaf_collection | todo | 5 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
 
 ## Notes from batches
 
@@ -34,6 +34,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **buyouts and partnerships (2026-12-02, 3 records):** Charlotte-Mecklenburg buyouts, Prince George's CBP3, DC credit market. Still wanted: OpenFEMA-based buyout cost and avoided-loss studies, Harris County and Cedar Rapids, county-wide stormwater authorities in Pennsylvania, and the Prince George's county phase 1 report with cost per acre.
 - **idde, program_costs and outreach (2026-12-02, 5 records):** Cambridge IDDE, California spending, NH cost model, Kitsap Mutt Mitt, WSU behavior-change review. Still wanted: IDDE results with outfalls screened and cost per connection fixed (NYC, Boston), the Massachusetts cost memo, Southern California outreach evaluations, and measured pet waste studies (the Poop Fairy campaign paper).
 - **flooding, buyouts, leaf_collection (2026-12-02, 3 records):** Madison USGS leaf study, Tulsa, Harris County. Still wanted: FEMA or academic benefit-cost studies of buyouts (OpenFEMA, NIBS Mitigation Saves), smart/real-time control results, Cedar Rapids, and USGS SIR 2020-5109 (weekly street cleaning and leaf collection).
+- **street_sweeping and leaf_collection (2026-12-02):** added the Wisconsin USGS leaf and street cleaning study and the national crediting survey. Still wanted: city programs reporting tons and cost per curb mile (Minneapolis, Seattle), and Florida or North Carolina programs using mass-based credit.
 
 ## Rules for each batch
 

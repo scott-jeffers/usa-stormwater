@@ -3749,6 +3749,187 @@
       },
       "quotes": [],
       "added": "2026-12-02"
+    },
+    {
+      "id": "wisconsin-leaf-street-cleaning-usgs",
+      "title": "Wisconsin: USGS test of leaf collection versus weekly street cleaning",
+      "summary": "USGS tested leaf programs in three Wisconsin cities over three falls. Weekly regenerative-air street cleaning cut phosphorus in runoff 65–71%, while collecting leaf piles alone, with streets unswept, made no significant difference.",
+      "kind": "study",
+      "topics": [
+        "leaf_collection",
+        "street_sweeping"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "Madison, Fond du Lac and Oshkosh",
+        "states": [
+          "WI"
+        ],
+        "level": "multi_state"
+      },
+      "period": "2016–2019",
+      "driver": "Phosphorus TMDLs and Wisconsin's MS4 leaf management credit",
+      "scale": "Paired control and test catchments in three cities",
+      "what_they_did": "USGS and Wisconsin DNR monitored paired residential catchments through calibration and treatment phases, testing different leaf pile collection methods and frequencies with and without weekly street cleaning by a regenerative-air sweeper.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Total phosphorus with weekly street cleaning",
+          "value": "65–71% lower",
+          "cite": {
+            "source": "usgs-2020",
+            "at": "Abstract"
+          },
+          "note": "Regardless of how leaves were collected"
+        },
+        {
+          "label": "Dissolved phosphorus with weekly street cleaning",
+          "value": "57–70% lower",
+          "cite": {
+            "source": "usgs-2020",
+            "at": "Abstract"
+          }
+        },
+        {
+          "label": "Leaf pile collection alone (streets not swept)",
+          "value": "No significant phosphorus reduction; total nitrogen 83% higher",
+          "cite": {
+            "source": "usgs-2020",
+            "at": "Abstract"
+          }
+        }
+      ],
+      "lessons": [
+        "Frequency beats method: weekly cleaning of the street surface mattered more than how leaf piles were picked up.",
+        "Leaf piles left in the street leach nutrients; collecting piles without sweeping can make things worse.",
+        "Put weekly fall cleaning on the streets with the most tree canopy."
+      ],
+      "caveats": [
+        "Costs are not reported.",
+        "Nitrogen results were mixed across catchments."
+      ],
+      "sources": [
+        {
+          "id": "usgs-2020",
+          "title": "Reducing leaf litter contributions of phosphorus and nitrogen to urban stormwater through municipal leaf collection and street cleaning practices (Selbig, Buer, Bannerman and Gaebler), SIR 2020-5109",
+          "publisher": "U.S. Geological Survey",
+          "date": "2020",
+          "url": "https://pubs.usgs.gov/publication/sir20205109"
+        }
+      ],
+      "related": {
+        "programs": [
+          "madison-leaf-removal-usgs",
+          "prior-lake-sweeping-study"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures from the report abstract; confirm in the full report."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "state-street-sweeping-crediting-survey",
+      "title": "How states credit street sweeping: a national survey",
+      "summary": "Minnesota's survey of state permitting agencies found over 70% give no pollutant credit for street sweeping, even under a TMDL. About 30% of states and DC do, half of them using the Chesapeake Bay method; others, like Florida and North Carolina, credit by the weight of material collected.",
+      "kind": "study",
+      "topics": [
+        "street_sweeping",
+        "leaf_collection"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "United States",
+        "states": [],
+        "level": "national"
+      },
+      "period": "2019–2020",
+      "driver": "Minnesota developing its own sweeping credit",
+      "scale": "State MS4 permitting agencies",
+      "what_they_did": "The Minnesota Stormwater Manual team reviewed how each state credits sweeping toward MS4 and TMDL requirements and compared the methods: modelled efficiencies by sweeper and frequency versus mass of material collected times nutrient content.",
+      "cost": null,
+      "results": [
+        {
+          "label": "State agencies giving no sweeping credit",
+          "value": "over 70%",
+          "cite": {
+            "source": "mn-survey",
+            "at": "Overview"
+          }
+        },
+        {
+          "label": "States plus DC with a crediting program",
+          "value": "about 30%, half using the Chesapeake method",
+          "cite": {
+            "source": "mn-survey",
+            "at": "Overview"
+          }
+        },
+        {
+          "label": "Florida mass-based factors",
+          "value": "563 mg TN and 361 mg TP per kg dry solids",
+          "cite": {
+            "source": "mn-survey",
+            "at": "Florida"
+          }
+        },
+        {
+          "label": "North Carolina draft factors",
+          "value": "0.023 lb TN and 0.002 lb TP per lb wet debris",
+          "cite": {
+            "source": "mn-survey",
+            "at": "North Carolina"
+          }
+        },
+        {
+          "label": "Wisconsin leaf management credit",
+          "value": "17% TP reduction (medium-density residential without alleys)",
+          "cite": {
+            "source": "mn-survey",
+            "at": "Wisconsin"
+          }
+        }
+      ],
+      "lessons": [
+        "If your state has no credit, a mass-based method (weigh what you collect, sample its nutrient content) is the most defensible to propose.",
+        "Every method gives more credit to regenerative-air and vacuum sweepers than to brooms.",
+        "Track lane miles, sweeper type and tons now; every crediting method needs them."
+      ],
+      "caveats": [
+        "Compiled about 2019–2020; several states' methods were still in development."
+      ],
+      "sources": [
+        {
+          "id": "mn-survey",
+          "title": "Survey of street sweeping crediting approaches",
+          "publisher": "Minnesota Stormwater Manual (MPCA)",
+          "date": "2020",
+          "url": "https://stormwater.pca.state.mn.us/Survey_of_street_sweeping_crediting_approaches"
+        }
+      ],
+      "related": {
+        "programs": [
+          "chesapeake-street-cleaning-credits",
+          "ma-ms4-nonstructural-credits",
+          "maryland-storm-drain-cleaning-credit"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Read by machine from the manual page; sources run to 2019–2020."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
     }
   ]
 }
