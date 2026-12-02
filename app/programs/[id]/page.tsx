@@ -63,7 +63,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
   if (!p) notFound();
   const related = p.related.programs.map((r) => getProgram(r)).filter((x): x is Program => !!x);
   const facts: [string, string | null][] = [
-    ["Where", `${p.place.name} (${p.place.states.join(", ")})`],
+    ["Where", p.place.states.length ? `${p.place.name} (${p.place.states.join(", ")})` : p.place.name],
     ["When", p.period],
     ["Why", p.driver],
     ["Scale", p.scale],
