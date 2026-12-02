@@ -2227,6 +2227,36 @@
    "terms_checked": "2026-12-02",
    "pilot": false,
    "detail_types": []
+  },
+  {
+   "id": "new-whiteland-in",
+   "name": "Town of New Whiteland Stormwater Construction Standards, details (May 2020)",
+   "owner": "Town of New Whiteland, Indiana",
+   "kind": "city",
+   "state": "IN",
+   "url": "https://www.in.gov/towns/new-whiteland/files/New-Whiteland-Stormwater-Standards-Final.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Town stormwater construction standards published for designers and contractors; no copying restriction found.",
+   "terms_checked": "2026-12-03",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.in.gov/towns/new-whiteland/files/New-Whiteland-Stormwater-Standards-Final.pdf",
+    "mode": "outline",
+    "re": "^(?P<num>(?:EC|EW|TB|TL|SW)-\\d+)\\s+(?P<title>.+)$",
+    "depth": 0,
+    "exclude": "DRILLING|BORED|TREE PROTECTION|CASING",
+    "filter": false,
+    "fixes": {
+     "SW-01": {
+      "page": 114,
+      "title": "Drainage Swale with Underdrain"
+     }
+    }
+   }
   }
  ]
 }

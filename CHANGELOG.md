@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.31 — 2026-12-02: New Whiteland, IN stormwater details
+
+- Added the Town of New Whiteland Stormwater Construction Standards details (May 2020): 39 sheets of erosion control (filtration tubes, check dams, construction entrance, inlet protection, pumping bags, silt fence), swales, armored ditches, detention ponds, pipe trench bedding, hybrid ditches, end sections, trash guard, storm manholes, inlets and underdrains.
+- The book's bookmark for SW-01 points at the wrong page and title; book sources can now carry hand-checked fixes, and SW-01 is corrected to Drainage Swale with Underdrain.
+- Filtration tubes, dam-and-pump and pumping bags are typed as erosion control; trash guards as trash capture.
+
 ## 2026.12.30 — 2026-12-02: Lancaster, PA green infrastructure details
 
 - Added the City of Lancaster Green Infrastructure Design Manual standard details (Appendix B, June 2024): 23 sheets of bioretention (bumpouts, planters, rain gardens), porous pavement, green roofs, subsurface infiltration and detention (stone trench, tree trench, modular storage), cisterns, and naturalized wet ponds and treatment wetlands. Numbers and titles are read from each sheet's title block.

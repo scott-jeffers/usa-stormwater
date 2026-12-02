@@ -213,6 +213,8 @@ TYPES = [
     ("outlet_structure", r"spillway|curb outlet"),
     ("energy_dissipation", r"one rock dam|zuni bowl|(sheet flow|level) spreader"),
     ("pond", r"treatment wetland"),
+    ("erosion_control", r"filtration tube|dam (&|and) pump|pumping bag"),
+    ("trash_capture", r"trash guard"),
     ("subsurface_infiltration", r"stone trench"),
     ("detention_storage", r"modular storage"),
     ("bioretention", r"pvc liner"),
@@ -1286,6 +1288,9 @@ def ad_gbook(sid: str):
         found = [(nu, block_title(page_texts(path, pg, pg)[0], tb["anchor"], tb.get("skip")) or ti, pg) if pg else (nu, ti, pg) for nu, ti, pg in found]
     if os.environ.get("DETAILS_DEBUG"):
         print("index entries", len(found), "placed", sum(1 for f in found if f[2]), "unplaced", [f[0] for f in found if not f[2]][:30])
+    # corrections for a publisher's own bookmark mistakes, checked by hand: {number: {"page": n, "title": "..."}}
+    fixes = cfg.get("fixes", {})
+    found = [(nu, fixes.get(nu, {}).get("title", ti), fixes.get(nu, {}).get("page", pg)) for nu, ti, pg in found]
     found = sorted([f for f in found if f[2]], key=lambda f: f[2])
     out = []
     for j, (nu, ti, pg) in enumerate(found):
