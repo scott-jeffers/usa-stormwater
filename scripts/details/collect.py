@@ -199,6 +199,8 @@ TYPES = [
     ("culvert", r"concrete connections|ctx adapter|trench dam|adjacent to basements"),
     ("end_section", r"box outlet"),
     ("grate_inlet", r"median drain"),
+    ("end_section", r"safety end structure"),
+    ("erosion_control", r"concrete washout|sandbag|turbidity curtain|stilling well|stone outlet"),
 ]
 
 
@@ -1267,7 +1269,28 @@ def scout_book(url: str, pages: int = 3):
     print(t[-700:])
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati}
+def ad_deldot():
+    """DelDOT standard construction details wiki: headings 'D-1 - Title' followed by sheet links 'D-1 (2018) - 1 - <a>Detail Views</a>'."""
+    page = SOURCES["deldot"]["url"]
+    s = text_of(fetch(page))
+    out, heading = [], {}
+    for m in re.finditer(r'<p>([A-Z]{1,2}-\d+[A-Z]?) - ([^<]+?)\s*<br|([A-Z]{1,2}-\d+[A-Z]?) \((\d{4})\)(?: - (\d+))? - <span class="ext-link"><a href="([^"]+)"[^>]*>([^<]+)</a>', s):
+        if m.group(1):
+            heading[m.group(1)] = html.unescape(m.group(2)).strip()
+            continue
+        num, sheet, href, label = m.group(3), m.group(5), m.group(6), html.unescape(m.group(7)).strip()
+        if not num.startswith(("D-", "E-")):
+            continue
+        head = heading.get(num)
+        title = f"{head}: {label}" if head and head.lower() != label.lower() else label
+        out.append({"number": f"{num}.{sheet}" if sheet else num, "title": title, "page_url": page,
+                    "files": [{"url": urllib.parse.urljoin(page, html.unescape(href)), "format": "pdf"}], "drainage": True})
+        if num.startswith("E-"):
+            out[-1]["type"] = "erosion_control"  # Section IV - Erosion
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:

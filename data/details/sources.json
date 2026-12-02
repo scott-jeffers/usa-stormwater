@@ -1683,6 +1683,105 @@
      "https://apps.itd.idaho.gov/apps/StandardDrawings/StandardDrawings.htm"
     ]
    }
+  },
+  {
+   "id": "nddot",
+   "name": "NDDOT Standard Drawings (drainage and erosion control)",
+   "owner": "North Dakota Department of Transportation",
+   "kind": "state_dot",
+   "state": "ND",
+   "url": "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=1",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=2",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=3",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=4",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=5",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=6",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=7",
+     "https://dot.nd.gov/construction-and-planning/construction-planning/research/cadd-standards/standard-drawings?page=8"
+    ],
+    "rows": true,
+    "prefix": "^D-(255|256|261|714|722)-"
+   }
+  },
+  {
+   "id": "akdot",
+   "name": "Alaska Standard Plans (drainage and erosion control, April 2025)",
+   "owner": "Alaska Department of Transportation and Public Facilities",
+   "kind": "state_dot",
+   "state": "AK",
+   "url": "https://dot.alaska.gov/stwddes/dcsprecon/standardplans.shtml",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard plans published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://dot.alaska.gov/stwddes/dcsprecon/standardplans.shtml"
+    ],
+    "rows": true,
+    "prefix": "^(D|E)-"
+   }
+  },
+  {
+   "id": "okdot",
+   "name": "Oklahoma DOT Roadway Design Standard Drawings (drainage and erosion control, April 2026)",
+   "owner": "Oklahoma Department of Transportation",
+   "kind": "state_dot",
+   "state": "OK",
+   "url": "https://oklahoma.gov/odot/business-center/pre-construction-design/roadway-design.html",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.odot.org/roadway/roadway2019/Index%20and%20Full%20Set%20of%20Stds_eff%2010Apr2026.pdf",
+    "page": "https://oklahoma.gov/odot/business-center/pre-construction-design/roadway-design.html",
+    "mode": "toc",
+    "toc": [
+     1,
+     1
+    ],
+    "re": "(?<!\\S)(?P<num>R-\\d{1,3})\\s+(?P<title>[A-Z0-9(\\\"'][^\\s]*(?: [^\\s]+)*)\\s{2,}[A-Z]{2,}",
+    "multi": true,
+    "locate": "outline",
+    "max_pages": 1
+   }
+  },
+  {
+   "id": "deldot",
+   "name": "DelDOT Standard Construction Details 2024 (drainage and erosion)",
+   "owner": "Delaware Department of Transportation",
+   "kind": "state_dot",
+   "state": "DE",
+   "url": "https://engineeringsupport.deldot.gov/index.php/Standard_Construction_Details_2024",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": []
   }
  ]
 }

@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.17 — 2026-12-02: Design library: North Dakota, Alaska, Oklahoma and Delaware DOT drainage drawings
+
+Adds NDDOT drainage and erosion-control standard drawings (29), Alaska Standard Plans drainage and erosion sheets (22), the Oklahoma DOT 2026 roadway standards book (47 drainage and erosion sheets, placed by bookmark) and DelDOT 2024 standard construction details for drainage and erosion (45 sheets).
+
 ## 2026.12.16 — 2026-12-02: Design library: Kentucky and Idaho DOT drainage drawings
 
 Adds the KYTC 2025 standard drawings (roadway drainage and headwall sections, 220 sheets) and Idaho Transportation Department drainage and erosion-control drawings (36 sheets, PDF and DGN). Listing tables with a fixed column layout can now be read cell by cell, so only the current edition of each sheet is linked.
