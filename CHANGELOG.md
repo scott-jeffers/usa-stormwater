@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.9 — 2026-12-02: Oregon DOT and Chicago MWRD (1,434 detail sheets)
+
+- **Oregon DOT:** 107 current standard drawings and details: the RD300 drainage series (pipe bedding, inlets, manholes, end slopes, slotted drains, field markers), the RD1000 temporary erosion and sediment control series, and the hydro and environmental details (water quality outlet structures, bio-engineered slopes, live stakes, coir rolls, large woody debris, fish passage). The drawing pages load their lists with JavaScript, so the collector reads the same lists from the site's data feed.
+- **Metropolitan Water Reclamation District of Greater Chicago:** 42 standard details from Appendix C of the Technical Guidance Manual (bioretention, bioswales, drywells, green roofs, permeable pavement, constructed wetlands, outlet control structures, vortex restrictors, parking lot detention, underground vaults, cisterns), PDF and DWG. Sanitary sewer and water main details on the same page are left out.
+- **New types:** channels, stream crossings and fish passage (8.6); rainwater harvesting and cisterns (6.10).
+
 ## 2026.12.8 — 2026-12-02: five queued libraries catalogued (1,285 detail sheets)
 
 - **Maryland Department of the Environment:** 52 standard erosion and sediment control details (2011), PDF and DWG.

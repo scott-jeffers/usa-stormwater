@@ -119,7 +119,16 @@ TYPES = [
     ("catch_basin", r"cast basins|drain basin"),
     ("green_street", r"tree well"),
     ("bioretention", r"curb for green infrastructure"),
-    ("pond", r"detention pond|retention pond|wet pond|water quality basin|extended detention basin"),
+    ("pond", r"detention pond|retention pond|wet pond|water quality basin|extended detention basin|constructed wetland"),
+    ("channel", r"stream channel|aquatic passage|fish passage|stream crossing|channel lining|channel protection"),
+    ("culvert", r"encasement|cradle|service connection|street cut"),
+    ("outlet_structure", r"outlet structure|vortex restrictor|storage below outlet"),
+    ("detention_storage", r"parking lot detention|underground vault|storage matrix"),
+    ("harvesting", r"cistern|water reuse|rainwater harvest"),
+    ("hydrodynamic_separator", r"water quality device|hydrodynamic separator"),
+    ("erosion_control", r"live stake|bio-engineering|geogrid|fiber roll|woody debris|cribwall"),
+    ("grate_inlet", r"slotted cmp drain|sidewalk drain"),
+    ("end_section", r"paved end slope"),
     ("permeable_pavement", r"paver interface"),
     ("bioretention", r"landscape interface"),
     ("planting", r"\bplanting\b|landscape plug"),
@@ -799,7 +808,61 @@ def ad_semswa():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa}
+def ad_oregon():
+    api = "https://www.oregon.gov/odot/Engineering/_api/web"
+    page = "https://www.oregon.gov/odot/engineering/pages/standards.aspx"
+    # current edition library: file names to URLs
+    libs = [x["Title"] for x in fetch_json(api + "/lists?$select=Title&$top=500")["value"] if re.match(r"^20\d{2}-(01|07)$", x["Title"])]
+    current = max(libs)
+    files = {}
+    nxt = api + f"/lists/getbytitle('{current}')/items?$select=File/Name,File/ServerRelativeUrl&$expand=File&$top=2000"
+    for it in fetch_json(nxt)["value"]:
+        f = it.get("File") or {}
+        if f.get("Name"):
+            files.setdefault(f["Name"].lower(), "https://www.oregon.gov" + f["ServerRelativeUrl"])
+    out = []
+    for it in fetch_json(api + "/lists/getbytitle('Standard-Draw-Table')/items?$top=2000")["value"]:
+        num = (it.get("Drawing_x0020_Number") or "").strip().upper()
+        m = re.match(r"^RD(\d+)", num)
+        if it.get("Retired_x0020_Drawing") or not m or not (300 <= int(m.group(1)) < 400 or 1000 <= int(m.group(1)) < 1100):
+            continue
+        fl = [{"url": files[f"{num.lower()}.{ext}"], "format": ext} for ext in ("pdf", "dgn") if f"{num.lower()}.{ext}" in files]
+        if not fl:
+            continue
+        it2 = {"number": num, "title": (it.get("Title") or num).strip(), "page_url": "https://www.oregon.gov/odot/Engineering/Pages/Drawings-Roadway.aspx", "files": fl, "drainage": True}
+        if int(m.group(1)) >= 1000:
+            it2["type"] = "erosion_control"  # RD1000 series: temporary erosion and sediment control
+        out.append(it2)
+    for it in fetch_json(api + "/lists/getbytitle('Standard-Detail-Table')/items?$top=2000")["value"]:
+        sec = it.get("Section") or ""
+        desc = html.unescape(it.get("Description") or "").strip()
+        if not (sec.startswith("Hydro") or sec.startswith("Environmental") or (sec.startswith("Roadway") and KEEP.search(desc))) or re.search(r"guardrail|barrier|sign\b", desc, re.I):
+            continue
+        fl = [{"url": urllib.parse.urljoin("https://www.oregon.gov/", h), "format": h.rsplit(".", 1)[-1].lower()} for h in re.findall(r"href='([^']+\.(?:pdf|dgn))'", it.get("Files") or "")]
+        fl.sort(key=lambda f: f["format"] != "pdf")
+        if fl:
+            out.append({"number": it.get("Detail_x0020_Number") or it.get("Title"), "title": desc, "page_url": page, "files": fl, "drainage": True})
+    return out
+
+
+def ad_mwrd():
+    page = "https://www.mwrd.org/node/278"
+    s = text_of(fetch(page))
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S):
+        links = re.findall(r'<a href="(/media/\d+)"[^>]*>\s*(PDF|DWG)\s*</a>', row)
+        if not links:
+            continue
+        title = html.unescape(re.sub(r"<[^>]+>", " ", row.split("<a", 1)[0])).strip()
+        title = re.sub(r"\s+", " ", title)
+        if not title or re.search(r"sanitary|grease|water separation|water main", title, re.I):
+            continue  # sewer and water details on the same page
+        fl = [{"url": urllib.parse.urljoin(page, h), "format": f.lower()} for h, f in links]
+        out.append({"number": None, "title": title, "page_url": page, "files": fl})
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
