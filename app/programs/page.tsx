@@ -64,7 +64,7 @@ export default function ProgramsPage() {
               {programs
                 .filter((p) => p.topics.includes(key))
                 .map((p) => (
-                  <li key={p.id} className="space-y-1.5 py-4">
+                  <li key={p.id} className="space-y-1 py-3">
                     <Link href={`/programs/${p.id}/`} className="text-lg font-semibold text-water-link hover:underline">
                       {p.title}
                     </Link>
@@ -75,7 +75,7 @@ export default function ProgramsPage() {
                       <span aria-hidden="true">·</span>
                       <span>{p.period}</span>
                     </div>
-                    <p className="text-fg-secondary">{p.summary}</p>
+                    <p className="line-clamp-2 text-fg-secondary">{p.summary}</p>
                   </li>
                 ))}
             </ul>
