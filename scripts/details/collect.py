@@ -197,6 +197,8 @@ TYPES = [
     ("swale", r"\bchutes?\b"),
     ("disconnection", r"roof drain"),
     ("culvert", r"concrete connections|ctx adapter|trench dam|adjacent to basements"),
+    ("end_section", r"box outlet"),
+    ("grate_inlet", r"median drain"),
 ]
 
 
@@ -781,7 +783,7 @@ def page_links(page: str):
 CELL_NUM = re.compile(r"(?:[A-Za-z]{1,5}[- .]?)?\d{1,4}(?:[.-]\d{1,3}){0,3}[A-Za-z]?")
 
 
-def row_links(page: str, block: str = None):
+def row_links(page: str, block: str = None, title_cell: int = None, link_cell: int = None):
     """For pages that list sheets in a table (or repeated blocks): (href, "NUMBER title") per document link, built from its row."""
     s = text_of(fetch(page))
     b = re.search(r'<base\s[^>]*href="([^"]+)"', s, re.I)
@@ -789,6 +791,15 @@ def row_links(page: str, block: str = None):
     out = []
     rows = re.split(block, s)[1:] if block else re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S | re.I)
     for row in rows:
+        if title_cell is not None:
+            # a fixed layout: one cell holds "NUMBER Title", another holds the current file links
+            tds = re.findall(r"<td[^>]*>(.*?)(?=<td|</tr>|$)", row, re.S | re.I)
+            if len(tds) <= max(title_cell, link_cell or 0):
+                continue
+            label = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", tds[title_cell]))).strip()
+            for h in re.findall(r'href="([^"]+)"', tds[link_cell if link_cell is not None else title_cell]):
+                out.append((safe_url(urllib.parse.urljoin(base, html.unescape(h).strip())), label))
+            continue
         cells = []
         parts = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I) or re.split(r"<[^>]+>", row)
         for c in parts:
@@ -1043,7 +1054,7 @@ def ad_generic(sid: str):
     pref = re.compile(cfg["prefix"]) if cfg.get("prefix") else None
     by = {}
     for page in cfg.get("pages") or [src["url"]]:
-        for h, label in (row_links(page, cfg.get("block")) if cfg.get("rows") else page_links(page)):
+        for h, label in (row_links(page, cfg.get("block"), cfg.get("title_cell"), cfg.get("link_cell")) if cfg.get("rows") else page_links(page)):
             low = h.lower().split("?")[0]
             ext = low.rsplit(".", 1)[-1] if "." in low.rsplit("/", 1)[-1] else ""
             if ext not in ("pdf", "dwg", "zip", "dgn") and not re.search(r"documentcenter/view/\d+|showpublisheddocument|/media/\d+|/download/?$", low):

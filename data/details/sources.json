@@ -1633,6 +1633,56 @@
     "exclude": "stockpass|underpass|sanitary|cattle",
     "join_prev": true
    }
+  },
+  {
+   "id": "kytc",
+   "name": "KYTC 2025 Standard Drawings, Roadway drainage and Headwalls sections",
+   "owner": "Kentucky Transportation Cabinet",
+   "kind": "state_dot",
+   "state": "KY",
+   "url": "https://transportation.ky.gov/Highway-Design/Pages/2025-Standard-Drawings-Roadway.aspx",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "rows": true,
+    "prefix": "^E?RD",
+    "pages": [
+     "https://transportation.ky.gov/Highway-Design/Pages/2025-Standard-Drawings-Roadway.aspx",
+     "https://transportation.ky.gov/Highway-Design/Pages/2025-Standard-Drawings-Headwalls.aspx"
+    ]
+   }
+  },
+  {
+   "id": "itd",
+   "name": "Idaho Transportation Department Standard Drawings (drainage and erosion control)",
+   "owner": "Idaho Transportation Department",
+   "kind": "state_dot",
+   "state": "ID",
+   "url": "https://apps.itd.idaho.gov/apps/StandardDrawings/StandardDrawings.htm",
+   "formats": [
+    "pdf",
+    "dgn"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "rows": true,
+    "title_cell": 0,
+    "link_cell": 3,
+    "prefix": "^(212|6(0[2-9]|1[0-3]))-",
+    "pages": [
+     "https://apps.itd.idaho.gov/apps/StandardDrawings/StandardDrawings.htm"
+    ]
+   }
   }
  ]
 }
