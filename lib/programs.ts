@@ -88,6 +88,14 @@ export const METRICS = {
     question: "What does it cost to clean a catch basin?",
     note: "Cost per catch basin, either per cleaning or per year of inspection and cleaning, as noted on each point.",
   },
+  idde_correction_cost: {
+    label: "Cost to correct an illicit connection",
+    unit: "$/connection",
+    dollars: true,
+    scale: "log",
+    question: "What does it cost to fix one illicit connection to the storm drain?",
+    note: "Direct cost of correcting one connection (dye testing, excavation, re-plumbing), whoever paid for it.",
+  },
   phosphorus_reduction_pct: {
     label: "Phosphorus reduction from sweeping and leaf collection",
     unit: "%",

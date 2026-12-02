@@ -3322,7 +3322,7 @@
         ],
         "level": "municipality"
       },
-      "period": "FY2020–FY2021",
+      "period": "2014–2024",
       "driver": "DC's 2013 stormwater rule requiring retention of the 1.2-inch storm on major development",
       "scale": "Citywide credit market",
       "what_they_did": "Property owners who build green infrastructure beyond what is required earn one credit per gallon retained per year and can sell them to developers who need off-site retention. DOEE's Price Lock program guarantees to buy credits at set prices to give builders certainty, and subsidizes credits sold on the open market.",
@@ -3387,6 +3387,30 @@
             "source": "dc-src",
             "at": "p. 16"
           }
+        },
+        {
+          "label": "Credits sold in the market's first ten years",
+          "value": "more than 1.7 million",
+          "cite": {
+            "source": "tnc-2024",
+            "at": "press release"
+          }
+        },
+        {
+          "label": "Runoff retained by credit-generating projects",
+          "value": "over 40 million gallons a year",
+          "cite": {
+            "source": "tnc-2024",
+            "at": "press release"
+          }
+        },
+        {
+          "label": "Distinct credit sellers",
+          "value": "26",
+          "cite": {
+            "source": "tnc-2024",
+            "at": "press release"
+          }
         }
       ],
       "lessons": [
@@ -3405,6 +3429,13 @@
           "publisher": "DC Department of Energy and Environment",
           "date": "2023-02-22",
           "url": "https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/FY2020-FY2021%20SRC%20program%20Report.pdf"
+        },
+        {
+          "id": "tnc-2024",
+          "title": "Ten Years in, D.C.'s Stormwater Credit Market is Thriving and Still Growing (press release)",
+          "publisher": "The Nature Conservancy",
+          "date": "2024-07-15",
+          "url": "https://www.nature.org/content/tnc/nature/us/en-us/newsroom/ten-year-anniversary-of-src-market.html"
         }
       ],
       "related": {
@@ -3423,7 +3454,7 @@
         "status": "second_read",
         "by": "second read",
         "date": "2026-12-02",
-        "notes": "All seven figures confirmed."
+        "notes": "All seven figures confirmed. Ten-year figures (2024) added from The Nature Conservancy's press release, read once."
       },
       "quotes": [],
       "added": "2026-12-02"
@@ -5030,7 +5061,21 @@
         "notes": "Figures read from the PDF text by machine."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "idde_correction_cost",
+          "label": "Boston Water and Sewer, 2024: direct connections",
+          "value": 7536,
+          "dollar_year": 2024,
+          "basis": "derived",
+          "note": "$52,754 for 7 connections",
+          "cite": {
+            "source": "bwsc-2024",
+            "at": "p. 2-12"
+          }
+        }
+      ]
     },
     {
       "id": "nyc-ms4-idde",
@@ -11226,6 +11271,165 @@
       },
       "metrics": [],
       "added": "2026-12-02"
+    },
+    {
+      "id": "cwp-idde-guidance-costs",
+      "title": "Center for Watershed Protection: what illicit discharge programs cost",
+      "summary": "EPA's 2004 national guidance on illicit discharge programs, written by the Center for Watershed Protection, put the median Phase I program at about $122,000 a year and the direct cost of fixing one illicit connection at about $1,000 to $5,000 in five cities. A model program costs $23,000 to $101,000 to start and $43,000 to $127,000 a year.",
+      "kind": "study",
+      "topics": [
+        "idde",
+        "program_costs"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "United States",
+        "states": [],
+        "level": "national"
+      },
+      "period": "2002–2004",
+      "driver": "EPA Phase II minimum measure for illicit discharge detection and elimination",
+      "scale": "Survey of Phase I communities and five cities' correction costs",
+      "what_they_did": "The Center for Watershed Protection and the University of Alabama wrote EPA's guidance manual for building an IDDE program, with budgets drawn from a 2002 survey of Phase I programs, correction costs from five cities, and a cost model for a hypothetical program.",
+      "cost": {
+        "summary": "Median Phase I program about $122,000 a year; about $2,500 to correct a connection.",
+        "figures": [
+          {
+            "label": "Median annual Phase I IDDE program cost (CWP 2002 survey)",
+            "value": "$121,825 total, of which staff $85,100",
+            "note": "The listed rows sum to $108,100",
+            "cite": {
+              "source": "idde-manual-2004",
+              "at": "Table 9, p. 36"
+            }
+          },
+          {
+            "label": "Average cost per correction",
+            "value": "Cambridge, MA $5,000; Boston, MA $3,570; Knoxville, TN $2,000; Raleigh, NC $1,000; Springfield, MO $1,000; average $2,500",
+            "cite": {
+              "source": "idde-manual-2004",
+              "at": "Table 10, pp. 36–37"
+            }
+          },
+          {
+            "label": "Model program cost",
+            "value": "start-up $23,300–$101,300; annual $43,000–$126,500",
+            "note": "Low: 10 miles of outfall survey with a 2-person crew; high: 20 miles with a 3-person crew",
+            "cite": {
+              "source": "idde-manual-2004",
+              "at": "Table 11, p. 37"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Who pays for fixes",
+          "value": "Correction costs can often be passed on to responsible parties",
+          "cite": {
+            "source": "idde-manual-2004",
+            "at": "Table 11 notes, p. 37"
+          }
+        }
+      ],
+      "lessons": [
+        "Staff are most of the cost of an illicit discharge program; field and lab equipment are small.",
+        "Fixing a connection costs a few thousand dollars and can often be charged to the owner.",
+        "Budget the outfall survey by stream or pipe mile and crew size."
+      ],
+      "caveats": [
+        "2002–2004 dollars and practices; the tables have small arithmetic inconsistencies.",
+        "What counts as a correction, and who paid, is not defined for each city."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "idde-manual-2004",
+          "title": "Illicit Discharge Detection and Elimination: A Guidance Manual for Program Development and Technical Assessments (Brown, Caraco and Pitt)",
+          "publisher": "Center for Watershed Protection and University of Alabama, for U.S. EPA",
+          "date": "2004-10",
+          "url": "https://www3.epa.gov/npdes/pubs/idde_manual.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "boston-idde-program",
+          "cambridge-idde",
+          "ma-dcr-idde-program",
+          "nh-ms4-cost-evaluation"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "Tables 9–11 confirmed with their column headings; Table 9 rows sum to $108,100, not the $121,825 total."
+      },
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "idde_correction_cost",
+          "label": "Cambridge, MA (2004 guidance)",
+          "value": 5000,
+          "dollar_year": 2003,
+          "basis": "stated",
+          "note": "Direct cost to fix a problem connection",
+          "cite": {
+            "source": "idde-manual-2004",
+            "at": "Table 10, pp. 36–37"
+          }
+        },
+        {
+          "metric": "idde_correction_cost",
+          "label": "Boston, MA (2004 guidance)",
+          "value": 3570,
+          "dollar_year": 2003,
+          "basis": "stated",
+          "note": "Direct cost to fix a problem connection",
+          "cite": {
+            "source": "idde-manual-2004",
+            "at": "Table 10, pp. 36–37"
+          }
+        },
+        {
+          "metric": "idde_correction_cost",
+          "label": "Knoxville, TN",
+          "value": 2000,
+          "dollar_year": 2003,
+          "basis": "stated",
+          "note": "Direct cost to fix a problem connection",
+          "cite": {
+            "source": "idde-manual-2004",
+            "at": "Table 10, pp. 36–37"
+          }
+        },
+        {
+          "metric": "idde_correction_cost",
+          "label": "Raleigh, NC",
+          "value": 1000,
+          "dollar_year": 2003,
+          "basis": "stated",
+          "note": "Direct cost to fix a problem connection",
+          "cite": {
+            "source": "idde-manual-2004",
+            "at": "Table 10, pp. 36–37"
+          }
+        },
+        {
+          "metric": "idde_correction_cost",
+          "label": "Springfield, MO",
+          "value": 1000,
+          "dollar_year": 2003,
+          "basis": "stated",
+          "note": "Direct cost to fix a problem connection",
+          "cite": {
+            "source": "idde-manual-2004",
+            "at": "Table 10, pp. 36–37"
+          }
+        }
+      ]
     }
   ]
 }
