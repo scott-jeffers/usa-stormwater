@@ -100,9 +100,13 @@ TYPES = [
     ("culvert", r"coupl|positive joints|standard and positive|undercrossing|trench detail|pipe bedding"),
     ("frame_grate", r"\bframes?\b|grate details|grates and frames|vane grates"),
     ("sand_filter", r"sand filter|media filter"),
-    ("disconnection", r"downspout"),
+    ("cleanout_observation", r"observation ?/ ?monitoring port"),
+    ("green_roof", r"vegetated roof"),
+    ("bioretention", r"walled bioretention|green stormwater infrastructure edge|sheet flow to stormwater facility"),
+    ("disconnection", r"downspout|dispersion|splash block|stub-out"),
     ("bioretention", r"bioretention|bioinfiltration|bio-?swale|rain garden|planter|biofilt|plant spacing|planting template|facility configuration|configuration cross section|curtain liner|full liner|site configuration|\bbasin (un)?lined|sloped basin|check dam (infiltration|lined|partial)|basin check dam"),
     ("green_street", r"curb extension|street tree|stormwater tree|green street|bumpout|carriage walk|tree trench|stormwater trench|tree pit|drop-in"),
+    ("soil_amendment", r"soil quality|soil amendment|amend in place|compost amended"),
     ("infiltration_misc", r"infiltration column|infiltration practice"),
     ("frame_grate", r"safety grates?|bicycle-safe grate|beehive grate"),
     ("underdrain", r"edgedrain"),
@@ -691,7 +695,25 @@ def ad_boston():
     return sorted(out, key=lambda e: e["number"])
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston}
+def ad_tacoma():
+    base = "https://tacoma.gov/government/departments/public-works/engineering/standard-plans-and-gsi-typical-details/"
+    out = []
+    for sub, keep_all in (("green-stormwater-plans-typical-details/", True), ("pavement-street-and-utility-plans/", False)):
+        page = base + sub
+        s = text_of(fetch(page))
+        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S):
+            m = re.search(r'href="([^"]+\.pdf)"[^>]*>\s*([^<]+?)\s*</a>', row)
+            cells = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+            if not m or len(cells) < 2:
+                continue
+            title = re.sub(r"\s+", " ", cells[1])
+            if not keep_all and not KEEP.search(title):
+                continue
+            out.append({"number": m.group(2).strip(), "title": title, "page_url": page, "files": [{"url": html.unescape(m.group(1)), "format": "pdf"}]})
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)

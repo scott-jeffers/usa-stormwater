@@ -80,10 +80,11 @@ export const DETAIL_TYPE_LABEL: Record<string, string> = {
   trash_capture: "Trash capture and gross solids removal",
   infiltration_misc: "Infiltration trenches, columns and other infiltration",
   pond: "Detention, retention and water quality ponds",
+  soil_amendment: "Soil restoration and amendment",
   planting: "Planting and landscaping",
   detention_storage: "Detention pipes, vaults and flow control",
   sand_filter: "Sand filters",
-  disconnection: "Downspout disconnection",
+  disconnection: "Downspout disconnection and dispersion",
   other: "Other",
 };
 
@@ -115,6 +116,7 @@ export const DETAIL_TYPE_CLAUSE: Record<string, string> = {
   trash_capture: "7.1",
   infiltration_misc: "6.3",
   pond: "7.9",
+  soil_amendment: "3.8.4",
   planting: "6.1",
   detention_storage: "7.10",
   sand_filter: "6.8",

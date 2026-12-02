@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.5 — 2026-12-02: Tacoma (1,151 details)
+
+- **City of Tacoma:** 61 green stormwater infrastructure plans, typical details and homeowner figures (soil quality and depth options, bioretention sections with and without underdrains and liners, walled bioretention with and without parking, curb bulbouts and curb cuts, forebays, presettling cells, overflow and outlet control structures, boulder weirs, planting zones, rain gardens, dispersion trenches, splash blocks and permeable driveways), plus 9 storm sewer plans.
+- **New type:** soil restoration and amendment (model manual 3.8.4). Downspout disconnection now also covers dispersion trenches, splash blocks and sheet-flow dispersion.
+- The library now holds 1,151 details from 24 publishers in 14 states and DC.
+
 ## 2026.12.4 — 2026-12-02: Georgia DOT, Oakland and Boston (1,081 details)
 
 - **Georgia DOT:** 107 drainage construction standards and details (headwalls, catch basins, manholes, drop inlets, safety grates, edge drains, flumes and erosion control). Titles come from GDOT's own document library; each links to its own PDF and to its page in the 2025 Construction Standards and Details book. Traffic signal and ITS sheets are left out.
