@@ -8,7 +8,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | # | Topic key | Status | Records | Where to look first |
 |---|---|---|---|---|
 | 1 | catch_basin_cleaning | todo | 7 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
-| 2 | trash_capture | todo | 1 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
+| 2 | trash_capture | todo | 4 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
 | 3 | funding | todo | 0 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 0 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
 | 5 | salt_reduction | todo | 0 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
@@ -16,7 +16,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 7 | incentives | todo | 0 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
 | 8 | buyouts | todo | 0 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
 | 9 | flooding | todo | 0 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
-| 10 | program_costs | todo | 0 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
+| 10 | program_costs | todo | 1 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
 | 11 | partnerships | todo | 0 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
 | 12 | idde | todo | 0 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
 | 13 | outreach | todo | 0 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
@@ -26,6 +26,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 ## Notes from batches
 
 - **catch_basin_cleaning (2026-12-02, 7 records):** crediting methods (CBP, MD, DC, MA) and one pilot study (San Diego) are covered. Still wanted: measured studies of cleaning frequency (USGS, Wisconsin DNR, Tacoma whole-circuit study), costs per ton or per pound, and a large-city program with tonnage over several years (Seattle SPU, Montgomery County MD, Fairfax County VA).
+- **trash_capture (2026-12-02, 4 records):** SF Bay MRP, LA River/Ballona, statewide California costs and Prince George's are in. Still wanted: a city-level device program with costs (San Jose, Oakland, Los Angeles), DC's Anacostia results and trap tonnage, Baltimore's trash wheels (waterfrontpartnership.org reports), and any study of bag or foam bans on stormwater trash.
 
 ## Rules for each batch
 

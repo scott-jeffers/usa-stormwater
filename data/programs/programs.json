@@ -971,6 +971,359 @@
         "notes": "Figures read from the PDF text by machine; confirm against Tables 7-2 to 7-6."
       },
       "added": "2026-12-02"
+    },
+    {
+      "id": "la-river-ballona-trash-tmdl",
+      "title": "Los Angeles River and Ballona Creek trash TMDLs",
+      "summary": "The first trash TMDLs in the country required cities to cut trash to zero, mostly by fitting catch basins with full capture devices. By 2014 most agencies had cut trash by more than half, and a few cities using partial capture and other controls reported 97–99.8% reductions, but many results could not be verified.",
+      "kind": "program",
+      "topics": [
+        "trash_capture"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Los Angeles River and Ballona Creek watersheds",
+        "states": [
+          "CA"
+        ],
+        "level": "regional"
+      },
+      "period": "2001–2016",
+      "driver": "Los Angeles River Trash TMDL (2001, re-adopted 2007) and Ballona Creek Trash TMDL (2001)",
+      "scale": "About 43 agencies in the LA River watershed and 7 in Ballona Creek",
+      "what_they_did": "Each city had a stepped schedule of trash reductions from a baseline, down to zero by 2015 (Ballona) and 2016 (LA River). Most met it by installing full capture systems in catch basins; others used partial capture devices with institutional controls such as sweeping and enforcement, shown by a mass balance of trash collected.",
+      "cost": {
+        "summary": "Device costs are not given in this report; the Regional Board's earlier cost work put a catch basin insert at about $800 to install and $342 a year to maintain (see the statewide cost record).",
+        "figures": [
+          {
+            "label": "Monitoring and collection for nonpoint sources",
+            "value": "about $10,200 a year per monitoring site",
+            "note": "About $448,800 a year across 42 sites",
+            "cite": {
+              "source": "la-2015",
+              "at": "p. 36"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Overall progress",
+          "value": "Most agencies above 50% reduction from baseline in both watersheds",
+          "cite": {
+            "source": "la-2015",
+            "at": "p. 3"
+          }
+        },
+        {
+          "label": "LA River agencies in compliance with the 10% of baseline target, 2013–14",
+          "value": "14 in, 12 out, 17 undetermined",
+          "cite": {
+            "source": "la-2015",
+            "at": "Table 1, p. 9"
+          }
+        },
+        {
+          "label": "Ballona Creek agencies in compliance with the 3.3% of baseline target, 2013–14",
+          "value": "1 in, 3 out, 3 undetermined",
+          "cite": {
+            "source": "la-2015",
+            "at": "Table 2, p. 9"
+          }
+        },
+        {
+          "label": "Best partial-capture cities, 2013–14",
+          "value": "97.1% to 99.8% reduction",
+          "note": "Hidden Hills, Monrovia, Monterey Park, South Pasadena, Temple City",
+          "cite": {
+            "source": "la-2015",
+            "at": "Table 5, p. 27"
+          }
+        },
+        {
+          "label": "Catch basins with full capture, LA County unincorporated area, 2013–14",
+          "value": "96.4% (LA River), 88.0% (Ballona Creek)",
+          "note": "Some cities were near 10%",
+          "cite": {
+            "source": "la-2015",
+            "at": "Tables 3–4, pp. 9–11"
+          }
+        },
+        {
+          "label": "Debris caught at the LA River estuary boom",
+          "value": "about 1,200 tons, April 2013–March 2014, mostly vegetation",
+          "cite": {
+            "source": "la-2015",
+            "at": "p. 13"
+          }
+        }
+      ],
+      "lessons": [
+        "Ask for the underlying data, not summaries: many agencies' compliance was 'undetermined' because their numbers could not be checked.",
+        "A mass balance cannot prove much past 97–99% reduction, so full capture is the practical way to show zero trash.",
+        "Devices that aren't maintained stop working; tie credit to documented maintenance.",
+        "Partial capture plus institutional controls can work in some cities but may not transfer to denser ones."
+      ],
+      "caveats": [
+        "Self-reported by permittees and summarised by the Regional Board; the latest data in the report are from 2013–14.",
+        "Receiving water trash monitoring was not yet required."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "la-2015",
+          "title": "Final Staff Report: Reconsideration of the Los Angeles River and Ballona Creek Trash TMDLs",
+          "publisher": "Los Angeles Regional Water Quality Control Board",
+          "date": "2015-06-11",
+          "url": "https://www.waterboards.ca.gov/losangeles/board_decisions/basin_plan_amendments/technical_documents/106_new/FinalStaffReport11Jun15.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "manufactured_treatment"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "sf-bay-mrp-trash",
+          "california-trash-amendments-costs"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; page numbers are approximate."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "california-trash-amendments-costs",
+      "title": "California Trash Amendments: what statewide trash control costs",
+      "summary": "California's estimate for its statewide zero-trash rule: communities already spent about $10.71 a resident a year on trash, and compliance would add $2.93 to $7.77. A full capture catch basin insert was costed at about $800 to install and $342 a year to maintain, about one per developed acre.",
+      "kind": "study",
+      "topics": [
+        "trash_capture",
+        "program_costs"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "California (statewide)",
+        "states": [
+          "CA"
+        ],
+        "level": "state"
+      },
+      "period": "2014–2015",
+      "driver": "Statewide Trash Amendments to the Ocean Plan and Inland Surface Waters Plan",
+      "scale": "All Phase I and II MS4s, Caltrans and industrial permittees",
+      "what_they_did": "State Water Board staff estimated current trash spending from a survey of California communities and the cost of the two compliance tracks: full capture devices in high-trash areas (Track 1) or a mix of devices, sweeping, education and cleanup (Track 2).",
+      "cost": {
+        "summary": "Current spending about $428 million a year statewide; compliance adds $2.93–$7.77 per resident per year.",
+        "figures": [
+          {
+            "label": "Catch basin insert (full capture)",
+            "value": "about $800 to install, $342 a year to maintain",
+            "note": "p. C-44 gives $324 a year; 2014 dollars",
+            "cite": {
+              "source": "ca-2015",
+              "at": "pp. C-19, C-23, C-30"
+            }
+          },
+          {
+            "label": "Devices needed",
+            "value": "about one per acre of high-intensity developed land",
+            "cite": {
+              "source": "ca-2015",
+              "at": "pp. C-23, C-42"
+            }
+          },
+          {
+            "label": "Current trash spending",
+            "value": "about $428 million a year, $10.71 per resident",
+            "cite": {
+              "source": "ca-2015",
+              "at": "pp. C-1, C-15"
+            }
+          },
+          {
+            "label": "Street sweeping today (outside / inside the LA Region)",
+            "value": "$4.38 / $6.72 per resident a year",
+            "cite": {
+              "source": "ca-2015",
+              "at": "Tables 6–7, p. C-17"
+            }
+          },
+          {
+            "label": "Caltrans litter removal",
+            "value": "about $1,600 per lane-mile a year",
+            "cite": {
+              "source": "ca-2015",
+              "at": "pp. C-15, C-18"
+            }
+          },
+          {
+            "label": "Added cost of compliance",
+            "value": "$2.93 to $7.77 per resident a year",
+            "cite": {
+              "source": "ca-2015",
+              "at": "p. C-1"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Trash reduction from institutional measures in medium and low trash areas",
+          "value": "12.5%",
+          "note": "From a Black & Veatch study for the City of Los Angeles",
+          "cite": {
+            "source": "ca-2015",
+            "at": "p. C-25"
+          }
+        }
+      ],
+      "lessons": [
+        "Budget the maintenance: a device's yearly upkeep is almost half its installed cost.",
+        "Most cities already spend more on litter and sweeping than they think; count it before estimating new costs.",
+        "Institutional measures alone gave modest reductions in this estimate, which is why high-trash areas were steered to devices."
+      ],
+      "caveats": [
+        "Planning estimates in 2014 dollars, not tracked spending.",
+        "Only catch basin inserts were costed; connector pipe screens and large devices were not.",
+        "The appendix gives two survey sizes (221 and 95 communities) and two capital totals for Phase I."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "ca-2015",
+          "title": "Final Staff Report for the Trash Amendments, Appendix C: Economic Considerations",
+          "publisher": "California State Water Resources Control Board",
+          "date": "2015-04-07",
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/trash_control/docs/trash_c_040715.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "manufactured_treatment"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "sf-bay-mrp-trash",
+          "la-river-ballona-trash-tmdl"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; note the O&M and capital inconsistencies in the source."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "prince-georges-anacostia-trash",
+      "title": "Prince George's County: meeting the Anacostia trash TMDL",
+      "summary": "Prince George's County credited 439,609 pounds of trash removal in the Anacostia watershed in FY2025, well over its 170,628-pound yearly target. Nearly all of it came from contracted roadside litter pickup; its trash traps were credited with nothing that year.",
+      "kind": "program",
+      "topics": [
+        "trash_capture"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Prince George's County",
+        "states": [
+          "MD"
+        ],
+        "level": "county"
+      },
+      "period": "FY2025",
+      "driver": "Anacostia River Trash TMDL and the county's Phase I MS4 permit",
+      "scale": "County's share of the Anacostia watershed",
+      "what_they_did": "The county counts trash removed by contracted roadside litter crews, community and stream cleanups and cleanups of BMPs, and runs floating trash traps on three streams. It also tracks the share of plastic bottles in stream trash surveys.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Trash removal credited, Anacostia watershed",
+          "value": "439,609 lb against a 170,628 lb target",
+          "cite": {
+            "source": "pg-2025",
+            "at": "Table F-37, p. 131"
+          }
+        },
+        {
+          "label": "Share from contracted roadside litter removal",
+          "value": "418,278 lb",
+          "cite": {
+            "source": "pg-2025",
+            "at": "Table F-37, p. 131"
+          }
+        },
+        {
+          "label": "Stream and community cleanups",
+          "value": "about 21,300 lb combined",
+          "cite": {
+            "source": "pg-2025",
+            "at": "Table F-37, p. 131"
+          }
+        },
+        {
+          "label": "Floating trash traps",
+          "value": "0 lb credited",
+          "cite": {
+            "source": "pg-2025",
+            "at": "Table F-37, p. 131"
+          }
+        },
+        {
+          "label": "Plastic bottles in stream trash, 2024",
+          "value": "27.5% of items, 17.3% of weight",
+          "note": "No 2025 survey: no contract",
+          "cite": {
+            "source": "pg-2025",
+            "at": "Tables F-38–F-39, pp. 132–133"
+          }
+        }
+      ],
+      "lessons": [
+        "Roadside litter contracts can meet a pounds-based target on their own, but they remove trash after it lands rather than preventing it.",
+        "Traps that aren't serviced or counted earn nothing; budget the emptying and the weighing.",
+        "Monitoring lapses when its contract lapses; tie it to a multi-year agreement."
+      ],
+      "caveats": [
+        "Self-reported; pounds removed are not the same as trash kept out of the river.",
+        "Street sweeping and inlet cleaning are not credited in this table."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "pg-2025",
+          "title": "NPDES MS4 Phase I Annual Report, FY2025",
+          "publisher": "Prince George's County Department of the Environment",
+          "date": "2025",
+          "url": "https://www.princegeorgescountymd.gov/sites/default/files/media-document/PG_CO_FY2025_NPDES_MS4_Phase%20I_Report_Final.pdf"
+        },
+        {
+          "id": "epa-anacostia-2016",
+          "title": "Steps Taken to Reduce Trash in Anacostia",
+          "publisher": "U.S. EPA Region 3",
+          "date": "2016-04-14",
+          "url": "https://19january2017snapshot.epa.gov/sites/production/files/2016-07/documents/multi_state_progress_-_steps_taken_to_reduce_trash_in_anacostia_-_20160414.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "la-river-ballona-trash-tmdl"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; confirm against Table F-37."
+      },
+      "added": "2026-12-02"
     }
   ]
 }
