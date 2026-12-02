@@ -10,6 +10,7 @@
  *
  *   npx tsx scripts/export-research.ts
  */
+import { DETAIL_TYPE_CLAUSE, loadDetailSources, loadDetails } from "../lib/details";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, copyFileSync } from "node:fs";
 import path from "node:path";
 import { DATASET_VERSION, FIELDS } from "../lib/dataset";
@@ -180,6 +181,18 @@ function main() {
     writeFileSync(path.join(outDir, "results.csv"), h.join("\n") + "\n");
   }
 
+  // details library: one row per detail, owner's links only (no file is redistributed from here)
+  if (existsSync(path.join(ROOT, "data/details/catalog.json"))) {
+    const srcs = new Map(loadDetailSources().map((x) => [x.id, x]));
+    const d = loadDetails();
+    writeFileSync(
+      path.join(PUB, "details-catalog.csv"),
+      [row(["id", "publisher", "owner", "state", "number", "title", "detail_type", "model_manual_clause", "license_level", "formats", "owner_page", "owner_files", "retrieved"]),
+        ...d.map((x) => row([x.id, srcs.get(x.source)?.name, srcs.get(x.source)?.owner, x.state, x.number, x.title, x.detail_type, DETAIL_TYPE_CLAUSE[x.detail_type] ?? "", x.license_level, x.formats, x.page_url, x.files.map((f) => f.url), x.retrieved]))].join("\n") + "\n",
+    );
+    copyFileSync(path.join(ROOT, "data/details/sources.json"), path.join(PUB, "details-sources.json"));
+  }
+
   const dictionary = {
     dataset_version: DATASET_VERSION,
     note: "fill_rate is the share of records with their own rules (stand-ins excluded) that state the field.",
@@ -200,7 +213,7 @@ function main() {
     license_spdx: "CC-BY-4.0",
     citation: `Stormwater Atlas (${DATASET_VERSION}). U.S. stormwater design manual database. https://www.stormwateratlas.com/data/`,
     changelog: "https://github.com/scott-jeffers/usa-stormwater/blob/main/CHANGELOG.md",
-    files: ["/data/manuals.csv", "/data/values.csv", "/data/design-storms.csv", "/data/hand-checks.csv", "/data/esc-checks.csv", "/data/det-checks.csv", "/data/conv-checks.csv", "/data/hyd-checks.csv", "/data/sd-checks.csv", "/data/pt-checks.csv", "/data/fp-checks.csv", "/data/dictionary.json", "/data/manuals.json", "/data/schema.json"],
+    files: ["/data/manuals.csv", "/data/values.csv", "/data/design-storms.csv", "/data/hand-checks.csv", "/data/esc-checks.csv", "/data/det-checks.csv", "/data/conv-checks.csv", "/data/hyd-checks.csv", "/data/sd-checks.csv", "/data/pt-checks.csv", "/data/fp-checks.csv", "/data/details-catalog.csv", "/data/details-sources.json", "/data/dictionary.json", "/data/manuals.json", "/data/schema.json"],
   };
   writeFileSync(path.join(PUB, "dataset.json"), JSON.stringify(dataset, null, 2) + "\n");
 

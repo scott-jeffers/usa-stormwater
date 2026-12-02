@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.0 — 2026-12-02: standard details library (pilot)
+
+- **New standard details library** (/details/): 373 standard stormwater details from Florida DOT, Maryland SHA, Minnesota DOT, Washington State DOT, Portland Environmental Services and the Philadelphia Water Department, plus 9 link-only manufacturer and Texas DOT entries. Each detail has its own page with a preview (where the publisher's terms allow), links to the owner's PDF and CAD files, the model manual clause it carries out, values read automatically from the drawing (marked as not yet checked), and the same kind of detail from other publishers. Filters by type, publisher kind, state and text.
+- **Licensing rules.** Every publisher is in a sources registry (`data/details/sources.json`, `/data/details-sources.json`) with the basis for its license level: public agency drawings get a reduced grayscale preview and a link to the owner's file; copyrighted collections (Texas DOT) and manufacturers are link only until permission is recorded. The site hosts no original drawing files.
+- **Collected politely.** The collector identifies itself, obeys robots.txt, waits between requests and does not retry a refusal. FHWA Federal Lands and NYC DEP refused automated download and are marked for collection by hand; Tennessee DOT (certificate error), Colorado DOT (pages moved), Caltrans, NCDOT and Seattle are not collected yet.
+- **New download:** `/data/details-catalog.csv`, one row per detail with links to the owner's files.
+
 ## 2026.11.9 — 2026-11-24: floodplains, bridges and tidal outfalls
 
 - **Model manual Draft 0.10.** Section 8 adds floodplains (8.8): lowest floor 2 ft above the base flood elevation (open; states split evenly between 1 ft and 2 ft), 1 ft above stormwater ponding and overflow paths, compensatory storage at 1:1 band by band, no rise in floodways and at most 1.0 ft in the flood fringe. Bridges (8.9) pass the 100-year flood with 2 ft of freeboard or the velocity head, with scour checked by HEC-18. Tidal outfalls (8.10) start from MHHW plus a sea-level-rise allowance over the facility's service life, with backflow prevention. New Appendix I works a floodplain fill, an access bridge and a tidal outfall and is part of the automated tests. Two new open questions.

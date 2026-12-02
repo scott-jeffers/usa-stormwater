@@ -1,0 +1,494 @@
+{
+ "version": 1,
+ "generated_at": "2026-12-02",
+ "license_levels": {
+  "1": "Host the file and preview: public domain, or the owner's permission is recorded.",
+  "2": "Host a preview image and link to the owner's file: a public agency that publishes the details for public use and states no restriction on copying.",
+  "3": "Link only: the owner claims copyright or limits use, and no permission is recorded.",
+  "4": "Excluded: behind a login, registration or click-through agreement, or the owner asked us not to list it."
+ },
+ "sources": [
+  {
+   "id": "fhwa-flh",
+   "name": "FHWA Federal Lands Highway Standard Drawings (FP-14 and FP-24)",
+   "owner": "Federal Highway Administration, Office of Federal Lands Highway",
+   "kind": "federal",
+   "state": null,
+   "url": "https://highways.dot.gov/federal-lands/std-drawings/fp-14",
+   "formats": [
+    "pdf",
+    "dgn"
+   ],
+   "license_level": 1,
+   "license_basis": "Work of the U.S. Government (17 U.S.C. 105); no use restrictions on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "inlet",
+    "catch_basin",
+    "manhole",
+    "frame_grate",
+    "pipe_culvert",
+    "end_section",
+    "erosion_control"
+   ],
+   "automated_download": "Refused (HTTP 403) to the collector on 2026-12-01; collect by hand."
+  },
+  {
+   "id": "caltrans",
+   "name": "Caltrans Standard Plans (2025)",
+   "owner": "California Department of Transportation",
+   "kind": "state_dot",
+   "state": "CA",
+   "url": "https://dot.ca.gov/programs/design/2025-ccs-standard-plans-and-standard-specifications",
+   "formats": [
+    "pdf",
+    "dgn"
+   ],
+   "license_level": 2,
+   "license_basis": "Published for public use; disclaimer limits responsibility for scanned copies, no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "inlet",
+    "manhole",
+    "end_section",
+    "headwall",
+    "erosion_control"
+   ],
+   "automated_download": "No collector adapter yet."
+  },
+  {
+   "id": "txdot",
+   "name": "TxDOT CAD Standard Plan Files",
+   "owner": "Texas Department of Transportation",
+   "kind": "state_dot",
+   "state": "TX",
+   "url": "https://www.txdot.gov/business/resources/standard-plan-sheets-cad.html",
+   "formats": [
+    "pdf",
+    "dgn"
+   ],
+   "license_level": 3,
+   "license_basis": "Disclaimer states the design file standards are copyrighted by TxDOT and may not be resold; downloading accepts the terms.",
+   "terms_checked": "2026-12-02",
+   "permission_request": true,
+   "pilot": true,
+   "detail_types": [
+    "inlet",
+    "headwall",
+    "end_section",
+    "box_culvert"
+   ]
+  },
+  {
+   "id": "fdot",
+   "name": "FDOT Standard Plans for Road Construction (CADD)",
+   "owner": "Florida Department of Transportation",
+   "kind": "state_dot",
+   "state": "FL",
+   "url": "https://www.fdot.gov/design/standardplans/current/dgns",
+   "formats": [
+    "pdf",
+    "dgn"
+   ],
+   "license_level": 2,
+   "license_basis": "Terms of use cover modification under a Professional Engineer and data outside the printed border; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "inlet",
+    "manhole",
+    "endwall",
+    "underdrain",
+    "french_drain",
+    "outlet_structure"
+   ]
+  },
+  {
+   "id": "wsdot",
+   "name": "WSDOT Standard Plans, Section B (Drainage Structures and Hydraulics)",
+   "owner": "Washington State Department of Transportation",
+   "kind": "state_dot",
+   "state": "WA",
+   "url": "https://wsdot.wa.gov/engineering-standards/all-manuals-and-standards/standard-plans",
+   "formats": [
+    "pdf",
+    "dgn",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Published with PDF and CAD downloads for public use; terms to be confirmed on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "catch_basin",
+    "manhole",
+    "grate_inlet",
+    "flow_restrictor",
+    "end_section"
+   ]
+  },
+  {
+   "id": "cdot",
+   "name": "CDOT 2019 M-Standard Plans",
+   "owner": "Colorado Department of Transportation",
+   "kind": "state_dot",
+   "state": "CO",
+   "url": "https://codot.gov/business/designsupport/mstandards",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "PDF only; users must accept a disclaimer (to be recorded) before use.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "inlet",
+    "manhole",
+    "end_section",
+    "box_culvert",
+    "subsurface_drain"
+   ],
+   "automated_download": "Detail page URLs returned 404 on 2026-12-01; current location not yet found."
+  },
+  {
+   "id": "mndot",
+   "name": "MnDOT Standard Plates (4000 series)",
+   "owner": "Minnesota Department of Transportation",
+   "kind": "state_dot",
+   "state": "MN",
+   "url": "https://www.dot.state.mn.us/design/design-standards/standard-plates.html",
+   "formats": [
+    "pdf",
+    "dgn"
+   ],
+   "license_level": 2,
+   "license_basis": "Published for public use; terms to be confirmed.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "catch_basin",
+    "manhole",
+    "casting",
+    "skimmer"
+   ]
+  },
+  {
+   "id": "ncdot",
+   "name": "NCDOT 2024 Roadway Standard Drawings (Division 8)",
+   "owner": "North Carolina Department of Transportation",
+   "kind": "state_dot",
+   "state": "NC",
+   "url": "https://connect.ncdot.gov/projects/WZTC/Documents/2024%20Roadway%20Standard%20Drawings.aspx",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Published for public use; terms to be confirmed.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "catch_basin",
+    "drop_inlet",
+    "endwall",
+    "frame_grate"
+   ],
+   "automated_download": "No collector adapter yet."
+  },
+  {
+   "id": "tdot",
+   "name": "TDOT Standard Roadway Drawings (Catch Basins and Manholes)",
+   "owner": "Tennessee Department of Transportation",
+   "kind": "state_dot",
+   "state": "TN",
+   "url": "https://www.tn.gov/tdot/state-engineering-technical-training/production-support/standard-drawings-library/standard-roadway-drawings/catch-basins-and-manholes.html",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Published for public use; terms to be confirmed.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "catch_basin",
+    "manhole"
+   ],
+   "automated_download": "TLS certificate error on 2026-12-01; not retried."
+  },
+  {
+   "id": "mdsha",
+   "name": "Maryland SHA Book of Standards, Category 3 (Drainage)",
+   "owner": "Maryland State Highway Administration",
+   "kind": "state_dot",
+   "state": "MD",
+   "url": "https://apps.roads.maryland.gov/BusinessWithSHA/bizStdsSpecs/desManualStdPub/publicationsonline/ohd/bookstd/toccat3.asp?PageId=5",
+   "formats": [
+    "pdf",
+    "dgn",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Published with PDF, DGN and DWG downloads; terms to be confirmed.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "inlet",
+    "frame_grate",
+    "manhole"
+   ]
+  },
+  {
+   "id": "penndot",
+   "name": "PennDOT Publication 72M, Standards for Roadway Construction",
+   "owner": "Pennsylvania Department of Transportation",
+   "kind": "state_dot",
+   "state": "PA",
+   "url": "https://penndot.pa.gov/ProjectAndPrograms/Construction/Pages/Archived-Standards.aspx",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Current edition download page to be located; archived editions are public.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "inlet",
+    "manhole",
+    "end_section",
+    "erosion_control"
+   ]
+  },
+  {
+   "id": "nysdot",
+   "name": "NYSDOT Standard Sheets (604 Drainage Structures)",
+   "owner": "New York State Department of Transportation",
+   "kind": "state_dot",
+   "state": "NY",
+   "url": "https://www.dot.ny.gov",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Current standard sheets page to be located.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "drainage_structure",
+    "frame_grate"
+   ]
+  },
+  {
+   "id": "phila-pwd",
+   "name": "Philadelphia Water Stormwater Management Guidance Manual, Appendix L Standard Details",
+   "owner": "Philadelphia Water Department",
+   "kind": "city",
+   "state": "PA",
+   "url": "https://water.phila.gov/development/stormwater-plan-review/manual/appendices/l-standard-details/",
+   "formats": [
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Published for designers to use; no terms or copying restriction on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "bioretention",
+    "green_roof",
+    "permeable_pavement",
+    "outlet_structure",
+    "cleanout",
+    "observation_well",
+    "subsurface_infiltration",
+    "underdrain"
+   ]
+  },
+  {
+   "id": "phila-gsi",
+   "name": "Philadelphia Water GSI Typical Details v2.0",
+   "owner": "Philadelphia Water Department",
+   "kind": "city",
+   "state": "PA",
+   "url": "https://water.phila.gov/pool/files/gsi-typical-details.pdf",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Published for PWD and partner designers; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "tree_trench",
+    "bumpout",
+    "green_inlet",
+    "outlet_structure"
+   ]
+  },
+  {
+   "id": "portland-bes",
+   "name": "Portland 2025 Stormwater Management Manual Typical Details (SW-100, SW-200, SW-300)",
+   "owner": "City of Portland Bureau of Environmental Services",
+   "kind": "city",
+   "state": "OR",
+   "url": "https://www.portland.gov/bes/stormwater/2025-stormwater-management-manual/design-details-and-cad-support-files",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Published with PDF and DWG downloads; no terms specific to the details; site footer carries a copyright notice.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "bioretention",
+    "planter",
+    "rain_garden",
+    "drywell",
+    "permeable_pavement",
+    "green_roof",
+    "sand_filter",
+    "infiltration_trench",
+    "check_dam",
+    "outlet_structure",
+    "green_street"
+   ]
+  },
+  {
+   "id": "nyc-dep",
+   "name": "NYC DEP Standard Designs and Guidelines for Green Infrastructure Practices (2022)",
+   "owner": "New York City Department of Environmental Protection",
+   "kind": "city",
+   "state": "NY",
+   "url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/stormwater/green-infrastructure/green-infrastructure-standard-designs.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Published standard designs; terms to be confirmed.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "bioswale",
+    "rain_garden",
+    "infiltration_basin",
+    "green_street"
+   ],
+   "automated_download": "Refused (HTTP 403) to the collector on 2026-12-01; collect by hand."
+  },
+  {
+   "id": "seattle-spu",
+   "name": "City of Seattle Standard Plans for Municipal Construction (200 series) and CAD files",
+   "owner": "Seattle Public Utilities",
+   "kind": "city",
+   "state": "WA",
+   "url": "https://www.seattle.gov/utilities/construction-resources/standards-and-guidelines/standard-specs-and-plans/cad-drawings",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "CAD files posted for the convenience of users; terms to be confirmed.",
+   "terms_checked": "2026-12-02",
+   "pilot": true,
+   "detail_types": [
+    "bioretention",
+    "catch_basin",
+    "inlet",
+    "subsurface_drain",
+    "swale"
+   ],
+   "automated_download": "No collector adapter yet."
+  },
+  {
+   "id": "ads-stormtech",
+   "name": "ADS StormTech chamber details",
+   "owner": "Advanced Drainage Systems, Inc.",
+   "kind": "manufacturer",
+   "state": null,
+   "url": "https://www.adspipe.com/stormtech/resources",
+   "formats": [
+    "dwg",
+    "pdf"
+   ],
+   "license_level": 3,
+   "license_basis": "Proprietary product drawings; no redistribution permission found. Design-tool drawings require an account.",
+   "terms_checked": "2026-12-02",
+   "permission_request": true,
+   "pilot": true,
+   "detail_types": [
+    "subsurface_chamber",
+    "isolator_row",
+    "underdrain",
+    "inspection_port"
+   ]
+  },
+  {
+   "id": "contech",
+   "name": "Contech Technical Documents Library",
+   "owner": "Contech Engineered Solutions LLC",
+   "kind": "manufacturer",
+   "state": null,
+   "url": "https://www.conteches.com/technical-guides/search/",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 3,
+   "license_basis": "Proprietary product drawings; Design Center drawings require an account.",
+   "terms_checked": "2026-12-02",
+   "permission_request": true,
+   "pilot": true,
+   "detail_types": [
+    "hydrodynamic_separator",
+    "media_filter",
+    "biofiltration",
+    "cmp_detention"
+   ]
+  },
+  {
+   "id": "oldcastle",
+   "name": "Oldcastle Infrastructure stormwater specifier drawings",
+   "owner": "Oldcastle Infrastructure, Inc.",
+   "kind": "manufacturer",
+   "state": null,
+   "url": "https://oldcastleinfrastructure.com/",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 3,
+   "license_basis": "Drawings marked as the property of Oldcastle Infrastructure, all rights reserved.",
+   "terms_checked": "2026-12-02",
+   "permission_request": true,
+   "pilot": true,
+   "detail_types": [
+    "biofiltration",
+    "hydrodynamic_separator",
+    "detention_vault"
+   ]
+  },
+  {
+   "id": "hydro-intl",
+   "name": "Hydro International general arrangement drawings",
+   "owner": "Hydro International (a CRH company)",
+   "kind": "manufacturer",
+   "state": null,
+   "url": "https://hydro-int.com/en/products/downstream-defender",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 3,
+   "license_basis": "Drawings state Hydro International owns the copyright and supplies them in confidence.",
+   "terms_checked": "2026-12-02",
+   "permission_request": true,
+   "pilot": true,
+   "detail_types": [
+    "hydrodynamic_separator",
+    "media_filter",
+    "flow_control"
+   ]
+  }
+ ]
+}
