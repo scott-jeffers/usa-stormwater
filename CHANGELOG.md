@@ -2,6 +2,15 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.2 — 2026-12-02: green infrastructure and four more publishers (880 details)
+
+- **Philadelphia Water GSI Typical Details:** 53 green stormwater infrastructure sheets (tree trenches, planters, bumpouts, rain gardens, green inlets, domed risers, slow-release orifices, infiltration columns, observation wells, planting), one entry per sheet of the owner's book.
+- **City of Savannah:** 36 drainage details with PDF and DWG, including bioretention with and without underdrains, grass channels, bioslopes, pervious concrete, infiltration practices and wet and dry ponds.
+- **Ohio DOT:** 38 hydraulic standard construction drawings (catch basins, inlets, manholes, miscellaneous drainage and water quality basins).
+- **Iowa DOT:** 83 standard road plans from the DR drainage and SW sewer series (pipe culverts, aprons, subdrains, intakes and letdowns).
+- **New types:** detention, retention and water quality ponds; planting and landscaping; infiltration trenches and columns. The City of Loveland's site refused automated access, so it is registered as link only.
+- The library now holds 880 details from 19 publishers in 12 states.
+
 ## 2026.12.1 — 2026-12-02: details library grows to 670
 
 - **Four more publishers:** Caltrans (98 sheets of the 2025 Standard Plans, the whole D drainage series plus temporary erosion control), North Carolina DOT (99 roadway standard drawings: pipe installation, end sections, endwalls, catch basins, drop inlets, grates, ditches and riprap), Seattle Public Utilities (65 Standard Plans in the 200 sewer and drainage series, including bioretention curb cuts and flow control) and Colorado DOT (26 M-Standards for ditches, culverts, inlets, manholes, subsurface drains and the M-208 erosion control sheets). The library now holds 670 details from 15 publishers in 9 states.

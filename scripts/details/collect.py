@@ -102,7 +102,18 @@ TYPES = [
     ("sand_filter", r"sand filter|media filter"),
     ("disconnection", r"downspout"),
     ("bioretention", r"bioretention|bioinfiltration|bio-?swale|rain garden|planter|biofilt|plant spacing|planting template|facility configuration|configuration cross section|curtain liner|full liner|site configuration|\bbasin (un)?lined|sloped basin|check dam (infiltration|lined|partial)|basin check dam"),
-    ("green_street", r"curb extension|street tree|green street|bumpout|carriage walk"),
+    ("green_street", r"curb extension|street tree|stormwater tree|green street|bumpout|carriage walk|tree trench|stormwater trench|tree pit|drop-in"),
+    ("infiltration_misc", r"infiltration column|infiltration practice"),
+    ("pond", r"detention pond|retention pond|wet pond|water quality basin"),
+    ("planting", r"\bplanting\b|landscape plug"),
+    ("pretreatment", r"pollution structure|water quality - misc"),
+    ("outlet_structure", r"water level control"),
+    ("cleanout_observation", r"inspection well|monitoring well"),
+    ("swale", r"grass channel|bioslope|paved gutter|letdown"),
+    ("permeable_pavement", r"pervious concrete"),
+    ("energy_dissipation", r"scour protection"),
+    ("culvert", r"diaphragm|anti-seep|diagonal placed drain|outlets, drains and sewers"),
+    ("grate_inlet", r"\bintakes?\b"),
     ("permeable_pavement", r"permeable|porous|pervious pav|driveway center strip"),
     ("green_roof", r"green roof|ecoroof|blue-green roof"),
     ("swale", r"filter strip|swale|valley gutter|flume|ditch(?!.*inlet)"),
@@ -508,7 +519,79 @@ def ad_ncdot():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot}
+def ad_ohio():
+    page = "https://www.dot.state.oh.us/SCDs/Pages/hydraulic.aspx"
+    s = text_of(fetch(page))
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S):
+        pdf = re.search(r'href="(https?://[^"]+/PDF/[^"]+\.pdf)"', row)
+        lab = re.search(r'<td class="ms-vb2">([A-Z]{1,3}-[^<|]+?)\s*\|\s*([^<]+)</td>', row)
+        if not pdf or not lab or "Combined" in pdf.group(1):
+            continue
+        files = [{"url": pdf.group(1), "format": "pdf"}]
+        dgn = re.search(r'href="(https?://[^"]+/DGN/[^"]+\.dgn)"', row)
+        if dgn:
+            files.append({"url": dgn.group(1), "format": "dgn"})
+        out.append({"number": html.unescape(lab.group(1)).strip(), "title": html.unescape(lab.group(2)).strip(), "page_url": page, "files": files, "drainage": True})
+    # the PDF and DGN of one drawing sit in separate rows: merge by number
+    by = {}
+    for e in out:
+        if e["number"] in by:
+            by[e["number"]]["files"] += [f for f in e["files"] if f not in by[e["number"]]["files"]]
+        else:
+            by[e["number"]] = e
+    return list(by.values())
+
+
+def ad_iowa():
+    out = []
+    for series in ("dr", "sw"):
+        page = f"https://ia.iowadot.gov/erl/current/RS/Navigation/{series}.htm"
+        s = text_of(fetch(page))
+        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S):
+            cells = [html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+            m = re.search(r'href="([^"]+\.pdf)"', row)
+            if not m or len(cells) < 2 or not re.match(r"^[A-Z]{2}-\d+[A-Z]?$", cells[0]):
+                continue
+            it = {"number": cells[0], "title": re.sub(r"\s+", " ", cells[1]), "page_url": page, "files": [{"url": urllib.parse.urljoin(page, m.group(1)), "format": "pdf"}]}
+            it["drainage"] = series == "dr"
+            out.append(it)
+    return out
+
+
+def ad_savannah():
+    page = "https://savannahga.gov/922"
+    s = text_of(fetch(page))
+    by = {}
+    for h, label in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>', s, re.S):
+        label = html.unescape(re.sub(r"<[^>]+>", "", label)).strip()
+        m = re.match(r"^(D\d{2}[A-Z]?)\s*-\s*(.+?)\.(pdf|dwg)$", label, re.I)
+        if not m:
+            continue
+        e = by.setdefault(m.group(1), {"number": m.group(1), "title": m.group(2).strip(), "page_url": page, "files": []})
+        e["files"].append({"url": urllib.parse.urljoin(page, h), "format": m.group(3).lower()})
+    for e in by.values():
+        e["files"].sort(key=lambda f: f["format"] != "pdf")
+    return sorted(by.values(), key=lambda e: e["number"])
+
+
+def ad_phila_gsi():
+    url = SOURCES["phila-gsi"]["url"]
+    page = "https://water.phila.gov/gsi/"
+    path = book("phila-gsi", url, "book-gsi-typical-details.pdf")
+    ol, n = outline(path)
+    leaves = [(t, pg) for d, t, pg in ol if re.match(r"^[FC]-\d+\s", t)]
+    out = []
+    for i, (t, pg) in enumerate(leaves):
+        m = re.match(r"^([FC]-\d+)\s+(.+)$", t)
+        if "(REMOVED)" in t or re.search(r"FENC|EDGING|DELINEATOR|WHEEL GUARD|STOP SIGN", t):
+            continue  # not stormwater details
+        nxt = leaves[i + 1][1] - 1 if i + 1 < len(leaves) else n
+        out.append(book_item(m.group(1), m.group(2).strip(), page, url, path, pg, max(pg, min(nxt, pg + 1))))
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
