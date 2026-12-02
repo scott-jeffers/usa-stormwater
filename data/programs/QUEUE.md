@@ -14,12 +14,12 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 5 | salt_reduction | todo | 7 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
 | 6 | gi_retrofits | done 2026-12-02 | 10 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
 | 7 | incentives | todo | 7 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
-| 8 | buyouts | todo | 6 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
+| 8 | buyouts | todo | 7 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
 | 9 | flooding | todo | 7 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
 | 10 | program_costs | done 2026-12-02 | 10 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
 | 11 | partnerships | todo | 5 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
-| 12 | idde | todo | 5 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
-| 13 | outreach | todo | 4 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
+| 12 | idde | todo | 8 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
+| 13 | outreach | todo | 7 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
 | 14 | street_sweeping | done 2026-12-02 | 12 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
 | 15 | leaf_collection | todo | 6 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
 
@@ -52,6 +52,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **gi_retrofits (2026-12-02, done at 10):** added NYC's 2025 green infrastructure report (17,583 assets, 3,063 acres, CSO milestones and spending) and NRDC's brief on Philadelphia's private retrofit grants (cost per greened acre public vs private). Long-term maintenance cost studies (WRF whole-life cost) remain a gap; Headwaters Economics' 2022 table is RSMeans unit costs, not program results.
 - **incentives and buyouts (2026-12-02, now 7 and 6):** added the University of Maryland study of how upfront payment, paperwork and inspections erode rebate value, and the Science Advances analysis of all 43,633 FEMA-funded buyouts (1989–2017). Philadelphia Rain Check's public posts give no participation counts. Still wanted: actual enrollment per mailing for a rebate program, and buyout costs per property and avoided losses from OpenFEMA.
 - **program_costs (2026-12-02, done at 10):** added EPA's Massachusetts MS4 cost memo (five-year costs by community size, 2003 vs 2014 permit) and WEF's national funding gap surveys (2018 and 2022). The full WEF 2022 report, with budgets and utility shares, still needs reading for the second read.
+- **idde, outreach, buyouts (2026-12-02):** added Massachusetts DCR's IDDE program (1,431 outfalls screened, 12 sources found), the Western Washington IDDE records evaluation, two pet waste flagging campaigns with counts (Kirkland: about 80% fewer piles; Mercer Island: faded within a year) and the Harvard analysis of Houston's floodway buyouts. Still wanted: IDDE cost per outfall or per connection fixed, a buyout program with cost per property and avoided losses, and an outreach study with a control site. Pew's 2022 buyout report was read but gives no program costs.
 - **flooding (2026-12-02, now 7):** added Atlanta's Historic Fourth Ward Park. NC State's real-time control pond retrofits (Wilson, Hendersonville) are being monitored but had no published results as of June 2026; revisit.
 
 ## Rules for each batch
