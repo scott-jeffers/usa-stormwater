@@ -1674,6 +1674,326 @@
         "notes": "Read from the summary page; confirm against the full report."
       },
       "added": "2026-12-02"
+    },
+    {
+      "id": "ceds-greater-baltimore-bmp-survey",
+      "title": "Greater Baltimore: field survey of stormwater BMP condition",
+      "summary": "Volunteers assessed 336 randomly chosen stormwater facilities around Baltimore, most of them privately maintained. 42% were in good shape, 33% needed maintenance and 25% were failing, most often because they no longer drained.",
+      "kind": "study",
+      "topics": [
+        "private_bmp_maintenance"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "Baltimore City and Anne Arundel, Baltimore, Carroll, Harford and Howard counties",
+        "states": [
+          "MD"
+        ],
+        "level": "regional"
+      },
+      "period": "2015–2016",
+      "driver": null,
+      "scale": "336 facilities assessed from a random draw of about 9,310",
+      "what_they_did": "Teams of trained volunteers visited a random sample of eight common BMP types from the six jurisdictions' databases and rated each from public vantage points as good, needing maintenance or failing. Howard County staff reviewed 118 of the ratings.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Condition of facilities assessed",
+          "value": "42% good, 33% need maintenance, 25% failing",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 2–3, 35–38"
+          }
+        },
+        {
+          "label": "Facilities found at the mapped location",
+          "value": "59% of 570 visited",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 19–25"
+          }
+        },
+        {
+          "label": "Wet ponds that had lost half or more of their surface area",
+          "value": "47%",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 2–3"
+          },
+          "note": "To sediment and vegetation"
+        },
+        {
+          "label": "Worst and best types",
+          "value": "Infiltration basins failed most, then sand filters; bioretention and rain gardens least",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 2–3"
+          }
+        },
+        {
+          "label": "Agreement of county staff with volunteer ratings",
+          "value": "97% of 118 (Howard County)",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 4, 44"
+          }
+        },
+        {
+          "label": "County inspections leading to a correction notice",
+          "value": "about 32%, of which 96% were fixed voluntarily",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 3–4"
+          }
+        }
+      ],
+      "lessons": [
+        "Inspect every facility at least once every three years, and staff for it.",
+        "Write clear maintenance triggers into the design manual, such as how much pond area can be lost before it must be restored.",
+        "Most owners fix problems once told, so the inspection itself does most of the work.",
+        "Check the inventory: four in ten mapped facilities could not be found where the database said."
+      ],
+      "caveats": [
+        "Assessed only from public areas, without entering private property.",
+        "Run by an advocacy group with volunteers; the county check suggests ratings were reliable."
+      ],
+      "sources": [
+        {
+          "id": "ceds-2016",
+          "title": "Stormwater Best Management Practices: Greater Baltimore Survey 2016 (Richard Klein)",
+          "publisher": "Community & Environmental Defense Services",
+          "date": "2016-07-22",
+          "url": "https://ceds.org/wp-content/uploads/2019/06/2016GBSBMPReport.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "wet_pond",
+          "infiltration_basin",
+          "sand_filter",
+          "bioretention"
+        ],
+        "programs": [
+          "fairfax-private-bmp-inspection"
+        ],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; the report gives both 336 and 339 assessed."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "wa-sam-bmp-maintenance",
+      "title": "Washington State: what stormwater BMP maintenance records show",
+      "summary": "A regional study of 4,397 inspection and maintenance records for ponds, swales and vaults found most facilities were visited about once a year and most problems were vegetation, sediment and trash. Records were too inconsistent to say how many facilities were failing.",
+      "kind": "study",
+      "topics": [
+        "private_bmp_maintenance"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Western Washington municipal permittees",
+        "states": [
+          "WA"
+        ],
+        "level": "regional"
+      },
+      "period": "2019–2023",
+      "driver": "Stormwater Action Monitoring (SAM), the regional permittee-funded effectiveness program",
+      "scale": "57 permittees surveyed; 4,397 records from three cities",
+      "what_they_did": "Consultants surveyed permittees on their maintenance programs, coded three cities' inspection and maintenance records into 18 problem categories, and compared maintenance standards across four regional manuals.",
+      "cost": {
+        "summary": "Most permittees reported annual BMP operation and maintenance budgets of $1–2.5 million.",
+        "figures": [
+          {
+            "label": "Annual O&M budget, most common range",
+            "value": "$1 million to $2.5 million",
+            "cite": {
+              "source": "wa-sam-2025",
+              "at": "Task 2, Survey Results"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Records analysed",
+          "value": "4,397 (669 ponds, 495 trenches and swales, 3,233 vaults and tanks)",
+          "cite": {
+            "source": "wa-sam-2025",
+            "at": "Table 4"
+          }
+        },
+        {
+          "label": "Visit interval",
+          "value": "Yearly for over 90% of visits in two cities",
+          "cite": {
+            "source": "wa-sam-2025",
+            "at": "Pilot Data Analysis"
+          }
+        },
+        {
+          "label": "Most common problems",
+          "value": "Vegetation, sediment and trash; then noxious weeds, blocked inlets and outlets, access",
+          "cite": {
+            "source": "wa-sam-2025",
+            "at": "Pilot Data Analysis; Conclusions"
+          }
+        },
+        {
+          "label": "Share of inspections that led to maintenance",
+          "value": "most often 11–25%",
+          "cite": {
+            "source": "wa-sam-2025",
+            "at": "Task 2, Survey Results"
+          }
+        }
+      ],
+      "lessons": [
+        "Tie each inspection item to a written maintenance standard and record it in drop-down fields, not free text.",
+        "Spot-check facilities after large storms.",
+        "Plan for routine vegetation, sediment and trash work; structural failures were rare."
+      ],
+      "caveats": [
+        "Based on existing records, not field condition surveys.",
+        "Did not analyse public versus private ownership."
+      ],
+      "sources": [
+        {
+          "id": "wa-sam-2025",
+          "title": "Stormwater Best Management Practices Maintenance Conditions Evaluation: SAM Study Final White Paper (Herrera, Publication 25-10-034)",
+          "publisher": "Washington State Department of Ecology",
+          "date": "2025-05",
+          "url": "https://apps.ecology.wa.gov/publications/documents/2510034.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "wet_pond",
+          "swale",
+          "infiltration_trench"
+        ],
+        "programs": [
+          "wa-catch-basin-inspection",
+          "ceds-greater-baltimore-bmp-survey"
+        ],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; the paper has no page numbers, so citations name sections."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "fairfax-private-bmp-inspection",
+      "title": "Fairfax County: inspecting 4,000 private stormwater facilities",
+      "summary": "Fairfax County inspects its roughly 3,900 privately maintained stormwater facilities on a five-year cycle, about a fifth a year, and maintains another 1,700 public ones itself. The program is funded by a stormwater service district charge on property value.",
+      "kind": "program",
+      "topics": [
+        "private_bmp_maintenance",
+        "funding"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Fairfax County",
+        "states": [
+          "VA"
+        ],
+        "level": "county"
+      },
+      "period": "FY2013–FY2017",
+      "driver": "Fairfax County Phase I MS4 permit",
+      "scale": "3,933 private and 1,727 public facilities (2015)",
+      "what_they_did": "County staff inspect private facilities at least once every five years as the permit requires, and county crews maintain public facilities every year and inspect them every other year. The whole stormwater program is paid for by a service district levy on real estate.",
+      "cost": {
+        "summary": "The stormwater program had 181 positions and about $59.6 million in FY2016, funded by a levy of 2.5 cents per $100 of assessed value.",
+        "figures": [
+          {
+            "label": "Stormwater service district rate",
+            "value": "$0.0250 per $100 of assessed value (FY2016)",
+            "cite": {
+              "source": "fx-2016",
+              "at": "p. 1748"
+            },
+            "note": "Planned to rise a quarter-cent a year"
+          },
+          {
+            "label": "Stormwater management total",
+            "value": "181 positions, $59.55 million (FY2016)",
+            "cite": {
+              "source": "fx-2016",
+              "at": "p. 1750"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Private facilities inspected",
+          "value": "1,206 in FY2015 (31%); about 20% a year planned",
+          "cite": {
+            "source": "fx-2016",
+            "at": "p. 1755"
+          }
+        },
+        {
+          "label": "Public facilities inspected",
+          "value": "1,046 in FY2015 (57.5%)",
+          "cite": {
+            "source": "fx-2016",
+            "at": "p. 1755"
+          }
+        },
+        {
+          "label": "Permit violations",
+          "value": "0 a year, FY2013–FY2015",
+          "cite": {
+            "source": "fx-2016",
+            "at": "p. 1755"
+          }
+        }
+      ],
+      "lessons": [
+        "A five-year cycle means planning for about a fifth of the inventory every year, with room to run ahead.",
+        "A dedicated property-value levy gave the program a stable budget and a planned rate path."
+      ],
+      "caveats": [
+        "A budget document: it does not report how many private facilities needed maintenance or how enforcement works.",
+        "2016 figures."
+      ],
+      "sources": [
+        {
+          "id": "fx-2016",
+          "title": "2016 Lines of Business, Vol. 3: Stormwater Management",
+          "publisher": "Fairfax County",
+          "date": "2016",
+          "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/lobs/stormwater.pdf"
+        }
+      ],
+      "related": {
+        "programs": [
+          "ceds-greater-baltimore-bmp-survey"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; confirm against pp. 1748–1755."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
     }
   ]
 }
