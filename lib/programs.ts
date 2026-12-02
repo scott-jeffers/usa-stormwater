@@ -96,6 +96,14 @@ export const METRICS = {
     question: "What does it cost to fix one illicit connection to the storm drain?",
     note: "Direct cost of correcting one connection (dye testing, excavation, re-plumbing), whoever paid for it.",
   },
+  buyout_cost_per_property: {
+    label: "Buyout cost per property",
+    unit: "$/property",
+    dollars: true,
+    scale: "log",
+    question: "What does it cost to buy out a flood-prone property?",
+    note: "Purchase price or total acquisition cost divided by properties bought, as noted on each point.",
+  },
   phosphorus_reduction_pct: {
     label: "Phosphorus reduction from sweeping and leaf collection",
     unit: "%",

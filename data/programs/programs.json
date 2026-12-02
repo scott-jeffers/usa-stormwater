@@ -11950,6 +11950,18 @@
             "source": "gema-lav",
             "at": "study page"
           }
+        },
+        {
+          "metric": "buyout_cost_per_property",
+          "label": "Birmingham Village Creek acquisitions (1989–2000)",
+          "value": 58912,
+          "dollar_year": 2000,
+          "basis": "derived",
+          "note": "$43.3 million for 735 properties, total project cost",
+          "cite": {
+            "source": "fema-lav-bham",
+            "at": "case study page"
+          }
         }
       ],
       "added": "2026-12-02"
@@ -13783,6 +13795,170 @@
       },
       "added": "2026-12-02",
       "metrics": []
+    },
+    {
+      "id": "harris-county-project-recovery-buyouts",
+      "title": "Harris County Project Recovery: mandatory buyouts after Hurricane Harvey",
+      "summary": "Harris County used more than $190 million in HUD disaster funds to buy out about 420 properties in neighborhoods that had flooded about 12 times in four decades, 228 of them by eminent domain. The average purchase price was $155,687, but negotiated purchases averaged $73,800 against $325,430 by eminent domain, and 450 of 585 households had relocated by July 2024.",
+      "kind": "program",
+      "topics": [
+        "buyouts",
+        "flooding"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Harris County",
+        "states": [
+          "TX"
+        ],
+        "level": "county"
+      },
+      "period": "2020–2024",
+      "driver": "Hurricane Harvey (2017) and HUD Community Development Block Grant Disaster Recovery funds",
+      "scale": "About 420 properties; 585 households, mostly renters",
+      "what_they_did": "Harris County's Department of Housing and Community Development made buyouts mandatory in selected neighborhoods in 2020, began acquisitions in 2021, used eminent domain where owners did not accept offers, and paid relocation aid (up to $210,000 toward a replacement home, up to $36,000 in rent gap aid, moving costs) plus a locally funded program for undocumented residents.",
+      "cost": {
+        "summary": "Over $190 million spent by mid-2024; average purchase price $155,687.",
+        "figures": [
+          {
+            "label": "HUD funds spent on Project Recovery buyouts by mid-2024",
+            "value": "over $190 million",
+            "cite": {
+              "source": "na-2024",
+              "at": "brief"
+            }
+          },
+          {
+            "label": "Average purchase price",
+            "value": "$155,687",
+            "cite": {
+              "source": "na-2024",
+              "at": "brief"
+            }
+          },
+          {
+            "label": "Average price by method",
+            "value": "$73,800 by offer agreement; $325,430 by eminent domain",
+            "cite": {
+              "source": "na-2024",
+              "at": "brief"
+            }
+          },
+          {
+            "label": "Flood insurance claims previously paid in the buyout areas",
+            "value": "over $51 million",
+            "cite": {
+              "source": "na-2024",
+              "at": "brief"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Properties acquired",
+          "value": "184 by negotiation; 228 by eminent domain",
+          "cite": {
+            "source": "na-2024",
+            "at": "brief"
+          }
+        },
+        {
+          "label": "Households relocated (July 2024)",
+          "value": "450 of 585",
+          "cite": {
+            "source": "na-2024",
+            "at": "brief"
+          }
+        },
+        {
+          "label": "Average time",
+          "value": "185 days to accept or negotiate an offer; 305 days for eminent domain; 133 days for residents to relocate",
+          "cite": {
+            "source": "na-2024",
+            "at": "brief"
+          }
+        },
+        {
+          "label": "Flood history of the buyout areas",
+          "value": "flooded an average of 12 times in the four decades before Harvey",
+          "cite": {
+            "source": "na-2024",
+            "at": "brief"
+          }
+        }
+      ],
+      "lessons": [
+        "Mandatory buyouts move faster and clear whole areas, but eminent domain cases cost far more per property.",
+        "Most residents were renters; relocation aid for tenants is as important as purchase price.",
+        "Fund help for residents excluded from federal aid, or they are left undercompensated."
+      ],
+      "caveats": [
+        "A policy brief from New America (September 2024), not an audit; no authors are named.",
+        "Manufactured home parks (averaging about $3.9 million each) raise the average price."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "na-2024",
+          "title": "Mandatory Home Buyouts in Houston, Texas: Program Overview and Lessons Learned",
+          "publisher": "New America, Future of Land and Housing",
+          "date": "2024-09-12",
+          "url": "https://newamerica.org/future-land-housing/briefs/mandatory-home-buyouts-in-houston"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "houston-floodway-buyouts",
+          "harris-county-flood-damage-reduction",
+          "gao-fema-acquisitions-2022",
+          "fema-buyouts-national-analysis"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed by quotation."
+      },
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "buyout_cost_per_property",
+          "label": "Harris County Project Recovery, average",
+          "value": 155687,
+          "dollar_year": 2023,
+          "basis": "stated",
+          "cite": {
+            "source": "na-2024",
+            "at": "brief"
+          }
+        },
+        {
+          "metric": "buyout_cost_per_property",
+          "label": "Harris County, negotiated purchases",
+          "value": 73800,
+          "dollar_year": 2023,
+          "basis": "stated",
+          "cite": {
+            "source": "na-2024",
+            "at": "brief"
+          }
+        },
+        {
+          "metric": "buyout_cost_per_property",
+          "label": "Harris County, eminent domain",
+          "value": 325430,
+          "dollar_year": 2023,
+          "basis": "stated",
+          "cite": {
+            "source": "na-2024",
+            "at": "brief"
+          }
+        }
+      ]
     }
   ]
 }
