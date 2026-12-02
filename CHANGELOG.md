@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.30 — 2026-12-02: Lancaster, PA green infrastructure details
+
+- Added the City of Lancaster Green Infrastructure Design Manual standard details (Appendix B, June 2024): 23 sheets of bioretention (bumpouts, planters, rain gardens), porous pavement, green roofs, subsurface infiltration and detention (stone trench, tree trench, modular storage), cisterns, and naturalized wet ponds and treatment wetlands. Numbers and titles are read from each sheet's title block.
+- Treatment wetlands, stone trenches and modular storage now have types.
+
 ## 2026.12.29 — 2026-12-02: MMSD green infrastructure plan templates
 
 - Added the Milwaukee Metropolitan Sewerage District Green Infrastructure Standard Specifications and Plan Templates typical details (2017): 28 sheets covering bioretention and bioswales (plans, sections, overflow, cleanout, observation well, plant spacing), anti-seep collar, trench drain, splash pad, pretreatment basin, filter strip, permeable pavers, pervious concrete and porous asphalt, rain gardens, stormwater trees, native landscaping and soil amendment.

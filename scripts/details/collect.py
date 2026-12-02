@@ -212,6 +212,9 @@ TYPES = [
     ("underdrain", r"combination drain|draintile|sub-?drain"),
     ("outlet_structure", r"spillway|curb outlet"),
     ("energy_dissipation", r"one rock dam|zuni bowl|(sheet flow|level) spreader"),
+    ("pond", r"treatment wetland"),
+    ("subsurface_infiltration", r"stone trench"),
+    ("detention_storage", r"modular storage"),
     ("bioretention", r"pvc liner"),
     ("culvert", r"^storm sewer \d"),
     ("culvert", r"connecting collar|branch connections|concrete anchor|storm sewer construction|storm drain connection|structure anchor"),
@@ -1808,7 +1811,39 @@ def ad_sudas():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot, "sheridan-wy": ad_sheridan, "lenexa": ad_lenexa, "little-rock": ad_littlerock, "iowa-sudas": ad_sudas}
+def ad_lancaster():
+    """City of Lancaster, PA Green Infrastructure Design Manual, Appendix B standard details: one sheet per page,
+    drawing number ('BB - 2') and title ('... N.T.S.') read from each sheet's title block."""
+    src = SOURCES["lancaster-pa"]
+    url = src["url"]
+    path = book("lancaster-pa", url, "gi-design-manual.pdf")
+    a, b = src.get("sheet_pages", [139, 161])
+    out = []
+    for pg, txt in zip(range(a, b + 1), page_texts(path, a, b)):
+        nums = re.findall(r"\b([A-Z]{2}) - (\d+)\b", txt)
+        if not nums:
+            continue
+        num = f"{nums[-1][0]}-{nums[-1][1]}"
+        title = None
+        lines = txt.splitlines()
+        for i, line in enumerate(lines):
+            if "N.T.S." in line:
+                t = re.sub(r"CITY OF LANCASTER,?|SCALE:|N\.T\.S\.", " ", line)
+                t = re.sub(r"\s+", " ", t).strip()
+                if len(t) <= 4 and i + 1 < len(lines):  # title on the line below the scale
+                    t = re.sub(r"\s+", " ", lines[i + 1]).strip()
+                if len(t) > 4 and "PENNSYLVANIA" not in t:
+                    title = t
+                    break
+        if not title:
+            continue
+        it = book_item(num, smart_title(title), src["page"], url, path, pg, pg)
+        it["drainage"] = True
+        out.append(it)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot, "sheridan-wy": ad_sheridan, "lenexa": ad_lenexa, "little-rock": ad_littlerock, "iowa-sudas": ad_sudas, "lancaster-pa": ad_lancaster}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:
