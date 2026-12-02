@@ -9,19 +9,19 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 |---|---|---|---|---|
 | 1 | catch_basin_cleaning | todo | 7 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
 | 2 | trash_capture | todo | 4 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
-| 3 | funding | todo | 5 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
+| 3 | funding | todo | 6 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 3 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
 | 5 | salt_reduction | todo | 3 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
 | 6 | gi_retrofits | todo | 4 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
 | 7 | incentives | todo | 5 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
-| 8 | buyouts | todo | 1 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
-| 9 | flooding | todo | 1 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
+| 8 | buyouts | todo | 3 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
+| 9 | flooding | todo | 3 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
 | 10 | program_costs | todo | 3 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
 | 11 | partnerships | todo | 2 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
 | 12 | idde | todo | 2 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
 | 13 | outreach | todo | 2 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
-| 14 | street_sweeping | todo | 6 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
-| 15 | leaf_collection | todo | 2 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
+| 14 | street_sweeping | todo | 7 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
+| 15 | leaf_collection | todo | 3 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
 
 ## Notes from batches
 
@@ -33,6 +33,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **gi_retrofits and incentives (2026-12-02, 3 records):** Philadelphia, Portland downspouts, DC RiverSmart Homes. Still wanted: Philadelphia costs per greened acre (later sections of the Year 10 plan), Seattle RainWise, Milwaukee MMSD, NYC DEP, measured long-term GI performance (International BMP Database summaries) and participation rates per mailing for rebate programs.
 - **buyouts and partnerships (2026-12-02, 3 records):** Charlotte-Mecklenburg buyouts, Prince George's CBP3, DC credit market. Still wanted: OpenFEMA-based buyout cost and avoided-loss studies, Harris County and Cedar Rapids, county-wide stormwater authorities in Pennsylvania, and the Prince George's county phase 1 report with cost per acre.
 - **idde, program_costs and outreach (2026-12-02, 5 records):** Cambridge IDDE, California spending, NH cost model, Kitsap Mutt Mitt, WSU behavior-change review. Still wanted: IDDE results with outfalls screened and cost per connection fixed (NYC, Boston), the Massachusetts cost memo, Southern California outreach evaluations, and measured pet waste studies (the Poop Fairy campaign paper).
+- **flooding, buyouts, leaf_collection (2026-12-02, 3 records):** Madison USGS leaf study, Tulsa, Harris County. Still wanted: FEMA or academic benefit-cost studies of buyouts (OpenFEMA, NIBS Mitigation Saves), smart/real-time control results, Cedar Rapids, and USGS SIR 2020-5109 (weekly street cleaning and leaf collection).
 
 ## Rules for each batch
 
