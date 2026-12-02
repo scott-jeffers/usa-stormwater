@@ -1297,6 +1297,10 @@ def ad_gbook(sid: str):
         it["drainage"] = True
         if cfg.get("type"):
             it["type"] = cfg["type"]
+        for pat, ty in cfg.get("type_by_number", {}).items():
+            if re.match(pat, nu or ""):
+                it["type"] = ty
+                break
         out.append(it)
     return out
 

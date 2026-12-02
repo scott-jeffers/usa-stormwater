@@ -2126,6 +2126,41 @@
    "terms_checked": "2026-12-02",
    "pilot": false,
    "detail_types": []
+  },
+  {
+   "id": "sfpuc-gi",
+   "name": "SFPUC Green Infrastructure Typical Details (Stormwater Management Requirements Appendix B, v3.0, January 2023)",
+   "owner": "San Francisco Public Utilities Commission",
+   "kind": "city",
+   "state": "CA",
+   "url": "https://sfpuc.gov/sites/default/files/construction-and-contracts/design-guidelines/SMR_GI-TypicalDetails_V3_JAN2023_r2.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Typical details published by the SFPUC as templates for designers to adapt; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://sfpuc.gov/sites/default/files/construction-and-contracts/design-guidelines/SMR_GI-TypicalDetails_V3_JAN2023_r2.pdf",
+    "mode": "toc",
+    "toc": [
+     2,
+     2
+    ],
+    "re": "(?P<key>(?P<num>[A-Z]{2,3} \\d\\.\\d+))\\s+(?P<title>[A-Z(].+?)(?=\\s+[A-Z]{2,3} \\d\\.\\d+\\s|\\s{3,}[A-Z][A-Z ]+\\([A-Z]{2,3}\\)|\\s*$)",
+    "multi": true,
+    "locate": "outline",
+    "exclude": "^GEN",
+    "filter": false,
+    "type_by_number": {
+     "^(PP|PC) ": "permeable_pavement",
+     "^(BP|BB|BC) ": "bioretention",
+     "^IG ": "subsurface_infiltration",
+     "^VR ": "green_roof"
+    }
+   }
   }
  ]
 }

@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.27 — 2026-12-02: SFPUC green infrastructure details
+
+- Added the SFPUC Green Infrastructure Typical Details (Stormwater Management Requirements Appendix B, v3.0, January 2023): 103 sheets of permeable pavement, bioretention planters and basins, bioretention components (inlets, outlets, underdrains, check dams, monitoring), infiltration galleries, vegetated roofs and general components (liners, utility crossings, observation ports, cleanouts).
+- Sheets are titled from the book's sheet index and typed by series (PP/PC permeable pavement, BP/BB/BC bioretention, IG infiltration, VR vegetated roof).
+- Book sources can now set a sheet type by sheet-number series.
+
 ## 2026.12.26 — 2026-12-02: Iowa SUDAS figures
 
 - Added 40 figures from the Iowa SUDAS Specifications Manual: concrete and metal pipe aprons, subdrains, intakes (open-throat curb, area and grate intakes), area intake castings, and the full Section 9040 erosion and sediment control set. Each comes with its PDF and DWG.
