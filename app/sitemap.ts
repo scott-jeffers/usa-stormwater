@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/data/",
     "/archive/",
     "/programs/",
+    "/programs/compare/",
     "/details/",
     "/tools/detention/",
     "/tools/hydraulics/",

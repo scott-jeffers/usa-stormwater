@@ -237,3 +237,7 @@ nav[aria-label="Breadcrumb"] a {
   body:has(.pm-pages) > div { max-width: none !important; padding: 0 !important; margin: 0 !important; min-height: 0 !important; }
   .pm-pages .pagedjs_page { box-shadow: none !important; margin: 0 !important; }
 }
+
+/* Evidence levels on the program Compare charts (validated categorical set, light and dark). */
+:root { --ev-measured: #047857; --ev-calculated: #0284c7; --ev-reported: #d97706; }
+.dark { --ev-measured: #10b981; --ev-calculated: #0ea5e9; --ev-reported: #d97706; }

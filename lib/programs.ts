@@ -39,6 +39,106 @@ export const EVIDENCE = {
 } as const;
 export type Evidence = keyof typeof EVIDENCE;
 
+/**
+ * Comparable measures. Most figures in a record are sentences, written as the
+ * source states them; a measure is a number pulled from one of those figures so
+ * records can be lined up on one axis. A record has a measure only where the
+ * source gives the number (or a plain division of numbers it gives, marked
+ * "derived"). Dollar measures carry the year the dollars are in and are shown
+ * adjusted to the latest CPI year.
+ */
+export const METRICS = {
+  cost_per_greened_acre: {
+    label: "Cost per greened acre",
+    unit: "$/acre",
+    dollars: true,
+    scale: "log",
+    question: "What does it cost to manage the runoff from an acre of impervious surface with green infrastructure?",
+    note: "Capital cost per acre of impervious area managed (a \"greened acre\"), including grants paid to private owners.",
+  },
+  trash_capture_cost_per_acre: {
+    label: "Trash capture cost per acre treated",
+    unit: "$/acre",
+    dollars: true,
+    scale: "log",
+    question: "What does full trash capture cost to install, per acre draining to the device?",
+    note: "Installation cost per acre of drainage area.",
+  },
+  cost_per_lb_phosphorus: {
+    label: "Cost per pound of phosphorus removed",
+    unit: "$/lb TP",
+    dollars: true,
+    scale: "log",
+    question: "Which operations practice removes phosphorus most cheaply?",
+    note: "Program or contract cost divided by total phosphorus recovered in the material removed.",
+  },
+  phosphorus_reduction_pct: {
+    label: "Phosphorus reduction from sweeping and leaf collection",
+    unit: "%",
+    dollars: false,
+    scale: "linear",
+    question: "How much do street sweeping and leaf collection cut phosphorus in runoff?",
+    note: "Percent reduction in total phosphorus load or export, as credited by a state method or measured in a study.",
+  },
+  stormwater_fee_month: {
+    label: "Monthly stormwater fee, single-family home",
+    unit: "$/month",
+    dollars: true,
+    scale: "linear",
+    question: "What do stormwater utilities charge a typical house?",
+    note: "Medians from surveys and individual cities' rates.",
+  },
+  spending_per_resident: {
+    label: "Stormwater spending per resident",
+    unit: "$/resident/yr",
+    dollars: true,
+    scale: "log",
+    question: "How much do municipal stormwater programs spend per person each year?",
+    note: "Annual program spending or stormwater revenue divided by population.",
+  },
+  small_ms4_permit_cost: {
+    label: "Small MS4 permit cost over five years",
+    unit: "$ per permit term",
+    dollars: true,
+    scale: "log",
+    question: "What does a small MS4 permit cost a town over its five-year term?",
+    note: "Estimated cost of the permit's minimum control measures, excluding BMP construction.",
+  },
+  salt_reduction_pct: {
+    label: "Road salt reduction",
+    unit: "%",
+    dollars: false,
+    scale: "linear",
+    question: "How much salt do winter maintenance programs save?",
+    note: "Percent less salt applied or bought, as reported.",
+  },
+  trash_reduction_pct: {
+    label: "Trash load reduction",
+    unit: "%",
+    dollars: false,
+    scale: "linear",
+    question: "How close do trash programs come to removing all trash?",
+    note: "Percent reduction from the baseline trash load, under permit or TMDL accounting.",
+  },
+  facilities_needing_work_pct: {
+    label: "Stormwater facilities needing maintenance or out of compliance",
+    unit: "%",
+    dollars: false,
+    scale: "linear",
+    question: "How many stormwater facilities need work when someone checks?",
+    note: "Share of facilities (or inspections) found needing maintenance, correction or out of compliance.",
+  },
+  benefit_cost_ratio: {
+    label: "Benefit-cost ratio",
+    unit: "ratio",
+    dollars: false,
+    scale: "linear",
+    question: "How much does each dollar spent return?",
+    note: "Benefits divided by costs, as the source calculates them.",
+  },
+} as const;
+export type MetricKey = keyof typeof METRICS;
+
 export const KINDS = {
   program: "Program",
   study: "Study",
@@ -68,6 +168,26 @@ const figureSchema = z.object({
   cite,
 });
 
+const metricKey = z.enum(Object.keys(METRICS) as [MetricKey, ...MetricKey[]]);
+
+/** One comparable number taken from a record's cited figures. Give `value`, or `low` and `high`, or all three. */
+const metricSchema = z
+  .object({
+    metric: metricKey,
+    label: z.string().describe("What this point is, e.g. 'Public land and right-of-way'"),
+    value: z.number().nullable(),
+    low: z.number().optional(),
+    high: z.number().optional(),
+    dollar_year: z.number().int().optional().describe("Year the dollars are in; required for dollar measures"),
+    basis: z.enum(["stated", "derived"]).describe("stated = the number is in the source; derived = a plain division or sum of numbers the source gives"),
+    note: z.string().optional(),
+    cite: z.object({ source: z.string(), at: z.string() }),
+  })
+  .refine((m) => m.value != null || (m.low != null && m.high != null), { message: "Give value, or low and high" })
+  .refine((m) => m.low == null || m.high == null || m.low <= m.high, { message: "low must not exceed high" })
+  .refine((m) => !METRICS[m.metric].dollars || m.dollar_year != null, { message: "Dollar measures need dollar_year" });
+export type ProgramMetric = z.infer<typeof metricSchema>;
+
 export const programSchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   title: z.string(),
@@ -88,6 +208,7 @@ export const programSchema = z.object({
   what_they_did: z.string(),
   cost: z.object({ summary: z.string(), figures: z.array(figureSchema) }).nullable(),
   results: z.array(figureSchema).min(1),
+  metrics: z.array(metricSchema).default([]).describe("Comparable numbers for the Compare page"),
   // layer 3: the depth
   lessons: z.array(z.string()),
   caveats: z.array(z.string()),
@@ -115,7 +236,7 @@ export const programsFileSchema = z
     if (ids.size !== f.programs.length) ctx.addIssue({ code: "custom", message: "duplicate program id" });
     f.programs.forEach((p, i) => {
       const srcs = new Set(p.sources.map((s) => s.id));
-      const refs = [...[...p.results, ...(p.cost?.figures ?? [])].map((r) => r.cite.source), ...p.quotes.map((q) => q.source)];
+      const refs = [...[...p.results, ...(p.cost?.figures ?? []), ...p.metrics].map((r) => r.cite.source), ...p.quotes.map((q) => q.source)];
       for (const r of refs) if (!srcs.has(r)) ctx.addIssue({ code: "custom", path: ["programs", i], message: `${p.id}: unknown source "${r}"` });
       for (const r of p.related.programs) if (!ids.has(r)) ctx.addIssue({ code: "custom", path: ["programs", i], message: `${p.id}: unknown related program "${r}"` });
     });

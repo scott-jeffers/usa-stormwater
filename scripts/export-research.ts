@@ -14,6 +14,8 @@ import { DETAIL_TYPE_CLAUSE, loadDetailSources, loadDetails } from "../lib/detai
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, copyFileSync } from "node:fs";
 import path from "node:path";
 import { DATASET_VERSION, FIELDS } from "../lib/dataset";
+import { METRICS, type MetricKey } from "../lib/programs";
+import { CPI_BASE_YEAR, toBaseDollars } from "../lib/cpi";
 
 const ROOT = process.cwd();
 const PUB = path.join(ROOT, "public/data");
@@ -179,6 +181,18 @@ function main() {
       for (const [t, r] of figs) h.push(row([p.id, p.title, p.evidence, (p.topics as string[]).join(";"), (p.place.states as string[]).join(";"), p.period, t, r.label, r.value, r.note ?? "", src(r.cite.source).title, src(r.cite.source).url, r.cite.at, p.check.status]));
     }
     writeFileSync(path.join(outDir, "results.csv"), h.join("\n") + "\n");
+    // comparable measures: as stated and restated in base-year dollars
+    const mh = [row(["program_id", "title", "evidence", "metric", "metric_label", "unit", "point", "value", "low", "high", "dollar_year", `value_${CPI_BASE_YEAR}`, `low_${CPI_BASE_YEAR}`, `high_${CPI_BASE_YEAR}`, "basis", "note", "source_title", "source_url", "cited_at"])];
+    const r2 = (v: number | null | undefined) => (v == null ? "" : Math.round(v * 100) / 100);
+    for (const p of progs) {
+      for (const m of (p.metrics ?? []) as Rec[]) {
+        const def = METRICS[m.metric as MetricKey];
+        const adj = (v: number | null | undefined) => (v == null ? null : def.dollars ? toBaseDollars(v, m.dollar_year) : v);
+        const s = (p.sources as Rec[]).find((x) => x.id === m.cite.source) ?? {};
+        mh.push(row([p.id, p.title, p.evidence, m.metric, def.label, def.unit, m.label, m.value ?? "", m.low ?? "", m.high ?? "", m.dollar_year ?? "", def.dollars ? r2(adj(m.value)) : "", def.dollars ? r2(adj(m.low)) : "", def.dollars ? r2(adj(m.high)) : "", m.basis, m.note ?? "", s.title, s.url, m.cite.at]));
+      }
+    }
+    writeFileSync(path.join(outDir, "metrics.csv"), mh.join("\n") + "\n");
   }
 
   // details library: one row per detail, owner's links only (no file is redistributed from here)

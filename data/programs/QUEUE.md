@@ -61,4 +61,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - Prefer primary sources (agency reports, studies, regulator reports) over news.
 - Only report what the source says. No number, no figure: leave cost null rather than guess.
 - New records are `to_check`. Set the evidence level from the main result.
+- Add `metrics` points for figures that answer a comparable measure (README, "Comparable
+  measures"), and prefer sources that give costs per unit (per acre, per pound, per
+  mile, per resident): those are what the Compare page can use.
 - Run `npm test`, `npm run typecheck`, `npm run lint` and `npm run build` before committing.

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { pageMeta } from "@/lib/site";
 import { EVIDENCE, TOPICS, loadPrograms, type Evidence, type Topic } from "@/lib/programs";
 import { EvidenceChip, KindChip } from "@/components/ProgramChips";
+import { EvidenceMark } from "@/components/MetricChart";
 import { SearchMeta } from "@/components/SiteSearch";
 
 export const metadata: Metadata = pageMeta(
@@ -33,6 +34,17 @@ export default function ProgramsPage() {
         </p>
       </header>
 
+      <Link
+        href="/programs/compare/"
+        className="block rounded-xl border border-edge bg-surface p-4 hover:border-edge-strong hover:bg-surface-muted"
+      >
+        <span className="text-lg font-semibold text-water-link">Compare results &rarr;</span>
+        <span className="mt-1 block text-sm text-fg-secondary">
+          Cost per greened acre, cost per pound of phosphorus removed, stormwater fees, salt savings and more: every program that
+          answers the same question, side by side on one scale.
+        </span>
+      </Link>
+
       <section aria-labelledby="topics" className="space-y-2">
         <h2 id="topics" className="text-lg font-semibold text-ink">Topics</h2>
         <ul className="flex flex-wrap gap-2 text-sm">
@@ -53,6 +65,41 @@ export default function ProgramsPage() {
             );
           })}
         </ul>
+      </section>
+
+      <section aria-labelledby="evidence-map" className="space-y-2">
+        <h2 id="evidence-map" className="text-lg font-semibold text-ink">Where the evidence is strong, and where it is thin</h2>
+        <p className="text-sm text-fg-muted">Records per topic by evidence level. A record with several topics counts under each.</p>
+        <div className="overflow-x-auto">
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th>Topic</th>
+                {ORDER.slice(0, 3).map((e) => (
+                  <th key={e} className="text-right">
+                    <span className="inline-flex items-center gap-1.5"><EvidenceMark level={e} /> {EVIDENCE[e].label}</span>
+                  </th>
+                ))}
+                <th className="text-right">All</th>
+              </tr>
+            </thead>
+            <tbody>
+              {topics.map(([key, label]) => {
+                const n = count(key);
+                return (
+                  <tr key={key}>
+                    <td>{n > 0 ? <a href={`#${key}`} className="text-water-link hover:underline">{label}</a> : <span className="text-fg-muted">{label}</span>}</td>
+                    {ORDER.slice(0, 3).map((e) => {
+                      const c = programs.filter((p) => p.topics.includes(key) && p.evidence === e).length;
+                      return <td key={e} className={`text-right tabular-nums ${c ? "text-ink" : "text-fg-faint"}`}>{c || "–"}</td>;
+                    })}
+                    <td className="text-right font-medium tabular-nums text-ink">{n}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
       </section>
 
       {topics

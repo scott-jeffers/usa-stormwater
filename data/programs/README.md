@@ -16,6 +16,29 @@ maintenance — what it cost and what it achieved. Published at
 Every figure in `results` and `cost.figures` gives its value as the source states it
 and a `cite` (source id plus page, table or section).
 
+## Comparable measures
+
+The figures in `results` and `cost` are sentences, written as the source states them.
+`metrics` pulls a number out of one of those figures so records can be lined up on
+one axis at [/programs/compare/](https://www.stormwateratlas.com/programs/compare/).
+The measures are defined in `METRICS` in `lib/programs.ts` (cost per greened acre,
+cost per pound of phosphorus removed, monthly stormwater fee, salt reduction and so on).
+
+- Add a measure point only where the record already quotes the number, and cite the
+  same page. Give `value`, or `low` and `high` (both when the source gives a central
+  value and a range).
+- `basis: "stated"` when the number is in the source; `"derived"` when it is a plain
+  division, sum or difference of numbers the source gives (say how in `note`). Never
+  estimate.
+- Dollar measures need `dollar_year`, the year the dollars are in (the report's cost
+  year, or its publication year when it gives none). The site restates them in the
+  latest year of the CPI table in `lib/cpi.ts`; add a year there each January.
+- `label` names the point in a few words ("Public land and right-of-way"); the chart
+  shows the record's title under it.
+- A point's colour and shape come from the record's evidence level.
+- To add a new measure, add it to `METRICS` with its unit, scale and question, and
+  backfill it on every existing record that quotes such a number.
+
 ## Evidence levels
 
 | Level | Means |
@@ -36,7 +59,8 @@ A record takes the level of its main result, not its best one.
    that confirms every figure (or corrects it) moves a record to `second_read`, with
    `by: "second read"`, the date and any corrections in `notes`. Only a person who has
    read every figure against its source page sets `checked`, with their name.
-5. Run `npm test` (the schema and source references are tested).
+5. Add `metrics` for any figure that answers one of the comparable measures (see above).
+6. Run `npm test` (the schema and source references are tested).
 
 **Topics** are listed in `TOPICS` in `lib/programs.ts`; add one there before using it.
 **Related practices** use the keys in `data/ontology/bmp-aliases.json`, so records

@@ -140,7 +140,39 @@
         "date": "2026-12-02",
         "notes": "All six figures confirmed against Tables 17 and 20 and pp. 44–45. The Table 20 note's 0.006/0.027 multipliers were re-read and still disagree with the table."
       },
-      "added": "2026-12-01"
+      "added": "2026-12-01",
+      "metrics": [
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: advanced sweeper, twice a week",
+          "value": 10,
+          "basis": "stated",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 17, p. 41"
+          }
+        },
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: advanced sweeper, weekly",
+          "value": 8,
+          "basis": "stated",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 17, p. 41"
+          }
+        },
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: advanced sweeper, every 4 weeks",
+          "value": 3,
+          "basis": "stated",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 17, p. 41"
+          }
+        }
+      ]
     },
     {
       "id": "prior-lake-sweeping-study",
@@ -263,7 +295,31 @@
         "date": "2026-12-02",
         "notes": "Second read corrected the maximum yearly solids (7,516, not 7,251), relabelled the $41/lb figure as one route's October mean, and changed 'under $100' to 'as low as about $100'."
       },
-      "added": "2026-12-01"
+      "added": "2026-12-01",
+      "metrics": [
+        {
+          "metric": "cost_per_lb_phosphorus",
+          "label": "Street sweeping, average",
+          "value": 270,
+          "dollar_year": 2013,
+          "basis": "stated",
+          "cite": {
+            "source": "prior-lake-2014",
+            "at": "p. 38"
+          }
+        },
+        {
+          "metric": "cost_per_lb_phosphorus",
+          "label": "Street sweeping, best month on one route",
+          "value": 41,
+          "dollar_year": 2013,
+          "basis": "stated",
+          "cite": {
+            "source": "prior-lake-2014",
+            "at": "p. 38"
+          }
+        }
+      ]
     },
     {
       "id": "sf-bay-mrp-trash",
@@ -880,7 +936,49 @@
         "date": "2026-12-02",
         "notes": "All six figures confirmed against Tables 2-4 and 2-5, Section (3) and Example 2-2."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: regenerative air-vacuum sweeper, weekly",
+          "value": 10,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Table 2-4, p. 6"
+          }
+        },
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: mechanical broom, weekly",
+          "value": 5,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Table 2-4, p. 6"
+          }
+        },
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: leaf collection, weekly in fall",
+          "value": 5,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Eq. 2-5, pp. 9–10"
+          }
+        },
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: catch basin cleaning",
+          "value": 2,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Table 2-5, p. 8"
+          }
+        }
+      ]
     },
     {
       "id": "baltimore-county-cleaning-program",
@@ -1095,7 +1193,41 @@
         "date": "2026-12-02",
         "notes": "Six of seven confirmed; the full-capture figures were relabelled 'Los Angeles County' (the source does not say unincorporated)."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "trash_reduction_pct",
+          "label": "LA County full capture, LA River",
+          "value": 96.4,
+          "basis": "stated",
+          "cite": {
+            "source": "la-2015",
+            "at": "Tables 3–4, pp. 9–11"
+          }
+        },
+        {
+          "metric": "trash_reduction_pct",
+          "label": "LA County full capture, Ballona Creek",
+          "value": 88,
+          "basis": "stated",
+          "cite": {
+            "source": "la-2015",
+            "at": "Tables 3–4, pp. 9–11"
+          }
+        },
+        {
+          "metric": "trash_reduction_pct",
+          "label": "Best partial-capture cities",
+          "value": null,
+          "low": 97.1,
+          "high": 99.8,
+          "basis": "stated",
+          "cite": {
+            "source": "la-2015",
+            "at": "Table 5, p. 27"
+          }
+        }
+      ]
     },
     {
       "id": "california-trash-amendments-costs",
@@ -1220,7 +1352,42 @@
         "date": "2026-12-02",
         "notes": "All seven figures confirmed; the Caltrans per-lane-mile figure is not stated as yearly and was reworded."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "trash_capture_cost_per_acre",
+          "label": "Full capture catch basin insert",
+          "value": 800,
+          "dollar_year": 2014,
+          "basis": "derived",
+          "note": "About $800 per insert at about one insert per acre of high-intensity land",
+          "cite": {
+            "source": "ca-2015",
+            "at": "pp. C-19, C-23, C-30"
+          }
+        },
+        {
+          "metric": "spending_per_resident",
+          "label": "California trash control spending only",
+          "value": 10.71,
+          "dollar_year": 2014,
+          "basis": "stated",
+          "cite": {
+            "source": "ca-2015",
+            "at": "pp. C-1, C-15"
+          }
+        },
+        {
+          "metric": "trash_reduction_pct",
+          "label": "Institutional measures in medium and low trash areas (assumed)",
+          "value": 12.5,
+          "basis": "stated",
+          "cite": {
+            "source": "ca-2015",
+            "at": "p. C-25"
+          }
+        }
+      ]
     },
     {
       "id": "prince-georges-anacostia-trash",
@@ -1447,7 +1614,22 @@
         "date": "2026-12-02",
         "notes": "All seven figures confirmed on pp. 1–2."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "stormwater_fee_month",
+          "label": "National median (bar: middle half of utilities)",
+          "value": 4.75,
+          "low": 3,
+          "high": 7.15,
+          "dollar_year": 2019,
+          "basis": "stated",
+          "cite": {
+            "source": "wku-2019",
+            "at": "p. 1"
+          }
+        }
+      ]
     },
     {
       "id": "black-veatch-utility-survey-2018",
@@ -1574,7 +1756,33 @@
         "date": "2026-12-02",
         "notes": "All eight figures confirmed."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "stormwater_fee_month",
+          "label": "National median",
+          "value": 5.48,
+          "dollar_year": 2018,
+          "basis": "stated",
+          "cite": {
+            "source": "bv-2018",
+            "at": "p. 30"
+          }
+        },
+        {
+          "metric": "spending_per_resident",
+          "label": "Median stormwater revenue (bar: full range)",
+          "value": 54,
+          "low": 6,
+          "high": 200,
+          "dollar_year": 2018,
+          "basis": "stated",
+          "cite": {
+            "source": "bv-2018",
+            "at": "p. 24"
+          }
+        }
+      ]
     },
     {
       "id": "nc-stormwater-utilities-2023",
@@ -1677,7 +1885,20 @@
         "date": "2026-12-02",
         "notes": "All five figures confirmed on the summary page."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "stormwater_fee_month",
+          "label": "North Carolina median",
+          "value": 5,
+          "dollar_year": 2023,
+          "basis": "stated",
+          "cite": {
+            "source": "unc-2023",
+            "at": "Key findings"
+          }
+        }
+      ]
     },
     {
       "id": "ceds-greater-baltimore-bmp-survey",
@@ -1789,7 +2010,30 @@
         "notes": "All six figures confirmed."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "facilities_needing_work_pct",
+          "label": "Volunteer field survey: need maintenance or failing",
+          "value": 58,
+          "basis": "derived",
+          "note": "33% need maintenance plus 25% failing",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 2–3, 35–38"
+          }
+        },
+        {
+          "metric": "facilities_needing_work_pct",
+          "label": "County inspections leading to a correction notice",
+          "value": 32,
+          "basis": "stated",
+          "cite": {
+            "source": "ceds-2016",
+            "at": "pp. 3–4"
+          }
+        }
+      ]
     },
     {
       "id": "wa-sam-bmp-maintenance",
@@ -1895,7 +2139,21 @@
         "notes": "All five figures confirmed."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "facilities_needing_work_pct",
+          "label": "Inspections that led to maintenance (most common range)",
+          "value": null,
+          "low": 11,
+          "high": 25,
+          "basis": "stated",
+          "cite": {
+            "source": "wa-sam-2025",
+            "at": "Task 2, Survey Results"
+          }
+        }
+      ]
     },
     {
       "id": "fairfax-private-bmp-inspection",
@@ -2158,7 +2416,82 @@
         "notes": "All eleven figures confirmed; Prior Lake's $2,000 is a minimum estimate and Eagan's savings came from dropping safety grit."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Organizations after Smart Salting training",
+          "value": null,
+          "low": 30,
+          "high": 70,
+          "basis": "stated",
+          "cite": {
+            "source": "mpca-2025",
+            "at": "pp. 5–6"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Richfield",
+          "value": 50,
+          "basis": "stated",
+          "note": "More than 50%",
+          "cite": {
+            "source": "mpca-stories",
+            "at": "Success stories table"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Prior Lake, since 2005",
+          "value": 42,
+          "basis": "stated",
+          "cite": {
+            "source": "mpca-stories",
+            "at": "Success stories table"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Shoreview, since 2006",
+          "value": 44,
+          "basis": "stated",
+          "cite": {
+            "source": "mpca-stories",
+            "at": "Success stories table"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "St. Paul, per event",
+          "value": 30,
+          "basis": "stated",
+          "cite": {
+            "source": "mpca-stories",
+            "at": "Success stories table"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Waconia, application rates",
+          "value": 70,
+          "basis": "stated",
+          "cite": {
+            "source": "mpca-stories",
+            "at": "Success stories table"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Dakota County, training only",
+          "value": 12,
+          "basis": "stated",
+          "cite": {
+            "source": "mpca-stories",
+            "at": "Success stories table"
+          }
+        }
+      ]
     },
     {
       "id": "madison-road-salt",
@@ -2248,7 +2581,19 @@
         "notes": "All four figures confirmed; the Wingra reading is undated, so 'recently' was removed."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Madison, last 3 years vs 3 before",
+          "value": 25,
+          "basis": "stated",
+          "cite": {
+            "source": "madison-2022",
+            "at": "Salt use section"
+          }
+        }
+      ]
     },
     {
       "id": "nh-green-snowpro",
@@ -2848,7 +3193,21 @@
         "notes": "All five figures confirmed (article dated March 15, 2019)."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "cost_per_greened_acre",
+          "label": "Estimated cost of the full retrofit",
+          "value": 80000,
+          "dollar_year": 2015,
+          "basis": "derived",
+          "note": "$1.2 billion for 15,000 acres",
+          "cite": {
+            "source": "epa-pg",
+            "at": "Program page"
+          }
+        }
+      ]
     },
     {
       "id": "dc-stormwater-retention-credits",
@@ -3159,12 +3518,37 @@
         "notes": "Figures read from the paper by machine; page numbers not available, so citations name sections."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "spending_per_resident",
+          "label": "California MS4s, median",
+          "value": 14,
+          "dollar_year": 2020,
+          "basis": "stated",
+          "note": "Median $14 or less",
+          "cite": {
+            "source": "porse-2022",
+            "at": "Results"
+          }
+        },
+        {
+          "metric": "spending_per_resident",
+          "label": "California MS4s, mean",
+          "value": 35,
+          "dollar_year": 2020,
+          "basis": "stated",
+          "cite": {
+            "source": "porse-2022",
+            "at": "Results"
+          }
+        }
+      ]
     },
     {
       "id": "nh-ms4-cost-evaluation",
       "title": "New Hampshire: estimated cost of a small MS4 program",
-      "summary": "EPA's estimate of what New Hampshire towns spend over a five-year permit runs from about $80,000–$214,000 for a rural town to $205,000–$1.5 million for an urban one, before any BMP construction. Good housekeeping (sweeping, catch basins) and illicit discharge work are the biggest swing items.",
+      "summary": "EPA estimated that the 2003 small MS4 permit cost a New Hampshire town about $80,000–$214,000 over five years if rural and $205,000–$1.5 million if urban, before any BMP construction. The 2017 permit costs more, mainly for good housekeeping (sweeping, catch basins) and illicit discharge work.",
       "kind": "study",
       "topics": [
         "program_costs",
@@ -3183,19 +3567,18 @@
       "scale": "Three model community types: rural, suburban, urban",
       "what_they_did": "Consultants for EPA Region 1 estimated staff hours and costs for every permit task under the 2003 and 2017 permits for model rural, suburban and urban towns, and estimated impaired-waters planning costs per acre from 15 New England watershed plans.",
       "cost": {
-        "summary": "Five-year minimum-measure costs of $80,000–$214,000 (rural), $124,000–$897,000 (suburban) and $205,000–$1.48 million (urban).",
+        "summary": "Five-year minimum-measure costs under the 2003 permit of $80,000–$214,000 (rural), $124,000–$897,000 (suburban) and $205,000–$1.48 million (urban). The 2017 permit totals (Table 1) were not legible in the PDF text.",
         "figures": [
           {
-            "label": "Five-year total, rural",
+            "label": "Five-year total, rural (2003 permit)",
             "value": "$80,000–$214,000; 727–1,670 staff hours",
             "cite": {
               "source": "nh-cost-2017",
               "at": "Table 2, p. 4"
-            },
-            "note": "2003 permit, rented trucks"
+            }
           },
           {
-            "label": "Five-year total, suburban",
+            "label": "Five-year total, suburban (2003 permit)",
             "value": "$124,000–$602,000 renting trucks; $405,000–$897,000 buying",
             "cite": {
               "source": "nh-cost-2017",
@@ -3203,7 +3586,7 @@
             }
           },
           {
-            "label": "Five-year total, urban",
+            "label": "Five-year total, urban (2003 permit)",
             "value": "$205,000–$1,480,000 renting trucks; $446,000–$976,000 buying",
             "cite": {
               "source": "nh-cost-2017",
@@ -3211,7 +3594,7 @@
             }
           },
           {
-            "label": "Illicit discharge program, five years",
+            "label": "Illicit discharge program, five years (2003 permit)",
             "value": "$13,000–$19,200 rural; $37,500–$65,100 suburban; $74,500–$140,000 urban",
             "cite": {
               "source": "nh-cost-2017",
@@ -3268,7 +3651,7 @@
         "status": "to_check",
         "by": null,
         "date": null,
-        "notes": "Figures read from the PDF text by machine; 2017-permit Table 1 values not captured."
+        "notes": "Figures read from the PDF text by machine. The five-year totals are for the 2003 permit (Table 2), shared with Massachusetts; the 2017 permit totals in Table 1 were not captured (relabeled 2026-12-02)."
       },
       "quotes": [],
       "added": "2026-12-02"
@@ -3547,7 +3930,19 @@
         "notes": "Figures from the published abstract; confirm in the full paper."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Measured: leaf removal before rain, Madison",
+          "value": 84,
+          "basis": "stated",
+          "cite": {
+            "source": "usgs-2016",
+            "at": "Abstract"
+          }
+        }
+      ]
     },
     {
       "id": "tulsa-flood-program",
@@ -3662,7 +4057,20 @@
         "notes": "Figures read from the case study by machine."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "stormwater_fee_month",
+          "label": "Tulsa",
+          "value": 8.35,
+          "dollar_year": 2020,
+          "basis": "stated",
+          "cite": {
+            "source": "tulsa-hwe",
+            "at": "pp. 3–4"
+          }
+        }
+      ]
     },
     {
       "id": "harris-county-flood-damage-reduction",
@@ -3837,7 +4245,32 @@
         "notes": "Figures from the report abstract; confirm in the full report."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Measured: weekly street cleaning, fall",
+          "value": null,
+          "low": 65,
+          "high": 71,
+          "basis": "stated",
+          "cite": {
+            "source": "usgs-2020",
+            "at": "Abstract"
+          }
+        },
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Measured: leaf pile collection alone",
+          "value": 0,
+          "basis": "stated",
+          "note": "No significant reduction",
+          "cite": {
+            "source": "usgs-2020",
+            "at": "Abstract"
+          }
+        }
+      ]
     },
     {
       "id": "state-street-sweeping-crediting-survey",
@@ -3934,7 +4367,19 @@
         "notes": "Read by machine from the manual page; sources run to 2019–2020."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Credit: Wisconsin leaf management",
+          "value": 17,
+          "basis": "stated",
+          "cite": {
+            "source": "mn-survey",
+            "at": "Wisconsin"
+          }
+        }
+      ]
     },
     {
       "id": "san-jose-bag-ordinance",
@@ -4685,7 +5130,21 @@
         "notes": "Read by machine from an infographic; one figure (758) was unlabeled and is not used."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "cost_per_greened_acre",
+          "label": "Average home rebate per acre of roof managed",
+          "value": 139000,
+          "dollar_year": 2021,
+          "basis": "derived",
+          "note": "$4,359 average rebate for about 1,364 sq ft of roof per home; rebate only",
+          "cite": {
+            "source": "rw-2021",
+            "at": "Infographic"
+          }
+        }
+      ]
     },
     {
       "id": "international-bmp-database-2020",
@@ -4941,7 +5400,29 @@
         "notes": "From the two-page fact sheet; see the full Mitigation Saves report."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "benefit_cost_ratio",
+          "label": "Riverine flood mitigation grants (mostly buyouts)",
+          "value": 7,
+          "basis": "stated",
+          "cite": {
+            "source": "nibs-2019",
+            "at": "Fact sheet, p. 2"
+          }
+        },
+        {
+          "metric": "benefit_cost_ratio",
+          "label": "All federal mitigation grants",
+          "value": 6,
+          "basis": "stated",
+          "cite": {
+            "source": "nibs-2019",
+            "at": "Table 1"
+          }
+        }
+      ]
     },
     {
       "id": "cedar-rapids-2008-buyouts",
@@ -5108,7 +5589,21 @@
         "notes": "From a news release; confirm in the Clear Roads report."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Wisconsin DOT, brine vs rock salt",
+          "value": null,
+          "low": 40,
+          "high": 72,
+          "basis": "stated",
+          "cite": {
+            "source": "wisdot-2026",
+            "at": "News release"
+          }
+        }
+      ]
     },
     {
       "id": "vdot-bmp-maintenance-costs",
@@ -5400,7 +5895,22 @@
         "notes": "Read from the ECOS article; the per-town figures come from a WPI student analysis."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Central Massachusetts towns, shared optimization",
+          "value": null,
+          "low": 10,
+          "high": 30,
+          "basis": "stated",
+          "note": "Salt and sand",
+          "cite": {
+            "source": "ecos-2014",
+            "at": "Article"
+          }
+        }
+      ]
     },
     {
       "id": "wyoming-valley-regional-stormwater",
@@ -5717,7 +6227,44 @@
         "notes": "Figures read from the PDF text by machine."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "cost_per_lb_phosphorus",
+          "label": "Street sweeping",
+          "value": 257,
+          "dollar_year": 2011,
+          "basis": "stated",
+          "cite": {
+            "source": "fl-2011",
+            "at": "Table 9, p. 10"
+          }
+        },
+        {
+          "metric": "cost_per_lb_phosphorus",
+          "label": "Catch basin cleaning",
+          "value": 1656,
+          "dollar_year": 2011,
+          "basis": "stated",
+          "cite": {
+            "source": "fl-2011",
+            "at": "Table 9, p. 10"
+          }
+        },
+        {
+          "metric": "cost_per_lb_phosphorus",
+          "label": "Hydrodynamic separators",
+          "value": null,
+          "low": 7450,
+          "high": 9210,
+          "dollar_year": 2011,
+          "basis": "stated",
+          "cite": {
+            "source": "fl-2011",
+            "at": "Table 9, p. 10"
+          }
+        }
+      ]
     },
     {
       "id": "seattle-sweeping-effectiveness",
@@ -5981,7 +6528,20 @@
         "notes": "Read by machine from the strategy."
       },
       "quotes": [],
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Maryland SHA application",
+          "value": 50,
+          "basis": "stated",
+          "note": "About 50%",
+          "cite": {
+            "source": "md-chloride-2026",
+            "at": "p. 4"
+          }
+        }
+      ]
     },
     {
       "id": "atlanta-historic-fourth-ward-park",
@@ -6225,7 +6785,20 @@
         "date": "2026-12-02",
         "notes": "Every figure confirmed against the memo; Table 1 and Table 2 column sums also check."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "trash_reduction_pct",
+          "label": "Oakland, FY 2019/20",
+          "value": 96.3,
+          "basis": "stated",
+          "note": "Over 100% in FY 2020/21",
+          "cite": {
+            "source": "oakland-trash-2022",
+            "at": "Table 1, p. 3"
+          }
+        }
+      ]
     },
     {
       "id": "bay-area-trash-capture-demonstration",
@@ -6570,7 +7143,42 @@
         "date": "2026-12-02",
         "notes": "Figures confirmed. Corrected the report number to CTSW-RT05-130-03.1. Per-acre costs are the report’s conversions of its per-hectare values."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "trash_capture_cost_per_acre",
+          "label": "V-screen, I-405",
+          "value": 20761,
+          "dollar_year": 2002,
+          "basis": "stated",
+          "cite": {
+            "source": "caltrans-gsrd-2005",
+            "at": "Table 3-4, p. 3-7"
+          }
+        },
+        {
+          "metric": "trash_capture_cost_per_acre",
+          "label": "Reverse V-screen, SR-91",
+          "value": 38386,
+          "dollar_year": 2002,
+          "basis": "stated",
+          "cite": {
+            "source": "caltrans-gsrd-2005",
+            "at": "Table 3-4, p. 3-7"
+          }
+        },
+        {
+          "metric": "trash_capture_cost_per_acre",
+          "label": "Inclined screen, I-210",
+          "value": 45989,
+          "dollar_year": 2002,
+          "basis": "stated",
+          "cite": {
+            "source": "caltrans-gsrd-2005",
+            "at": "Table 3-4, p. 3-7"
+          }
+        }
+      ]
     },
     {
       "id": "georgia-homewood-stormwater-fee-ruling",
@@ -6963,7 +7571,30 @@
         "date": "2026-12-02",
         "notes": "All figures confirmed against the memo (pp. 1–8)."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "facilities_needing_work_pct",
+          "label": "All private sites, out of compliance within 3 years",
+          "value": 20,
+          "basis": "stated",
+          "cite": {
+            "source": "spu-2015",
+            "at": "pp. 1–2"
+          }
+        },
+        {
+          "metric": "facilities_needing_work_pct",
+          "label": "Commercial and mixed-use sites, within 2 years",
+          "value": 42,
+          "basis": "derived",
+          "note": "58% stayed compliant",
+          "cite": {
+            "source": "spu-2015",
+            "at": "pp. 2, 7"
+          }
+        }
+      ]
     },
     {
       "id": "minnesota-pond-phosphorus-release",
@@ -7292,7 +7923,63 @@
         "date": "2026-12-02",
         "notes": "All figures confirmed against the report (pp. 6, 16, 18, 22, 25, 28)."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Pre-wetting, typical",
+          "value": null,
+          "low": 25,
+          "high": 30,
+          "basis": "stated",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "p. 16"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Pretreated vs dry salt",
+          "value": 15,
+          "basis": "stated",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "p. 16"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Otterburn Park, QC: plowing and training",
+          "value": 73,
+          "basis": "stated",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "pp. 18, 25"
+          }
+        },
+        {
+          "metric": "salt_reduction_pct",
+          "label": "Coshocton County, OH: zero-velocity spreaders",
+          "value": 70,
+          "basis": "stated",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "pp. 18, 25"
+          }
+        },
+        {
+          "metric": "benefit_cost_ratio",
+          "label": "Maintenance decision support systems (NH, MN, CO)",
+          "value": null,
+          "low": 1.33,
+          "high": 8.67,
+          "basis": "stated",
+          "cite": {
+            "source": "clear-roads-cr15-01",
+            "at": "p. 22"
+          }
+        }
+      ]
     },
     {
       "id": "nyc-green-infrastructure-program",
@@ -7559,7 +8246,55 @@
         "date": "2026-12-02",
         "notes": "All figures confirmed (pp. 3–7). SMIP cost is 'approximately', not an average; Cardone works out to about $49,500/acre."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "cost_per_greened_acre",
+          "label": "Public land and right-of-way",
+          "value": null,
+          "low": 250000,
+          "high": 300000,
+          "dollar_year": 2014,
+          "basis": "stated",
+          "cite": {
+            "source": "nrdc-2015",
+            "at": "p. 3"
+          }
+        },
+        {
+          "metric": "cost_per_greened_acre",
+          "label": "Private retrofit grants (SMIP), typical",
+          "value": 100000,
+          "dollar_year": 2014,
+          "basis": "stated",
+          "cite": {
+            "source": "nrdc-2015",
+            "at": "p. 5"
+          }
+        },
+        {
+          "metric": "cost_per_greened_acre",
+          "label": "SMIP: Greene Street Friends School",
+          "value": 99000,
+          "dollar_year": 2014,
+          "basis": "stated",
+          "cite": {
+            "source": "nrdc-2015",
+            "at": "p. 5"
+          }
+        },
+        {
+          "metric": "cost_per_greened_acre",
+          "label": "SMIP: Cardone Industries (68.7 acres)",
+          "value": 49000,
+          "dollar_year": 2014,
+          "basis": "stated",
+          "cite": {
+            "source": "nrdc-2015",
+            "at": "p. 5"
+          }
+        }
+      ]
     },
     {
       "id": "umd-incentive-transaction-costs",
@@ -7864,7 +8599,74 @@
         "date": "2026-12-02",
         "notes": "All figures confirmed; Table 1 values are five-year permit-term totals."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "small_ms4_permit_cost",
+          "label": "Rural town, 2016 permit",
+          "value": null,
+          "low": 197000,
+          "high": 461000,
+          "dollar_year": 2015,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-cost-2016",
+            "at": "Table 1, p. 3"
+          }
+        },
+        {
+          "metric": "small_ms4_permit_cost",
+          "label": "Suburban town, 2016 permit",
+          "value": null,
+          "low": 454000,
+          "high": 1060000,
+          "dollar_year": 2015,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-cost-2016",
+            "at": "Table 1, p. 3"
+          }
+        },
+        {
+          "metric": "small_ms4_permit_cost",
+          "label": "Urban community, 2016 permit",
+          "value": null,
+          "low": 1080000,
+          "high": 2460000,
+          "dollar_year": 2015,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-cost-2016",
+            "at": "Table 1, p. 3"
+          }
+        },
+        {
+          "metric": "small_ms4_permit_cost",
+          "label": "Rural town, 2003 permit",
+          "value": null,
+          "low": 80000,
+          "high": 214000,
+          "dollar_year": 2015,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-cost-2016",
+            "at": "Table 2; Appendix A"
+          }
+        },
+        {
+          "metric": "small_ms4_permit_cost",
+          "label": "Urban community, 2003 permit",
+          "value": null,
+          "low": 205000,
+          "high": 1480000,
+          "dollar_year": 2015,
+          "basis": "stated",
+          "cite": {
+            "source": "ma-cost-2016",
+            "at": "Table 2; Appendix A"
+          }
+        }
+      ]
     },
     {
       "id": "wef-ms4-needs-assessment",

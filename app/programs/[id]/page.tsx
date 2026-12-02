@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { pageMeta } from "@/lib/site";
-import { TOPICS, getProgram, loadPrograms, type Program } from "@/lib/programs";
+import { METRICS, TOPICS, getProgram, loadPrograms, type Program } from "@/lib/programs";
+import { BASE_YEAR, adjust, asStated, formatPoint } from "@/lib/programMetrics";
 import { PRACTICE_LABELS } from "@/lib/archive";
 import { EvidenceChip, KindChip } from "@/components/ProgramChips";
 import { SearchMeta } from "@/components/SiteSearch";
@@ -116,6 +117,22 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
           <>
             <h3 className="pt-2 text-lg font-semibold text-ink">Cost</h3>
             <Figures p={p} rows={p.cost.figures} />
+          </>
+        )}
+        {p.metrics.length > 0 && (
+          <>
+            <h3 className="pt-2 text-lg font-semibold text-ink">Compared with other programs</h3>
+            <ul className="space-y-1 text-sm">
+              {p.metrics.map((m, i) => (
+                <li key={i}>
+                  <Link href={`/programs/compare/#${m.metric}`} className="text-water-link hover:underline">{METRICS[m.metric].label}</Link>
+                  {": "}
+                  <span className="text-ink">{m.label}</span>, <span className="tabular-nums">{asStated(m)}</span>
+                  {METRICS[m.metric].dollars && <span className="text-fg-muted"> (about {formatPoint({ program: p, m, ...adjust(m) }, m.metric)} in {BASE_YEAR} dollars)</span>}
+                  {m.basis === "derived" && <span className="text-fg-muted"> — worked out from the source&rsquo;s numbers{m.note ? `: ${m.note}` : ""}</span>}
+                </li>
+              ))}
+            </ul>
           </>
         )}
       </section>
