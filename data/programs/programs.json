@@ -2968,6 +2968,490 @@
       },
       "quotes": [],
       "added": "2026-12-02"
+    },
+    {
+      "id": "cambridge-idde",
+      "title": "Cambridge, Massachusetts: finding and fixing sewage connections to storm drains",
+      "summary": "Cambridge tracks every illicit sewage connection it finds through to a confirmed fix. In 2024–25 it confirmed three eliminated, removing about 900 gallons a day of sewage from storm drains, while others stalled for months waiting on property owners' repairs.",
+      "kind": "program",
+      "topics": [
+        "idde"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "City of Cambridge",
+        "states": [
+          "MA"
+        ],
+        "level": "municipality"
+      },
+      "period": "2018–2025",
+      "driver": "Massachusetts Small MS4 General Permit IDDE requirements",
+      "scale": "17 illicit discharge locations tracked",
+      "what_they_did": "The city finds suspect connections through dry-weather sampling and catchment investigations, confirms them with dye tests and CCTV of laterals and mains, orders the owner (or the city, for public pipes) to fix them, and dye-tests again after the repair.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Illicit discharge locations tracked",
+          "value": "17; about 10 confirmed eliminated, about 7 open",
+          "cite": {
+            "source": "cam-2025",
+            "at": "pp. 1–6"
+          }
+        },
+        {
+          "label": "Sewage removed from storm drains by Year 7 fixes",
+          "value": "about 917 gallons a day",
+          "cite": {
+            "source": "cam-2025",
+            "at": "pp. 3, 5"
+          },
+          "note": "Sum of three confirmed fixes; another 220 gpd pending"
+        },
+        {
+          "label": "Largest single open source",
+          "value": "about 2,700 gallons a day (one lateral)",
+          "cite": {
+            "source": "cam-2025",
+            "at": "p. 6"
+          },
+          "note": "Awaiting confirmation"
+        }
+      ],
+      "lessons": [
+        "Dye-test again after every repair; follow-up tests often found more leaks inside the building.",
+        "Owner-led repairs are the slow step; set deadlines and follow up.",
+        "CCTV the lateral before ordering a fix so the right repair is specified.",
+        "Leaking sewer mains can keep contaminating drains after the private laterals are fixed."
+      ],
+      "caveats": [
+        "One city's tracking report; no costs and no count of outfalls screened.",
+        "Gallons are estimates per connection."
+      ],
+      "sources": [
+        {
+          "id": "cam-2025",
+          "title": "Illicit Discharge Removal Report, Year 7 (July 2024–June 2025)",
+          "publisher": "City of Cambridge Department of Public Works",
+          "date": "2025",
+          "url": "https://www.cambridgema.gov/-/media/Files/publicworksdepartment/stormwatermanagement/filesfrom92925/yr7_illicitdischargeremovalreport.pdf"
+        }
+      ],
+      "related": {
+        "programs": [
+          "nh-ms4-cost-evaluation"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read by machine; the gallons total is summed from the report's per-site estimates."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "california-ms4-spending",
+      "title": "California: what cities actually spend on stormwater",
+      "summary": "A compilation of spending records for 186 California MS4 agencies found at least $700 million a year in stormwater spending. Half of cities spent $14 a person or less, with pollution prevention activities such as street sweeping the biggest category.",
+      "kind": "study",
+      "topics": [
+        "program_costs"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "California MS4s",
+        "states": [
+          "CA"
+        ],
+        "level": "state"
+      },
+      "period": "2000–2021",
+      "driver": null,
+      "scale": "186 agencies (171 cities, 9 counties, 4 special districts, an airport and a port)",
+      "what_they_did": "Researchers pulled budget and expenditure figures from annual reports, water quality plans and capital plans, converted them to 2018 dollars and sorted them into 12 standard cost categories.",
+      "cost": {
+        "summary": "Median $14 per person a year; mean $35.",
+        "figures": [
+          {
+            "label": "Spending per resident",
+            "value": "median $14 or less; mean $35; a few cities over $300",
+            "cite": {
+              "source": "porse-2022",
+              "at": "Results"
+            }
+          },
+          {
+            "label": "Spending per square mile",
+            "value": "median $82,000; mean $152,000",
+            "cite": {
+              "source": "porse-2022",
+              "at": "Results"
+            }
+          },
+          {
+            "label": "Total reported annual spending",
+            "value": "about $770 million",
+            "cite": {
+              "source": "porse-2022",
+              "at": "Results"
+            },
+            "note": "Likely an underestimate"
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Largest spending categories",
+          "value": "Pollution prevention and good housekeeping $270M; capital $88M; O&M $83M; program management $70M",
+          "cite": {
+            "source": "porse-2022",
+            "at": "Results"
+          }
+        },
+        {
+          "label": "Trend",
+          "value": "Flat or declining for many agencies",
+          "cite": {
+            "source": "porse-2022",
+            "at": "Results"
+          }
+        }
+      ],
+      "lessons": [
+        "Benchmark your budget per resident and per square mile against peers; the spread is wide.",
+        "Report costs in standard categories; inconsistent reporting made most comparisons hard.",
+        "Link spending to water quality results; the data could not yet say whether money was well spent."
+      ],
+      "caveats": [
+        "Public data were missing for many regions, especially outside coastal Southern California.",
+        "Many agencies report lump sums, so category shares are rough."
+      ],
+      "sources": [
+        {
+          "id": "porse-2022",
+          "title": "Municipal Stormwater Management Spending in California (Babchanik, Salt, Kerner, Currier and Porse), Environmental Management",
+          "publisher": "UCLA Institute of the Environment and Sustainability",
+          "date": "2022",
+          "url": "https://www.ioes.ucla.edu/wp-content/uploads/2022/05/2022-Porse-Municipal-Stormwater-Management-Spending-in-California.pdf"
+        }
+      ],
+      "related": {
+        "programs": [
+          "california-trash-amendments-costs",
+          "nh-ms4-cost-evaluation"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the paper by machine; page numbers not available, so citations name sections."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "nh-ms4-cost-evaluation",
+      "title": "New Hampshire: estimated cost of a small MS4 program",
+      "summary": "EPA's estimate of what New Hampshire towns spend over a five-year permit runs from about $80,000–$214,000 for a rural town to $205,000–$1.5 million for an urban one, before any BMP construction. Good housekeeping (sweeping, catch basins) and illicit discharge work are the biggest swing items.",
+      "kind": "study",
+      "topics": [
+        "program_costs",
+        "idde"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "New Hampshire small MS4s",
+        "states": [
+          "NH"
+        ],
+        "level": "state"
+      },
+      "period": "2016–2017",
+      "driver": "2017 New Hampshire Small MS4 General Permit",
+      "scale": "Three model community types: rural, suburban, urban",
+      "what_they_did": "Consultants for EPA Region 1 estimated staff hours and costs for every permit task under the 2003 and 2017 permits for model rural, suburban and urban towns, and estimated impaired-waters planning costs per acre from 15 New England watershed plans.",
+      "cost": {
+        "summary": "Five-year minimum-measure costs of $80,000–$214,000 (rural), $124,000–$897,000 (suburban) and $205,000–$1.48 million (urban).",
+        "figures": [
+          {
+            "label": "Five-year total, rural",
+            "value": "$80,000–$214,000; 727–1,670 staff hours",
+            "cite": {
+              "source": "nh-cost-2017",
+              "at": "Table 2, p. 4"
+            },
+            "note": "2003 permit, rented trucks"
+          },
+          {
+            "label": "Five-year total, suburban",
+            "value": "$124,000–$602,000 renting trucks; $405,000–$897,000 buying",
+            "cite": {
+              "source": "nh-cost-2017",
+              "at": "Table 2, p. 4"
+            }
+          },
+          {
+            "label": "Five-year total, urban",
+            "value": "$205,000–$1,480,000 renting trucks; $446,000–$976,000 buying",
+            "cite": {
+              "source": "nh-cost-2017",
+              "at": "Table 2, p. 4"
+            }
+          },
+          {
+            "label": "Illicit discharge program, five years",
+            "value": "$13,000–$19,200 rural; $37,500–$65,100 suburban; $74,500–$140,000 urban",
+            "cite": {
+              "source": "nh-cost-2017",
+              "at": "Table 2, p. 4"
+            }
+          },
+          {
+            "label": "Impaired-waters planning, median per acre",
+            "value": "$18 rural; $36 suburban; $212 urban",
+            "cite": {
+              "source": "nh-cost-2017",
+              "at": "Table 4, p. 11"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Change under the 2017 permit",
+          "value": "Higher for good housekeeping and IDDE; lower for program plans and construction control",
+          "cite": {
+            "source": "nh-cost-2017",
+            "at": "p. 6"
+          }
+        }
+      ],
+      "lessons": [
+        "Equipment choices (renting versus buying sweepers and vactor trucks) can double good-housekeeping cost.",
+        "Budget for illicit discharge work by miles of pipe and outfalls, which scale with urbanization.",
+        "These are compliance costs only; structural BMPs come on top."
+      ],
+      "caveats": [
+        "Model communities, not actual town budgets; assumes no existing compliance.",
+        "Five-year totals, not annual figures."
+      ],
+      "sources": [
+        {
+          "id": "nh-cost-2017",
+          "title": "Stormwater Program Cost Evaluation for New Hampshire (WaterVision and Comprehensive Environmental)",
+          "publisher": "U.S. EPA Region 1",
+          "date": "2017-01",
+          "url": "https://www.epa.gov/system/files/documents/2025-11/nh-stormwater-program-cost-evaluation.pdf"
+        }
+      ],
+      "related": {
+        "programs": [
+          "california-ms4-spending",
+          "cambridge-idde"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; 2017-permit Table 1 values not captured."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "kitsap-mutt-mitt",
+      "title": "Kitsap County, Washington: Mutt Mitt pet waste stations",
+      "summary": "Kitsap's pet waste stations grew from 4 at one beach in 2006 to over 350, adopted by local sponsors, and diverted over 100 tons of dog waste in 2013. 93% of trail users surveyed said they always pick up.",
+      "kind": "program",
+      "topics": [
+        "outreach"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Kitsap County",
+        "states": [
+          "WA"
+        ],
+        "level": "county"
+      },
+      "period": "2006–2014",
+      "driver": "Bacterial beach and shellfish closures",
+      "scale": "Over 350 stations county-wide",
+      "what_they_did": "Started as a health district pilot after beach closures, the program supplies bag dispensers and signs; businesses, neighborhoods and parks sponsor and stock stations, with 20–40 new ones a year.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Dog waste diverted",
+          "value": "over 100 tons (2013)",
+          "cite": {
+            "source": "kitsap-2015",
+            "at": "p. 2"
+          }
+        },
+        {
+          "label": "Stations",
+          "value": "4 (2006) to over 350",
+          "cite": {
+            "source": "kitsap-2015",
+            "at": "p. 2"
+          }
+        },
+        {
+          "label": "Trail users who say they always pick up",
+          "value": "93% (6% often)",
+          "cite": {
+            "source": "kitsap-2015",
+            "at": "p. 4"
+          },
+          "note": "82 users surveyed"
+        },
+        {
+          "label": "Most common reason for not picking up",
+          "value": "no bag with them (23%)",
+          "cite": {
+            "source": "kitsap-2015",
+            "at": "p. 4, Table 1"
+          }
+        }
+      ],
+      "lessons": [
+        "Put bags where people forget them; lack of a bag was the top excuse.",
+        "Sponsor adoption spreads stations cheaply and builds local ownership.",
+        "Count bags used and tons diverted; that is the program's easiest metric."
+      ],
+      "caveats": [
+        "Self-reported pick-up rates from people at stations; no water quality measurement."
+      ],
+      "sources": [
+        {
+          "id": "kitsap-2015",
+          "title": "Mutt Mitt Survey Summary (Cammy Mills)",
+          "publisher": "Kitsap County Public Works, Stormwater Division",
+          "date": "2015-01",
+          "url": "https://www.kitsap.gov/das/Documents/Mutt%20Mitt%20Survey%20Summary%202014.pdf"
+        }
+      ],
+      "related": {
+        "programs": [
+          "wa-behavior-change-synthesis"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "wa-behavior-change-synthesis",
+      "title": "Do stormwater education campaigns change behavior? A review of 56 programs",
+      "summary": "A Washington State review of 56 stormwater behavior-change programs found about half of those with baseline data succeeded, but only 13% used a comparison group and 18% measured water quality. Regulation plus education cut pesticide use far more than education alone.",
+      "kind": "study",
+      "topics": [
+        "outreach"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Programs in the U.S. and abroad (review for Washington permittees)",
+        "states": [],
+        "level": "national"
+      },
+      "period": "1979–2021",
+      "driver": "Washington municipal stormwater permits require education programs that measure behavior change",
+      "scale": "56 programs and studies",
+      "what_they_did": "Washington State University economists reviewed every program they could find that tried to change a specific stormwater behavior (lawn care, pet waste, septic, car washing, litter) and scored how well each was evaluated.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Programs with baseline data that reported success",
+          "value": "18 of 35 (57%)",
+          "cite": {
+            "source": "wsu-2022",
+            "at": "p. 12"
+          }
+        },
+        {
+          "label": "Programs with a control or comparison group",
+          "value": "13%",
+          "cite": {
+            "source": "wsu-2022",
+            "at": "Table 1, p. 11"
+          }
+        },
+        {
+          "label": "Programs that measured water quality",
+          "value": "18%",
+          "cite": {
+            "source": "wsu-2022",
+            "at": "Table 1, p. 11"
+          }
+        },
+        {
+          "label": "Weed-and-feed use after yard care training (Thurston County)",
+          "value": "65% to 12%; back up to 38% six years later",
+          "cite": {
+            "source": "wsu-2022",
+            "at": "p. 12"
+          }
+        },
+        {
+          "label": "Pesticide use: regulation plus education vs education only",
+          "value": "51–90% less vs 10–24% less",
+          "cite": {
+            "source": "wsu-2022",
+            "at": "p. 10"
+          }
+        }
+      ],
+      "lessons": [
+        "Use a comparison group, even a neighboring town; without one you can't tell what the campaign did.",
+        "Observe behavior where you can; self-reports overstate it.",
+        "Expect backsliding; plan reminders.",
+        "Pair education with a rule or a convenient alternative when the behavior matters most."
+      ],
+      "caveats": [
+        "Most underlying studies are weak, as the review itself shows.",
+        "No pet waste or car wash numbers were summarized."
+      ],
+      "sources": [
+        {
+          "id": "wsu-2022",
+          "title": "A Synthesis and Annotated Bibliography on Stormwater Behavior Change Campaigns (Sugiarto and Cook)",
+          "publisher": "Washington State University for Stormwater Action Monitoring",
+          "date": "2022-06-21",
+          "url": "https://www.ezview.wa.gov/Portals/_1962/Documents/SAM/D3.2%20EO%20Final%20Synthesis%20And%20Lit%20Review%20June%202022.pdf"
+        }
+      ],
+      "related": {
+        "programs": [
+          "kitsap-mutt-mitt"
+        ],
+        "practices": [],
+        "manual_clauses": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine."
+      },
+      "quotes": [],
+      "added": "2026-12-02"
     }
   ]
 }
