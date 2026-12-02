@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "note": "Program results curated by hand: what agencies tried, what it cost and what it achieved, each figure tied to a page or table of its source. Records marked to_check have not yet been read against the source PDF by a person. The reports belong to the agencies that publish them; the atlas links to them and hosts no copies.",
   "programs": [
     {
@@ -7,21 +7,80 @@
       "title": "Chesapeake Bay street sweeping and storm drain cleaning credits",
       "summary": "An expert panel turned the sweeping research into credits states can count toward the Bay TMDL. Advanced sweepers run twice a week earn about 10% phosphorus and 21% sediment removal from the swept lanes; mechanical broom sweepers earn almost nothing. Storm drain and catch basin cleaning is credited by the weight of material removed.",
       "kind": "crediting_method",
-      "topics": ["street_sweeping", "catch_basin_cleaning"],
+      "topics": [
+        "street_sweeping",
+        "catch_basin_cleaning"
+      ],
       "evidence": "calculated",
-      "place": { "name": "Chesapeake Bay watershed", "states": ["DE", "DC", "MD", "NY", "PA", "VA", "WV"], "level": "multi_state" },
+      "place": {
+        "name": "Chesapeake Bay watershed",
+        "states": [
+          "DE",
+          "DC",
+          "MD",
+          "NY",
+          "PA",
+          "VA",
+          "WV"
+        ],
+        "level": "multi_state"
+      },
       "period": "Report 2015; reviews studies to 2015",
       "driver": "Chesapeake Bay TMDL and MS4 permits in the Bay states",
       "scale": "Applies to every MS4 in the six Bay states and DC",
       "what_they_did": "A Chesapeake Bay Program panel reviewed sweeper studies and modelling and set annual removal credits by sweeper type and number of passes a year, counting one curb-lane mile swept as one impervious acre treated. For storm drain cleaning it set a mass-based credit: weigh the material removed, convert wet weight to dry, and multiply by nutrient factors.",
       "cost": null,
       "results": [
-        { "label": "Advanced sweeper, 2 passes a week (~100 a year)", "value": "21% TSS, 4% TN, 10% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
-        { "label": "Advanced sweeper, 1 pass a week (~50 a year)", "value": "16% TSS, 3% TN, 8% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
-        { "label": "Advanced sweeper, 1 pass every 4 weeks (~10 a year)", "value": "6% TSS, 1% TN, 3% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
-        { "label": "Mechanical broom, 2 passes a week", "value": "1% TSS, 0% TN, 0% TP", "cite": { "source": "cbp-2015", "at": "Table 17, p. 41" } },
-        { "label": "Storm drain cleaning: dry-weight factor", "value": "0.7 for wet sediment, 0.2 for wet organic matter", "note": "Default when no local data", "cite": { "source": "cbp-2015", "at": "pp. 44–45" } },
-        { "label": "Storm drain cleaning: nutrient content", "value": "Sediment 0.06% P, 0.27% N; leaf litter 0.12% P, 1.11% N", "note": "Localities may use their own sampled values", "cite": { "source": "cbp-2015", "at": "Table 20, p. 45" } }
+        {
+          "label": "Advanced sweeper, 2 passes a week (~100 a year)",
+          "value": "21% TSS, 4% TN, 10% TP",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 17, p. 41"
+          }
+        },
+        {
+          "label": "Advanced sweeper, 1 pass a week (~50 a year)",
+          "value": "16% TSS, 3% TN, 8% TP",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 17, p. 41"
+          }
+        },
+        {
+          "label": "Advanced sweeper, 1 pass every 4 weeks (~10 a year)",
+          "value": "6% TSS, 1% TN, 3% TP",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 17, p. 41"
+          }
+        },
+        {
+          "label": "Mechanical broom, 2 passes a week",
+          "value": "1% TSS, 0% TN, 0% TP",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 17, p. 41"
+          }
+        },
+        {
+          "label": "Storm drain cleaning: dry-weight factor",
+          "value": "0.7 for wet sediment, 0.2 for wet organic matter",
+          "note": "Default when no local data",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "pp. 44–45"
+          }
+        },
+        {
+          "label": "Storm drain cleaning: nutrient content",
+          "value": "Sediment 0.06% P, 0.27% N; leaf litter 0.12% P, 1.11% N",
+          "note": "Localities may use their own sampled values",
+          "cite": {
+            "source": "cbp-2015",
+            "at": "Table 20, p. 45"
+          }
+        }
       ],
       "lessons": [
         "Sweeper type matters more than frequency: advanced (regenerative air or vacuum) sweepers earn credit, mechanical brooms essentially do not.",
@@ -32,17 +91,54 @@
       "caveats": [
         "None of the sweeper studies since 2006 detected a change in storm drain water quality; the credits come from modelling.",
         "The panel itself calls the water quality benefit of sweeping modest.",
-        "The note under Table 20 gives multipliers (0.006 TP, 0.027 TN) that do not match the table's percentages; check which applies before using the storm drain factors."
+        "The note under Table 20 gives multipliers of 0.006 TP and 0.027 TN, ten times the table's percentages; DC's crediting procedure uses 0.0006 and 0.0027, matching the table, so the note appears to be the error."
       ],
       "quotes": [
-        { "text": "Mechanical broom sweepers have little or no water quality benefit", "source": "cbp-2015", "at": "p. 4" }
+        {
+          "text": "Mechanical broom sweepers have little or no water quality benefit",
+          "source": "cbp-2015",
+          "at": "p. 4"
+        }
       ],
       "sources": [
-        { "id": "cbp-2015", "title": "Recommendations of the Expert Panel to Define Removal Rates for Street Cleaning Practices (final report)", "publisher": "Chesapeake Bay Program", "date": "2015-09-18", "url": "https://www.chesapeakebay.net/files/documents/final_street_cleaning_expert_panel_report.pdf" },
-        { "id": "mn-survey", "title": "Survey of street sweeping crediting approaches", "publisher": "Minnesota Stormwater Manual (MPCA)", "date": "2026", "url": "https://stormwater.pca.state.mn.us/Survey_of_street_sweeping_crediting_approaches" }
+        {
+          "id": "cbp-2015",
+          "title": "Recommendations of the Expert Panel to Define Removal Rates for Street Cleaning Practices (final report)",
+          "publisher": "Chesapeake Bay Program",
+          "date": "2015-09-18",
+          "url": "https://www.chesapeakebay.net/files/documents/final_street_cleaning_expert_panel_report.pdf"
+        },
+        {
+          "id": "mn-survey",
+          "title": "Survey of street sweeping crediting approaches",
+          "publisher": "Minnesota Stormwater Manual (MPCA)",
+          "date": "2026",
+          "url": "https://stormwater.pca.state.mn.us/Survey_of_street_sweeping_crediting_approaches"
+        },
+        {
+          "id": "dc-sop",
+          "title": "Standard Operating Procedure for Catch Basin Cleaning (uses the panel's factors)",
+          "publisher": "DC Department of Energy and Environment",
+          "date": "2020",
+          "url": "https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/Attachment%206%20Standard%20Operating%20Procedures%20for%20Catch%20Basin%20Cleaning%20and%20Appendices.pdf"
+        }
       ],
-      "related": { "practices": [], "manual_clauses": [], "programs": ["prior-lake-sweeping-study"] },
-      "check": { "status": "to_check", "by": null, "date": null, "notes": "Figures read from the PDF text by machine; confirm against the table pages, especially Table 20." },
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "prior-lake-sweeping-study",
+          "dc-catch-basin-crediting",
+          "maryland-storm-drain-cleaning-credit",
+          "ma-ms4-nonstructural-credits"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; confirm against the table pages, especially Table 20."
+      },
       "added": "2026-12-01"
     },
     {
@@ -50,9 +146,18 @@
       "title": "Prior Lake, Minnesota: sweeping frequency and tree canopy study",
       "summary": "Three years of measured sweeper loads in Prior Lake showed that leafy streets yield more than twice the phosphorus of open ones, and that spring and October sweeping recover phosphorus for under $100 a pound against a $270 average.",
       "kind": "study",
-      "topics": ["street_sweeping", "leaf_collection"],
+      "topics": [
+        "street_sweeping",
+        "leaf_collection"
+      ],
       "evidence": "measured",
-      "place": { "name": "City of Prior Lake", "states": ["MN"], "level": "municipality" },
+      "place": {
+        "name": "City of Prior Lake",
+        "states": [
+          "MN"
+        ],
+        "level": "municipality"
+      },
       "period": "2010–2013",
       "driver": "Nutrient loads to lakes; funded with EPA Section 319 money through the Minnesota Pollution Control Agency",
       "scale": "Nine residential routes, 392 sweeping operations sampled",
@@ -60,16 +165,69 @@
       "cost": {
         "summary": "Sweeping cost a median of about $21 a mile. Phosphorus cost $270 a pound on average, falling below $100 a pound in spring and fall.",
         "figures": [
-          { "label": "Median sweeping cost", "value": "$21.42 per mile", "note": "Model: $60 per hour plus $5.25 per mile", "cite": { "source": "prior-lake-2014", "at": "pp. 37–38" } },
-          { "label": "Average cost of phosphorus recovered", "value": "$270 per lb", "cite": { "source": "prior-lake-2014", "at": "p. 38" } },
-          { "label": "Lowest cost observed", "value": "about $41 per lb", "note": "High-canopy route in October", "cite": { "source": "prior-lake-2014", "at": "p. 39" } }
+          {
+            "label": "Median sweeping cost",
+            "value": "$21.42 per mile",
+            "note": "Model: $60 per hour plus $5.25 per mile",
+            "cite": {
+              "source": "prior-lake-2014",
+              "at": "pp. 37–38"
+            }
+          },
+          {
+            "label": "Average cost of phosphorus recovered",
+            "value": "$270 per lb",
+            "cite": {
+              "source": "prior-lake-2014",
+              "at": "p. 38"
+            }
+          },
+          {
+            "label": "Lowest cost observed",
+            "value": "about $41 per lb",
+            "note": "High-canopy route in October",
+            "cite": {
+              "source": "prior-lake-2014",
+              "at": "p. 39"
+            }
+          }
         ]
       },
       "results": [
-        { "label": "Phosphorus recovered, low / medium / high canopy", "value": "4.1 / 8.1 / 9.8 lb per curb-mile", "note": "Cumulative over the study", "cite": { "source": "prior-lake-2014", "at": "p. 24" } },
-        { "label": "Solids recovered a year", "value": "1,748 to 7,251 lb per curb-mile", "note": "Low canopy swept monthly to high canopy swept weekly", "cite": { "source": "prior-lake-2014", "at": "Table 2, p. 25" } },
-        { "label": "Share of solids from March and April sweeping", "value": "about one third", "cite": { "source": "prior-lake-2014", "at": "p. 27" } },
-        { "label": "Leaf litter in October", "value": "3 to 8 times other months", "cite": { "source": "prior-lake-2014", "at": "pp. 29–30" } }
+        {
+          "label": "Phosphorus recovered, low / medium / high canopy",
+          "value": "4.1 / 8.1 / 9.8 lb per curb-mile",
+          "note": "Cumulative over the study",
+          "cite": {
+            "source": "prior-lake-2014",
+            "at": "p. 24"
+          }
+        },
+        {
+          "label": "Solids recovered a year",
+          "value": "1,748 to 7,251 lb per curb-mile",
+          "note": "Low canopy swept monthly to high canopy swept weekly",
+          "cite": {
+            "source": "prior-lake-2014",
+            "at": "Table 2, p. 25"
+          }
+        },
+        {
+          "label": "Share of solids from March and April sweeping",
+          "value": "about one third",
+          "cite": {
+            "source": "prior-lake-2014",
+            "at": "p. 27"
+          }
+        },
+        {
+          "label": "Leaf litter in October",
+          "value": "3 to 8 times other months",
+          "cite": {
+            "source": "prior-lake-2014",
+            "at": "pp. 29–30"
+          }
+        }
       ],
       "lessons": [
         "Time sweeping to spring cleanup and the fall leaf drop; that is when each pound of phosphorus is cheapest.",
@@ -83,10 +241,27 @@
       ],
       "quotes": [],
       "sources": [
-        { "id": "prior-lake-2014", "title": "User Support Manual: Estimating Nutrient Removal by Enhanced Street Sweeping (Kalinosky, Baker, Hobbie, Bintner and Buyarski)", "publisher": "University of Minnesota and City of Prior Lake, for the Minnesota Pollution Control Agency", "date": "2014-09", "url": "https://stormwater.pca.state.mn.us/sites/stormwater/files/Prior_Lake_Street-Sweeping-Study_final-9-24-2014.pdf" }
+        {
+          "id": "prior-lake-2014",
+          "title": "User Support Manual: Estimating Nutrient Removal by Enhanced Street Sweeping (Kalinosky, Baker, Hobbie, Bintner and Buyarski)",
+          "publisher": "University of Minnesota and City of Prior Lake, for the Minnesota Pollution Control Agency",
+          "date": "2014-09",
+          "url": "https://stormwater.pca.state.mn.us/sites/stormwater/files/Prior_Lake_Street-Sweeping-Study_final-9-24-2014.pdf"
+        }
       ],
-      "related": { "practices": [], "manual_clauses": [], "programs": ["chesapeake-street-cleaning-credits"] },
-      "check": { "status": "to_check", "by": null, "date": null, "notes": "Figures read from the PDF text by machine; confirm against the pages cited." },
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "chesapeake-street-cleaning-credits"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; confirm against the pages cited."
+      },
       "added": "2026-12-01"
     },
     {
@@ -94,20 +269,64 @@
       "title": "San Francisco Bay Area: trash load reduction under the regional permit",
       "summary": "Bay Area cities were required to cut trash from storm drains 100% by mid-2025. 43 of 67 reached it on time, mostly by installing certified full trash capture devices; estimated trash loads fell by about 85% from 2009.",
       "kind": "program",
-      "topics": ["trash_capture", "street_sweeping"],
+      "topics": [
+        "trash_capture",
+        "street_sweeping"
+      ],
       "evidence": "reported",
-      "place": { "name": "San Francisco Bay Region (Municipal Regional Permit)", "states": ["CA"], "level": "regional" },
+      "place": {
+        "name": "San Francisco Bay Region (Municipal Regional Permit)",
+        "states": [
+          "CA"
+        ],
+        "level": "regional"
+      },
       "period": "2009–2025",
       "driver": "Municipal Regional Stormwater Permit, Order R2-2022-0018",
       "scale": "67 cities and counties with the June 2025 deadline, plus a few with later ones; 113,000 acres brought to low trash generation",
       "what_they_did": "Permittees mapped every area by trash generation (low to very high), then controlled the worst areas with certified full trash capture devices (about 65% of the controlled area) or with other measures such as source controls, enhanced sweeping, receptacles, enforcement and cleanups, checked by on-land visual assessments.",
       "cost": null,
       "results": [
-        { "label": "Permittees reporting 100% reduction by June 30, 2025", "value": "43 of 67", "cite": { "source": "sfbrwqcb-2025", "at": "Reported Trash Reduction Achieved" } },
-        { "label": "Area moved to low trash generation", "value": "about 113,000 acres", "cite": { "source": "sfbrwqcb-2025", "at": "Discussion" } },
-        { "label": "Estimated trash load", "value": "about 2,000,000 gal/yr (2009) to about 310,000 gal/yr (2025)", "cite": { "source": "sfbrwqcb-2025", "at": "Discussion" } },
-        { "label": "Area still uncontrolled", "value": "about 14,000 acres moderate and 4,600 acres high generation", "cite": { "source": "sfbrwqcb-2025", "at": "Discussion" } },
-        { "label": "Permittees over 60% reduction without capture devices", "value": "10", "cite": { "source": "sfbrwqcb-2025", "at": "Trash Control Methods" } }
+        {
+          "label": "Permittees reporting 100% reduction by June 30, 2025",
+          "value": "43 of 67",
+          "cite": {
+            "source": "sfbrwqcb-2025",
+            "at": "Reported Trash Reduction Achieved"
+          }
+        },
+        {
+          "label": "Area moved to low trash generation",
+          "value": "about 113,000 acres",
+          "cite": {
+            "source": "sfbrwqcb-2025",
+            "at": "Discussion"
+          }
+        },
+        {
+          "label": "Estimated trash load",
+          "value": "about 2,000,000 gal/yr (2009) to about 310,000 gal/yr (2025)",
+          "cite": {
+            "source": "sfbrwqcb-2025",
+            "at": "Discussion"
+          }
+        },
+        {
+          "label": "Area still uncontrolled",
+          "value": "about 14,000 acres moderate and 4,600 acres high generation",
+          "cite": {
+            "source": "sfbrwqcb-2025",
+            "at": "Discussion"
+          }
+        },
+        {
+          "label": "Permittees over 60% reduction without capture devices",
+          "value": "10",
+          "cite": {
+            "source": "sfbrwqcb-2025",
+            "at": "Trash Control Methods"
+          }
+        }
       ],
       "lessons": [
         "Mapping trash generation first lets a city spend on the few areas that produce most of the trash.",
@@ -122,12 +341,636 @@
       ],
       "quotes": [],
       "sources": [
-        { "id": "sfbrwqcb-2025", "title": "Staff summary report, Item 8: Municipal Regional Stormwater Permit trash load reduction status", "publisher": "San Francisco Bay Regional Water Quality Control Board", "date": "2025-12-10", "url": "https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2025/December/8_ssr.pdf" },
-        { "id": "epa-tfw", "title": "Trash Free Waters: San Francisco Bay Area Trash Capture Demonstration Project", "publisher": "U.S. EPA", "date": "2026", "url": "https://www.epa.gov/node/253743" }
+        {
+          "id": "sfbrwqcb-2025",
+          "title": "Staff summary report, Item 8: Municipal Regional Stormwater Permit trash load reduction status",
+          "publisher": "San Francisco Bay Regional Water Quality Control Board",
+          "date": "2025-12-10",
+          "url": "https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2025/December/8_ssr.pdf"
+        },
+        {
+          "id": "epa-tfw",
+          "title": "Trash Free Waters: San Francisco Bay Area Trash Capture Demonstration Project",
+          "publisher": "U.S. EPA",
+          "date": "2026",
+          "url": "https://www.epa.gov/node/253743"
+        }
       ],
-      "related": { "practices": ["manufactured_treatment"], "manual_clauses": [], "programs": [] },
-      "check": { "status": "to_check", "by": null, "date": null, "notes": "The report has no page numbers; citations name its sections. The 85% figure is computed from the two load estimates." },
+      "related": {
+        "practices": [
+          "manufactured_treatment"
+        ],
+        "manual_clauses": [],
+        "programs": []
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "The report has no page numbers; citations name its sections. The 85% figure is computed from the two load estimates."
+      },
       "added": "2026-12-01"
+    },
+    {
+      "id": "san-diego-catch-basin-pilot",
+      "title": "San Diego: catch basin inlet cleaning pilot study",
+      "summary": "San Diego cleaned 70 inlets in four neighborhoods four times one winter and analysed what came out. Most material came out in the first cleaning, the debris carried metals and organics at levels of concern, and manual cleaning cost about $35 an inlet against $50 by vactor truck.",
+      "kind": "study",
+      "topics": [
+        "catch_basin_cleaning"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "City of San Diego",
+        "states": [
+          "CA"
+        ],
+        "level": "municipality"
+      },
+      "period": "2011–2012",
+      "driver": null,
+      "scale": "70 inlets in four drainage areas (about 44 acres)",
+      "what_they_did": "The city cleaned inlets in four areas of different land use four times between December 2011 and March 2012, each before a storm, by vactor truck in two areas and by hand in two. Crews weighed the material, estimated its make-up, and sent a composite sample from each area and cleaning to a lab for nutrients, metals, bacteria and organics.",
+      "cost": {
+        "summary": "About $35 per inlet by hand and $50 by vactor truck; traffic control can cost far more than the cleaning.",
+        "figures": [
+          {
+            "label": "Manual cleaning",
+            "value": "about $35 per inlet",
+            "cite": {
+              "source": "sd-2012",
+              "at": "Sec. 4.3, pp. 37–38"
+            }
+          },
+          {
+            "label": "Vactor truck cleaning",
+            "value": "about $50 per inlet",
+            "note": "Contractor bids ranged $50–$125 per inlet",
+            "cite": {
+              "source": "sd-2012",
+              "at": "Sec. 4.3, pp. 37–38"
+            }
+          },
+          {
+            "label": "Traffic control (one bid)",
+            "value": "about $2,250 per site per cleanout",
+            "note": "The chosen contractor avoided it by working 3–5 a.m.",
+            "cite": {
+              "source": "sd-2012",
+              "at": "Sec. 4.3, pp. 37–38"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Phosphorus in removed material, per 30 days per 10 acres",
+          "value": "12 to 214 g",
+          "note": "Lowest Tecolote, highest Poway",
+          "cite": {
+            "source": "sd-2012",
+            "at": "Table 3, p. 24"
+          }
+        },
+        {
+          "label": "Nitrogen in removed material, per 30 days per 10 acres",
+          "value": "40 to 450 g",
+          "cite": {
+            "source": "sd-2012",
+            "at": "Table 3, p. 24"
+          }
+        },
+        {
+          "label": "Organic compounds above sediment screening levels (downtown)",
+          "value": "8 of 68 compounds",
+          "note": "Including PAHs, chlordane and PCB Aroclor 1260",
+          "cite": {
+            "source": "sd-2012",
+            "at": "Table 7, pp. 32–34"
+          }
+        },
+        {
+          "label": "When the material came out",
+          "value": "Mostly in the first of four cleanings",
+          "cite": {
+            "source": "sd-2012",
+            "at": "Sec. 3.1, pp. 16–19"
+          }
+        }
+      ],
+      "lessons": [
+        "Map where each drain network has sump storage and clean the last sumped inlet before the outfall most often; inspect upstream inlets less.",
+        "Use vactor trucks where inlets have sumps and standing water, hand cleaning where they are dry and shallow.",
+        "Get traffic control into the per-inlet price, for example by cleaning at night.",
+        "Where networks have no sumps, adding storage near the outfall may do more than cleaning more often."
+      ],
+      "caveats": [
+        "One season and too few samples for statistical conclusions; the report says specific schedules would be conjecture.",
+        "Each area used one cleaning method, so the methods could not be compared directly.",
+        "Report reviewed here is the June 2012 draft."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "sd-2012",
+          "title": "Catch Basin Inlet Cleaning Pilot Study, Final Report (Tetra Tech for the City of San Diego)",
+          "publisher": "City of San Diego Transportation & Storm Water Department",
+          "date": "2012-06",
+          "url": "https://www.sandiego.gov/sites/default/files/sdcatchbasinpilotstudy_final_060812_0.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "dc-catch-basin-crediting",
+          "wa-catch-basin-inspection"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; confirm against the pages cited."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "dc-catch-basin-crediting",
+      "title": "Washington, DC: counting catch basin cleaning toward the Bay TMDL",
+      "summary": "DC turns its crews' fill-level ratings into pounds of sediment, nitrogen and phosphorus removed, using fixed conversion factors. DC Water was hauling roughly 4,600 to 5,200 tons a year out of catch basins in 2011–2012.",
+      "kind": "program",
+      "topics": [
+        "catch_basin_cleaning"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "District of Columbia",
+        "states": [
+          "DC"
+        ],
+        "level": "municipality"
+      },
+      "period": "2011–2020",
+      "driver": "DC MS4 permit and the Chesapeake Bay TMDL",
+      "scale": "About 15,000 catch basins in the MS4 area",
+      "what_they_did": "Crews record each basin's fill level (0, 25, 50 or 100%) in an app. DOEE converts that to volume by basin type, to wet weight at 331 lb per cubic yard, splits it into sediment (39%), leaves (52.1%) and trash (8.9%), converts to dry weight and applies the Chesapeake Bay nutrient factors, then reports the result to the Bay Program.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Material removed by DC Water",
+          "value": "about 4,589 tons (2011) and 5,190 tons (2012)",
+          "cite": {
+            "source": "dc-sop",
+            "at": "Sec. I, Background"
+          }
+        },
+        {
+          "label": "Make-up of catch basin material (by wet weight)",
+          "value": "39% sediment, 52.1% leaves, 8.9% trash",
+          "cite": {
+            "source": "dc-sop",
+            "at": "Sec. I 4.4, Table 3"
+          }
+        },
+        {
+          "label": "Bulk density used",
+          "value": "331 lb per cubic yard",
+          "note": "From Law (2008)",
+          "cite": {
+            "source": "dc-sop",
+            "at": "Sec. I 4.3"
+          }
+        },
+        {
+          "label": "Nutrient factors (lb per lb dry)",
+          "value": "Sediment P 0.0006, N 0.0027; leaves P 0.0012, N 0.0111",
+          "cite": {
+            "source": "dc-sop",
+            "at": "Sec. I 4.6, Table 4"
+          }
+        },
+        {
+          "label": "TSS factor",
+          "value": "0.21 lb TSS per lb wet material",
+          "note": "Based on Baltimore County's 420 lb per wet ton",
+          "cite": {
+            "source": "dc-sop",
+            "at": "Sec. I 4.7"
+          }
+        }
+      ],
+      "lessons": [
+        "A fill-level rating in an app is enough to earn credit; crews don't have to weigh every load.",
+        "Leaves are half the material, so fall cleaning on tree-lined streets carries much of the nutrient credit.",
+        "Keep the basin inventory clean: DC's own counts of MS4 catch basins varied from about 14,600 to 16,400 depending on the source."
+      ],
+      "caveats": [
+        "Loads are calculated from ratings and default factors, not measured.",
+        "No recent annual tonnage is given; the 2011–2012 figures are the latest in the document."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "dc-sop",
+          "title": "Standard Operating Procedure: Data Collection, Processing, and Reporting for Catch Basin Cleaning Operations",
+          "publisher": "DC Department of Energy and Environment",
+          "date": "2020",
+          "url": "https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/Attachment%206%20Standard%20Operating%20Procedures%20for%20Catch%20Basin%20Cleaning%20and%20Appendices.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "chesapeake-street-cleaning-credits",
+          "maryland-storm-drain-cleaning-credit"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the document text by machine; the SOP has no page numbers, so citations name sections."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "wa-catch-basin-inspection",
+      "title": "Washington State: risk-based catch basin inspection for MS4s",
+      "summary": "Washington lets permittees inspect catch basins by drainage circuit or on a schedule justified by their own records, instead of every basin every year. Kitsap County reported 962 tons removed from basins and vaults in 2010, carrying an estimated 800 pounds of metals.",
+      "kind": "program",
+      "topics": [
+        "catch_basin_cleaning"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Washington State Phase I and II permittees",
+        "states": [
+          "WA"
+        ],
+        "level": "state"
+      },
+      "period": "2010–2018",
+      "driver": "Washington Phase I and II municipal stormwater permits (2013–2018)",
+      "scale": "Statewide permittees; Pierce County alone inspects over 4,000 circuits a year",
+      "what_they_did": "Ecology's permit allows three alternatives to annual inspection of every basin: a longer interval justified by maintenance records covering twice that interval, inspection of at least 25% of the basins in each drainage circuit (always including the one just above the outfall), or cleaning whole circuits once a permit term in older areas with legacy pollution.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Material removed by Kitsap County",
+          "value": "about 1,200 tons, 962 from catch basins and vaults",
+          "note": "2010",
+          "cite": {
+            "source": "wa-2013",
+            "at": "pp. 1–2"
+          }
+        },
+        {
+          "label": "Estimated pollutants in those 962 tons",
+          "value": "about 800 lb of copper, lead and zinc; 9 lb of PAHs; 290 gal of oil",
+          "note": "From sediment sampling",
+          "cite": {
+            "source": "wa-2013",
+            "at": "p. 2"
+          }
+        },
+        {
+          "label": "Tacoma whole-circuit cleaning",
+          "value": "Statistically significant drops in TSS, lead, zinc, PAHs and DEHP",
+          "note": "No values given",
+          "cite": {
+            "source": "wa-2013",
+            "at": "p. 6"
+          }
+        }
+      ],
+      "lessons": [
+        "Basins fill slowly: at 10% a year a basin takes six years to reach 60% full, which can justify inspecting every three years.",
+        "Sampling a quarter of each circuit, including the basin above the outfall, finds problems without opening every lid.",
+        "Whole-circuit cleaning once a permit term suits older areas with legacy contaminants."
+      ],
+      "caveats": [
+        "A regulator's guidance sheet citing local results; the Kitsap and Tacoma studies themselves are not reviewed here.",
+        "No costs are given."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "wa-2013",
+          "title": "Catch Basin Inspection Alternatives for Phase I and II Municipal Stormwater Permittees (Publication 13-10-019)",
+          "publisher": "Washington State Department of Ecology",
+          "date": "2013",
+          "url": "https://apps.ecology.wa.gov/publications/documents/1310019.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "san-diego-catch-basin-pilot"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; page numbers inferred from page markers."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "maryland-storm-drain-cleaning-credit",
+      "title": "Maryland: MS4 credit for storm drain cleaning and street sweeping",
+      "summary": "Maryland credits storm drain cleaning by the ton removed and street sweeping by the lane mile, scaled by sweeper type and frequency. A ton of inorganic material counts for 0.84 pounds of phosphorus and 1,400 pounds of sediment; mechanical broom sweeping earns almost nothing.",
+      "kind": "crediting_method",
+      "topics": [
+        "catch_basin_cleaning",
+        "street_sweeping"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "Maryland Phase I and II MS4s",
+        "states": [
+          "MD"
+        ],
+        "level": "state"
+      },
+      "period": "2021–",
+      "driver": "Maryland MS4 permits and the Chesapeake Bay TMDL",
+      "scale": "All Maryland MS4 permittees",
+      "what_they_did": "MDE's accounting guidance converts tons of storm drain material, sorted by whether it is mostly organic or inorganic, and lane miles of sweeping, by technology and passes, into pounds of nitrogen, phosphorus and sediment and into equivalent impervious acres treated, averaged over the five-year permit term.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Storm drain cleaning, per ton organic material",
+          "value": "4.44 lb TN, 0.48 lb TP, 400 lb TSS; 0.17 impervious acre equivalents",
+          "cite": {
+            "source": "md-2021",
+            "at": "Table 7, p. 13"
+          }
+        },
+        {
+          "label": "Storm drain cleaning, per ton inorganic material",
+          "value": "3.78 lb TN, 0.84 lb TP, 1,400 lb TSS; 0.25 impervious acre equivalents",
+          "cite": {
+            "source": "md-2021",
+            "at": "Table 7, p. 13"
+          }
+        },
+        {
+          "label": "Advanced sweeper, 1 pass a week, per lane mile a year",
+          "value": "1.09 lb TN, 0.55 lb TP, 3,209 lb TSS",
+          "cite": {
+            "source": "md-2021",
+            "at": "Table 6, p. 13"
+          }
+        },
+        {
+          "label": "Impervious acre equivalents per lane mile, 1 pass a week",
+          "value": "0.235 advanced vs 0.004 mechanical broom",
+          "cite": {
+            "source": "md-2021",
+            "at": "Table 6, p. 13"
+          }
+        }
+      ],
+      "lessons": [
+        "Target inlets with heavy leaf loads, streets with the most tree canopy and outfalls with sediment problems.",
+        "Write a field SOP for tracking the mass or volume removed; it is required for credit.",
+        "Parking lots earn sweeping credit only with advanced sweepers.",
+        "Ditch cleaning along open-section roads does not count; concrete-lined channels do."
+      ],
+      "caveats": [
+        "Credits are set by formula from the Chesapeake Bay expert panel, not measured locally.",
+        "The guidance does not say whether material must be weighed wet or dry."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "md-2021",
+          "title": "Accounting for Stormwater Wasteload Allocations and Impervious Acres Treated: Guidance for NPDES Stormwater Permits",
+          "publisher": "Maryland Department of the Environment",
+          "date": "2021-11",
+          "url": "https://mde.maryland.gov/programs/Water/StormwaterManagementProgram/Documents/Final%20Determination%20Dox%20N5%202021/MS4%20Accounting%20Guidance%20FINAL%2011%2005%202021.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "chesapeake-street-cleaning-credits",
+          "dc-catch-basin-crediting",
+          "baltimore-county-cleaning-program"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; confirm against Tables 6 and 7."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "ma-ms4-nonstructural-credits",
+      "title": "Massachusetts MS4 permit: phosphorus credit for sweeping, catch basin and leaf programs",
+      "summary": "EPA's Massachusetts MS4 permit gives phosphorus credit as a share of the area's export: 2% for catch basins kept at least half empty, up to 10% for weekly high-efficiency sweeping, and 5% for weekly fall leaf collection.",
+      "kind": "crediting_method",
+      "topics": [
+        "catch_basin_cleaning",
+        "street_sweeping",
+        "leaf_collection"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "Massachusetts small MS4s (EPA Region 1)",
+        "states": [
+          "MA"
+        ],
+        "level": "state"
+      },
+      "period": "2016–",
+      "driver": "2016 Massachusetts Small MS4 General Permit, phosphorus TMDLs (e.g., Charles River)",
+      "scale": "Small MS4 communities across Massachusetts",
+      "what_they_did": "The permit's Appendix F, Attachment 2 credits non-structural practices by multiplying the impervious area served by the land use's phosphorus export rate and a reduction factor for the practice, its frequency and, for sweeping, the sweeper type.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Catch basin cleaning (sumps kept at least 50% empty)",
+          "value": "2% of P export (6% of N)",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Table 2-5, p. 8"
+          }
+        },
+        {
+          "label": "Weekly sweeping: broom / vacuum-assisted / regenerative air-vacuum",
+          "value": "5% / 8% / 10% of P export",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Table 2-4, p. 6"
+          }
+        },
+        {
+          "label": "Monthly sweeping: broom / vacuum-assisted / regenerative air-vacuum",
+          "value": "3% / 4% / 8% of P export",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Table 2-4, p. 6"
+          }
+        },
+        {
+          "label": "Spring and fall sweeping only",
+          "value": "1–2% of P export",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Table 2-4, p. 6"
+          }
+        },
+        {
+          "label": "Leaf litter collection, weekly Sept. 1 to Dec. 1",
+          "value": "5% of P export",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Eq. 2-5, pp. 9–10"
+          }
+        },
+        {
+          "label": "Worked example: catch basin credit, 15.3 acres medium-density residential",
+          "value": "0.6 lb P a year",
+          "cite": {
+            "source": "ma-2016",
+            "at": "Example 2-2, p. 9"
+          }
+        }
+      ],
+      "lessons": [
+        "Credits are small per acre, so they add up only across a whole town's street network.",
+        "Fall leaf pickup earns as much as weekly broom sweeping and can be run with existing crews.",
+        "Semi-annual sweeping must be timed: spring after snowmelt, fall after leaf drop."
+      ],
+      "caveats": [
+        "Fixed reduction factors, not local measurement.",
+        "Two worked examples in the attachment contain arithmetic or table-reference errors (Examples 2-1 and 2-3); use the tables, not the examples.",
+        "A 2024 draft permit may revise these factors."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "ma-2016",
+          "title": "Massachusetts Small MS4 General Permit, Appendix F, Attachment 2: Phosphorus and Nitrogen Reduction Credits for Selected Enhanced Non-Structural BMPs (as modified)",
+          "publisher": "U.S. EPA Region 1",
+          "date": "2016",
+          "url": "https://www.epa.gov/system/files/documents/2025-11/appendix-f-attach-2-2016-ma-sms4-gp-mod.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "chesapeake-street-cleaning-credits",
+          "prior-lake-sweeping-study"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; check whether the 2024 draft permit changes the factors."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "baltimore-county-cleaning-program",
+      "title": "Baltimore County: storm drain cleaning and street sweeping results",
+      "summary": "Baltimore County hauled 1,168 tons from its streets and about 178 cubic yards from inlets and pipes in FY2024. The storm drain work earned credit for 15 pounds of phosphorus, but the sweeping earned none under Maryland's 2021 rules.",
+      "kind": "program",
+      "topics": [
+        "catch_basin_cleaning",
+        "street_sweeping"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Baltimore County",
+        "states": [
+          "MD"
+        ],
+        "level": "county"
+      },
+      "period": "1993–2024",
+      "driver": "Baltimore County Phase I MS4 permit and the Chesapeake Bay TMDL",
+      "scale": "County-wide; 85 inlets and 12,282 ft of pipe cleaned in FY2024",
+      "what_they_did": "The county cleans inlets and storm drain pipes and sweeps streets, records the volume or weight removed by watershed, and converts it to pollutant removal and impervious acres treated under MDE's accounting guidance. It has reported inlet and pipe cleaning every year since 1993.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Inlet and pipe material removed",
+          "value": "177.92 cu yd (33.39 from 85 inlets, 144.53 from 12,282 ft of pipe)",
+          "cite": {
+            "source": "bc-2024",
+            "at": "Table 7-3, p. 7-11"
+          }
+        },
+        {
+          "label": "Storm drain cleaning credit",
+          "value": "102.03 lb TN, 15.48 lb TP, 20,108.97 lb TSS; 4.99 impervious acres",
+          "cite": {
+            "source": "bc-2024",
+            "at": "Table 7-4, p. 7-12"
+          }
+        },
+        {
+          "label": "Street sweeping debris",
+          "value": "1,168 tons wet (861.2 the year before)",
+          "cite": {
+            "source": "bc-2024",
+            "at": "Table 7-5, p. 7-13"
+          }
+        },
+        {
+          "label": "Street sweeping credit",
+          "value": "None (no nutrient or impervious acre credit)",
+          "note": "Under MDE's November 2021 guidance",
+          "cite": {
+            "source": "bc-2024",
+            "at": "Table 7-6, p. 7-15"
+          }
+        }
+      ],
+      "lessons": [
+        "Pipe cleaning removed four times the material that inlet cleaning did, so pipes are worth tracking too.",
+        "Sweeping that is not documented by lane mile and sweeper type can earn no credit, however much it picks up.",
+        "A long record (inlet cleaning reported since 1993) lets a county show trends per inlet and per foot of pipe."
+      ],
+      "caveats": [
+        "Self-reported in the permit annual report; pollutant figures are calculated from MDE factors.",
+        "Costs are not given in these tables."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "bc-2024",
+          "title": "NPDES Municipal Stormwater Discharge Permit Annual Report, FY2024",
+          "publisher": "Baltimore County Department of Environmental Protection and Sustainability",
+          "date": "2024",
+          "url": "https://baltimorecountymd.gov/files/departments/environmental-protection-and-sustainability/documents/npdesannualreport2024accessible.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "maryland-storm-drain-cleaning-credit"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Figures read from the PDF text by machine; confirm against Tables 7-2 to 7-6."
+      },
+      "added": "2026-12-02"
     }
   ]
 }
