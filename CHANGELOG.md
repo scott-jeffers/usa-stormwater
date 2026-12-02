@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.24 — 2026-12-02: Burlington, VT and Lenexa, KS
+
+- Added City of Burlington Stormwater Standard Details (D-2-BURL), a single combined sheet.
+- Added City of Lenexa Standard Details: 13 sheets covering storm sewer inlets, manholes and junction boxes, storm sewer, BMP notes, drainage, underdrains and erosion and sediment control.
+- New states: KS, VT.
+
 ## 2026.12.23 — 2026-12-02: Sorting fixes
 
 - Twenty sheets that were filed under Other now have a type: rock filter dams, construction access, topsoil stabilization and slopewalls under erosion control; combination drains and draintile under underdrains; pipe collars, branch connections and anchors under culverts and pipe.
