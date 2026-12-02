@@ -7,7 +7,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 
 | # | Topic key | Status | Records | Where to look first |
 |---|---|---|---|---|
-| 1 | catch_basin_cleaning | todo | 10 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
+| 1 | catch_basin_cleaning | done 2026-12-02 | 10 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
 | 2 | trash_capture | todo | 8 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
 | 3 | funding | todo | 9 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 5 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
@@ -20,7 +20,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 11 | partnerships | todo | 5 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
 | 12 | idde | todo | 5 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
 | 13 | outreach | todo | 4 | Pet waste campaign evaluations; Chesapeake social marketing studies; Southern California "Only Rain Down the Drain" evaluations |
-| 14 | street_sweeping | todo | 12 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
+| 14 | street_sweeping | done 2026-12-02 | 12 | MS4 reports with pounds swept; USGS sweeping studies (Madison WI, Milwaukee); state crediting methods beyond the Bay |
 | 15 | leaf_collection | todo | 6 | Madison and Minneapolis leaf studies (USGS, U of M); fall leaf programs in MS4 reports |
 
 ## Notes from batches
