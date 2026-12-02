@@ -1854,6 +1854,63 @@
     "prefix": "^(203\\.|60[4-9]|61[0-3]|70[3-4]|7[23]\\d|80[56])",
     "exclude": "guard|lighting|signal|sign|fence|traffic|pavement|sidewalk|curb ramp|barrier"
    }
+  },
+  {
+   "id": "ladotd",
+   "name": "LADOTD Standard Plans (drainage and erosion control, June 2026)",
+   "owner": "Louisiana Department of Transportation and Development",
+   "kind": "state_dot",
+   "state": "LA",
+   "url": "https://dotd.la.gov/about/office-of-engineering/publications-and-downloads/specifications-and-standards/standard-plans-and-special-details",
+   "bulletin": "https://dotd.la.gov/media/zbpbezum/ecb-2026-11-standard-plan-online-availability.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard plans published online for designers and contractors (Engineering Bulletin ECB 2026-11); no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": []
+  },
+  {
+   "id": "monroe-county-ny",
+   "name": "Monroe County DOT Standard Construction Details (drainage and erosion control)",
+   "owner": "Monroe County Department of Transportation, New York",
+   "kind": "county",
+   "state": "NY",
+   "url": "https://www.monroecounty.gov/dot-standarddetails",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.monroecounty.gov/dot-standarddetails"
+    ],
+    "exclude": "cover|abbrev|lighting|bridge|mailbox|asphalt shoulder|^drainage$|^erosion control$|access road|driveway|pavement restoration|trench replacement|typical section"
+   }
+  },
+  {
+   "id": "aldot",
+   "name": "ALDOT Special and Standard Highway Drawings (drainage and erosion control, 2026)",
+   "owner": "Alabama Department of Transportation",
+   "kind": "state_dot",
+   "state": "AL",
+   "url": "https://alletting.dot.state.al.us/DW_Pages/Standard_Drawings/StdSpecialDrawingsEnglish2026.html",
+   "index": "https://alletting.dot.state.al.us/Docs/Standard_Drawings/2026%20English/Index%20Sheets.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for designers and contractors; the sheets restrict unauthorized use of the drawings themselves, so only thumbnails and links to ALDOT are kept here.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": []
   }
  ]
 }

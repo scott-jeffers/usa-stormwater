@@ -201,7 +201,12 @@ TYPES = [
     ("grate_inlet", r"median drain"),
     ("end_section", r"safety end structure"),
     ("frame_grate", r"grate assembly"),
-    ("energy_dissipation", r"splash basin"),
+    ("energy_dissipation", r"splash basin|stilling basin"),
+    ("erosion_control", r"flocculant|slope paving"),
+    ("culvert", r"perforated storm sewer|storm sewer trench|drain line|spring box"),
+    ("frame_grate", r"grate seat"),
+    ("grate_inlet", r"\bdi cap|block drop"),
+    ("swale", r"\bgutter\b"),
     ("erosion_control", r"concrete washout|sandbag|turbidity curtain|stilling well|stone outlet"),
 ]
 
@@ -1046,7 +1051,9 @@ def _clean_label(label: str, href: str) -> str:
         if " " not in t.strip():
             t = t.replace("-", " ")
         t = re.sub(r"\s+\d{1,2}[- ]\d{1,2}[- ]\d{2,4}$", "", t)  # trailing dates in file names
-    return re.sub(r"\s+", " ", t).strip(" -–:")
+    t = re.sub(r"\.(pdf|dwg|zip|dgn)$", "", t.strip(), flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip(" -–:")
+    return smart_title(t) if t.isupper() and len(t) > 12 else t
 
 
 def ad_generic(sid: str):
@@ -1381,7 +1388,93 @@ def ad_pdfindex(sid: str):
     return list(by.values())
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot}
+def ad_ladotd():
+    """LADOTD publishes its standard plans through an Engineering Bulletin PDF that lists each plan and links its file."""
+    import logging
+    import pypdf
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
+    src = SOURCES["ladotd"]
+    url = src["bulletin"]
+    path = book("ladotd", url, "ecb-standard-plans.pdf")
+    text = subprocess.run(["pdftotext", path, "-"], capture_output=True).stdout.decode("utf-8", "ignore")
+    text = re.sub(r"\s*\n\s*", " ", text)
+    titles = {}
+    for m in re.finditer(r"([A-Z]{1,5}(?:-[A-Z0-9]+)*-?\d*[A-Z]?) (?:\((\d) of (\d)\) )?\((\d\d-\d\d-\d\d)\) - (.+?)(?= • | [A-Z]{1,5}(?:-[A-Z0-9]+)* (?:\(\d of \d\) )?\(\d\d-\d\d-\d\d\) - |https?://|$)", text):
+        titles[(m.group(1).lower(), m.group(2))] = m.group(5).strip(" •")
+    uris = []
+    for pg in pypdf.PdfReader(path).pages:
+        for a in (pg["/Annots"].get_object() if "/Annots" in pg else []):
+            o = a.get_object()
+            u = str((o.get("/A") or {}).get("/URI") or "")
+            if u.lower().endswith(".pdf") and "/media/" in u and u not in uris:
+                uris.append(u)
+    out = {}
+    for u in uris:
+        m = re.match(r"^(.+?)(?:-(\d)-of-(\d))?-(\d\d-\d\d-\d\d)\.pdf$", u.rsplit("/", 1)[-1].lower())
+        if not m:
+            continue
+        code, sheet = m.group(1), m.group(2)
+        title = titles.get((code, sheet)) or titles.get((code, None))
+        if not title:
+            continue
+        num = code.upper() + (f" ({sheet} of {m.group(3)})" if sheet else "")
+        full = f"{num} {title}"
+        if not STORMY.search(full) or NOT_STORM.search(full) or re.search(r"guard ?rail|fence|bridge|girder|sign|lighting|pavement|curb|driveway|turnout", full, re.I):
+            continue
+        out[num] = {"number": num, "title": title, "page_url": src["url"], "files": [{"url": u, "format": "pdf"}], "drainage": True}
+    return list(out.values())
+
+
+def ad_aldot():
+    """ALDOT special and standard drawings: an index of five-digit drawing numbers, and one PDF per section with a page per drawing."""
+    src = SOURCES["aldot"]
+    page = src["url"]
+    idx_path = book("aldot", src["index"], "index-sheets.pdf")
+    entries, last = [], None
+    for t in page_texts(idx_path, 1, 99):
+        for line in t.splitlines():
+            # two columns per line: "62101  INL-621 (SHEET 1 OF 2) TITLE      62160  JB-620 TITLE"
+            for m in re.finditer(r"(?<!\d)(\d{5})\s{2,}(\S.*?)(?=\s{3,}\d{5}\s|\s*$)", line):
+                entries.append([m.group(1), re.sub(r"\s+", " ", m.group(2))])
+    sheets = {n: t for n, t in entries if not n.endswith("00")}
+    keep = re.compile(src.get("sections", r"^(524|530|532|605|606|609|614|619|620|621|659|665|672)"))
+    out = []
+    for h, label in row_links(page):
+        m = re.search(r"/(\d{5})(?:-(\d{5}))?\.pdf$", urllib.parse.unquote(h))
+        if not m or not keep.match(m.group(1)):
+            continue
+        lo, hi = m.group(1), m.group(2) or m.group(1)
+        nums = sorted(n for n in sheets if lo <= n <= hi)
+        if not nums:
+            continue
+        try:
+            path = book("aldot", h, f"sec-{lo}.pdf")
+        except Exception:
+            continue
+        _, npages = outline(path)
+        if npages != len(nums):
+            # page order cannot be trusted: list the section as one sheet set
+            it = book_item(lo if lo == hi else f"{lo}-{hi}", label, page, h, path, 1, min(npages, 3))
+            it["drainage"] = True
+            out.append(it)
+            continue
+        for i, n in enumerate(nums, start=1):
+            t = sheets[n]
+            sh = re.search(r"\(SHEET\s*(\d+)\s*OF\s*(\d+)\)", t, re.I)
+            t = re.sub(r"\s*\(SHEET\s*\d+\s*OF\s*\d+\)\s*", " ", t, flags=re.I).strip()
+            t = re.sub(r"^[A-Z]{1,5}-\d{3}(?:-[A-Z0-9]+)?(?:\s+\([A-Z]+\))?\s+", "", t)
+            if re.search(r"cattle guard", t, re.I):
+                continue
+            t = smart_title(t) if t.isupper() else t
+            if sh and sh.group(2) != "1":
+                t += f" (sheet {sh.group(1)} of {sh.group(2)})"
+            it = book_item(n, t, page, h, path, i, i)
+            it["drainage"] = True
+            out.append(it)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:
