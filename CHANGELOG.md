@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.28 — 2026-12-02: Tucson / Pima County green stormwater details
+
+- Added the City of Tucson and Pima County Regional Flood Control District Green Stormwater Infrastructure and Low Impact Development Standard Details (February 2022): 17 details for stormwater harvesting basins, domed overflows, curb openings, flush curb inlets, bioretention, infiltration trenches, sediment traps, vegetated swales, check dams, one-rock dams, Zuni bowls, sheet flow spreaders, cisterns, traffic-circle and chicane basins and tree planting.
+- Each section opens with a page of guidance, so the thumbnail now shows the section's drawing page instead (book sources can ask for this).
+- One-rock dams, Zuni bowls and flow spreaders are typed as energy dissipation.
+
 ## 2026.12.27 — 2026-12-02: SFPUC green infrastructure details
 
 - Added the SFPUC Green Infrastructure Typical Details (Stormwater Management Requirements Appendix B, v3.0, January 2023): 103 sheets of permeable pavement, bioretention planters and basins, bioretention components (inlets, outlets, underdrains, check dams, monitoring), infiltration galleries, vegetated roofs and general components (liners, utility crossings, observation ports, cleanouts).

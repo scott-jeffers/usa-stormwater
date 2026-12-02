@@ -211,6 +211,7 @@ TYPES = [
     ("erosion_control", r"rock filter dam|construction access|topsoil stabilization|slopewall"),
     ("underdrain", r"combination drain|draintile|sub-?drain"),
     ("outlet_structure", r"spillway|curb outlet"),
+    ("energy_dissipation", r"one rock dam|zuni bowl|(sheet flow|level) spreader"),
     ("bioretention", r"pvc liner"),
     ("culvert", r"^storm sewer \d"),
     ("culvert", r"connecting collar|branch connections|concrete anchor|storm sewer construction|storm drain connection|structure anchor"),
@@ -1297,6 +1298,10 @@ def ad_gbook(sid: str):
         it["drainage"] = True
         if cfg.get("type"):
             it["type"] = cfg["type"]
+        if cfg.get("preview_drawing") and last > pg:
+            # sections that open with a page of text: preview the page in the range with the least text (the drawing)
+            words = [len(t.split()) for t in page_texts(path, pg, last)][: last - pg + 1]
+            it["book"]["preview_page"] = pg + words.index(min(words))
         for pat, ty in cfg.get("type_by_number", {}).items():
             if re.match(pat, nu or ""):
                 it["type"] = ty
@@ -1865,7 +1870,7 @@ def build(source_ids):
                 rec = {"url": b.get("link") or f"{b['url']}#page={b['first']}", "format": "pdf", "pages": b["last"] - b["first"] + 1, "book_page": b["first"], "retrieved": TODAY}
                 if src["license_level"] <= 2:
                     try:
-                        prev, txt = pdf_preview_and_text(b["path"], eid, b["first"])
+                        prev, txt = pdf_preview_and_text(b["path"], eid, b.get("preview_page") or b["first"])
                         e["preview"] = "/" + prev.replace(os.sep, "/")
                         text += txt + "\n".join(page_texts(b["path"], b["first"] + 1, b["last"])) if b["last"] > b["first"] else txt
                         n_prev += 1
