@@ -72,6 +72,14 @@ export const METRICS = {
     question: "Which operations practice removes phosphorus most cheaply?",
     note: "Program or contract cost divided by total phosphorus recovered in the material removed.",
   },
+  sweeping_cost_per_mile: {
+    label: "Street sweeping cost per curb mile swept",
+    unit: "$/curb mile",
+    dollars: true,
+    scale: "linear",
+    question: "What does one pass of a street sweeper cost per curb mile?",
+    note: "Cost of one pass per curb mile. Sources differ on what is included (contract rate, or equipment only without labor), noted on each point.",
+  },
   phosphorus_reduction_pct: {
     label: "Phosphorus reduction from sweeping and leaf collection",
     unit: "%",

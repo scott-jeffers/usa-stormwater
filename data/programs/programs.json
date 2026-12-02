@@ -318,6 +318,18 @@
             "source": "prior-lake-2014",
             "at": "p. 38"
           }
+        },
+        {
+          "metric": "sweeping_cost_per_mile",
+          "label": "Prior Lake, median",
+          "value": 21.42,
+          "dollar_year": 2013,
+          "basis": "stated",
+          "cite": {
+            "source": "prior-lake-2014",
+            "at": "pp. 37–38"
+          },
+          "note": "Cost model: $60 per hour plus $5.25 per mile"
         }
       ]
     },
@@ -6263,6 +6275,18 @@
             "source": "fl-2011",
             "at": "Table 9, p. 10"
           }
+        },
+        {
+          "metric": "sweeping_cost_per_mile",
+          "label": "Florida study, contract rate",
+          "value": 30.14,
+          "dollar_year": 2011,
+          "basis": "stated",
+          "note": "Contract rate per mile swept",
+          "cite": {
+            "source": "fl-2011",
+            "at": "p. 24"
+          }
         }
       ]
     },
@@ -9280,6 +9304,383 @@
       },
       "added": "2026-12-02",
       "metrics": []
+    },
+    {
+      "id": "san-diego-posted-sweeping",
+      "title": "San Diego: no-parking signs made street sweeping cheaper and more effective",
+      "summary": "San Diego posted limited-hour no-parking signs on one side of two monthly sweeping routes; parked cars then blocked 5–8% of the curb instead of 32–38%, debris collected rose about 50%, and the equipment cost per curb mile fell about 30%. The extra trash picked up would add about 108,650 pounds a year if extended citywide.",
+      "kind": "study",
+      "topics": [
+        "street_sweeping",
+        "trash_capture"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "City of San Diego",
+        "states": [
+          "CA"
+        ],
+        "level": "municipality"
+      },
+      "period": "2013–2015",
+      "driver": "Bacteria and metals TMDLs and the statewide trash amendments",
+      "scale": "Two routes, about 9–10 curb miles per side, swept monthly",
+      "what_they_did": "The city's Storm Water Division swept two routes monthly with mechanical sweepers for a year as a baseline, then posted no-parking hours on one side for a second year, weighing and sampling the debris from each side and recording how much curb parked cars blocked.",
+      "cost": {
+        "summary": "Mechanical sweeper operating cost (not including labor) fell from $18.95–$24.20 to $13.63–$16.15 per curb mile on the posted sides.",
+        "figures": [
+          {
+            "label": "Cost per curb mile, sides without posted parking",
+            "value": "$24.20 (Route 402) and $18.95 (Route 407)",
+            "note": "Mechanical sweeper at $8.38 per route mile, not including labor",
+            "cite": {
+              "source": "sd-sweep-2015",
+              "at": "p. 19"
+            }
+          },
+          {
+            "label": "Cost per curb mile, posted sides",
+            "value": "$16.15 (Route 402) and $13.63 (Route 407)",
+            "cite": {
+              "source": "sd-sweep-2015",
+              "at": "p. 19"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Curb blocked by parked cars",
+          "value": "38.4% and 32.0% without posting; 7.8% and 5.4% on posted sides",
+          "cite": {
+            "source": "sd-sweep-2015",
+            "at": "p. 17"
+          }
+        },
+        {
+          "label": "Debris collected per route, baseline to posted year",
+          "value": "11,136 to 17,549 lb (Route 402); 13,983 to 20,637 lb (Route 407)",
+          "cite": {
+            "source": "sd-sweep-2015",
+            "at": "p. 13"
+          }
+        },
+        {
+          "label": "Trash share of the load",
+          "value": "about 1%",
+          "cite": {
+            "source": "sd-sweep-2015",
+            "at": "p. 20"
+          }
+        },
+        {
+          "label": "Added trash removal if posted citywide",
+          "value": "5.3 lb per mile; about 108,650 lb a year",
+          "cite": {
+            "source": "sd-sweep-2015",
+            "at": "p. 20"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "sweeping_cost_per_mile",
+          "label": "San Diego, mechanical sweeper, no posted parking",
+          "value": null,
+          "low": 18.95,
+          "high": 24.2,
+          "dollar_year": 2015,
+          "basis": "stated",
+          "note": "Equipment only, not labor",
+          "cite": {
+            "source": "sd-sweep-2015",
+            "at": "p. 19"
+          }
+        },
+        {
+          "metric": "sweeping_cost_per_mile",
+          "label": "San Diego, mechanical sweeper, posted no-parking hours",
+          "value": null,
+          "low": 13.63,
+          "high": 16.15,
+          "dollar_year": 2015,
+          "basis": "stated",
+          "note": "Equipment only, not labor",
+          "cite": {
+            "source": "sd-sweep-2015",
+            "at": "p. 19"
+          }
+        }
+      ],
+      "lessons": [
+        "Parked cars are the main limit on sweeping; posting parking hours is a cheap way to get more from the same sweeper.",
+        "Measure curb access when evaluating a sweeping program, not just miles swept.",
+        "Plant matter dominated the load; time sweeping to leaf fall."
+      ],
+      "caveats": [
+        "Two routes and mechanical sweepers only; costs exclude labor and signage.",
+        "The report gives two slightly different cost reductions (33% and 28% in the body, 35% and 29% in the conclusions)."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "sd-sweep-2015",
+          "title": "Targeted Aggressive Street Sweeping Pilot Program, Limited-Hour Posted Route Study, Phase V (Michael Baker International)",
+          "publisher": "City of San Diego",
+          "date": "2015",
+          "url": "https://www.sandiego.gov/sites/default/files/final_sweeping_report_and_executive_summary.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "prior-lake-sweeping-study",
+          "florida-maintenance-matters",
+          "seattle-sweeping-effectiveness"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed (pp. 13–20). No report date is printed; data run July 2013 to October 2015."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "iowa-stormwater-fees-2023",
+      "title": "Iowa stormwater utilities: fees and finances, 2023",
+      "summary": "Of 177 stormwater utilities in Iowa, the 126 that answered a 2023 survey charged a median $3.00 a month for a house with 3,000 square feet of impervious surface, from $0.50 to $15.33. Most charge a flat fee; 77% of those with financial data covered their operating costs, and most that did not serve fewer than 10,000 people.",
+      "kind": "study",
+      "topics": [
+        "funding"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Iowa",
+        "states": [
+          "IA"
+        ],
+        "level": "state"
+      },
+      "period": "2022–2023",
+      "driver": "Iowa Finance Authority and Iowa League of Cities rate survey",
+      "scale": "126 of 177 stormwater utilities, serving about 1.47 million people",
+      "what_they_did": "The UNC Environmental Finance Center surveyed Iowa's water, wastewater and stormwater utilities on rate structures and bills, and analysed their financial statements.",
+      "cost": {
+        "summary": "Median $3.00 a month at 3,000 sq ft of impervious area; $4.00 at 6,000 sq ft.",
+        "figures": [
+          {
+            "label": "Monthly residential stormwater bill, 3,000 sq ft impervious",
+            "value": "median $3.00; range $0.50 to $15.33",
+            "cite": {
+              "source": "ia-efc-2023",
+              "at": "p. 12, Table 4"
+            }
+          },
+          {
+            "label": "Same, 6,000 sq ft impervious",
+            "value": "median $4.00; range $0.50 to $30.66",
+            "cite": {
+              "source": "ia-efc-2023",
+              "at": "p. 12, Table 4"
+            }
+          },
+          {
+            "label": "Average price per equivalent residential unit",
+            "value": "$5.26 (average ERU about 3,200 sq ft)",
+            "cite": {
+              "source": "ia-efc-2023",
+              "at": "p. 12"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Residential fee structures that are flat fees",
+          "value": "about 72% (average flat fee $3.80 a month)",
+          "cite": {
+            "source": "ia-efc-2023",
+            "at": "p. 12"
+          }
+        },
+        {
+          "label": "Utilities covering operating expenses (with depreciation)",
+          "value": "110 of 143 (77%); 28 of the 32 that did not serve fewer than 10,000 people",
+          "cite": {
+            "source": "ia-efc-2023",
+            "at": "p. 11"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "stormwater_fee_month",
+          "label": "Iowa median, 3,000 sq ft (bar: full range)",
+          "value": 3,
+          "low": 0.5,
+          "high": 15.33,
+          "dollar_year": 2023,
+          "basis": "stated",
+          "cite": {
+            "source": "ia-efc-2023",
+            "at": "p. 12, Table 4"
+          }
+        }
+      ],
+      "lessons": [
+        "Small towns are where stormwater fees fall short of costs; flat fees are common there.",
+        "Compare your rate with a state survey before a rate study; Iowa's fees sit below national medians."
+      ],
+      "caveats": [
+        "Self-reported rates; the report's stated response rate (71.7%) does not match its counts (126 of 177 is 71.2%)."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "ia-efc-2023",
+          "title": "2023 Iowa Water, Wastewater and Stormwater Rates Report",
+          "publisher": "Environmental Finance Center at UNC Chapel Hill, for the Iowa Finance Authority and Iowa League of Cities",
+          "date": "2023",
+          "url": "https://efc.sog.unc.edu/wp-content/uploads/sites/1172/2023/05/IA-2023-Final-Report.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "nc-stormwater-utilities-2023",
+          "wku-stormwater-utility-survey",
+          "black-veatch-utility-survey-2018"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed (pp. 8–12)."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "lancaster-gi-economic-benefits",
+      "title": "Lancaster, Pennsylvania: green infrastructure against a $120 million tunnel bill",
+      "summary": "EPA estimated that Lancaster's 25-year green infrastructure plan would cut runoff by about 1 billion gallons a year and avoid $120 million in gray CSO storage in the combined sewer area, at a green cost of $51.6–94.5 million there. It would also return about $4.8 million a year in energy, air quality, climate and treatment savings.",
+      "kind": "study",
+      "topics": [
+        "gi_retrofits",
+        "flooding"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "City of Lancaster",
+        "states": [
+          "PA"
+        ],
+        "level": "municipality"
+      },
+      "period": "2011–2014",
+      "driver": "Combined sewer overflows (about 750 million gallons a year) and a gray-only control estimate of more than $250 million",
+      "scale": "Citywide; about 100 acres of bioretention and infiltration, 118,000 trees and 600 green roofs over 25 years",
+      "what_they_did": "EPA and consultants extrapolated the city's green infrastructure plan from 20 demonstration projects and priced its benefits: avoided gray storage capital, reduced pumping and treatment, energy, air quality and carbon.",
+      "cost": {
+        "summary": "Green infrastructure in the combined sewer area at $51.6 million (built with other projects) to $94.5 million (stand-alone), against $120 million of gray storage avoided.",
+        "figures": [
+          {
+            "label": "Gray storage capital avoided, combined sewer area",
+            "value": "$120 million",
+            "cite": {
+              "source": "epa-lancaster-2014",
+              "at": "p. 7"
+            }
+          },
+          {
+            "label": "Green infrastructure cost, combined sewer area",
+            "value": "$94.5 million stand-alone; $51.6 million built with other capital projects",
+            "note": "Proportional share of the citywide $141 million / $77 million",
+            "cite": {
+              "source": "epa-lancaster-2014",
+              "at": "p. 7"
+            }
+          },
+          {
+            "label": "Gray-only CSO control estimate",
+            "value": "more than $250 million",
+            "cite": {
+              "source": "epa-lancaster-2014",
+              "at": "p. 2"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Runoff reduction, 25-year plan",
+          "value": "1.053 billion gallons a year",
+          "cite": {
+            "source": "epa-lancaster-2014",
+            "at": "p. 3"
+          }
+        },
+        {
+          "label": "CSO reduction, combined sewer area",
+          "value": "about 529 million gallons a year (706 million captured)",
+          "cite": {
+            "source": "epa-lancaster-2014",
+            "at": "p. 7"
+          }
+        },
+        {
+          "label": "Annual benefits",
+          "value": "$4,838,000 (energy $2.37M, air quality $1.02M, carbon $0.79M, pumping and treatment $0.66M), not discounted",
+          "cite": {
+            "source": "epa-lancaster-2014",
+            "at": "pp. 7–11"
+          }
+        }
+      ],
+      "metrics": [],
+      "lessons": [
+        "Build green infrastructure into street and park projects already planned; it cut the cost by about 45%.",
+        "Count co-benefits (energy, air, heat) as well as avoided pipe; they are a large share of the case.",
+        "Demonstration projects give the unit costs a plan needs."
+      ],
+      "caveats": [
+        "A screening-level estimate from one extrapolated scenario, not measured results; benefits are undiscounted.",
+        "The executive summary's $2.8 million co-benefit figure for the sewer area is not supported in the body; this record uses the body's citywide figures."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "epa-lancaster-2014",
+          "title": "The Economic Benefits of Green Infrastructure: A Case Study of Lancaster, PA (EPA 800-R-14-007)",
+          "publisher": "U.S. Environmental Protection Agency",
+          "date": "2014-02",
+          "url": "https://www.epa.gov/sites/default/files/2015-10/documents/cnt-lancaster-report-508_1.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "bioretention",
+          "green_roof",
+          "permeable_pavement"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "philadelphia-green-city-clean-waters",
+          "atlanta-historic-fourth-ward-park",
+          "nyc-green-infrastructure-program"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed; the sewer-area costs are the report's proportional share of the citywide totals."
+      },
+      "added": "2026-12-02"
     }
   ]
 }
