@@ -71,7 +71,7 @@ export default function ProgramsPage() {
                     <div className="flex flex-wrap items-center gap-2 text-xs text-fg-muted">
                       <EvidenceChip level={p.evidence} />
                       <KindChip kind={p.kind} />
-                      <span>{p.place.states.length > 3 ? `${p.place.states.length} states` : p.place.states.join(", ")}</span>
+                      <span>{p.place.states.length === 0 ? "Nationwide" : p.place.states.length > 3 ? `${p.place.states.length} states` : p.place.states.join(", ")}</span>
                       <span aria-hidden="true">·</span>
                       <span>{p.period}</span>
                     </div>
