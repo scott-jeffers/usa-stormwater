@@ -99,7 +99,7 @@ export const programSchema = z.object({
     programs: z.array(z.string()).describe("Other program record ids"),
   }),
   check: z.object({
-    status: z.enum(["checked", "to_check"]).describe("checked = every figure and quote read against the source page by a person"),
+    status: z.enum(["checked", "second_read", "to_check"]).describe("checked = every figure read against the source page by a person; second_read = every figure confirmed by a second, independent automated read of the cited source; to_check = neither"),
     by: z.string().nullable(),
     date: isoish.nullable(),
     notes: z.string().nullable(),

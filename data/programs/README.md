@@ -32,8 +32,10 @@ A record takes the level of its main result, not its best one.
 1. Copy an existing record in `programs.json` and give it a kebab-case `id`.
 2. Fill the summary last, in two plain sentences: what was done, what it achieved.
 3. Keep quotes short (under 25 words) and only where the exact wording matters.
-4. Set `check.status` to `to_check` until a person has read every figure against
-   its source page; then set `checked`, `by` and `date`.
+4. Set `check.status` to `to_check`. A second, independent read of each cited source
+   that confirms every figure (or corrects it) moves a record to `second_read`, with
+   `by: "second read"`, the date and any corrections in `notes`. Only a person who has
+   read every figure against its source page sets `checked`, with their name.
 5. Run `npm test` (the schema and source references are tested).
 
 **Topics** are listed in `TOPICS` in `lib/programs.ts`; add one there before using it.

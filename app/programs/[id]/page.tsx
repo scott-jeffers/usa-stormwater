@@ -91,6 +91,12 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
         {p.check.status === "to_check" && (
           <p className="draft-note">Not yet checked page by page against the source. {p.check.notes}</p>
         )}
+        {p.check.status === "second_read" && (
+          <p className="draft-note">
+            Every figure was confirmed against its cited source by a second, independent read{p.check.date ? ` (${p.check.date})` : ""}; not
+            yet reviewed by a person. {p.check.notes}
+          </p>
+        )}
       </header>
 
       {/* layer 2: the numbers */}
