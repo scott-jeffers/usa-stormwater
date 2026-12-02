@@ -40,6 +40,7 @@ const FILES = [
   { href: "/data/archive/examples.csv", name: "archive/examples.csv", what: "Worked design examples, sample plans and plan checklists in the atlas manuals (design archive)." },
   { href: "/data/programs/programs.json", name: "programs/programs.json", what: "Program results: what agencies tried (sweeping, catch basin cleaning, trash control and more), cost, results, evidence level and sources." },
   { href: "/data/programs/results.csv", name: "programs/results.csv", what: "One row per reported result or cost figure in the program records, with its source and page." },
+  { href: "/data/programs/metrics.csv", name: "programs/metrics.csv", what: "Comparable numbers behind the program Compare page (cost per greened acre, cost per pound of phosphorus and more): as the source states them and in today's dollars, with the source and page." },
   { href: "/data/model-manual.md", name: "model-manual.md", what: "The draft model manual, as Markdown." },
 ];
 

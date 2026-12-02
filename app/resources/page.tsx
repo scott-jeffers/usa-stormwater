@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMeta(
 );
 
 const ITEMS = [
-  { href: "/data/", h: "Open data", p: `Every value as CSV and JSON with a data dictionary, citation file and changelog. Dataset ${DATASET_VERSION}, CC BY 4.0.` },
+  { href: "/data/", h: "Open data and API", p: `A free JSON API with no key (manuals.json, a full record per manual at /data/manuals/{slug}.json, program results and the details catalog), plus every value as CSV, a data dictionary, citation file and changelog. Dataset ${DATASET_VERSION}, CC BY 4.0.` },
   { href: "/tools/detention/", h: "Detention and outlet calculator", p: "Route design storms through a basin and its orifices, weirs, riser, barrel and spillway, and check the result against Section 7 of the model manual." },
   { href: "/tools/hydrology/", h: "Time of concentration and peak flow calculator", p: "Build Tc from flow-path segments and compute rational and NRCS peaks before and after development, checked against Section 4 of the model manual." },
   { href: "/tools/compliance/", h: "Retention and volume credit calculator", p: "Credit retention for each practice and site-design measure and find the water-quality volume still to treat, under 3.8 and 3.9 of the model manual." },
