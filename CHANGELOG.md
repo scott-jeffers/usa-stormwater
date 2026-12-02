@@ -2,6 +2,14 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.21 — 2026-12-02: New Jersey, Indiana and Connecticut DOTs
+
+- Added NJDOT Standard Roadway Construction Details: 20 erosion control and drainage sheets, placed by the book's table of contents.
+- Added INDOT Standard Drawings: 189 sheets across erosion control, paved ditches, slopewalls, box culverts, pipe, underdrains, catch basins, inlets and manholes.
+- Added CTDOT Highway Standard Sheets: 28 drainage sheets pulled from the department's signed PDF package; entries link to the standards page.
+- The collector now writes the catalog atomically, so a stopped run can't leave it half-written.
+- New states: CT, IN, NJ.
+
 ## 2026.12.20 — 2026-12-02: Mississippi DOT
 
 - Added MDOT (Mississippi) Roadway Design Standard Drawings: 82 erosion control, drainage and headwall sheets, titled from the book's three-column index.

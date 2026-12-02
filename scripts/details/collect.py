@@ -1210,8 +1210,12 @@ def ad_gbook(sid: str):
                             keys[nu] = m.group("key").strip()
                         if "pages" in gi and m.group("pages"):
                             counts[nu] = int(m.group("pages"))
+                        if "page" in gi and m.group("page"):
+                            keys["@" + nu] = int(m.group("page")) + cfg.get("page_offset", 0)
                         found.append((nu, re.sub(r"\s+", " ", m.group("title")).strip(" .-"), None))
-        if cfg.get("locate", "tail") == "outline":
+        if cfg.get("locate") == "given":
+            found = [(nu, ti, keys.get("@" + nu)) for nu, ti, _ in found]
+        elif cfg.get("locate", "tail") == "outline":
             pages = {}
             for d, t, pg in ol:
                 for nu, _, _ in found:
@@ -1550,7 +1554,120 @@ def ad_msdot():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot}
+def ad_indot():
+    """INDOT standard drawings: one page lists each drawing series with a combined PDF; the sheet numbers and
+    titles are listed beside it, one PDF page per sheet."""
+    src = SOURCES["indot"]
+    page = src["url"]
+    s = fetch(page).decode("utf-8", "ignore")
+    keep = re.compile(src.get("series", r"^E (205|607-PSDT|608|616|617|714|715|717|718|719|720|723-CCSP)"))
+    out = []
+    for m in re.finditer(r'<tr>\s*<td valign="top"><a href="([^"]+)"[^>]*>\s*([^<]+)</a>(.*?)</td>\s*<td valign="top">(.*?)</td>', s, re.S):
+        series = re.sub(r"\s+", " ", m.group(2)).strip()
+        if not keep.search(series):
+            continue
+        nums = [re.sub(r"\s+", " ", x).strip() for x in re.split(r"<br\s*/?>", m.group(3)) if x.strip()]
+        tits = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in re.split(r"<br\s*/?>", m.group(4)) if x.strip()]
+        if not nums or len(tits) != len(nums) + 1:
+            continue
+        url = urllib.parse.urljoin(page, urllib.parse.quote(html.unescape(m.group(1)), safe="/:"))
+        try:
+            path = book("indot", url, series.replace(" ", "") + ".pdf")
+        except Exception as ex:
+            print(f"  indot {series}: {ex}")
+            continue
+        _, n = outline(path)
+        head = tits[0]
+        if n == len(nums):
+            for i, (nu, ti) in enumerate(zip(nums, tits[1:]), start=1):
+                title = ti if head.lower() in ti.lower() else f"{head}: {ti}"
+                it = book_item(nu, title, page, url, path, i, i)
+                it["drainage"] = True
+                if series.startswith("E 205"):
+                    it["type"] = "erosion_control"
+                out.append(it)
+        else:
+            it = book_item(series, head, page, url, path, 1, n)
+            it["drainage"] = True
+            out.append(it)
+    return out
+
+
+def ad_ctdot():
+    """CTDOT highway standard sheets: one zip holding a PDF package (portfolio) of the signed sheets, plus an index
+    sheet with titles. The sheets are pulled out of the package; entries link to the standards page."""
+    import zipfile
+    import pypdf
+    src = SOURCES["ctdot"]
+    page = src["url"]
+    d = os.path.join(ORIG, "ctdot")
+    os.makedirs(d, exist_ok=True)
+    s = fetch(page).decode("utf-8", "ignore")
+    m = re.search(r'href="([^"]*ctdot-highway-std\.zip[^"]*)"', s)
+    if not m:
+        raise RuntimeError("standard sheets zip link not found")
+    zurl = html.unescape(m.group(1))
+    zpath = os.path.join(d, "ctdot-highway-std.zip")
+    if not os.path.exists(zpath):
+        data = fetch(zurl)
+        with open(zpath, "wb") as f:
+            f.write(data)
+    with zipfile.ZipFile(zpath) as z:
+        pk = [n for n in z.namelist() if n.lower().endswith(".pdf")][0]
+        r = pypdf.PdfReader(io.BytesIO(z.read(pk)))
+    ef = r.trailer["/Root"]["/Names"]["/EmbeddedFiles"].get_object()
+    files = []
+
+    def walk(n):
+        n = n.get_object()
+        if "/Names" in n:
+            arr = n["/Names"]
+            for i in range(0, len(arr), 2):
+                files.append((str(arr[i]), arr[i + 1].get_object()))
+        for k in n.get("/Kids", []):
+            walk(k)
+    walk(ef)
+
+    def key(t):
+        m = re.search(r"HW-0*(\d{3,4})[ _](\d{2}[a-z]?)", t)
+        return (int(m.group(1)), m.group(2)) if m else None
+    keep = re.compile(src.get("series", r"^(211|286|505|586|686|751|803)$"))
+    titles, sheets = {}, {}
+    files.sort(key=lambda f: "INDEX" not in f[0].upper())  # read the index sheets first
+    for name, fs in files:
+        k = key(name)
+        if "INDEX" in name.upper():
+            k = (0, re.sub(r"\D", "", name.upper().split("PAGE")[-1])[:2] or "1")
+        if not k:
+            continue
+        path = os.path.join(d, re.sub(r"[^A-Za-z0-9._-]+", "_", f"HW-{k[0]}_{k[1]}.pdf"))
+        if "INDEX" in name.upper() or keep.match(str(k[0])):
+            if not os.path.exists(path):
+                with open(path, "wb") as f:
+                    f.write(fs["/EF"]["/F"].get_object().get_data())
+        if "INDEX" in name.upper():
+            for line in page_texts(path, 1, 1)[0].splitlines():
+                for mm in re.finditer(r"HW-(\d{3,4})[ _](\d{2}[a-z]?)\s+(.+?)\s{2,}\d{2}-\d{2}-\d{2}", line):
+                    titles.setdefault((int(mm.group(1)), mm.group(2)), re.sub(r"\s+", " ", mm.group(3)).strip())
+        elif keep.match(str(k[0])):
+            sheets[k] = path
+    out = []
+    for k, path in sorted(sheets.items()):
+        t = titles.get(k)
+        if not t:
+            continue
+        t = t.replace("DRAINANGE", "DRAINAGE")
+        _, n = outline(path)
+        it = book_item(f"HW-{k[0]}_{k[1]}", smart_title(t), page, page, path, 1, n)
+        it["book"]["link"] = page
+        it["drainage"] = True
+        if k[0] == 211:
+            it["type"] = "erosion_control"
+        out.append(it)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:
@@ -1562,6 +1679,14 @@ for _sid, _s in SOURCES.items():
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
+
+
+def save_catalog(cat):
+    """Write the catalog atomically, so a run that is stopped mid-write leaves the previous copy intact."""
+    tmp = CATALOG + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(cat, f, indent=1)
+    os.replace(tmp, CATALOG)
 
 
 def build(source_ids):
@@ -1601,7 +1726,7 @@ def build(source_ids):
             bk = it.get("book")
             if bk:
                 b = bk
-                rec = {"url": f"{b['url']}#page={b['first']}", "format": "pdf", "pages": b["last"] - b["first"] + 1, "book_page": b["first"], "retrieved": TODAY}
+                rec = {"url": b.get("link") or f"{b['url']}#page={b['first']}", "format": "pdf", "pages": b["last"] - b["first"] + 1, "book_page": b["first"], "retrieved": TODAY}
                 if src["license_level"] <= 2:
                     try:
                         prev, txt = pdf_preview_and_text(b["path"], eid, b["first"])
@@ -1661,7 +1786,7 @@ def build(source_ids):
             entries[eid] = e
             n_ok += 1
             cat["entries"] = sorted(entries.values(), key=lambda x: x["id"])
-            json.dump(cat, open(CATALOG, "w"), indent=1)
+            save_catalog(cat)
         if not stopped and items and os.environ.get("DETAILS_PRUNE") == "1":
             for gone in [k for k, v in entries.items() if v.get("source") == sid and k not in listed]:
                 del entries[gone]  # the owner no longer lists it, or a filter now excludes it
@@ -1670,9 +1795,9 @@ def build(source_ids):
             break
         cat["entries"] = sorted(entries.values(), key=lambda x: x["id"])
         cat["generated_at"] = TODAY
-        json.dump(cat, open(CATALOG, "w"), indent=1)
+        save_catalog(cat)
     cat["refused_hosts"] = refused
-    json.dump(cat, open(CATALOG, "w"), indent=1)
+    save_catalog(cat)
     print(json.dumps(report, indent=1))
 
 
@@ -1696,7 +1821,7 @@ def reclassify():
             e["detail_type"] = classify(e["title"])
         keep.append(e)
     cat["entries"] = keep
-    json.dump(cat, open(CATALOG, "w"), indent=1)
+    save_catalog(cat)
     import collections
     print(len(keep), collections.Counter(e["detail_type"] for e in keep).most_common())
 

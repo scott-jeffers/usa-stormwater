@@ -1927,6 +1927,66 @@
    "terms_checked": "2026-12-02",
    "pilot": false,
    "detail_types": []
+  },
+  {
+   "id": "njdot",
+   "name": "NJDOT Standard Roadway Construction Details (erosion control and drainage)",
+   "owner": "New Jersey Department of Transportation",
+   "kind": "state_dot",
+   "state": "NJ",
+   "url": "https://www.nj.gov/transportation/eng/CADD/v8/pdf/StandConstDetails.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard construction details published for designers and contractors; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "mode": "toc",
+    "re": "(?P<page>\\d{1,3})\\s+(?P<num>CD-(?:158|60[1-3]|807)-\\d+[A-Z]?)\\s+(?P<title>[A-Z].+?)(?:\\s+\\d{1,3})?(?=\\s{2,}\\d{1,3}\\s+[A-Z]|\\s*$)",
+    "multi": true,
+    "locate": "given",
+    "url": "https://www.nj.gov/transportation/eng/CADD/v8/pdf/StandConstDetails.pdf",
+    "toc": [
+     2,
+     3
+    ],
+    "filter": false
+   }
+  },
+  {
+   "id": "indot",
+   "name": "INDOT Standard Drawings (erosion control, ditches, culverts, pipe, underdrains, inlets and manholes)",
+   "owner": "Indiana Department of Transportation",
+   "kind": "state_dot",
+   "state": "IN",
+   "url": "https://secure.in.gov/dot/div/contracts/standards/drawings/sep26/sep.htm",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for lettings; no copying restriction found.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": []
+  },
+  {
+   "id": "ctdot",
+   "name": "CTDOT Highway Standard Sheets (anti-tracking pad, drainage trench, endwalls, catch basins, manholes, pipe ends, underdrains)",
+   "owner": "Connecticut Department of Transportation",
+   "kind": "state_dot",
+   "state": "CT",
+   "url": "https://portal.ct.gov/dot/business/contracting-and-drawing-standards/highway",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard sheets published for use on state projects; no copying restriction found. The sheets are distributed as one zip, so entries link to the standards page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": []
   }
  ]
 }
