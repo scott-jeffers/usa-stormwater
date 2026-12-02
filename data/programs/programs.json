@@ -10036,6 +10036,354 @@
           }
         }
       ]
+    },
+    {
+      "id": "prince-william-swm-inspections",
+      "title": "Prince William County, Virginia: half of stormwater facilities needed major work",
+      "summary": "Prince William County inspected all 1,034 of its own stormwater facilities in FY2022 and found 489 needing major maintenance; of 235 private facilities inspected, owners got 152 notices of needed maintenance and repair. The county does the work itself when owners don't and bills them for it.",
+      "kind": "program",
+      "topics": [
+        "private_bmp_maintenance"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Prince William County",
+        "states": [
+          "VA"
+        ],
+        "level": "county"
+      },
+      "period": "FY2022",
+      "driver": "Virginia Phase I MS4 permit",
+      "scale": "1,034 county-maintained and 1,174 privately maintained facilities",
+      "what_they_did": "The Department of Public Works inspects every county-maintained facility each year and private facilities on a rotating basis, sends owners notices of needed repairs, escalates to the County Attorney, and performs the work at the owner's cost if it is not done.",
+      "cost": {
+        "summary": "A $3.95 million budget for stormwater infrastructure management in FY2022.",
+        "figures": [
+          {
+            "label": "Stormwater Infrastructure Management budget, FY2022",
+            "value": "$3,953,462 (expenditure budget)",
+            "cite": {
+              "source": "pwc-ms4-fy22",
+              "at": "p. 37, Table 18"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "County facilities inspected / needing major maintenance",
+          "value": "1,034 (100%) / 489",
+          "cite": {
+            "source": "pwc-ms4-fy22",
+            "at": "p. 20"
+          }
+        },
+        {
+          "label": "County facilities with major maintenance completed",
+          "value": "527",
+          "cite": {
+            "source": "pwc-ms4-fy22",
+            "at": "p. 20"
+          }
+        },
+        {
+          "label": "Private facilities inspected / notices of needed maintenance and repair",
+          "value": "235 / 152",
+          "cite": {
+            "source": "pwc-ms4-fy22",
+            "at": "p. 21"
+          }
+        },
+        {
+          "label": "Escalation",
+          "value": "Two facilities needed a 30-day notice letter from the County Attorney",
+          "cite": {
+            "source": "pwc-ms4-fy22",
+            "at": "p. 20"
+          }
+        }
+      ],
+      "lessons": [
+        "Expect about half of older facilities to need major work at any inspection; budget crews for it.",
+        "A recorded maintenance agreement that lets the county repair and bill the owner gives notices weight.",
+        "Inspect public facilities annually; it keeps the backlog visible."
+      ],
+      "caveats": [
+        "152 is a count of notices, not necessarily of separate facilities; completed work (527) exceeds facilities needing it (489), likely including backlog, which the report does not explain.",
+        "The tables date the inventory to the start of FY2022 while the text says June 30, 2022."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "pwc-ms4-fy22",
+          "title": "FY22 MS4 Annual Report",
+          "publisher": "Prince William County Department of Public Works",
+          "date": "2022-10",
+          "url": "https://www.pwcva.gov/assets/2023-02/PW%20County%20FY22%20MS4%20Report.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "wet_pond",
+          "extended_detention",
+          "bioretention"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "fairfax-private-bmp-inspection",
+          "austin-scm-inspection",
+          "ceds-greater-baltimore-bmp-survey"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed (pp. 19–21, 37)."
+      },
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "facilities_needing_work_pct",
+          "label": "Prince William County: county facilities needing major maintenance",
+          "value": 47.3,
+          "basis": "derived",
+          "note": "489 of 1,034 inspected",
+          "cite": {
+            "source": "pwc-ms4-fy22",
+            "at": "p. 20"
+          }
+        },
+        {
+          "metric": "facilities_needing_work_pct",
+          "label": "Prince William County: private facilities, repair notices per facility inspected",
+          "value": 64.7,
+          "basis": "derived",
+          "note": "152 notices for 235 facilities inspected",
+          "cite": {
+            "source": "pwc-ms4-fy22",
+            "at": "p. 21"
+          }
+        }
+      ]
+    },
+    {
+      "id": "la-trash-device-costs",
+      "title": "Los Angeles region: what trash capture devices cost, and how many were installed",
+      "summary": "By 2011 agencies in the Ballona Creek and Los Angeles River watersheds had installed about 31,000 automatic retractable screens, 23,000 connector pipe screens, 5,700 filter basket inserts and 280 hydrodynamic separators. A connector pipe screen cost about $300 to install and $330 a year to maintain; a separator cost $10,000 to $80,000 plus $2,500 to $30,000 a year.",
+      "kind": "program",
+      "topics": [
+        "trash_capture",
+        "program_costs"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Ballona Creek and Los Angeles River watersheds (Los Angeles County and cities)",
+        "states": [
+          "CA"
+        ],
+        "level": "regional"
+      },
+      "period": "2001–2011",
+      "driver": "Ballona Creek and Los Angeles River trash TMDLs (final compliance 2015 and 2016)",
+      "scale": "About 60,000 devices in two watersheds",
+      "what_they_did": "Responsible agencies, including Los Angeles County, the Flood Control District and the cities, retrofitted catch basins with screens and inserts, installed hydrodynamic separators and trash booms, and combined them with sweeping, catch basin cleaning, ordinances and outreach.",
+      "cost": {
+        "summary": "Per-device installation and annual maintenance costs as presented in 2011.",
+        "figures": [
+          {
+            "label": "Connector pipe screen (certified full capture)",
+            "value": "$300 per unit installed; $330 per unit a year to maintain",
+            "cite": {
+              "source": "hildebrand-2011",
+              "at": "slide 9"
+            }
+          },
+          {
+            "label": "Hydrodynamic separator (CDS unit)",
+            "value": "$10,000 to $80,000 per unit; $2,500 to $30,000 a year",
+            "cite": {
+              "source": "hildebrand-2011",
+              "at": "slide 12"
+            }
+          },
+          {
+            "label": "Automatic retractable screen (partial capture)",
+            "value": "$300 to $1,800 per unit; $180 a year",
+            "cite": {
+              "source": "hildebrand-2011",
+              "at": "slide 13"
+            }
+          },
+          {
+            "label": "Filter basket insert (partial capture)",
+            "value": "$360 per unit; $180 a year",
+            "cite": {
+              "source": "hildebrand-2011",
+              "at": "slide 15"
+            }
+          },
+          {
+            "label": "Floating trash boom",
+            "value": "$30 to $50 per linear foot; $800 to $1,000 per ton of debris removed",
+            "cite": {
+              "source": "hildebrand-2011",
+              "at": "slide 16"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Devices in the Ballona Creek watershed",
+          "value": "11,000 retractable screens, 6,000 connector pipe screens, 1,500 basket inserts, 80 separators; 80% compliance (Sept. 2011)",
+          "cite": {
+            "source": "hildebrand-2011",
+            "at": "slide 22"
+          }
+        },
+        {
+          "label": "Devices in the Los Angeles River watershed",
+          "value": "20,000 retractable screens, 17,000 connector pipe screens, 4,200 basket inserts, 200 separators; 70% compliance (Sept. 2011)",
+          "cite": {
+            "source": "hildebrand-2011",
+            "at": "slide 24"
+          }
+        }
+      ],
+      "lessons": [
+        "Small catch basin devices are cheap to install, but annual maintenance can exceed the installation cost within a year.",
+        "Large separators treat many acres at once but carry high and variable upkeep.",
+        "Mix certified full-capture devices with partial capture and institutional measures to reach a TMDL."
+      ],
+      "caveats": [
+        "Conference slides; costs are typical unit figures, not audited totals, and the presenter's agency is not named in the text.",
+        "Compliance percentages are against interim TMDL targets in 2011."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "hildebrand-2011",
+          "title": "Achieving compliance: Trash in the Flood Control System (presentation by Gary Hildebrand, PE)",
+          "publisher": "California State Water Resources Control Board, trash policy advisory group materials",
+          "date": "2011-08-30",
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/trash_control/pag/docs/la_trashtmdl_ghildebrand.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "manufactured_treatment"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "la-river-ballona-trash-tmdl",
+          "california-trash-amendments-costs",
+          "caltrans-gsrd-pilot"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed against slides 6–24."
+      },
+      "added": "2026-12-02",
+      "metrics": []
+    },
+    {
+      "id": "milwaukee-rtc-pond-model",
+      "title": "Milwaukee: a modeled smart valve on a detention pond",
+      "summary": "Modeling a Milwaukee detention pond with an automated outlet valve over 30 years of rainfall, researchers found the 5-year peak outflow fell from 1.06 to 0.12 cubic meters per second and annual sediment removal rose from 70% to 96%. A survey of Wisconsin engineers found cost, maintenance and unclear regulatory credit are what hold real-time control back.",
+      "kind": "study",
+      "topics": [
+        "flooding",
+        "gi_retrofits"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "Milwaukee, Wisconsin",
+        "states": [
+          "WI"
+        ],
+        "level": "municipality"
+      },
+      "period": "2021",
+      "driver": "Interest in crediting real-time control of existing ponds under stormwater rules",
+      "scale": "One pond draining about 0.2 km² (91% impervious)",
+      "what_they_did": "The authors modeled the pond in EPA SWMM with a valve upstream of the outlet held closed until the water nears the spillway, compared it with the passive pond, and surveyed 695 Wisconsin engineers on barriers (47 responded).",
+      "cost": null,
+      "results": [
+        {
+          "label": "5-year peak outflow, passive vs controlled",
+          "value": "1.06 to 0.12 m³/s",
+          "cite": {
+            "source": "naughton-2021",
+            "at": "Results"
+          }
+        },
+        {
+          "label": "Annual sediment removal",
+          "value": "70% to 96%",
+          "cite": {
+            "source": "naughton-2021",
+            "at": "Results"
+          }
+        },
+        {
+          "label": "Median peak flow",
+          "value": "rose from 0.025 to 0.106 m³/s, which could add downstream erosion",
+          "cite": {
+            "source": "naughton-2021",
+            "at": "Results"
+          }
+        },
+        {
+          "label": "Top barriers named by engineers",
+          "value": "cost, operation and maintenance, and uncertain regulatory credit",
+          "cite": {
+            "source": "naughton-2021",
+            "at": "Survey results"
+          }
+        }
+      ],
+      "lessons": [
+        "A valve on an existing pond can do much of what a bigger pond would, but control rules can raise small-storm flows.",
+        "Ask the regulator how real-time control will be credited before investing; peak flow and TSS are the easiest criteria to credit."
+      ],
+      "caveats": [
+        "Modeled, not monitored; one site and one simple control rule.",
+        "The survey response rate was 6.7%; no costs were estimated."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "naughton-2021",
+          "title": "Barriers to Real-Time Control of Stormwater Systems (Naughton, Sharior, Parolari, Strifling and McDonald), Journal of Sustainable Water in the Built Environment 7(4)",
+          "publisher": "American Society of Civil Engineers (accepted manuscript via NSF PAR)",
+          "date": "2021",
+          "url": "https://par.nsf.gov/servlets/purl/10343220"
+        }
+      ],
+      "related": {
+        "practices": [
+          "wet_pond",
+          "extended_detention"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "harris-county-flood-damage-reduction",
+          "mmsd-green-infrastructure"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed; the sediment unit is garbled in the manuscript text."
+      },
+      "added": "2026-12-02",
+      "metrics": []
     }
   ]
 }
