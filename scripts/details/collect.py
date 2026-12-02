@@ -1474,7 +1474,83 @@ def ad_aldot():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot}
+def bbox_words(path: str, first: int, last: int):
+    """Words with their page and box, from pdftotext -bbox."""
+    out = []
+    bb = subprocess.run(["pdftotext", "-bbox", "-f", str(first), "-l", str(last), path, "-"], capture_output=True).stdout.decode("utf-8", "ignore")
+    for n, pg in enumerate(re.split(r"<page ", bb)[1:], start=first):
+        for a, b, c, d, w in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>', pg):
+            out.append((n, float(a), float(b), float(c), float(d), html.unescape(w)))
+    return out
+
+
+def ad_msdot():
+    """MDOT (Mississippi) roadway standard drawings book: bookmarks give 'NNNN - CODE', a three-column index gives titles."""
+    src = SOURCES["msdot"]
+    url = src["url"]
+    path = book("msdot", url, "roadway-standard-drawings.pdf")
+    ol, n = outline(path)
+    codes = {}
+    for d, t, pg in ol:
+        m = re.match(r"^(\d{4})\s*-\s*(\S+)", t.strip())
+        if m and d >= 1:
+            codes.setdefault(m.group(2), (m.group(1), pg))
+    sec = [(t, pg) for d, t, pg in ol if d == 0]
+    keep_secs = re.compile(src.get("sections", r"Erosion|Drainage|Headwall"), re.I)
+    words = bbox_words(path, 2, 3)
+    titles = {}
+    for pgn in (2, 3):
+        W = [w for w in words if w[0] == pgn]
+        cand = [w for w in W if (w[5] in codes or re.fullmatch(r"[A-Z]{1,4}-\d+[A-Z]?\d*", w[5])) and not any(abs(v[2] - w[2]) < 3 and 0 <= w[1] - v[3] < 10 for v in W)]
+        xs = sorted(w[1] for w in cand)
+        cols = []
+        for x in xs:
+            if cols and x - cols[-1][-1] < 8:
+                cols[-1].append(x)
+            else:
+                cols.append([x])
+        cols = [min(c) for c in cols if len(c) >= 5]
+        heads = [w for w in cand if any(abs(w[1] - c) < 8 for c in cols)]
+        for h in heads:
+            ci = min(range(len(cols)), key=lambda i: abs(cols[i] - h[1]))
+            right = cols[ci + 1] if ci + 1 < len(cols) else 9999
+            col_heads = sorted([w for w in heads if abs(w[1] - cols[ci]) < 8], key=lambda w: w[2])
+            below = min([w[2] for w in col_heads if w[2] > h[2] + 2] + [9999])
+            line = [w for w in W if h[2] - 2 <= w[2] < below - 1 and h[3] + 4 < w[1] < right - 30
+                    and not re.fullmatch(r"\d{4}|\d{1,2}/\d{1,2}/\d{2,4}", w[5])]
+            rows = []
+            for w in sorted(line, key=lambda w: w[2]):
+                if rows and abs(w[2] - rows[-1][0]) < 3:
+                    rows[-1][1].append(w)
+                else:
+                    rows.append([w[2], [w]])
+            lh = max((h[4] - h[2]) * 2.6, 14)
+            kept, last = [], None
+            for y, ws in rows:
+                if last is not None and y - last > lh:
+                    break
+                last = y
+                kept += [w[5] for w in sorted(ws, key=lambda w: w[1])]
+            titles[h[5]] = " ".join(kept)
+    out = []
+    for code, (num, pg) in codes.items():
+        secname = max([t for t, p in sec if p <= pg] or [""], key=lambda t: [p for tt, p in sec if tt == t][0])
+        if not keep_secs.search(secname):
+            continue
+        title = re.sub(r"\s+", " ", titles.get(code, "")).strip()
+        if not title:
+            continue
+        title = smart_title(title) if title.isupper() else title
+        title = re.sub(r"\b[A-Za-z]{1,4}-\d+[A-Za-z]?\b", lambda m: m.group(0).upper(), title)
+        it = book_item(code, title, src["url"], url, path, pg, pg)
+        it["drainage"] = True
+        if re.search(r"erosion", secname, re.I):
+            it["type"] = "erosion_control"
+        out.append(it)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:

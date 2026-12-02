@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.20 — 2026-12-02: Mississippi DOT
+
+- Added MDOT (Mississippi) Roadway Design Standard Drawings: 82 erosion control, drainage and headwall sheets, titled from the book's three-column index.
+- New state: MS.
+
 ## 2026.12.19 — 2026-12-02: Design library: Alabama and Louisiana DOT, Monroe County NY
 
 Adds ALDOT 2026 special and standard drawings for drainage and erosion control (82 sheets, placed page by page from ALDOT's index where the section page counts match), LADOTD standard plans for drainage and erosion control (21 sheets, read from the June 2026 Engineering Bulletin's links) and Monroe County DOT (NY) drainage details (26). File-name labels are now cleaned and title-cased.
