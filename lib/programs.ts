@@ -158,7 +158,8 @@ export const METRICS = {
     dollars: false,
     scale: "linear",
     question: "How much does each dollar spent return?",
-    note: "Benefits divided by costs, as the source calculates them.",
+    note: "Benefits divided by costs, as the source calculates them. The dark line marks 1:1, where benefits equal costs.",
+    reference: { value: 1, label: "1:1" },
   },
 } as const;
 export type MetricKey = keyof typeof METRICS;

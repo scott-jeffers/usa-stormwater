@@ -77,6 +77,9 @@ export function MetricChart({ metric, points }: { metric: MetricKey; points: Met
                 {axis.ticks.map((t) => (
                   <span key={t.v} aria-hidden="true" className="absolute inset-y-1 w-px bg-edge/80" style={{ left: `${axis.pos(t.v)}%` }} />
                 ))}
+                {"reference" in def && (
+                  <span aria-hidden="true" className="absolute inset-y-0 w-0.5 bg-fg-faint" style={{ left: `${axis.pos(def.reference.value)}%` }} />
+                )}
                 {lo != null && hi != null && (
                   <span
                     aria-hidden="true"
