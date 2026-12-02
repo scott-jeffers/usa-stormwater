@@ -11,7 +11,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 2 | trash_capture | todo | 8 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
 | 3 | funding | todo | 9 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 5 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
-| 5 | salt_reduction | todo | 4 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
+| 5 | salt_reduction | todo | 5 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
 | 6 | gi_retrofits | todo | 7 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
 | 7 | incentives | todo | 6 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
 | 8 | buyouts | todo | 5 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
@@ -43,6 +43,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **private_bmp_maintenance (2026-12-02, now 5):** added VDOT maintenance costs and Austin's inspection program. Still wanted: share of private facilities found deficient on first inspection from a county program, and maintenance agreement or escrow approaches.
 - **partnerships and outreach (2026-12-02, now 5 each):** added the Central Massachusetts coalition, Wyoming Valley regional plan and LA County campaign pilot. Still wanted: Pennsylvania county consortia (Lebanon, York, Blair), and an outreach evaluation with a control group.
 - **street_sweeping (2026-12-02, now 12):** added Florida Maintenance Matters (cost per lb), Seattle effectiveness study and Minnesota city costs. Nearly complete; one more city program with tons and costs per mile would round it out.
+- **salt_reduction (2026-12-02, now 5):** added Maryland's strategy. Measured instream recovery after a salt program is still missing; check USGS and Twin Cities TMDL progress reports.
 
 ## Rules for each batch
 
