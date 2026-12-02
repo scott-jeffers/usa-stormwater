@@ -200,6 +200,8 @@ TYPES = [
     ("end_section", r"box outlet"),
     ("grate_inlet", r"median drain"),
     ("end_section", r"safety end structure"),
+    ("frame_grate", r"grate assembly"),
+    ("energy_dissipation", r"splash basin"),
     ("erosion_control", r"concrete washout|sandbag|turbidity curtain|stilling well|stone outlet"),
 ]
 
@@ -1116,6 +1118,30 @@ def smart_title(t: str) -> str:
 # or from an index printed in the book ("mode": "toc"), placed either by finding each sheet number
 # in a page's title block ("locate": "tail") or by counting pages after the index ("locate": "order").
 
+def block_title(text: str, anchor: str, skip: str = None) -> str:
+    """The sheet title printed in a drawing's title block, read from the column above an anchor such as 'STANDARD DRAWING X-1'."""
+    lines = text.splitlines()
+    rx = re.compile(anchor)
+    hit = None
+    for i, line in enumerate(lines):
+        m = rx.search(line)
+        if m:
+            hit = (i, m.start())
+    if not hit:
+        return ""
+    i0, col = hit
+    sk = re.compile(skip, re.I) if skip else None
+    keep = []
+    for line in lines[max(0, i0 - 30):i0 + 1]:
+        for seg in re.finditer(r"\S+(?: \S+)*", line):
+            t = seg.group().strip()
+            if seg.start() < col - 12 or rx.search(t) or (sk and sk.search(t)):
+                continue
+            if len(t.split()) <= 6 and re.fullmatch(r"[A-Z0-9 &.,'\"()/#-]+", t) and re.search(r"[A-Z]{3}", t) and not re.search(r"\d{1,2}-\d{1,2}-\d{2}", t):
+                keep.append(t)
+    return re.sub(r"\s+", " ", " ".join(keep)).strip()
+
+
 class _JoinedMatch:
     """A regex match whose title is prefixed by the index line before it (titles that wrap onto two lines)."""
     def __init__(self, m, prefix):
@@ -1142,8 +1168,8 @@ def ad_gbook(sid: str):
     if cfg.get("mode", "toc") == "outline":
         for d, t, pg in ol:
             m = rx.match(t.strip())
-            if m and ("depth" not in cfg or d == cfg["depth"]):
-                found.append((m.group("num").strip(), m.group("title").strip(), pg))
+            if m and ("depth" not in cfg or d == cfg["depth"]) and not any(f[0] == m.group("num").strip() for f in found):
+                found.append((m.group("num").strip(), (m.groupdict().get("title") or "").strip(), pg))
     else:
         a, b = cfg["toc"]
         seen, keys, counts = set(), {}, {}
@@ -1234,6 +1260,9 @@ def ad_gbook(sid: str):
                 for nu in hits:
                     first.setdefault(nu, i)
             found = [(nu, ti, first.get(nu)) for nu, ti, _ in found]
+    if cfg.get("title_block"):
+        tb = cfg["title_block"]
+        found = [(nu, block_title(page_texts(path, pg, pg)[0], tb["anchor"], tb.get("skip")) or ti, pg) if pg else (nu, ti, pg) for nu, ti, pg in found]
     if os.environ.get("DETAILS_DEBUG"):
         print("index entries", len(found), "placed", sum(1 for f in found if f[2]), "unplaced", [f[0] for f in found if not f[2]][:30])
     found = sorted([f for f in found if f[2]], key=lambda f: f[2])
@@ -1290,11 +1319,75 @@ def ad_deldot():
     return out
 
 
+# ---------------- Linked index adapter ("pdfindex") ----------------
+# Some agencies publish a PDF table of contents whose sheet numbers are hyperlinks to the individual drawings.
+
+def pdf_link_rows(path: str):
+    """(link text, title words that follow it on the same line, URI) for every hyperlink in a PDF."""
+    import logging
+    import pypdf
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
+    r = pypdf.PdfReader(path)
+    out = []
+    for n, pg in enumerate(r.pages, start=1):
+        if "/Annots" not in pg:
+            continue
+        H = float(pg.mediabox.height)
+        links = []
+        for a in pg["/Annots"].get_object():
+            o = a.get_object()
+            uri = (o.get("/A") or {}).get("/URI") if o.get("/Subtype") == "/Link" else None
+            if uri:
+                x0, y0, x1, y1 = [float(v) for v in o["/Rect"]]
+                links.append((x0, H - y1, x1, H - y0, str(uri)))
+        if not links:
+            continue
+        bb = subprocess.run(["pdftotext", "-bbox", "-f", str(n), "-l", str(n), path, "-"], capture_output=True).stdout.decode("utf-8", "ignore")
+        words = [(float(a), float(b), float(c), float(d), html.unescape(w)) for a, b, c, d, w in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>', bb)]
+        for x0, t0, x1, t1, uri in links:
+            inside = [w for w in words if w[0] >= x0 - 2 and w[2] <= x1 + 2 and w[1] >= t0 - 2 and w[3] <= t1 + 2]
+            if not inside:
+                continue
+            cy = (t0 + t1) / 2
+            row = sorted([w for w in words if w[1] <= cy <= w[3] and w[0] > x1], key=lambda w: w[0])
+            title = []
+            for w in row:
+                if re.fullmatch(r"\d{1,3}", w[4]) or re.fullmatch(r"\d{1,2}/\d{1,2}/\d{2,4}", w[4]):
+                    break
+                title.append(w[4])
+            out.append((" ".join(w[4] for w in sorted(inside, key=lambda w: w[0])), " ".join(title), uri))
+    return out
+
+
+def ad_pdfindex(sid: str):
+    src = SOURCES[sid]
+    cfg = src["pdfindex"]
+    path = book(sid, cfg["url"], "index-" + re.sub(r"[^a-z0-9]+", "-", cfg["url"].lower())[-50:] + ".pdf")
+    inc = re.compile(cfg["include"], re.I) if cfg.get("include") else STORMY
+    exc = re.compile(cfg["exclude"], re.I) if cfg.get("exclude") else None
+    pref = re.compile(cfg["prefix"]) if cfg.get("prefix") else None
+    by = {}
+    for num, title, uri in pdf_link_rows(path):
+        num = num.strip()
+        if pref and not pref.search(num):
+            continue
+        full = f"{num} {title}"
+        if not title or not inc.search(full) or NOT_STORM.search(full) or (exc and exc.search(full)):
+            continue
+        e = by.setdefault(num, {"number": num, "title": smart_title(title), "page_url": cfg.get("page") or src["url"], "files": [], "drainage": True})
+        fmt = "dgn" if uri.lower().endswith(".dgn") else "pdf"
+        if not any(f["url"] == uri for f in e["files"]):
+            e["files"].append({"url": uri, "format": fmt})
+    return list(by.values())
+
+
 ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:
         ADAPTERS[_sid] = (lambda sid: (lambda: ad_generic(sid)))(_sid)
+    if _s.get("pdfindex") and _sid not in ADAPTERS:
+        ADAPTERS[_sid] = (lambda sid: (lambda: ad_pdfindex(sid)))(_sid)
     if _s.get("gbook") and _sid not in ADAPTERS:
         ADAPTERS[_sid] = (lambda sid: (lambda: ad_gbook(sid)))(_sid)
 

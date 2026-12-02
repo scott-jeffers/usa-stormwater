@@ -1782,6 +1782,78 @@
    "terms_checked": "2026-12-02",
    "pilot": false,
    "detail_types": []
+  },
+  {
+   "id": "ardot",
+   "name": "ARDOT Standard Roadway Drawings (drainage and erosion control, April 2026)",
+   "owner": "Arkansas Department of Transportation",
+   "kind": "state_dot",
+   "state": "AR",
+   "url": "https://media.ark.org/ardot/1.-Standard-Drawings-Full-Book-English-04-09-2026_1.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://media.ark.org/ardot/1.-Standard-Drawings-Full-Book-English-04-09-2026_1.pdf",
+    "mode": "outline",
+    "depth": 0,
+    "re": "^(?P<num>[A-Z]{1,5}-\\d+[A-Z]?)(?=[\\s_-])",
+    "title_block": {
+     "anchor": "STANDARD DRAWING\\s+[A-Z]{1,5}-\\d+",
+     "skip": "ARKANSAS STATE|HIGHWAY COMMISSION|REVISION|FILMED|DATE|NO SCALE|ADDED|REVISED|REDRAWN"
+    },
+    "max_pages": 4,
+    "exclude": "^CG-"
+   }
+  },
+  {
+   "id": "nedot",
+   "name": "Nebraska DOT Standard Plans (drainage and erosion control, December 2026)",
+   "owner": "Nebraska Department of Transportation",
+   "kind": "state_dot",
+   "state": "NE",
+   "url": "https://dot.nebraska.gov/media/q0oodegl/standard-plans.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard plans published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://dot.nebraska.gov/media/q0oodegl/standard-plans.pdf",
+    "mode": "outline",
+    "re": "^(?P<num>\\d{4})\\s+\\d\\s+R\\d+\\s+(?P<title>.+?)(?:\\s+[Ss]heet \\d+ of \\d+|\\s+She)?\\s*$",
+    "max_pages": 6,
+    "exclude": "superelevation|pavement|curb ramp|mailbox|guardrail|sign"
+   }
+  },
+  {
+   "id": "modot",
+   "name": "Missouri Standard Plans for Highway Construction (drainage and erosion control)",
+   "owner": "Missouri Department of Transportation",
+   "kind": "state_dot",
+   "state": "MO",
+   "url": "https://www.modot.org/2025-missouri-standard-plans-highway-construction",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard plans published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "pdfindex": {
+    "url": "https://www.modot.org/sites/default/files/documents/Std_Plans_TOC_web_2026_10.pdf",
+    "prefix": "^(203\\.|60[4-9]|61[0-3]|70[3-4]|7[23]\\d|80[56])",
+    "exclude": "guard|lighting|signal|sign|fence|traffic|pavement|sidewalk|curb ramp|barrier"
+   }
   }
  ]
 }

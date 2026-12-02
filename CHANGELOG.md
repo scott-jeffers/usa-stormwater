@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.18 — 2026-12-02: Design library: Arkansas, Nebraska and Missouri DOT drainage drawings
+
+Adds ARDOT standard roadway drawings (23 drainage and erosion sheets, titles read from each sheet's title block), Nebraska DOT standard plans (30 sheets) and Missouri standard plans (48 sheets, collected through the hyperlinks in MoDOT's table of contents). The collector can now read sheet titles from title blocks and follow linked PDF indexes.
+
 ## 2026.12.17 — 2026-12-02: Design library: North Dakota, Alaska, Oklahoma and Delaware DOT drainage drawings
 
 Adds NDDOT drainage and erosion-control standard drawings (29), Alaska Standard Plans drainage and erosion sheets (22), the Oklahoma DOT 2026 roadway standards book (47 drainage and erosion sheets, placed by bookmark) and DelDOT 2024 standard construction details for drainage and erosion (45 sheets).
