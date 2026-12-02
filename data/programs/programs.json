@@ -9447,7 +9447,8 @@
           "cite": {
             "source": "mi-2024",
             "at": "Table 4-5, p. 9"
-          }
+          },
+          "note": "The report gives an overall average of 16; the three site values average about 17"
         },
         {
           "label": "Statistical test",
@@ -9455,7 +9456,8 @@
           "cite": {
             "source": "mi-2024",
             "at": "p. 10"
-          }
+          },
+          "note": "Section 5.0 (p. 11) calls the result significant, contradicting the ANOVA and Section 5.1"
         }
       ],
       "lessons": [
@@ -9486,10 +9488,10 @@
         ]
       },
       "check": {
-        "status": "to_check",
-        "by": null,
-        "date": null,
-        "notes": "Read from the report; values taken from Tables 4-4 and 4-5 because the text's percentages are inconsistent."
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed (Tables 4-4, 4-5; p. 10); noted the report's own inconsistencies on the Phase 2 average and on significance."
       },
       "added": "2026-12-02",
       "metrics": []
@@ -11094,7 +11096,7 @@
     {
       "id": "south-burlington-salt-reduction",
       "title": "South Burlington, Vermont: calibrated trucks and pretreated salt",
-      "summary": "South Burlington's highway department calibrated its trucks, pretreated rock salt with magnesium chloride, added segmented plows and tracked salt per truck per storm, cutting application from about 500 to just under 200 pounds per lane mile by winter 2024–25. The city reports about 40% less salt overall.",
+      "summary": "South Burlington's highway department calibrated its trucks, pretreated rock salt with magnesium chloride, added segmented plows and tracked salt per truck per storm, cutting application from about 500 to just under 200 pounds per lane mile by winter 2024–25. The city reports about 40% less salt overall, now using about 1,000 tons across 272 lane miles.",
       "kind": "program",
       "topics": [
         "salt_reduction"
@@ -11123,11 +11125,12 @@
         },
         {
           "label": "Overall reduction reported",
-          "value": "about 40% (about 1,000 tons across 272 lane miles)",
+          "value": "about 40%",
           "cite": {
             "source": "lcsg-sburl-2026",
             "at": "article"
-          }
+          },
+          "note": "The team now uses about 1,000 tons of salt across 272 lane miles"
         }
       ],
       "lessons": [
@@ -11159,10 +11162,10 @@
         ]
       },
       "check": {
-        "status": "to_check",
-        "by": null,
-        "date": null,
-        "notes": "Read once from the article."
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed (Feb. 20, 2026); corrected the 1,000 tons, which is current annual use, not the amount saved."
       },
       "added": "2026-12-02",
       "metrics": [
@@ -12078,7 +12081,7 @@
     {
       "id": "ann-arbor-phosphorus-ordinance",
       "title": "Ann Arbor, Michigan: phosphorus in the Huron River fell 28% after a lawn fertilizer ordinance",
-      "summary": "After Ann Arbor limited phosphorus lawn fertilizer in 2006, University of Michigan researchers found phosphorus in the Huron River averaged 28% lower, with the drop visible in the first year. The authors credit the ordinance, along with the education that came with it.",
+      "summary": "After Ann Arbor limited phosphorus in lawn fertilizer in 2006, University of Michigan researchers found total phosphorus in the Huron River below the city averaged 28% lower, about 5 kg a day, while an upstream site outside the ordinance showed no drop. The authors say the ordinance was one of several efforts, including education, so its exact share is uncertain.",
       "kind": "study",
       "topics": [
         "outreach"
@@ -12094,15 +12097,32 @@
       "period": "2006–2009",
       "driver": "Phosphorus in the Huron River and its impoundments",
       "scale": "Citywide ordinance",
-      "what_they_did": "The city restricted phosphorus in lawn fertilizer in 2006; John Lehman and students at the University of Michigan compared river phosphorus before and after, publishing in Lake and Reservoir Management in 2009.",
+      "what_they_did": "The city restricted phosphorus in lawn fertilizer in 2006; John Lehman and students at the University of Michigan compared 2008 river phosphorus, sampled weekly or more often, with historical data below the city and at an upstream site outside the ordinance, publishing in Lake and Reservoir Management in 2009.",
       "cost": null,
       "results": [
         {
-          "label": "Huron River phosphorus after the ordinance",
-          "value": "28% lower on average",
+          "label": "Huron River total phosphorus after the ordinance",
+          "value": "28% lower on average, about 5 kg P a day",
           "cite": {
-            "source": "enn-2009",
-            "at": "article"
+            "source": "lehman-2009",
+            "at": "Abstract"
+          },
+          "note": "Statistically significant after one year; 2008 data compared with historical records"
+        },
+        {
+          "label": "Upstream site not covered by the ordinance",
+          "value": "no reductions",
+          "cite": {
+            "source": "lehman-2009",
+            "at": "Abstract"
+          }
+        },
+        {
+          "label": "Dissolved phosphorus",
+          "value": "reducing trend, not statistically clear",
+          "cite": {
+            "source": "lehman-2009",
+            "at": "Abstract"
           }
         }
       ],
@@ -12111,8 +12131,8 @@
         "Pair the ordinance with education; the authors could not separate the two."
       ],
       "caveats": [
-        "Read from a news report of the paper, not the paper itself; the sampling design is not described.",
-        "Before-and-after comparison; other changes may have contributed."
+        "Read from the paper's abstract and a news report, not the full paper.",
+        "Before-and-after comparison with one upstream control site; other phosphorus-reduction efforts ran at the same time."
       ],
       "quotes": [],
       "sources": [
@@ -12122,6 +12142,13 @@
           "publisher": "Environmental News Network",
           "date": "2009-08-17",
           "url": "https://www.enn.com/articles/40358-do-phosphate-oridnances-make-a-difference"
+        },
+        {
+          "id": "lehman-2009",
+          "title": "Reduced river phosphorus following implementation of a lawn fertilizer ordinance (Lehman, Bell and McDonald), Lake and Reservoir Management 25",
+          "publisher": "Taylor & Francis (University of Michigan authors)",
+          "date": "2009-08-14",
+          "url": "https://informahealthcare.com/doi/abs/10.1080/07438140903117217"
         }
       ],
       "related": {
@@ -12132,10 +12159,10 @@
         ]
       },
       "check": {
-        "status": "to_check",
-        "by": null,
-        "date": null,
-        "notes": "From a news report; confirm against the paper (Lake and Reservoir Management, published online August 14, 2009)."
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "28% confirmed in the paper's abstract and the news report; added the abstract as a source with the upstream control and 5 kg/day, raised evidence to measured, and corrected the summary, which overstated the credit to the ordinance."
       },
       "added": "2026-12-02",
       "metrics": []
@@ -12258,7 +12285,7 @@
     {
       "id": "neorsd-gi-grant-program",
       "title": "Northeast Ohio Regional Sewer District: green infrastructure grants on vacant lots",
-      "summary": "Cleveland's regional sewer district awarded $8.3 million in green infrastructure grants from sewer fees, for projects that manage up to 26.3 million gallons of runoff a year. On vacant lots in Slavic Village, rain gardens built with a botanical garden worked, but three of nine were later replaced by housing.",
+      "summary": "Cleveland's regional sewer district awarded $8.3 million in green infrastructure grants from sewer fees, for projects that reduce runoff by up to 26.3 million gallons a year. On vacant lots in Slavic Village, rain gardens built with a botanical garden worked, but three of nine were later replaced by housing.",
       "kind": "program",
       "topics": [
         "gi_retrofits",
@@ -12300,7 +12327,7 @@
       },
       "results": [
         {
-          "label": "Runoff managed by grant projects",
+          "label": "Runoff reduced by grant projects",
           "value": "up to 26.3 million gallons a year",
           "cite": {
             "source": "epa-cleveland-2022",
@@ -12313,7 +12340,8 @@
           "cite": {
             "source": "epa-cleveland-2022",
             "at": "p. 4"
-          }
+          },
+          "note": "Built with an EPA Urban Waters small grant of about $45,000, not district grants"
         }
       ],
       "lessons": [
@@ -12345,10 +12373,10 @@
         ]
       },
       "check": {
-        "status": "to_check",
-        "by": null,
-        "date": null,
-        "notes": "Read once from the case study."
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed (pp. 1–5); relabeled the 26.3 million gallons as runoff reduced and noted the botanical garden lots were funded by an EPA grant."
       },
       "added": "2026-12-02",
       "metrics": []
@@ -14292,6 +14320,233 @@
         "notes": "All figures confirmed by quotation; the infiltration range is two gardens, and $35,000 is the sum of the two funding lines."
       },
       "metrics": [],
+      "added": "2026-12-02"
+    },
+    {
+      "id": "fort-collins-spring-creek-flood-program",
+      "title": "Fort Collins, Colorado: after the 1997 Spring Creek flood",
+      "summary": "After a 1997 flash flood killed five people and caused over $200 million in damage, Fort Collins spent close to $50 million on detention basins, buyouts, open space and floodplain rules, funded by a stormwater fee of about $14 a month. In the 2013 Colorado floods its riverside open space spread the water, little floating debris appeared, and bought-out buildings were gone from harm's way.",
+      "kind": "program",
+      "topics": [
+        "flooding",
+        "buyouts",
+        "funding"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Fort Collins",
+        "states": [
+          "CO"
+        ],
+        "level": "municipality"
+      },
+      "period": "1997–2013",
+      "driver": "1997 Spring Creek flood; FEMA Community Rating System",
+      "scale": "Citywide; three detention basins in the Spring Creek basin",
+      "what_they_did": "The city built detention basins, bought flood-prone buildings from willing sellers, acquired Legacy Park on the Cache la Poudre River as open floodplain, and banned unanchored floatable materials in the river's 100-year floodplain, with help from FEMA Pre-Disaster Mitigation grants.",
+      "cost": {
+        "summary": "About $5 million of mitigation before 1997 and close to $50 million since, funded largely by a stormwater fee averaging about $14.26 a month.",
+        "figures": [
+          {
+            "label": "Mitigation spending since 1997",
+            "value": "close to $50 million",
+            "cite": {
+              "source": "fema-ftc",
+              "at": "Spending section"
+            }
+          },
+          {
+            "label": "Stormwater fee",
+            "value": "about $14.26 a month on average",
+            "cite": {
+              "source": "fema-ftc",
+              "at": "Spending section"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "1997 flood",
+          "value": "5 deaths, 54 injuries, over $200 million in damage; 200 homes destroyed and 1,500 homes and businesses damaged",
+          "cite": {
+            "source": "fema-ftc",
+            "at": "1997 flood section"
+          }
+        },
+        {
+          "label": "Buyouts before the 2013 flood",
+          "value": "two residential and two commercial structures; three demolished",
+          "cite": {
+            "source": "fema-ftc",
+            "at": "2013 flood section"
+          },
+          "note": "The fourth had eight inches of water in its basement in 2013"
+        },
+        {
+          "label": "2013 flood performance",
+          "value": "Legacy Park fully inundated, spreading and slowing the water; hardly any floating debris",
+          "cite": {
+            "source": "fema-ftc",
+            "at": "2013 flood section"
+          }
+        },
+        {
+          "label": "Community Rating System",
+          "value": "Class 4, one of four cities in the country",
+          "cite": {
+            "source": "fema-ftc",
+            "at": "Rating section"
+          }
+        }
+      ],
+      "lessons": [
+        "Keep riverside land open; it absorbs the flood that a building would not.",
+        "Ban floatable materials in the floodplain to keep debris from blocking bridges.",
+        "A steady stormwater fee lets a city keep building projects for decades after the disaster."
+      ],
+      "caveats": [
+        "A FEMA success story, undated and without avoided-damage dollars.",
+        "Spending and fee figures are rounded as the page gives them."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "fema-ftc",
+          "title": "On Top of the Game in Floodplain Management (Fort Collins, Colorado)",
+          "publisher": "Federal Emergency Management Agency",
+          "date": "2026",
+          "url": "https://fema.gov/es/node/454187"
+        }
+      ],
+      "related": {
+        "practices": [
+          "extended_detention"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "tulsa-flood-program",
+          "charlotte-mecklenburg-buyouts",
+          "fema-loss-avoidance-buyouts-drainage"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Read once from FEMA's undated web story; section names are the story's topics, not headings."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "austin-waller-creek-tunnel",
+      "title": "Austin, Texas: Waller Creek tunnel lifts downtown out of the floodplain",
+      "summary": "Austin built a mile-long flood bypass tunnel under Waller Creek for $163 million, paid by tax increment financing from the district it protects. Finished in 2017, it took more than 28 acres of downtown out of the 100-year floodplain, reflected in FEMA maps effective in September 2022.",
+      "kind": "program",
+      "topics": [
+        "flooding",
+        "funding"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Austin",
+        "states": [
+          "TX"
+        ],
+        "level": "municipality"
+      },
+      "period": "2011–2022",
+      "driver": "Downtown flood risk on Waller Creek; redevelopment",
+      "scale": "About 5,600 feet of tunnel, 22–26 feet in diameter, 70 feet deep",
+      "what_they_did": "The city's Watershed Protection Department built an inlet upstream of Waterloo Park that diverts flood flows into a tunnel discharging to Lady Bird Lake, then rebuilt the creek corridor as the 1.5-mile Waterloo Greenway. The tunnel was paid for by a tax increment financing district that captures added property tax from the area.",
+      "cost": {
+        "summary": "$163 million for the tunnel, funded by tax increment financing; the greenway around it is estimated at about $265 million more.",
+        "figures": [
+          {
+            "label": "Tunnel cost",
+            "value": "$163 million, funded through tax increment financing",
+            "cite": {
+              "source": "uli-waller",
+              "at": "Funding section"
+            }
+          },
+          {
+            "label": "Waterloo Greenway redevelopment",
+            "value": "about $265 million across three phases (estimate)",
+            "cite": {
+              "source": "uli-waller",
+              "at": "Greenway section"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Area removed from the 100-year floodplain",
+          "value": "more than 28 acres of downtown",
+          "cite": {
+            "source": "uli-waller",
+            "at": "Results section"
+          }
+        },
+        {
+          "label": "FEMA maps reflecting the tunnel",
+          "value": "effective September 22, 2022",
+          "cite": {
+            "source": "atx-waller",
+            "at": "Floodplain section"
+          }
+        },
+        {
+          "label": "Tunnel completed",
+          "value": "2017",
+          "cite": {
+            "source": "uli-waller",
+            "at": "Timeline section"
+          }
+        }
+      ],
+      "lessons": [
+        "Tax increment financing can pay for flood control where it unlocks development.",
+        "Plan the park and the flood project together so the corridor gains value twice.",
+        "Budget years for the map revision; the floodplain change was official five years after completion."
+      ],
+      "caveats": [
+        "No count of properties removed from the floodplain and no avoided-damage estimate.",
+        "Cost figure is from an Urban Land Institute case study, not the city's own accounts."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "uli-waller",
+          "title": "The Waller Creek District and Tunnel (Developing Resilience case study)",
+          "publisher": "Urban Land Institute",
+          "date": "2026",
+          "url": "https://developingresilience.uli.org/case/the-waller-creek-district-and-tunnel/"
+        },
+        {
+          "id": "atx-waller",
+          "title": "Waller Creek District and Tunnel",
+          "publisher": "City of Austin Watershed Protection Department",
+          "date": "2026",
+          "url": "https://www.austintexas.gov/department/waller-creek-district-and-tunnel"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "atlanta-historic-fourth-ward-park",
+          "austin-scm-inspection",
+          "harris-county-flood-damage-reduction"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "Read once from the ULI case study and the city page; neither is dated."
+      },
       "added": "2026-12-02"
     }
   ]
