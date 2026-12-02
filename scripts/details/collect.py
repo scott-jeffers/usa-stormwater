@@ -179,6 +179,15 @@ TYPES = [
     ("culvert", r"culvert|pipe|structural plate"),
     ("erosion_control", r"silt|sediment|erosion|check dam|inlet protection|diversion|slope drain|berm|stabilization matting"),
     ("cleanout_observation", r"cleanout|observation well|inspection port|inspection box"),
+    ("catch_basin", r"catchbasin"),
+    ("curb_inlet", r"combo box|combination box"),
+    ("subsurface_infiltration", r"storm drain sump|\bsump\b"),
+    ("pond", r"\bponds?\b"),
+    ("end_section", r"\boutfall\b"),
+    ("channel", r"channel"),
+    ("frame_grate", r"\bgrates\b"),
+    ("grate_inlet", r"yard drain|area drain"),
+    ("culvert", r"drainage main|drain service|stormwater lateral|storm drain box|trench excavation|storm drain trench"),
 ]
 
 
@@ -755,7 +764,9 @@ def ad_tacoma():
 def page_links(page: str):
     """(absolute href, visible label) for every link on a page, in order."""
     s = text_of(fetch(page))
-    return [(safe_url(urllib.parse.urljoin(page, html.unescape(h).strip())), html.unescape(re.sub(r"<[^>]+>", "", l)).strip()) for h, l in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>', s, re.S)]
+    b = re.search(r'<base\s[^>]*href="([^"]+)"', s, re.I)
+    base = urllib.parse.urljoin(page, b.group(1)) if b else page
+    return [(safe_url(urllib.parse.urljoin(base, html.unescape(h).strip())), html.unescape(re.sub(r"<[^>]+>", "", l)).strip()) for h, l in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>', s, re.S)]
 
 
 def ad_edmonds():
@@ -1010,6 +1021,8 @@ def ad_generic(sid: str):
             rest = rest[:1].upper() + rest[1:] if rest else rest
             if pref and not (number and pref.search(number)):
                 continue
+            if cfg.get("numbered") and not number:
+                continue
             full = f"{number or ''} {rest}"
             if not inc.search(full) or (exc and exc.search(full)) or NOT_STORM.search(full) or (not keep_docs and NOT_A_DRAWING.search(full)):
                 continue
@@ -1027,11 +1040,113 @@ def ad_generic(sid: str):
     return out
 
 
+def smart_title(t: str) -> str:
+    """Title-case an ALL-CAPS sheet title, keeping Roman numerals, units and short words sensible."""
+    if not t.isupper():
+        return t
+    small = {"and", "or", "of", "the", "for", "with", "to", "in", "on", "at", "a", "an", "by", "per"}
+    out = []
+    for i, w in enumerate(t.split()):
+        core = re.sub(r"[^A-Za-z]", "", w)
+        if re.fullmatch(r"[IVX]{1,4}", core) or re.fullmatch(r"[A-Z]{1,2}\d.*|\d.*", w) or core in {"RCP", "CMP", "HDPE", "PVC", "ADA", "BMP", "LID", "GSI", "DI", "CB", "MH", "ODOT", "WSDOT", "APWA"}:
+            out.append(w)
+        elif i and core.lower() in small:
+            out.append(w.lower())
+        else:
+            out.append(w.capitalize() if "-" not in w else "-".join(p.capitalize() for p in w.split("-")))
+    return " ".join(out)
+
+
+# ---------------- Generic book adapter, configured in sources.json ("gbook") ----------------
+# One combined PDF of standard details. Sheets come from the PDF bookmarks ("mode": "outline")
+# or from an index printed in the book ("mode": "toc"), placed either by finding each sheet number
+# in a page's title block ("locate": "tail") or by counting pages after the index ("locate": "order").
+
+def ad_gbook(sid: str):
+    src = SOURCES[sid]
+    cfg = src["gbook"]
+    url = cfg["url"]
+    page = cfg.get("page") or src["url"]
+    path = book(sid, url, "book-" + re.sub(r"[^a-z0-9]+", "-", urllib.parse.unquote(url.split("?")[0].rsplit("/", 1)[-1]).lower()).strip("-")[:60] + ".pdf")
+    inc = re.compile(cfg["include"], re.I) if cfg.get("include") else STORMY
+    exc = re.compile(cfg["exclude"], re.I) if cfg.get("exclude") else None
+    rx = re.compile(cfg["re"])
+    ol, n = outline(path)
+    found = []  # (number, title, first page or None)
+    if cfg.get("mode", "toc") == "outline":
+        for d, t, pg in ol:
+            m = rx.match(t.strip())
+            if m and ("depth" not in cfg or d == cfg["depth"]):
+                found.append((m.group("num").strip(), m.group("title").strip(), pg))
+    else:
+        a, b = cfg["toc"]
+        seen = set()
+        for t in page_texts(path, a, b):
+            for line in t.splitlines():
+                for m in rx.finditer(line) if cfg.get("multi") else [rx.match(line)]:
+                    if m and m.group("num").strip() not in seen:
+                        seen.add(m.group("num").strip())
+                        found.append((m.group("num").strip(), re.sub(r"\s+", " ", m.group("title")).strip(" .-"), None))
+        if cfg.get("locate", "tail") == "outline":
+            pages = {}
+            for d, t, pg in ol:
+                for nu, _, _ in found:
+                    if nu not in pages and re.match(re.escape(nu) + r"(?![0-9A-Za-z.])", t.strip()):
+                        pages[nu] = pg
+            found = [(nu, ti, pages.get(nu)) for nu, ti, _ in found]
+        elif cfg.get("locate", "tail") == "order":
+            start = cfg["start"]
+            found = [(nu, ti, start + i) for i, (nu, ti, _) in enumerate(found)]
+        else:
+            tail = cfg.get("tail", 700)
+            first = {}
+            texts = page_texts(path, b + 1, n)
+            for i, t in enumerate(texts, start=b + 1):
+                zone = t[-tail:] if tail else t
+                for nu, _, _ in found:
+                    if nu not in first and re.search(r"(?<![A-Za-z0-9.-])" + re.escape(nu) + r"(?![0-9A-Za-z.]|-\d)", zone):
+                        first[nu] = i
+            found = [(nu, ti, first.get(nu)) for nu, ti, _ in found]
+    found = sorted([f for f in found if f[2]], key=lambda f: f[2])
+    out = []
+    for j, (nu, ti, pg) in enumerate(found):
+        nxt = found[j + 1][2] - 1 if j + 1 < len(found) else (cfg.get("end") or n)
+        last = max(pg, min(nxt, pg + cfg.get("max_pages", 3) - 1))
+        full = f"{nu} {ti}"
+        if cfg.get("filter", True) and (not inc.search(full) or NOT_STORM.search(full)):
+            continue
+        if exc and exc.search(full):
+            continue
+        ti = smart_title(ti)
+        it = book_item(nu, ti, page, url, path, pg, last)
+        it["drainage"] = True
+        if cfg.get("type"):
+            it["type"] = cfg["type"]
+        out.append(it)
+    return out
+
+
+def scout_book(url: str, pages: int = 3):
+    path = book("_scout", url, re.sub(r"[^a-z0-9]+", "-", url.lower())[-60:] + ".pdf")
+    ol, n = outline(path)
+    print(f"{n} pages, {len(ol)} bookmarks")
+    for d, t, pg in ol[:40]:
+        print(f"  {'  ' * d}{t[:80]}  -> p{pg}")
+    for i, t in enumerate(page_texts(path, 1, pages), start=1):
+        print(f"----- page {i}")
+        print("\n".join(l for l in t.splitlines() if l.strip())[:2500])
+    t = page_texts(path, min(n, pages + 3), min(n, pages + 3))[0]
+    print(f"----- page {min(n, pages + 3)} tail")
+    print(t[-700:])
+
+
 ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:
         ADAPTERS[_sid] = (lambda sid: (lambda: ad_generic(sid)))(_sid)
+    if _s.get("gbook") and _sid not in ADAPTERS:
+        ADAPTERS[_sid] = (lambda sid: (lambda: ad_gbook(sid)))(_sid)
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
@@ -1055,9 +1170,11 @@ def build(source_ids):
             items = [i for i in items if i.get("drainage") or KEEP.search(i["title"] or "")]
         n_ok = n_prev = 0
         stopped = False
+        listed = {f"{sid}--{slug(it['number'] or it['title'])}" for it in items}
         for it in items:
             eid = f"{sid}--{slug(it['number'] or it['title'])}"
             if eid in entries and entries[eid].get("retrieved") and all("error" not in f for f in entries[eid].get("files", [])) and os.environ.get("DETAILS_REFRESH") != "1":
+                entries[eid]["title"] = clean_title(it["title"])  # adapters may improve titles without refetching
                 n_ok += 1
                 continue
             if BUDGET and time.time() - START > BUDGET:
@@ -1133,6 +1250,9 @@ def build(source_ids):
             n_ok += 1
             cat["entries"] = sorted(entries.values(), key=lambda x: x["id"])
             json.dump(cat, open(CATALOG, "w"), indent=1)
+        if not stopped and items and os.environ.get("DETAILS_PRUNE") == "1":
+            for gone in [k for k, v in entries.items() if v.get("source") == sid and k not in listed]:
+                del entries[gone]  # the owner no longer lists it, or a filter now excludes it
         report[sid] = f"{n_ok} of {len(items)} details done, {n_prev} new previews" + (" (time budget reached; run again to continue)" if stopped else "")
         if stopped:
             break
@@ -1187,6 +1307,11 @@ def scout(urls):
 if __name__ == "__main__":
     if sys.argv[1:2] == ["--scout"]:
         scout(sys.argv[2:])
+    elif sys.argv[1:2] == ["--scout-book"]:
+        try:
+            scout_book(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 3)
+        except Exception as ex:
+            print(f"ERR {type(ex).__name__}: {str(ex)[:200]}")
     elif sys.argv[1:2] == ["--reclassify"]:
         reclassify()
     else:

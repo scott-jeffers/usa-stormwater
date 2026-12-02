@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.13 — 2026-12-02: Design library: generic book collector and 8 new publishers
+
+Adds a configurable collector for combined standard-detail PDFs (bookmarks or a printed index), honours <base href> on listing pages, and catalogues Tulsa OK, Reno NV, Portsmouth NH, Gresham OR, Sumner WA, Yakima WA, Draper UT and Springville UT. 1,914 detail sheets from 54 publishers in 23 states and DC.
+
 ## 2026.12.12 — 2026-12-02: generic collector and 11 city publishers (1,793 detail sheets)
 
 - **A generic collector** reads any agency page that lists its details as links ("D-12 Flared End Section (PDF)"), configured per publisher in `data/details/sources.json`, with a scout mode (`collect.py --scout URL`) to test candidate pages. It skips non-drawing documents (manuals, checklists, forms) and non-stormwater sheets (water, sanitary sewer, lighting, sidewalks, curb ramps).

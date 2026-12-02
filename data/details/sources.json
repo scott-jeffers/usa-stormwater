@@ -1212,6 +1212,202 @@
      "https://www.cabq.gov/planning/development-review-services/design-review-construction-forms"
     ]
    }
+  },
+  {
+   "id": "tulsa",
+   "name": "City of Tulsa Standard Details (stormwater)",
+   "owner": "City of Tulsa, Oklahoma",
+   "kind": "city",
+   "state": "OK",
+   "url": "https://cityoftulsa.org/government/departments/public-works/engineering-services/standard-details-22-x-34/",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "exclude": "speed hump|pavement standard|alley",
+    "pages": [
+     "https://cityoftulsa.org/government/departments/public-works/engineering-services/standard-details-22-x-34/"
+    ],
+    "prefix": "^7\\d\\d[A-Z]?$"
+   }
+  },
+  {
+   "id": "reno",
+   "name": "City of Reno Standard Details for Public Works Construction (drainage)",
+   "owner": "City of Reno, Nevada",
+   "kind": "city",
+   "state": "NV",
+   "url": "https://reno.gov/government/departments/public-works/engineering-standards/construction-standard-details.php",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "exclude": "water / sewer|sewer separation|valley gutter|trench patch|tree well",
+    "pages": [
+     "https://reno.gov/government/departments/public-works/engineering-standards/construction-standard-details.php"
+    ]
+   }
+  },
+  {
+   "id": "portsmouth-nh",
+   "name": "City of Portsmouth Standard Details (drainage)",
+   "owner": "City of Portsmouth, New Hampshire",
+   "kind": "city",
+   "state": "NH",
+   "url": "https://www.portsmouthnh.gov/node/722971",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "numbered": true,
+    "exclude": "^(W|S|SS)-",
+    "pages": [
+     "https://www.portsmouthnh.gov/node/722971"
+    ]
+   }
+  },
+  {
+   "id": "gresham",
+   "name": "City of Gresham Public Works Standards, stormwater details (2026)",
+   "owner": "City of Gresham, Oregon",
+   "kind": "city",
+   "state": "OR",
+   "url": "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/public-works-standards/2026-standard-details---stormwater.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/public-works-standards/2026-standard-details---stormwater.pdf",
+    "mode": "outline",
+    "re": "^(?P<num>\\d{3}[A-Z]?)\\s*-\\s*(?P<title>.+?)\\.*$",
+    "filter": false,
+    "max_pages": 1
+   }
+  },
+  {
+   "id": "sumner",
+   "name": "City of Sumner storm details (Appendix C, 2026)",
+   "owner": "City of Sumner, Washington",
+   "kind": "city",
+   "state": "WA",
+   "url": "https://sumnerwa.gov/wp-content/uploads/2026/05/Appendix-C-Storm-Details-20260513.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://sumnerwa.gov/wp-content/uploads/2026/05/Appendix-C-Storm-Details-20260513.pdf",
+    "mode": "toc",
+    "toc": [
+     1,
+     1
+    ],
+    "re": "^\\s*(?P<num>SD5-\\d+)(?:\\s*\\(1 OF \\d\\))?\\s{2,}(?P<title>(?!NOT USED).+?)\\s*$",
+    "locate": "outline",
+    "filter": false,
+    "max_pages": 2
+   }
+  },
+  {
+   "id": "draper",
+   "name": "Draper City storm drainage system standard details (2025)",
+   "owner": "Draper City, Utah",
+   "kind": "city",
+   "state": "UT",
+   "url": "https://www.draperutah.gov/media/wjyfbfd2/storm-drainage-system-standard-details.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.draperutah.gov/media/wjyfbfd2/storm-drainage-system-standard-details.pdf",
+    "mode": "toc",
+    "toc": [
+     1,
+     1
+    ],
+    "re": "(?P<title>[A-Z][A-Z0-9 /&,()'\\\"-]+?)\\.{3,}\\s*(?P<num>SD-\\d+)",
+    "multi": true,
+    "locate": "outline",
+    "filter": false,
+    "max_pages": 2
+   }
+  },
+  {
+   "id": "yakima",
+   "name": "City of Yakima storm drainage details",
+   "owner": "City of Yakima, Washington",
+   "kind": "city",
+   "state": "WA",
+   "url": "https://www.yakimawa.gov/services/engineering/drainage",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.yakimawa.gov/services/engineering/drainage"
+    ],
+    "prefix": "^D\\d"
+   }
+  },
+  {
+   "id": "springville",
+   "name": "Springville City standard drawings (storm drain)",
+   "owner": "Springville City, Utah",
+   "kind": "city",
+   "state": "UT",
+   "url": "https://www.springvilleutah.gov/public-works/?p=4902",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.springvilleutah.gov/public-works/?p=4902"
+    ],
+    "prefix": "^SD-",
+    "include": "."
+   }
   }
  ]
 }
