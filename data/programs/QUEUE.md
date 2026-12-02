@@ -11,7 +11,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 2 | trash_capture | todo | 4 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
 | 3 | funding | todo | 4 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 3 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
-| 5 | salt_reduction | todo | 0 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
+| 5 | salt_reduction | todo | 3 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
 | 6 | gi_retrofits | todo | 0 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
 | 7 | incentives | todo | 1 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
 | 8 | buyouts | todo | 0 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
@@ -29,6 +29,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **trash_capture (2026-12-02, 4 records):** SF Bay MRP, LA River/Ballona, statewide California costs and Prince George's are in. Still wanted: a city-level device program with costs (San Jose, Oakland, Los Angeles), DC's Anacostia results and trap tonnage, Baltimore's trash wheels (waterfrontpartnership.org reports), and any study of bag or foam bans on stormwater trash.
 - **funding (2026-12-02, 3 records):** national and North Carolina fee surveys are in. Still wanted: newer WKU and Black & Veatch editions, how a utility was set up and survived a challenge (Philadelphia parcel billing, Charlotte, a small town), credit programs that changed behavior, and EPA's stormwater funding case studies.
 - **private_bmp_maintenance (2026-12-02, 3 records):** a field survey (Baltimore region), a records study (Washington) and an inspection program (Fairfax). Still wanted: inspection results with pass/fail rates from a county program (Montgomery MD, Charlotte, Austin), enforcement and maintenance-agreement approaches, and the University of Minnesota pond studies once published.
+- **salt_reduction (2026-12-02, 3 records):** Minnesota, Madison and New Hampshire. Still wanted: a measured before-and-after chloride study tied to a program, Clear Roads research on equipment savings, and liability-relief laws in other states (Minnesota, Vermont bills).
 
 ## Rules for each batch
 
