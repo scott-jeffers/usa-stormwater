@@ -1,0 +1,309 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "City of Memphis and Shelby County",
+    "jurisdiction_level": "municipality",
+    "state_code": "TN",
+    "document_title": "Memphis/Shelby County Stormwater Management Manual",
+    "version_or_edition": "Third Edition (SWMM 3.0)",
+    "adoption_or_effective_date": null,
+    "last_revised_date": "2024-11-07",
+    "relationship_to_state_manual": "independent"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      2,
+      5,
+      10,
+      25,
+      50,
+      100,
+      500
+    ],
+    "water_quality_volume_method": "No local water quality volume; treatment follows the TDEC MS4 permit and the TDEC Tennessee Permanent Stormwater Management and Design Guidance Manual. The Third Edition requires no water quality treatment beyond what TDEC requires.",
+    "peak_flow_calculation_method": [
+      "Rational method for subbasins of 10 acres or less (required for street drainage, pipe drains and road ditches)",
+      "Unit hydrograph (NRCS TR-55 dimensionless, kinematic wave) for larger subbasins and for routing",
+      "NRCS Type II 24-hour distribution or HEC-HMS frequency storm; NOAA Atlas 14 rainfall only",
+      "Modified rational method prohibited",
+      "Post-construction peak outflow not to exceed pre-construction for the 2- through 100-year storms (25-year active event)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "WinTR-55",
+      "HEC-HMS",
+      "EPA SWMM",
+      "HydroCAD",
+      "Civil 3D",
+      "StormCAD",
+      "HEC-RAS"
+    ],
+    "approved_bmp_categories": [
+      "Detention ponds",
+      "Retention (wet) ponds",
+      "Underground detention",
+      "Rain gardens (standard, wet, zoned topography)",
+      "Permeable pavement",
+      "Green roofs",
+      "Grass swales",
+      "TDEC water quality riparian buffers"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "Memphis/Shelby County Stormwater Management Manual",
+      "page_or_section": "Cover; PDF p. 1"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Third Edition",
+      "page_or_section": "Cover; PDF p. 1"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "November 7, 2024",
+      "page_or_section": "Cover; PDF p. 1"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "The Third Edition SWMM was adopted by the City of Memphis (the City) and Shelby",
+      "page_or_section": "Executive Summary; PDF p. 3"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "TDEC Tennessee Permanent Stormwater Management and Design Guidance Manual and the TDEC Rules and Regulations govern designing, building, and maintaining a storage",
+      "page_or_section": "§8.3.1; PDF p. 110"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Storage structures shall be designed so that post-construction peak outflows do not exceed pre-construction peak outflows at the project boundary for the return periods",
+      "page_or_section": "§8.6, Table 8.2; PDF p. 111"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Table 8.2: Return Periods for Storage Structures Item 1 2 5 10 25 50 100 500",
+      "page_or_section": "§8.6, Table 8.2; PDF p. 111"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Scour event-scour depth",
+      "page_or_section": "§10, Table 10.2 (500-year scour event); PDF p. 129"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Sets the 25-year event as the lowest return period for the active system.",
+      "page_or_section": "Summary of Significant Technical Changes; PDF p. 5"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Water Quality Treatment Volume as detailed in the TDEC MS4 permit, as applicable.",
+      "page_or_section": "§2.8.5.1; PDF p. 51"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Requires no water quality treatment other than that required by TDEC.",
+      "page_or_section": "Summary of Significant Technical Changes; PDF p. 5"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The rational method may be used for a subbasin having a drainage area of 10 acres",
+      "page_or_section": "§4.6.5.4; PDF p. 69"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The modified rational method shall not be used to develop a hydrograph.",
+      "page_or_section": "§4.10.4.4; PDF p. 75"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "USDA-NRCS Type-2 storm distribution",
+      "page_or_section": "§4.10.4.8; PDF p. 76"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "NOAA Atlas-14 shall be the only source of frequency rainfall values used for return",
+      "page_or_section": "§4.10.2.1; PDF p. 73"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Table 4.1 lists some of the acceptable softwares for hydrologic modeling and design.",
+      "page_or_section": "§4.4, Table 4.1; PDF p. 66"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Three types of rain garden are acceptable to the City and County:",
+      "page_or_section": "§11.5.2.1; PDF p. 138"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "A permeable pavement is a low impact type of TDEC stormwater control measure",
+      "page_or_section": "§11.5.3.1; PDF p. 139"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "A green roof is a low impact type TDEC stormwater control measure acceptable to the",
+      "page_or_section": "§11.5.4.1; PDF p. 141"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "As shown in Figure 8.1, storage structures are either ponds or underground structures.",
+      "page_or_section": "§8.1; PDF p. 109"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "A permeable pavement shall not be installed at a location where the wet season shallow water table is less than 24 inches below the contact between the base material and the foundation soil.",
+      "page_or_section": "§11.5.3.5; PDF p. 140"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "The maximum depth of the pool at normal pool elevation shall be 12 feet.",
+      "page_or_section": "§8.10.3; PDF p. 118"
+    },
+    {
+      "field": "design_parameters.practice_mentions.bioretention",
+      "excerpt": "A rain garden is a TDEC stormwater control measure acceptable to the City and",
+      "page_or_section": "§11.5.2.1; PDF p. 138"
+    },
+    {
+      "field": "design_parameters.practice_mentions.permeable_pavement",
+      "excerpt": "Permeable pavement materials acceptable to the City and County include:",
+      "page_or_section": "§11.5.3.3; PDF p. 139"
+    },
+    {
+      "field": "design_parameters.practice_mentions.green_roof",
+      "excerpt": "A green roof designed to perform a water quality function required by TDEC shall",
+      "page_or_section": "§11.5.4.1; PDF p. 141"
+    },
+    {
+      "field": "design_parameters.practice_mentions.swale",
+      "excerpt": "A grass swale designed to perform a water quality function required by TDEC shall",
+      "page_or_section": "§11.5.1.1; PDF p. 137"
+    },
+    {
+      "field": "design_parameters.practice_mentions.wet_pond",
+      "excerpt": "Documentation of a retention pond design shall be the same as that for a detention pond",
+      "page_or_section": "§8.7.3; PDF p. 113"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_notes": "Third Edition replaces the 2007 Second Edition (record memphis-tn). The PDF gives no effective date; the City of Memphis Engineering web page says the previous volumes no longer apply to projects submitted after January 31, 2025. Water quality sizing is deferred entirely to TDEC, so WQ fields are null. Software list is Table 4.1 plus Table 8.1 (\"acceptable\", not required). Return-period columns read from the PDF layout (pdftotext -layout). Design-storm purposes come from the automated sentence matcher (qa:storms); this manual sets most return periods in tables, so it misses that Table 8.2 requires peak control for the 2- through 100-year storms (25-year active event, 100-year passive event).",
+    "fields_not_found": [
+      "document_metadata.adoption_or_effective_date"
+    ]
+  },
+  "source": {
+    "document_url": "https://engineering.memphistn.gov/wp-content/uploads/2024/11/SWMM-Final.pdf",
+    "landing_page_url": "https://engineering.memphistn.gov/roadway-drainage-design/memphis-shelby-county-stormwater-management-manual-swmm/",
+    "retrieved_at": "2026-12-02T23:04:26.266Z",
+    "original_filename": "memphis-tn-2024.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": 144,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "practice_mentions": [
+      "bioretention",
+      "green_roof",
+      "permeable_pavement",
+      "swale",
+      "wet_pond"
+    ],
+    "enriched_at": "2026-12-02T23:04:26.266Z",
+    "enrich_model": "claude-opus-5-5 (manual read)",
+    "enrich_notes": "SHWT separation of 24 in applies to permeable pavement (wet season shallow water table below base/subgrade contact). Retention pond normal pool max depth 12 ft (144 in), average under 6 ft, 15% of fringe under 1.5 ft. Detention pond max pool depth 10 ft. No drawdown time, WQ depth, media depth or infiltration rate is set locally; TDEC's manual governs SCM sizing.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ],
+    "value_qualifiers": {
+      "permanent_pool_depth_inches": "max",
+      "shwt_separation_inches": "min"
+    },
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "flood",
+          "conveyance"
+        ],
+        "quote": "The channel section can convey the 10-year event entirely within the channel section while satisfying the requirements for freeboard and superelevation.",
+        "page": 86
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 500,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      }
+    ]
+  }
+}

@@ -1,24 +1,24 @@
 # Evidence QA report
 
-Generated: 2026-11-18T18:04:21.826Z by `npm run qa:evidence`
+Generated: 2026-12-02T23:04:29.492Z by `npm run qa:evidence`
 
 Strict check: each excerpt must appear in the source manual (exact, or a close
 in-order match with **every number identical**), and each extracted number must
 be stated in its own excerpt.
 
-## Records (356)
+## Records (357)
 
 | Status | Count |
 |--------|------:|
-| Passed | 199 |
+| Passed | 200 |
 | Warnings only | 157 |
 | Failed (excerpt not in source) | 0 |
 
-## Excerpts (5279)
+## Excerpts (5306)
 
 | Result | Count | Share |
 |--------|------:|------:|
-| Exact | 4958 | 93.9% |
+| Exact | 4985 | 94.0% |
 | Close match, numbers identical | 316 | 6.0% |
 | Can't check: PDF text lost the numbers | 5 | 0.1% |
 | … of which checked by eye on the page image (`data/qa/visual-checks.json`) | 5 | 0.1% |
