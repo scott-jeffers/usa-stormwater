@@ -191,6 +191,12 @@ TYPES = [
     ("green_street", r"tree grate"),
     ("frame_grate", r"grate detail|structure cover|sewer cover"),
     ("erosion_control", r"stone filter|mulch blanket"),
+    ("subsurface_infiltration", r"roof infiltration"),
+    ("end_section", r"terminal section|beveled end|embankment protector"),
+    ("erosion_control", r"filter sock|seeding|slope protection"),
+    ("swale", r"\bchutes?\b"),
+    ("disconnection", r"roof drain"),
+    ("culvert", r"concrete connections|ctx adapter|trench dam|adjacent to basements"),
 ]
 
 
@@ -1083,7 +1089,7 @@ def smart_title(t: str) -> str:
     out = []
     for i, w in enumerate(t.split()):
         core = re.sub(r"[^A-Za-z]", "", w)
-        if re.fullmatch(r"[IVX]{1,4}", core) or re.fullmatch(r"[A-Z]{1,2}\d.*|\d.*", w) or core in {"RCP", "CMP", "HDPE", "PVC", "ADA", "BMP", "LID", "GSI", "DI", "CB", "MH", "ODOT", "WSDOT", "APWA", "DDA", "ESC", "SESC", "MS4", "TSS"}:
+        if re.fullmatch(r"\([A-Z]{2,6}\)[.,]?", w) or re.fullmatch(r"[IVX]{1,4}", core) or re.fullmatch(r"[A-Z]{1,2}\d.*|\d.*", w) or core in {"RCP", "CMP", "HDPE", "PVC", "ADA", "BMP", "LID", "GSI", "DI", "CB", "MH", "ODOT", "WSDOT", "APWA", "DDA", "ESC", "SESC", "MS4", "TSS"}:
             out.append(w)
         elif i and core.lower() in small:
             out.append(w.lower())
@@ -1096,6 +1102,18 @@ def smart_title(t: str) -> str:
 # One combined PDF of standard details. Sheets come from the PDF bookmarks ("mode": "outline")
 # or from an index printed in the book ("mode": "toc"), placed either by finding each sheet number
 # in a page's title block ("locate": "tail") or by counting pages after the index ("locate": "order").
+
+class _JoinedMatch:
+    """A regex match whose title is prefixed by the index line before it (titles that wrap onto two lines)."""
+    def __init__(self, m, prefix):
+        self.m, self.prefix = m, prefix
+
+    def group(self, name):
+        return self.prefix + " " + self.m.group(name) if name == "title" else self.m.group(name)
+
+    def __bool__(self):
+        return True
+
 
 def ad_gbook(sid: str):
     src = SOURCES[sid]
@@ -1117,6 +1135,7 @@ def ad_gbook(sid: str):
         a, b = cfg["toc"]
         seen, keys, counts = set(), {}, {}
         only = re.compile(cfg["num_only"]) if cfg.get("num_only") else None
+        prev_line = ""
         for t in page_texts(path, a, b):
             pending = None
             for line in t.splitlines():
@@ -1129,9 +1148,16 @@ def ad_gbook(sid: str):
                         found.append((pending, re.sub(r"\s+", " ", line).strip(" .-"), None))
                     pending = None
                     continue
-                for m in rx.finditer(line) if cfg.get("multi") else [rx.match(line)]:
+                ms = list(rx.finditer(line)) if cfg.get("multi") else [rx.match(line)]
+                if cfg.get("join_prev") and not any(ms):
+                    prev_line = line.strip() if re.match(r"^\s{2,}\S", line) else ""
+                    continue
+                joined, prev_line = prev_line, ""
+                for m in ms:
                     if m and m.group("num").strip() not in seen:
                         nu = m.group("num").strip()
+                        if cfg.get("join_prev") and joined:
+                            m = _JoinedMatch(m, joined)
                         seen.add(nu)
                         gi = rx.groupindex
                         if "key" in gi:
@@ -1150,6 +1176,33 @@ def ad_gbook(sid: str):
                 found = [(nu, re.sub(r"^\S+\s+", "", otitle.get(pages.get(nu), "x " + ti)), pages.get(nu)) for nu, ti, _ in found]
             else:
                 found = [(nu, ti, pages.get(nu)) for nu, ti, _ in found]
+        elif cfg.get("locate") == "sections":
+            # The book is split into sections that start at top-level bookmarks; sheets run in index order within each.
+            skey = re.compile(cfg.get("section_key", r"^(\d{3})"))
+            starts = [(skey.match(t).group(1), pg) for d, t, pg in ol if d == 0 and skey.match(t)]
+            placed = {}
+            for k, (sec, pg0) in enumerate(starts):
+                pg1 = (starts[k + 1][1] - 1) if k + 1 < len(starts) else n
+                items = [nu for nu, _, _ in found if skey.match(nu) and skey.match(nu).group(1) == sec]
+                if not items:
+                    continue
+                if len(items) == pg1 - pg0 + 1:
+                    placed.update({nu: pg0 + i for i, nu in enumerate(items)})
+                    continue
+                texts = page_texts(path, pg0, pg1)
+                cur = pg0
+                for i, nu in enumerate(items):
+                    hit = None
+                    for pg in range(cur, pg1 + 1):
+                        z = texts[pg - pg0][-cfg.get("tail", 1500):]
+                        if re.search(r"(?<![\w.-])" + re.escape(nu) + r"(?![\w.]|-\d)", z):
+                            hit = pg
+                            break
+                    if hit is None:
+                        hit = cur if i == 0 else min(pg1, cur)
+                    placed[nu] = hit
+                    cur = hit + 1
+            found = [(nu, ti, placed.get(nu)) for nu, ti, _ in found]
         elif cfg.get("locate", "tail") == "order":
             pg, placed = cfg["start"], []
             for nu, ti, _ in found:
@@ -1162,10 +1215,14 @@ def ad_gbook(sid: str):
             texts = page_texts(path, b + 1, n)
             for i, t in enumerate(texts, start=b + 1):
                 zone = t[-tail:] if tail else t
-                for nu, _, _ in found:
-                    if nu not in first and re.search(r"(?<![A-Za-z0-9.-])" + re.escape(nu) + r"(?![0-9A-Za-z.]|-\d)", zone):
-                        first[nu] = i
+                hits = [nu for nu, _, _ in found if re.search(r"(?<![A-Za-z0-9.-])" + re.escape(nu) + r"(?![0-9A-Za-z.]|-\d)", zone)]
+                if len(hits) > cfg.get("max_hits", 3):
+                    continue  # an index or divider page lists many sheets
+                for nu in hits:
+                    first.setdefault(nu, i)
             found = [(nu, ti, first.get(nu)) for nu, ti, _ in found]
+    if os.environ.get("DETAILS_DEBUG"):
+        print("index entries", len(found), "placed", sum(1 for f in found if f[2]), "unplaced", [f[0] for f in found if not f[2]][:30])
     found = sorted([f for f in found if f[2]], key=lambda f: f[2])
     out = []
     for j, (nu, ti, pg) in enumerate(found):

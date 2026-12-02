@@ -1550,6 +1550,89 @@
     "max_pages": 2,
     "exclude": "pavement cuts|sidewalk|driveway|camera|sign"
    }
+  },
+  {
+   "id": "dublin-oh",
+   "name": "City of Dublin Standard Construction Drawings (storm and erosion control, 2026)",
+   "owner": "City of Dublin, Ohio",
+   "kind": "city",
+   "state": "OH",
+   "url": "https://dublinohiousa.gov/alpha/wp-content/uploads/2026/03/City-of-Dublin-Standard-Construction-Drawings-March-2026.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://dublinohiousa.gov/alpha/wp-content/uploads/2026/03/City-of-Dublin-Standard-Construction-Drawings-March-2026.pdf",
+    "mode": "toc",
+    "toc": [
+     2,
+     5
+    ],
+    "re": "^\\s*(?P<num>[A-Z]{2,4}-\\d{2}[A-Z]?)\\s+(?P<title>.+?)\\s{2,}\\d+\\s+\\d{1,2}/\\d{1,2}/\\d{4}",
+    "locate": "outline",
+    "max_pages": 3,
+    "exclude": "^(WTR|SAN|STL|SIG|TRF)-|bridge street district (brick|granite|typical street)"
+   }
+  },
+  {
+   "id": "washougal",
+   "name": "City of Washougal Engineering Standards Details: Drainage",
+   "owner": "City of Washougal, Washington",
+   "kind": "city",
+   "state": "WA",
+   "url": "https://cityofwashougal.us/295/Drainage",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://cityofwashougal.us/295/Drainage"
+    ],
+    "include": ".",
+    "keep_docs": false
+   }
+  },
+  {
+   "id": "mdt",
+   "name": "Montana DOT Detailed Drawings (drainage sections, January 2026)",
+   "owner": "Montana Department of Transportation",
+   "kind": "state_dot",
+   "state": "MT",
+   "url": "https://mdt.mt.gov/business/contracting/detailed-drawings.aspx",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State DOT standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://mdt.mt.gov/other/webdata/external/const/detailed_drawings/2026/Detailed-Drawings-Effective-January-15-2026.pdf",
+    "page": "https://mdt.mt.gov/business/contracting/detailed-drawings.aspx",
+    "mode": "toc",
+    "toc": [
+     2,
+     11
+    ],
+    "re": "^\\s{2,}(?P<title>\\S.*?)\\s{3,}(?P<num>\\d{3}-\\d{2}[A-Z]?)\\s*$",
+    "locate": "sections",
+    "tail": 1500,
+    "include": "^(203-20|552-|603-|604-|610-|613-|615-)",
+    "max_pages": 2,
+    "exclude": "stockpass|underpass|sanitary|cattle",
+    "join_prev": true
+   }
   }
  ]
 }
