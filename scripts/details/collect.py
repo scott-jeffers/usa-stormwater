@@ -114,7 +114,13 @@ TYPES = [
     ("green_street", r"curb extension|street tree|stormwater tree|green street|bumpout|carriage walk|tree trench|stormwater trench|tree pit|drop-in"),
     ("soil_amendment", r"soil quality|soil amendment|amend in place|compost amended"),
     ("infiltration_misc", r"infiltration column|infiltration practice"),
-    ("frame_grate", r"safety grates?|bicycle-safe grate|beehive grate"),
+    ("frame_grate", r"safety grates?|bicycle-safe grate|beehive grate|manhole covers?|frame and cover|covers? details"),
+    ("swale", r"paved waterway"),
+    ("subsurface_infiltration", r"leaching basin|leaching pit"),
+    ("frame_grate", r"bar grate|cascade grate"),
+    ("erosion_control", r"turbidity barrier|tracking pad"),
+    ("culvert", r"concrete collars?"),
+    ("end_section", r"metal end\b"),
     ("underdrain", r"edgedrain"),
     ("catch_basin", r"cast basins|drain basin"),
     ("green_street", r"tree well"),
@@ -862,7 +868,43 @@ def ad_mwrd():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd}
+def ad_wisdot():
+    page = "https://wisconsindot.gov/Pages/doing-bus/eng-consultants/cnslt-rsrces/rdwy/sdd.aspx"
+    toc = "https://wisconsindot.gov/rdwy/sdd/sd-00-00toc.pdf"
+    path = book("wisdot", toc, "toc.pdf")
+    out = []
+    for line in "\n".join(page_texts(path, 1, 40)).splitlines():
+        m = re.match(r"^\s*(8)([A-H])(\d+)\s{2,}(\S.+?)\s*$", line)
+        if not m:
+            continue
+        num = f"{m.group(1)}{m.group(2)}{m.group(3)}"
+        url = f"https://wisconsindot.gov/rdwy/sdd/sd-08{m.group(2).lower()}{int(m.group(3)):02d}.pdf"
+        if any(e["number"] == num for e in out) or re.search(r"curb ramp", m.group(4), re.I):
+            continue
+        out.append({"number": num, "title": m.group(4).strip(), "page_url": page, "files": [{"url": url, "format": "pdf"}], "drainage": True})
+    return out
+
+
+def ad_massdot():
+    page = "https://www.mass.gov/lists/construction-details"
+    s = text_of(fetch(page))
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S):
+        cells = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)
+        if len(cells) < 2:
+            continue
+        m = re.search(r'href="([^"]+\.pdf)"[^>]*>\s*(\d{3}\.\d\.\d+)\s*<', cells[0])
+        if not m:
+            continue
+        num, title = m.group(2), html.unescape(re.sub(r"<[^>]+>", "", cells[1])).strip()
+        sec = int(num.split(".")[0])
+        if not (200 <= sec < 300 or (100 <= sec < 200 and re.search(r"erosion|sediment|silt|compost|straw|check dam|hay|mulch|turf|seed", title, re.I))):
+            continue
+        out.append({"number": num, "title": title, "page_url": page, "files": [{"url": html.unescape(m.group(1)), "format": "pdf"}], "drainage": True})
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
@@ -979,6 +1021,8 @@ def reclassify():
         if e["source"] == "mndot" and re.match(r"^8\d{3}$", e.get("number") or ""):
             continue  # traffic and railing plates, not drainage
         if e["source"] == "gdot" and re.match(r"^(ITS|TS)-", e.get("number") or ""):
+            continue
+        if e["source"] == "wisdot" and re.search(r"curb ramp", e["title"], re.I):
             continue
         e["title"] = clean_title(e["title"])
         if not e.get("type_fixed"):

@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.10 — 2026-12-02: Wisconsin DOT and MassDOT (1,512 detail sheets)
+
+- **Wisconsin DOT:** 35 Standard Detail Drawings from Group 8, Drainage (catch basins, manholes, inlets, covers, curb and gutter at inlets, endwalls, edgedrains, erosion control such as turbidity barriers and tracking pads). Curb ramp sheets in the same group are left out.
+- **MassDOT:** 43 current Construction Standard Details from Section 200, Drainage (catch basins and tubs, manholes, leaching basins, frames, hook lock grates, hoods, collars, pipe ends, subdrains, paved waterways), plus erosion control details from Section 100.
+- The library now holds 1,512 detail sheets from 33 publishers in 17 states and DC.
+
 ## 2026.12.9 — 2026-12-02: Oregon DOT and Chicago MWRD (1,434 detail sheets)
 
 - **Oregon DOT:** 107 current standard drawings and details: the RD300 drainage series (pipe bedding, inlets, manholes, end slopes, slotted drains, field markers), the RD1000 temporary erosion and sediment control series, and the hydro and environmental details (water quality outlet structures, bio-engineered slopes, live stakes, coir rolls, large woody debris, fish passage). The drawing pages load their lists with JavaScript, so the collector reads the same lists from the site's data feed.
