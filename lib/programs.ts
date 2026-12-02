@@ -80,6 +80,14 @@ export const METRICS = {
     question: "What does one pass of a street sweeper cost per curb mile?",
     note: "Cost of one pass per curb mile. Sources differ on what is included (contract rate, or equipment only without labor), noted on each point.",
   },
+  catch_basin_cost: {
+    label: "Catch basin cleaning cost per basin",
+    unit: "$/basin",
+    dollars: true,
+    scale: "linear",
+    question: "What does it cost to clean a catch basin?",
+    note: "Cost per catch basin, either per cleaning or per year of inspection and cleaning, as noted on each point.",
+  },
   phosphorus_reduction_pct: {
     label: "Phosphorus reduction from sweeping and leaf collection",
     unit: "%",

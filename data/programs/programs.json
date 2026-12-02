@@ -562,7 +562,31 @@
         "date": "2026-12-02",
         "notes": "All seven figures confirmed; the organic-compound count was re-cited to Sec. 3.6, p. 35."
       },
-      "added": "2026-12-02"
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "catch_basin_cost",
+          "label": "San Diego, manual cleaning, per cleaning",
+          "value": 35,
+          "dollar_year": 2012,
+          "basis": "stated",
+          "cite": {
+            "source": "sd-2012",
+            "at": "Sec. 4.3, pp. 37–38"
+          }
+        },
+        {
+          "metric": "catch_basin_cost",
+          "label": "San Diego, vacuum truck, per cleaning",
+          "value": 50,
+          "dollar_year": 2012,
+          "basis": "stated",
+          "cite": {
+            "source": "sd-2012",
+            "at": "Sec. 4.3, pp. 37–38"
+          }
+        }
+      ]
     },
     {
       "id": "dc-catch-basin-crediting",
@@ -9681,6 +9705,337 @@
         "notes": "All figures confirmed; the sewer-area costs are the report's proportional share of the citywide totals."
       },
       "added": "2026-12-02"
+    },
+    {
+      "id": "montgomery-rainscapes-oig-review",
+      "title": "Montgomery County, Maryland: an audit of RainScapes rebates",
+      "summary": "Montgomery County paid more than $570,000 in RainScapes rebates for 120 home and business stormwater projects in FY2024 and processed them well, but its Inspector General found that 55 of 60 projects sampled had never been inspected in the three years after installation. The owner agreement has no enforcement terms, and barriers such as paying upfront keep low-income residents out.",
+      "kind": "program",
+      "topics": [
+        "incentives",
+        "private_bmp_maintenance"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Montgomery County",
+        "states": [
+          "MD"
+        ],
+        "level": "county"
+      },
+      "period": "2020–2024",
+      "driver": "Maryland MS4 permit restoration goals and the county's Water Quality Protection Charge",
+      "scale": "120 rebates in FY2024; about $51.5 million in Water Quality Protection Charge fees assessed in 2024",
+      "what_they_did": "The Department of Environmental Protection pays rebates for rain gardens, conservation landscaping, rain barrels, permeable pavement and tree planting on private property, and gives credits on the county's stormwater fee. The Office of the Inspector General sampled FY2023–24 rebate files and FY2020–21 projects to test documentation, inspections, maintenance enforcement and access.",
+      "cost": {
+        "summary": "Over $570,000 in rebates and $74,084 in fee credits in 2024.",
+        "figures": [
+          {
+            "label": "RainScapes rebates, FY2024",
+            "value": "120 rebates totaling over $570,000",
+            "cite": {
+              "source": "mc-oig-2025",
+              "at": "p. 1"
+            }
+          },
+          {
+            "label": "Water Quality Protection Charge credits, 2024",
+            "value": "$74,084",
+            "cite": {
+              "source": "mc-oig-2025",
+              "at": "p. 1"
+            }
+          },
+          {
+            "label": "Water Quality Protection Charge assessed, levy year 2024",
+            "value": "$51,538,128",
+            "cite": {
+              "source": "mc-oig-2025",
+              "at": "p. 1"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Sampled projects with no county inspection within three years",
+          "value": "55 of 60",
+          "cite": {
+            "source": "mc-oig-2025",
+            "at": "p. 3"
+          }
+        },
+        {
+          "label": "Rebate files with adequate documentation",
+          "value": "all 55 sampled",
+          "cite": {
+            "source": "mc-oig-2025",
+            "at": "p. 3"
+          }
+        },
+        {
+          "label": "Maintenance enforcement",
+          "value": "Owner agreement has no enforcement provisions; staff do not revoke fee credits for poor maintenance",
+          "cite": {
+            "source": "mc-oig-2025",
+            "at": "pp. 1, 3"
+          }
+        },
+        {
+          "label": "Barriers to participation",
+          "value": "Upfront payment, home ownership, need for professional help, English-only materials, application portal closures",
+          "cite": {
+            "source": "mc-oig-2025",
+            "at": "pp. 3–4"
+          }
+        }
+      ],
+      "lessons": [
+        "Budget for inspecting rebated practices; without it the county cannot show they still work.",
+        "Put maintenance terms with teeth in the owner agreement if the practice earns fee credits or permit credit.",
+        "Pay contractors directly and translate materials to open rebates to residents who cannot front the cost."
+      ],
+      "caveats": [
+        "An audit of process, not of how well the practices perform.",
+        "The county expects a triennial inspection program by FY2027; staff statements about credits are relayed, not tested."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "mc-oig-2025",
+          "title": "RainScapes Rewards Rebate Program (OIG Publication 25-05)",
+          "publisher": "Montgomery County Office of the Inspector General",
+          "date": "2025-01-21",
+          "url": "https://montgomerycountymd.gov/OIG/Resources/Files/PDF/IGActivity/FY2025/OIGPublication25-05.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "bioretention",
+          "permeable_pavement"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "dc-riversmart-homes",
+          "umd-incentive-transaction-costs",
+          "seattle-rainwise"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed (pp. 1–4)."
+      },
+      "added": "2026-12-02",
+      "metrics": []
+    },
+    {
+      "id": "wa-catch-basin-cost-study",
+      "title": "Western Washington: what catch basin inspection and cleaning costs",
+      "summary": "A King County study pooled records for about 141,000 catch basins from eight Western Washington permittees and found the median cost of inspecting and cleaning a basin is roughly $21 a year (average $45). More than 80% of basins did not need cleaning more often than the standard schedule, so data-driven, less frequent schedules could save money.",
+      "kind": "study",
+      "topics": [
+        "catch_basin_cleaning",
+        "program_costs"
+      ],
+      "evidence": "reported",
+      "place": {
+        "name": "Western Washington (WSDOT, King County, Seattle, Tacoma, Everett, Kent and others)",
+        "states": [
+          "WA"
+        ],
+        "level": "regional"
+      },
+      "period": "2011–2018",
+      "driver": "Phase I and II permit catch basin inspection schedules (annual and every two years)",
+      "scale": "Eight jurisdictions' catch basin records",
+      "what_they_did": "King County's Water and Land Resources Division built a database of permittees' catch basin inspection and maintenance records and surveyed permittees on costs and practices, for Washington's Stormwater Action Monitoring program.",
+      "cost": {
+        "summary": "About $21 per basin per year (median), $45 on average, for inspection and maintenance together.",
+        "figures": [
+          {
+            "label": "Annual inspection and maintenance cost per catch basin",
+            "value": "median about $21 (\"very approximate\"); average $45; range $0.30 to $290",
+            "cite": {
+              "source": "kc-cb-2018",
+              "at": "pp. 5, 14"
+            }
+          },
+          {
+            "label": "Savings after an asset management system (Pierce County)",
+            "value": "24% per catch basin",
+            "cite": {
+              "source": "kc-cb-2018",
+              "at": "p. 12"
+            }
+          }
+        ]
+      },
+      "results": [
+        {
+          "label": "Basins that did not need cleaning more often than the standard schedule",
+          "value": "more than 80% for most permittees (uncertain; to be confirmed)",
+          "cite": {
+            "source": "kc-cb-2018",
+            "at": "pp. 5, 11"
+          }
+        },
+        {
+          "label": "Alternative schedules in use",
+          "value": "Marysville four-year rotation; Federal Way 3- to 5-year rotation",
+          "cite": {
+            "source": "kc-cb-2018",
+            "at": "p. 14"
+          }
+        }
+      ],
+      "lessons": [
+        "Use your own inspection records to justify a longer cleaning cycle for basins that rarely fill.",
+        "Clean data is the limit: link records to asset IDs, record sump depth and drainage area.",
+        "An asset management system paid for itself in Pierce County."
+      ],
+      "caveats": [
+        "Costs combine inspection and cleaning and follow each permittee's own accounting.",
+        "Data quality kept the study from finding what drives sediment build-up."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "kc-cb-2018",
+          "title": "Using Western Washington Catch Basin Inspection and Maintenance Data to Predict Inspection Schedules and Identify Cost-Efficiencies (Jenée Colton)",
+          "publisher": "King County Water and Land Resources Division, for the Washington Department of Ecology (Stormwater Action Monitoring)",
+          "date": "2018-11",
+          "url": "https://www.ezview.wa.gov/Portals/_1962/Documents/SAM/CatchBasinCleaningStudyReport.pdf"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "wa-catch-basin-inspection",
+          "san-diego-catch-basin-pilot",
+          "dc-catch-basin-crediting"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed. The $21 median is described as very approximate, and the 80% finding as uncertain."
+      },
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "catch_basin_cost",
+          "label": "Western Washington median, per year (inspection and cleaning)",
+          "value": 21,
+          "low": 0.3,
+          "high": 290,
+          "dollar_year": 2018,
+          "basis": "stated",
+          "note": "Very approximate; bar shows the full range, average $45",
+          "cite": {
+            "source": "kc-cb-2018",
+            "at": "pp. 5, 14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "usgs-madison-weekly-street-cleaning-2023",
+      "title": "USGS, Madison: weekly street cleaning in fall cut phosphorus about 46%",
+      "summary": "In paired residential catchments in Madison, Wisconsin, weekly mechanical-broom sweeping plus leaf pile pickup every two weeks cut fall total phosphorus loads about 46% and dissolved phosphorus about 51% compared with an untreated catchment. Under heavy tree canopy, how clean the street is before a storm matters more than leaf pickup.",
+      "kind": "study",
+      "topics": [
+        "leaf_collection",
+        "street_sweeping"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "Madison, Wisconsin (two residential catchments)",
+        "states": [
+          "WI"
+        ],
+        "level": "municipality"
+      },
+      "period": "2020–2022",
+      "driver": "Wisconsin's municipal phosphorus TMDLs and crediting for leaf management",
+      "scale": "Two medium-density residential catchments",
+      "what_they_did": "USGS with Wisconsin DNR and the League of Wisconsin Municipalities sampled runoff from a test catchment (weekly mechanical-broom sweeping and biweekly leaf pile collection) and a control catchment with neither, in the falls of 2020 and 2021, after a calibration period in 2022 with no sweeping in either.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Fall total phosphorus load, test vs control",
+          "value": "46% lower",
+          "cite": {
+            "source": "usgs-ofr-2023-1061",
+            "at": "Abstract; Table 4"
+          }
+        },
+        {
+          "label": "Dissolved phosphorus",
+          "value": "51% lower",
+          "cite": {
+            "source": "usgs-ofr-2023-1061",
+            "at": "Abstract; Table 4"
+          }
+        },
+        {
+          "label": "Total nitrogen / dissolved nitrogen",
+          "value": "42% / 52% lower",
+          "cite": {
+            "source": "usgs-ofr-2023-1061",
+            "at": "Abstract; Table 4"
+          }
+        }
+      ],
+      "lessons": [
+        "Sweep weekly in fall where canopy is heavy; it is the street's condition before rain that counts.",
+        "Most fall phosphorus is dissolved and leaches from leaves on the pavement, so remove leaves before storms."
+      ],
+      "caveats": [
+        "Small sample (5 calibration and 10 treatment storms); differences judged at p ≤ 0.20, not 0.05.",
+        "Two catchments in one city; mechanical broom only."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "usgs-ofr-2023-1061",
+          "title": "Fall Contributions of Phosphorus and Nitrogen in Stormwater Runoff through Weekly Street Cleaning (OFR 2023-1061; Selbig and Stenehjem)",
+          "publisher": "U.S. Geological Survey",
+          "date": "2023-08-15",
+          "url": "https://pubs.usgs.gov/publication/ofr20231061/full"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "madison-leaf-removal-usgs",
+          "wisconsin-leaf-street-cleaning-usgs",
+          "chesapeake-street-cleaning-credits"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed. The report's Table 1 lists the tested scenario as completed in 2022, which conflicts with the text; this record follows the text."
+      },
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Measured: weekly broom sweeping and leaf pickup, Madison 2020–21",
+          "value": 46,
+          "basis": "stated",
+          "cite": {
+            "source": "usgs-ofr-2023-1061",
+            "at": "Abstract; Table 4"
+          }
+        }
+      ]
     }
   ]
 }
