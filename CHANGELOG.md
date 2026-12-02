@@ -6,7 +6,7 @@ Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest versi
 
 - **Wisconsin DOT:** 35 Standard Detail Drawings from Group 8, Drainage (catch basins, manholes, inlets, covers, curb and gutter at inlets, endwalls, edgedrains, erosion control such as turbidity barriers and tracking pads). Curb ramp sheets in the same group are left out.
 - **MassDOT:** 43 current Construction Standard Details from Section 200, Drainage (catch basins and tubs, manholes, leaching basins, frames, hook lock grates, hoods, collars, pipe ends, subdrains, paved waterways), plus erosion control details from Section 100.
-- The library now holds 1,512 detail sheets from 33 publishers in 17 states and DC.
+- The library now holds 1,512 detail sheets from 33 publishers in 15 states and DC.
 
 ## 2026.12.9 — 2026-12-02: Oregon DOT and Chicago MWRD (1,434 detail sheets)
 
