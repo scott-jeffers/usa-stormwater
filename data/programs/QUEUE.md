@@ -10,7 +10,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 1 | catch_basin_cleaning | done 2026-12-02 | 10 | MS4 annual reports (Baltimore City, Montgomery Co. MD, Fairfax Co. VA, Seattle SPU); MD MS4 accounting guidance; USGS and WI DNR catch basin studies; Minnesota Stormwater Manual |
 | 2 | trash_capture | done 2026-12-02 | 12 | SF Bay MRP permittee annual reports (San Jose, Oakland); LA River and Ballona Creek trash TMDLs; Anacostia trash TMDL (DC, MD); EPA Trash Free Waters projects; Baltimore Mr. Trash Wheel |
 | 3 | funding | done 2026-12-02 | 14 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
-| 4 | private_bmp_maintenance | todo | 7 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
+| 4 | private_bmp_maintenance | done 2026-12-02 | 16 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
 | 5 | salt_reduction | todo | 7 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
 | 6 | gi_retrofits | done 2026-12-02 | 11 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
 | 7 | incentives | todo | 7 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
@@ -65,6 +65,8 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **overnight I (2026-12-02):** added USGS SIR 2023-5104 (Vermont fall street cleaning credits toward Lake Champlain targets) and Ann Arbor's phosphorus fertilizer ordinance (28% less river phosphorus, from a news report; needs the paper). Wisconsin's yard waste survey (2007) gives no costs per ton; leaf collection cost data are still missing.
 - **overnight J (2026-12-02):** added DC Water's environmental impact bond (about 20% runoff reduction, Tier 2, no payment) and NEORSD's green infrastructure grants ($8.3 million, up to 26.3 million gallons a year). Buffalo's Rain Check (1,300-acre goal) and EPA's 2025 Buffalo case study give no cost per acre. Cost per greened acre from a CSO program's own budget is still the main gap for the Compare chart.
 - **flooding (2026-12-02, now 7):** added Atlanta's Historic Fourth Ward Park. NC State's real-time control pond retrofits (Wilson, Hendersonville) are being monitored but had no published results as of June 2026; revisit.
+
+- **private_bmp_maintenance (2026-12-02, done at 16):** added the Massachusetts CZM field review of 37 grant-funded BMPs (27% non-functional), Portland's 2018 audit of private facilities (8 of 15 discounted downspouts no longer disconnected), triennial inspection results from Anne Arundel (FY2023) and Carroll (FY2016) counties, Greensboro's private SCM inspections (FY2024–25) and the Minnesota pond treatment costs per pound of phosphorus (MN 2023-25 Appendix D). Evidence is moderate: counties report notices, rarely a pass/fail share, and only two field surveys (Baltimore region, Massachusetts) rate condition directly. Yakima County's 2021 Eastern Washington survey of inspection strategies was read but gives no inspection results. Maintenance escrow or bond programs with results were not found.
 
 ## Rules for each batch
 
