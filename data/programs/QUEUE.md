@@ -12,10 +12,10 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 | 3 | funding | todo | 8 | WKU stormwater utility survey; Black & Veatch stormwater utility survey; EPA stormwater funding case studies; Philadelphia parcel billing; credit programs |
 | 4 | private_bmp_maintenance | todo | 3 | County inspection program reports (Fairfax, Montgomery, Charlotte, Austin); Minnesota and Wisconsin studies of BMP condition; CWP guidance |
 | 5 | salt_reduction | todo | 3 | MPCA Smart Salting and the Twin Cities chloride TMDL; NH I-93 chloride TMDL; Madison WI; Clear Roads research |
-| 6 | gi_retrofits | todo | 4 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
-| 7 | incentives | todo | 5 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
+| 6 | gi_retrofits | todo | 7 | International BMP Database summaries; Philadelphia Green City Clean Waters reports; NYC DEP; Milwaukee MMSD; Seattle RainWise; WRF whole-life cost studies |
+| 7 | incentives | todo | 6 | DC RiverSmart Homes; Portland downspout disconnection; Milwaukee rain garden/barrel; Seattle RainWise; Philadelphia Rain Check |
 | 8 | buyouts | todo | 3 | OpenFEMA HMA data; Harris County Flood Control buyouts; Charlotte-Mecklenburg floodplain buyouts; Cedar Rapids; NRDC and Pew studies |
-| 9 | flooding | todo | 3 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
+| 9 | flooding | todo | 4 | Charlotte, Houston, Tulsa flood programs; Atlanta Proctor Creek; smart/real-time control (Optirtc case studies) |
 | 10 | program_costs | todo | 4 | State MS4 cost surveys (NC, VA, CA); EPA MS4 cost analyses; WEF Stormwater Institute MS4 needs assessment |
 | 11 | partnerships | todo | 3 | Prince George's County Clean Water Partnership; DC Stormwater Retention Credit market; Pennsylvania county-wide authorities |
 | 12 | idde | todo | 4 | CWP IDDE guidance; city IDDE program results (screened outfalls, discharges found, fixed) |
@@ -38,6 +38,7 @@ say so in the topic's note (a thin topic with a few honest records is fine).
 - **trash_capture (2026-12-02, now 7):** added San José bag ordinance, the national bag-policy study and Baltimore's trash wheels. Still wanted: a city device program with cost per acre (Oakland, Los Angeles), and DC's Anacostia trash results.
 - **funding (2026-12-02, now 8):** added the Pennsylvania Supreme Court West Chester ruling (charge is a tax) and EPA's New England fee-adoption study. Still wanted: newer national fee surveys, Philadelphia parcel billing, and how utilities in other states have survived legal challenges.
 - **idde (2026-12-02, now 4):** added Boston (with costs) and New York City. Still wanted: cost per outfall screened, a small-town IDDE program, and the CWP guidance's national benchmarks.
+- **gi_retrofits (2026-12-02, now 7):** added Seattle RainWise, the International BMP Database summary and Milwaukee MMSD. Still wanted: cost per greened acre or per gallon (Philadelphia Year 10 later sections, NYC DEP), long-term maintenance cost studies (WRF whole-life cost).
 
 ## Rules for each batch
 
