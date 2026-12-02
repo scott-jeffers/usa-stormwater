@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.14 — 2026-12-02: Design library: table-row listings, index-driven books, 5 new publishers
+
+The collector now reads sheet tables and repeated listing blocks, takes sheet placement from bookmarks or printed indexes (including page counts), and keeps titles current without refetching. Adds SC DES sediment control details, Denver wastewater (storm items), Ann Arbor MI, Addison TX and Pinellas County FL. 2,018 detail sheets from 59 publishers in 25 states and DC.
+
 ## 2026.12.13 — 2026-12-02: Design library: generic book collector and 8 new publishers
 
 Adds a configurable collector for combined standard-detail PDFs (bookmarks or a printed index), honours <base href> on listing pages, and catalogues Tulsa OK, Reno NV, Portsmouth NH, Gresham OR, Sumner WA, Yakima WA, Draper UT and Springville UT. 1,914 detail sheets from 54 publishers in 23 states and DC.

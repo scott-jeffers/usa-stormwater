@@ -1408,6 +1408,148 @@
     "prefix": "^SD-",
     "include": "."
    }
+  },
+  {
+   "id": "scdes-esc",
+   "name": "SC DES sediment control standard details (BMP Handbook Appendix H, 2025)",
+   "owner": "South Carolina Department of Environmental Services",
+   "kind": "state_agency",
+   "state": "SC",
+   "url": "https://des.sc.gov/sites/des/files/Documents/BOW/Stormwater/BMP/AppendixH.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "State agency standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://des.sc.gov/sites/des/files/Documents/BOW/Stormwater/BMP/AppendixH.pdf",
+    "mode": "toc",
+    "toc": [
+     2,
+     2
+    ],
+    "re": "^\\s*(?P<num>SC-\\d+[A-Z]?)\\s{2,}(?P<title>.+?)(?:\\s*\\((?P<pages>\\d+) Pages\\))?\\s*$",
+    "locate": "order",
+    "start": 3,
+    "filter": false,
+    "type": "erosion_control",
+    "max_pages": 3
+   }
+  },
+  {
+   "id": "denver-ww",
+   "name": "Denver Wastewater Standard Details (storm items, 2026)",
+   "owner": "City and County of Denver, Colorado",
+   "kind": "city",
+   "state": "CO",
+   "url": "https://www.denvergov.org/files/assets/public/v/1/doti/documents/standards/2026-wastewater_management_standard_detail_drawings.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.denvergov.org/files/assets/public/v/1/doti/documents/standards/2026-wastewater_management_standard_detail_drawings.pdf",
+    "mode": "toc",
+    "toc": [
+     3,
+     3
+    ],
+    "re": "(?<![\\w.-])(?P<key>\\d{1,2})\\s+(?P<num>S-\\d{3}[A-Z0-9.]*)\\s+(?P<title>[A-Z][A-Z0-9 ,&'\\\"./-]+)",
+    "locate": "outline",
+    "max_pages": 1,
+    "exclude": "water stop|shiplap",
+    "multi": true,
+    "title_from": "outline"
+   }
+  },
+  {
+   "id": "ann-arbor",
+   "name": "City of Ann Arbor Public Services Standard Details (storm and stormwater items, fall 2025)",
+   "owner": "City of Ann Arbor, Michigan",
+   "kind": "city",
+   "state": "MI",
+   "url": "https://www.a2gov.org/media/qmqdb4cd/article-12-standard-details-fall-2025.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://www.a2gov.org/media/qmqdb4cd/article-12-standard-details-fall-2025.pdf",
+    "mode": "outline",
+    "re": "^(?P<num>SD-[A-Z]{1,4}-\\d+[A-Z]?)\\s+(?P<title>.+)$",
+    "exclude": "SD-(W|MT|SN)-|COVER (WATER|SANITARY)|VALVE|SD-SW-",
+    "max_pages": 2
+   }
+  },
+  {
+   "id": "addison-tx",
+   "name": "Town of Addison Standard Construction Details: Storm Drainage (2022)",
+   "owner": "Town of Addison, Texas",
+   "kind": "city",
+   "state": "TX",
+   "url": "https://addisontx.gov/files/sharedassets/main/v/1/public-works/documents/stdet_drainage.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://addisontx.gov/files/sharedassets/main/v/1/public-works/documents/stdet_drainage.pdf",
+    "mode": "toc",
+    "toc": [
+     2,
+     2
+    ],
+    "re": "^\\s*(?P<title>[A-Z0-9\\\"'][^\\n]*?[A-Z)\\\"])\\s{3,}(?P<num>SD-D\\d{2})\\s*$",
+    "num_only": "(?P<num>SD-D\\d{2})",
+    "locate": "order",
+    "start": 3,
+    "max_pages": 1,
+    "exclude": "general notes are"
+   }
+  },
+  {
+   "id": "pinellas",
+   "name": "Pinellas County Standard Details (drainage and stormwater items, 2018)",
+   "owner": "Pinellas County, Florida",
+   "kind": "county",
+   "state": "FL",
+   "url": "https://pinellas.gov/wp-content/uploads/2021/11/std-details.pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "gbook": {
+    "url": "https://pinellas.gov/wp-content/uploads/2021/11/std-details.pdf",
+    "mode": "toc",
+    "toc": [
+     2,
+     4
+    ],
+    "re": "^\\s*(?P<num>\\d{4}[A-Z]?):\\s*(?P<title>.+?)\\s*$",
+    "locate": "tail",
+    "tail": 1500,
+    "max_pages": 2,
+    "exclude": "pavement cuts|sidewalk|driveway|camera|sign"
+   }
   }
  ]
 }

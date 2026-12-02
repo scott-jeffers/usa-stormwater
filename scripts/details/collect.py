@@ -187,7 +187,10 @@ TYPES = [
     ("channel", r"channel"),
     ("frame_grate", r"\bgrates\b"),
     ("grate_inlet", r"yard drain|area drain"),
-    ("culvert", r"drainage main|drain service|stormwater lateral|storm drain box|trench excavation|storm drain trench"),
+    ("culvert", r"drainage main|drain service|stormwater lateral|storm drain box|trench excavation|storm drain trench|trenching|bedding"),
+    ("green_street", r"tree grate"),
+    ("frame_grate", r"grate detail|structure cover|sewer cover"),
+    ("erosion_control", r"stone filter|mulch blanket"),
 ]
 
 
@@ -769,6 +772,34 @@ def page_links(page: str):
     return [(safe_url(urllib.parse.urljoin(base, html.unescape(h).strip())), html.unescape(re.sub(r"<[^>]+>", "", l)).strip()) for h, l in re.findall(r'href="([^"]+)"[^>]*>(.*?)</a>', s, re.S)]
 
 
+CELL_NUM = re.compile(r"(?:[A-Za-z]{1,5}[- .]?)?\d{1,4}(?:[.-]\d{1,3}){0,3}[A-Za-z]?")
+
+
+def row_links(page: str, block: str = None):
+    """For pages that list sheets in a table (or repeated blocks): (href, "NUMBER title") per document link, built from its row."""
+    s = text_of(fetch(page))
+    b = re.search(r'<base\s[^>]*href="([^"]+)"', s, re.I)
+    base = urllib.parse.urljoin(page, b.group(1)) if b else page
+    out = []
+    rows = re.split(block, s)[1:] if block else re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S | re.I)
+    for row in rows:
+        cells = []
+        parts = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I) or re.split(r"<[^>]+>", row)
+        for c in parts:
+            t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
+            t = re.sub(r"\((?:pdf|dwg|zip)[^)]*\)", "", t, flags=re.I).strip(" |")
+            if t and t not in cells and not re.fullmatch(r"(?:pdf|dwg|cad|zip|dgn|download|view|tiff?)(?:\s+(?:pdf|dwg|cad|zip|dgn))*|\d{1,2}/\d{1,2}/\d{2,4}|[\d.]+\s*[kmg]b", t, re.I):
+                cells.append(t)
+        nums = [c for c in cells if CELL_NUM.fullmatch(c) or re.fullmatch(r"[A-Z0-9]{1,6}(?:[-.][A-Z0-9]{1,6}){0,3}", c)]
+        words = [c for c in cells if c not in nums and re.search(r"[A-Za-z]{3}", c) and " " in c.strip()]
+        if not words:
+            continue
+        label = (nums[0] + "\x1f" if nums else "") + words[0]
+        for h in re.findall(r'href="([^"]+)"', row):
+            out.append((safe_url(urllib.parse.urljoin(base, html.unescape(h).strip())), label))
+    return out
+
+
 def ad_edmonds():
     page = SOURCES["edmonds"]["url"]
     out, cur = [], None
@@ -979,7 +1010,7 @@ def ad_cincinnati():
 NUMBER_RE = re.compile(r"^((?:[A-Za-z]{1,5}[- .]?)?\d{1,4}(?:[.-]\d{1,3}){0,3}[A-Za-z]?)\b\s*[-–—:|]?\s*(.*)$")
 NOT_A_DRAWING = re.compile(r"\b(manual|guide|guidance|training|slides|checklist|application|forms?|memo|specifications?|specs|policy|ordinance|report|presentation|brochure|newsletter|index|cover sheet|change log|revisions|schedule|agenda|minutes|fact sheet|faq|instructions|template|worksheet|spreadsheet|calculator|map)\b", re.I)
 NOT_STORM = re.compile(r"curb (and|&) gutter(?! inlet)|antique fixture|fixture|left turn|channelization|drive approach|pavement replacement|resurfacing|micro trench|trenching details for parks|trenching and boring|water ?line|bolt cover|sanitary|sewer service|sewer lateral|water (main|line|meter|service|valve)|fire hydrant|hydrant|gate valve|valve box|meter box|backflow|sidewalk(?! (drain|underdrain|culvert|inlet))|curb ramp|ada ramp|driveway approach|street ?light|lighting|signal|signs?\b|striping|pavement marking|mailbox|bollard|fence(?! at)|bike rack|bus|irrigation(?! sleeve)", re.I)
-STORMY = re.compile(r"storm|drain|inlet|catch basin|manhole|junction|culvert|headwall|endwall|end section|outfall|outlet|riprap|rip rap|swale|ditch|flume|channel|basin|pond|detention|retention|infiltrat|bioretention|bio-?swale|rain garden|planter|green roof|permeable|pervious|porous|filter|sediment|silt|erosion|check dam|inlet protection|construction entrance|wattle|sock|blanket|cleanout|underdrain|trench|dry ?well|pipe|grate|frame|cover|curb opening|curb cut|gutter|spillway|weir|orifice|riser|forebay|cistern|separator|stormceptor|water quality|wetland|tree box|tree trench|bmp|lid\b|gsi\b", re.I)
+STORMY = re.compile(r"storm|drain|inlet|catch basin|manhole|junction|culvert|headwall|endwall|end section|outfall|outlet|riprap|rip rap|swale|ditch|flume|channel|basin|pond|detention|retention|infiltrat|bioretention|bio-?swale|rain garden|planter|green roof|permeable|pervious|porous|filter|sediment|silt|erosion|check dam|inlet protection|construction entrance|wattle|sock|blanket|cleanout|underdrain|trench|dry ?well|pipe|grate|frame|cover|curb opening|curb cut|gutter|spillway|weir|orifice|riser|forebay|cistern|separator|stormceptor|water quality|wetland|tree box|tree trench|bmp|\blid\b|gsi\b", re.I)
 
 
 def _clean_label(label: str, href: str) -> str:
@@ -1006,16 +1037,20 @@ def ad_generic(sid: str):
     pref = re.compile(cfg["prefix"]) if cfg.get("prefix") else None
     by = {}
     for page in cfg.get("pages") or [src["url"]]:
-        for h, label in page_links(page):
+        for h, label in (row_links(page, cfg.get("block")) if cfg.get("rows") else page_links(page)):
             low = h.lower().split("?")[0]
             ext = low.rsplit(".", 1)[-1] if "." in low.rsplit("/", 1)[-1] else ""
             if ext not in ("pdf", "dwg", "zip", "dgn") and not re.search(r"documentcenter/view/\d+|showpublisheddocument|/media/\d+|/download/?$", low):
                 continue
-            title = _clean_label(label, h)
-            if not title:
-                continue
-            m = NUMBER_RE.match(title)
-            number, rest = (m.group(1).strip().upper(), m.group(2).strip()) if m and m.group(2) and re.search(r"[A-Za-z]{3}", m.group(2)) else (None, title)
+            if "\x1f" in label:
+                number, rest = label.split("\x1f", 1)
+                number, rest = number.strip().upper(), _clean_label(rest, h)
+            else:
+                title = _clean_label(label, h)
+                if not title:
+                    continue
+                m = NUMBER_RE.match(title)
+                number, rest = (m.group(1).strip().upper(), m.group(2).strip()) if m and m.group(2) and re.search(r"[A-Za-z]{3}", m.group(2)) else (None, title)
             if rest and " " not in rest and rest.count("-") >= 2:
                 rest = rest.replace("-", " ")
             rest = rest[:1].upper() + rest[1:] if rest else rest
@@ -1044,16 +1079,16 @@ def smart_title(t: str) -> str:
     """Title-case an ALL-CAPS sheet title, keeping Roman numerals, units and short words sensible."""
     if not t.isupper():
         return t
-    small = {"and", "or", "of", "the", "for", "with", "to", "in", "on", "at", "a", "an", "by", "per"}
+    small = {"and", "or", "of", "the", "for", "with", "to", "in", "on", "at", "by", "per"}
     out = []
     for i, w in enumerate(t.split()):
         core = re.sub(r"[^A-Za-z]", "", w)
-        if re.fullmatch(r"[IVX]{1,4}", core) or re.fullmatch(r"[A-Z]{1,2}\d.*|\d.*", w) or core in {"RCP", "CMP", "HDPE", "PVC", "ADA", "BMP", "LID", "GSI", "DI", "CB", "MH", "ODOT", "WSDOT", "APWA"}:
+        if re.fullmatch(r"[IVX]{1,4}", core) or re.fullmatch(r"[A-Z]{1,2}\d.*|\d.*", w) or core in {"RCP", "CMP", "HDPE", "PVC", "ADA", "BMP", "LID", "GSI", "DI", "CB", "MH", "ODOT", "WSDOT", "APWA", "DDA", "ESC", "SESC", "MS4", "TSS"}:
             out.append(w)
         elif i and core.lower() in small:
             out.append(w.lower())
         else:
-            out.append(w.capitalize() if "-" not in w else "-".join(p.capitalize() for p in w.split("-")))
+            out.append("-".join(re.sub(r"[A-Za-z]", lambda m: m.group(0).upper(), p.lower(), count=1) for p in w.split("-")))
     return " ".join(out)
 
 
@@ -1080,23 +1115,47 @@ def ad_gbook(sid: str):
                 found.append((m.group("num").strip(), m.group("title").strip(), pg))
     else:
         a, b = cfg["toc"]
-        seen = set()
+        seen, keys, counts = set(), {}, {}
+        only = re.compile(cfg["num_only"]) if cfg.get("num_only") else None
         for t in page_texts(path, a, b):
+            pending = None
             for line in t.splitlines():
+                if only and only.fullmatch(line.strip()):
+                    pending = only.fullmatch(line.strip()).group("num")
+                    continue
+                if pending and line.strip():
+                    if pending not in seen:
+                        seen.add(pending)
+                        found.append((pending, re.sub(r"\s+", " ", line).strip(" .-"), None))
+                    pending = None
+                    continue
                 for m in rx.finditer(line) if cfg.get("multi") else [rx.match(line)]:
                     if m and m.group("num").strip() not in seen:
-                        seen.add(m.group("num").strip())
-                        found.append((m.group("num").strip(), re.sub(r"\s+", " ", m.group("title")).strip(" .-"), None))
+                        nu = m.group("num").strip()
+                        seen.add(nu)
+                        gi = rx.groupindex
+                        if "key" in gi:
+                            keys[nu] = m.group("key").strip()
+                        if "pages" in gi and m.group("pages"):
+                            counts[nu] = int(m.group("pages"))
+                        found.append((nu, re.sub(r"\s+", " ", m.group("title")).strip(" .-"), None))
         if cfg.get("locate", "tail") == "outline":
             pages = {}
             for d, t, pg in ol:
                 for nu, _, _ in found:
-                    if nu not in pages and re.match(re.escape(nu) + r"(?![0-9A-Za-z.])", t.strip()):
+                    if nu not in pages and re.match(re.escape(keys.get(nu, nu)) + r"(?![0-9A-Za-z.])", t.strip()):
                         pages[nu] = pg
-            found = [(nu, ti, pages.get(nu)) for nu, ti, _ in found]
+            if cfg.get("title_from") == "outline":
+                otitle = {pg: t for d, t, pg in reversed(ol)}
+                found = [(nu, re.sub(r"^\S+\s+", "", otitle.get(pages.get(nu), "x " + ti)), pages.get(nu)) for nu, ti, _ in found]
+            else:
+                found = [(nu, ti, pages.get(nu)) for nu, ti, _ in found]
         elif cfg.get("locate", "tail") == "order":
-            start = cfg["start"]
-            found = [(nu, ti, start + i) for i, (nu, ti, _) in enumerate(found)]
+            pg, placed = cfg["start"], []
+            for nu, ti, _ in found:
+                placed.append((nu, ti, pg))
+                pg += counts.get(nu, 1)
+            found = placed
         else:
             tail = cfg.get("tail", 700)
             first = {}
@@ -1292,11 +1351,16 @@ def reclassify():
 def scout(urls):
     """Try the generic adapter on candidate pages without saving anything."""
     for u in urls:
-        SOURCES["_scout"] = {"id": "_scout", "url": u, "kind": "city", "state": None, "license_level": 2, "generic": {"pages": [u]}}
         try:
-            items = ad_generic("_scout")
+            best = None
+            for rows in (False, True):
+                SOURCES["_scout"] = {"id": "_scout", "url": u, "kind": "city", "state": None, "license_level": 2, "generic": {"pages": [u], "rows": rows}}
+                items = ad_generic("_scout")
+                if best is None or len(items) > len(best[1]):
+                    best = (rows, items)
+            rows, items = best
             fm = sum(len(i["files"]) for i in items)
-            print(f"{len(items):4d} items {fm:4d} files  {u}")
+            print(f"{len(items):4d} items {fm:4d} files {'(rows) ' if rows else ''} {u}")
             for i in items[:4]:
                 print(f"        {i['number'] or '-':12} {i['title'][:60]:60} {[f['format'] for f in i['files']]}")
         except Exception as ex:
