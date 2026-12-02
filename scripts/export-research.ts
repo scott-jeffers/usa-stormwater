@@ -164,6 +164,22 @@ function main() {
     }
   }
 
+  // program results: JSON as curated, plus one CSV row per reported figure
+  const progSrc = path.join(ROOT, "data/programs/programs.json");
+  if (existsSync(progSrc)) {
+    const outDir = path.join(PUB, "programs");
+    mkdirSync(outDir, { recursive: true });
+    copyFileSync(progSrc, path.join(outDir, "programs.json"));
+    const progs = JSON.parse(readFileSync(progSrc, "utf-8")).programs as Rec[];
+    const h = [row(["program_id", "title", "evidence", "topics", "states", "period", "figure_type", "label", "value", "note", "source_title", "source_url", "cited_at", "check_status"])];
+    for (const p of progs) {
+      const src = (id: string) => (p.sources as Rec[]).find((s) => s.id === id) ?? {};
+      const figs: [string, Rec][] = [...(p.results as Rec[]).map((r): [string, Rec] => ["result", r]), ...((p.cost?.figures ?? []) as Rec[]).map((r): [string, Rec] => ["cost", r])];
+      for (const [t, r] of figs) h.push(row([p.id, p.title, p.evidence, (p.topics as string[]).join(";"), (p.place.states as string[]).join(";"), p.period, t, r.label, r.value, r.note ?? "", src(r.cite.source).title, src(r.cite.source).url, r.cite.at, p.check.status]));
+    }
+    writeFileSync(path.join(outDir, "results.csv"), h.join("\n") + "\n");
+  }
+
   const dictionary = {
     dataset_version: DATASET_VERSION,
     note: "fill_rate is the share of records with their own rules (stand-ins excluded) that state the field.",
