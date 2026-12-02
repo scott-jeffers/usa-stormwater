@@ -6859,6 +6859,221 @@
         "notes": "Confirmed against the district opinion; threshold corrected to \"250 or more\" square feet per the ordinance; added the 2019 Fourth Circuit affirmance."
       },
       "added": "2026-12-02"
+    },
+    {
+      "id": "seattle-private-facility-inspection-frequency",
+      "title": "Seattle: how long private stormwater facilities stay in compliance",
+      "summary": "Seattle Public Utilities analyzed inspection records for 1,046 sites with private stormwater facilities and found 80% stayed in compliance for at least two years, but only 58% of commercial sites did. It proposed moving residential sites from a two-year to a three-year inspection cycle and keeping commercial and institutional sites at two years.",
+      "kind": "study",
+      "topics": [
+        "private_bmp_maintenance"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "City of Seattle",
+        "states": [
+          "WA"
+        ],
+        "level": "municipality"
+      },
+      "period": "2009–2015",
+      "driver": "Phase I municipal stormwater permit inspection requirements (Washington Department of Ecology)",
+      "scale": "1,469 sites with private stormwater facilities in the MS4 area; 1,046 with usable data",
+      "what_they_did": "SPU's Source Control Program had a consultant analyze its inspection database (records from 2009 on) to estimate how long each type of site stays in compliance after an inspection, and used the results to set a risk-based inspection schedule.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Sites in compliance for at least two years",
+          "value": "80% overall (20% out of compliance within three years)",
+          "cite": {
+            "source": "spu-2015",
+            "at": "pp. 1–2"
+          }
+        },
+        {
+          "label": "Compliant for at least two years, by site type",
+          "value": "single-family 87%, multi-family 82%, church/school/public 68%, commercial and mixed use 58%",
+          "cite": {
+            "source": "spu-2015",
+            "at": "pp. 2, 7"
+          }
+        },
+        {
+          "label": "Sites analyzed",
+          "value": "479 multi-family, 380 single-family, 159 commercial, 28 other",
+          "cite": {
+            "source": "spu-2015",
+            "at": "pp. 4, 7"
+          }
+        },
+        {
+          "label": "Owners who accompany inspectors",
+          "value": "fewer than 5% (inspectors’ estimate)",
+          "cite": {
+            "source": "spu-2015",
+            "at": "p. 3"
+          }
+        },
+        {
+          "label": "Proposed schedule",
+          "value": "every 3 years for residential sites; every 2 years for commercial, mixed use, church, school and public sites (was every 2 years for all)",
+          "cite": {
+            "source": "spu-2015",
+            "at": "pp. 1, 8"
+          }
+        }
+      ],
+      "lessons": [
+        "Use your own inspection records to set frequency by site type rather than one cycle for all.",
+        "Commercial sites fall out of compliance much faster than homes; concentrate inspections there.",
+        "Inspecting a compliant site teaches the owner little; send education and maintenance reminders by mail instead."
+      ],
+      "caveats": [
+        "Compliance is as recorded by SPU inspectors; facility performance was not measured.",
+        "The schedule change was a proposal to Ecology when the memo was written.",
+        "No cost or staffing figures are given.",
+        "Percentages count only sites with meaningful data and give the minimum time in compliance."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "spu-2015",
+          "title": "Results of Updated Study to Assess the Private Stormwater Facility Inspection Schedule (memo by Cascadia Consulting Group)",
+          "publisher": "Seattle Public Utilities",
+          "date": "2015-09-22",
+          "url": "https://seattle.gov/documents/Departments/SPU/Documents/Plans/2016Question-55AttachmentNewFrequencyforStormwaterFacilities.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "bioretention",
+          "extended_detention",
+          "manufactured_treatment"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "austin-scm-inspection",
+          "fairfax-private-bmp-inspection",
+          "wa-sam-bmp-maintenance"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "All figures confirmed against the memo (pp. 1–8)."
+      },
+      "added": "2026-12-02"
+    },
+    {
+      "id": "minnesota-pond-phosphorus-release",
+      "title": "Minnesota: stormwater ponds that release phosphorus",
+      "summary": "LimnoTech, the University of Minnesota and the MPCA pooled data on about 240 ponds and found that many older ponds release phosphorus from their sediments when the bottom water goes anoxic; in one Twin Cities watershed 71% of ponds averaged at or above the 0.25 mg/L effluent threshold. Dredging a wetland gave only small gains; alum and iron can control release, and spent lime has been proposed for testing.",
+      "kind": "study",
+      "topics": [
+        "private_bmp_maintenance"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "Minnesota (mostly Twin Cities metro) with Ontario comparisons",
+        "states": [
+          "MN"
+        ],
+        "level": "state"
+      },
+      "period": "2010–2023",
+      "driver": "Phosphorus TMDLs for lakes downstream of ponds credited as treatment",
+      "scale": "About 240 ponds with phosphorus data (66 with paired inflow and outflow samples)",
+      "what_they_did": "Researchers compiled more than 500 ponds' records (about 400 in Minnesota, 98 in Ontario), analyzed the 240 with surface total phosphorus data, and a follow-up University of Minnesota study monitored Twin Cities ponds, took sediment cores and built a screening tool for ponds at risk of releasing phosphorus.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Paired samples where outflow phosphorus exceeded inflow",
+          "value": "17% (median exceedance 13%)",
+          "cite": {
+            "source": "mpca-pond-p",
+            "at": "section on paired samples"
+          }
+        },
+        {
+          "label": "Ponds averaging at or above 0.25 mg/L TP (Riley Purgatory Bluff Creek, 2013)",
+          "value": "71%",
+          "cite": {
+            "source": "mpca-pond-p",
+            "at": "summary of prior studies"
+          }
+        },
+        {
+          "label": "Ponds averaging above 0.50 mg/L TP (LimnoTech review, 2010–2013)",
+          "value": "34%",
+          "cite": {
+            "source": "mpca-pond-p",
+            "at": "summary of prior studies"
+          }
+        },
+        {
+          "label": "Lake Simcoe, Ontario: ponds not retaining phosphorus",
+          "value": "7 of 74; average removal 59% vs a 76% design target",
+          "cite": {
+            "source": "mpca-pond-p",
+            "at": "summary of prior studies"
+          },
+          "note": "The count of 7 is read from the page’s figure."
+        },
+        {
+          "label": "Dredging Villa Park Wetland",
+          "value": "only small improvements in retention (2016–2019 vs 2006–2012)",
+          "cite": {
+            "source": "umn-2023",
+            "at": "Section 1.3, p. 3"
+          }
+        }
+      ],
+      "lessons": [
+        "An old pond can turn from a phosphorus sink into a source well before it fills with sediment; inspect for water quality, not just volume.",
+        "Stratified ponds with anoxic bottoms, heavy leaf input and road salt are most at risk.",
+        "Dredging alone may not fix release; alum or iron applied to the sediment can control it, at a material cost."
+      ],
+      "caveats": [
+        "The share of ponds releasing phosphorus is not settled; the studies use different thresholds and samples.",
+        "The 2021 field season was unusually hot and dry.",
+        "No maintenance costs were read for this record."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "mpca-pond-p",
+          "title": "Occurrence and mechanisms of constructed stormwater ponds that do not effectively retain phosphorus (Minnesota Stormwater Manual)",
+          "publisher": "Minnesota Pollution Control Agency, with LimnoTech and the University of Minnesota",
+          "date": "2026",
+          "url": "https://stormwater.pca.state.mn.us/occurrence_and_mechanisms_of_constructed_stormwater_ponds_that_do_not_effectively_retain_phosphorus"
+        },
+        {
+          "id": "umn-2023",
+          "title": "Stormwater Pond Maintenance, and Wetland Management for Phosphorus Retention (MN 2023-25)",
+          "publisher": "Minnesota Department of Transportation and University of Minnesota St. Anthony Falls Laboratory",
+          "date": "2023-06",
+          "url": "https://cts-d10resmod-prd.oit.umn.edu/pdf/mndot-2023-25.pdf"
+        }
+      ],
+      "related": {
+        "practices": [
+          "wet_pond",
+          "constructed_wetland"
+        ],
+        "manual_clauses": [],
+        "programs": [
+          "ceds-greater-baltimore-bmp-survey",
+          "minnesota-smart-salting"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "Manual-page figures confirmed; the spent lime work is a proposal, not an ongoing study (corrected). The report’s Villa Park dredging finding was read once, from Section 1.3."
+      },
+      "added": "2026-12-02"
     }
   ]
 }
