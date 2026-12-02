@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.26 — 2026-12-02: Iowa SUDAS figures
+
+- Added 40 figures from the Iowa SUDAS Specifications Manual: concrete and metal pipe aprons, subdrains, intakes (open-throat curb, area and grate intakes), area intake castings, and the full Section 9040 erosion and sediment control set. Each comes with its PDF and DWG.
+- Figures that are the same drawing as an Iowa DOT standard road plan already in the library (shared SW- codes) are skipped, so nothing is listed twice.
+
 ## 2026.12.25 — 2026-12-02: San Diego, Saint Paul and Little Rock
 
 - Added City of San Diego Standard Drawings, 2021 edition: 84 drainage and stormwater sheets (SDD, regional D series and SDSW bioretention details), placed by the book's bookmarks.

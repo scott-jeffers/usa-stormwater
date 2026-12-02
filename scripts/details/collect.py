@@ -1760,7 +1760,46 @@ def ad_littlerock():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot, "sheridan-wy": ad_sheridan, "lenexa": ad_lenexa, "little-rock": ad_littlerock}
+def ad_sudas():
+    """Iowa SUDAS Specifications Manual: each figure is listed with its number, its SW- code and title, and its own
+    PDF (and DWG). Only sewer and drain, structure, and site work and erosion control figures are kept."""
+    src = SOURCES["iowa-sudas"]
+    page = src["url"]
+    s = fetch(page).decode("utf-8", "ignore")
+    keep = re.compile(src.get("figures", r"^(40[2-7]0|60[1-3]0|904\d)\."))
+    # Figures with an SW- code are the joint SUDAS/Iowa DOT standard road plans; skip the ones already collected
+    # from Iowa DOT so the same drawing isn't listed twice.
+    try:
+        have = {e.get("number") for e in json.load(open(CATALOG))["entries"] if e.get("source") == "iowadot"}
+    except Exception:
+        have = set()
+    out = []
+    for blk in s.split('class="figure__wrapper')[1:]:
+        m = re.search(r"<b>\s*(\d{4}\.\d{3}[A-Za-z]?)\s*(?:\(([^)]*)\))?\s*</b>\s*<div[^>]*>\s*(.*?)</div>", blk, re.S)
+        if not m or not keep.search(m.group(1)):
+            continue
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(3)))).strip()
+        if not title or NOT_STORM.search(title):
+            continue
+        if m.group(2) and m.group(2).strip() in have:
+            continue
+        files = []
+        for h in re.findall(r'href="([^"]+\.(?:pdf|dwg))"', blk, re.I):
+            fmt = h.rsplit(".", 1)[-1].lower()
+            if not any(f["url"] == h for f in files):
+                files.append({"url": h, "format": fmt})
+        if not any(f["format"] == "pdf" for f in files):
+            continue
+        files.sort(key=lambda f: f["format"] != "pdf")
+        num = m.group(1) + (f" ({m.group(2).strip()})" if m.group(2) else "")
+        e = {"number": num, "title": title, "page_url": page, "files": files, "drainage": True}
+        if m.group(1).startswith(("904", "906")):
+            e["type"] = "erosion_control"
+        out.append(e)
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati, "deldot": ad_deldot, "ladotd": ad_ladotd, "aldot": ad_aldot, "msdot": ad_msdot, "indot": ad_indot, "ctdot": ad_ctdot, "sheridan-wy": ad_sheridan, "lenexa": ad_lenexa, "little-rock": ad_littlerock, "iowa-sudas": ad_sudas}
 
 for _sid, _s in SOURCES.items():
     if _s.get("generic") and _sid not in ADAPTERS:
