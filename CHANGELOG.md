@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.11 — 2026-12-02: Cincinnati and Chattanooga (1,569 detail sheets)
+
+- **Cincinnati Stormwater Management Utility:** 34 drawings from the standard drawing package (gutter, combination and ditch inlets, wingwall intakes, headwalls, manholes, trash racks, perforated underdrains, trench drains, a detention basin, castings and grates), each linked to its pages in the owner's package.
+- **City of Chattanooga:** 23 drainage and storm sewer construction standard drawings (manholes, trench bedding and check dams, curb inlets, catch basins, pervious pavers, oil skimmer). Sanitary sewer, sidewalk and decorative paver sheets are left out.
+- **Not collected yet:** Indiana DOT, Arizona DOT and Tennessee DOT refused the collector (HTTP 403), and Michigan DOT serves its standard plans through a document viewer. They are listed as publishers not yet catalogued.
+
 ## 2026.12.10 — 2026-12-02: Wisconsin DOT and MassDOT (1,512 detail sheets)
 
 - **Wisconsin DOT:** 35 Standard Detail Drawings from Group 8, Drainage (catch basins, manholes, inlets, covers, curb and gutter at inlets, endwalls, edgedrains, erosion control such as turbidity barriers and tracking pads). Curb ramp sheets in the same group are left out.

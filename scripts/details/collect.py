@@ -116,6 +116,12 @@ TYPES = [
     ("infiltration_misc", r"infiltration column|infiltration practice"),
     ("frame_grate", r"safety grates?|bicycle-safe grate|beehive grate|manhole covers?|frame and cover|covers? details"),
     ("swale", r"paved waterway"),
+    ("underdrain", r"\bunder drain"),
+    ("pond", r"detention basin"),
+    ("frame_grate", r"bicycle grate"),
+    ("curb_inlet", r"curb plate"),
+    ("manhole", r"connection to .*structure"),
+    ("culvert", r"building storm sewer"),
     ("subsurface_infiltration", r"leaching basin|leaching pit"),
     ("frame_grate", r"bar grate|cascade grate"),
     ("erosion_control", r"turbidity barrier|tracking pad"),
@@ -904,7 +910,48 @@ def ad_massdot():
     return out
 
 
-ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot}
+def ad_chattanooga():
+    page = SOURCES["chattanooga"]["url"]
+    s = text_of(fetch(page))
+    out = []
+    for h, num, title in re.findall(r'<a href="([^"]+\.pdf)"[^>]*>\s*(SD-\d{3}\.\d{2})\s*</a>\s*([^<]+)', s):
+        title = html.unescape(title).strip()
+        if re.search(r"sanitary|san\. sewer|sewer service|parking meter|ramp|sidewalk|driveway|curb\b(?!.*inlet)|sign|traffic", title, re.I) and not re.search(r"storm|drain|inlet", title, re.I):
+            continue
+        if re.search(r"paver (layout|edge|intersection)", title, re.I):
+            continue  # decorative pavers, not permeable pavement
+        if not (KEEP.search(title) or re.search(r"pervious|paver|skimmer|bioretention|rain garden", title, re.I)):
+            continue
+        out.append({"number": num, "title": title, "page_url": page, "files": [{"url": safe_url(urllib.parse.urljoin(page, h)), "format": "pdf"}]})
+    return out
+
+
+def ad_cincinnati():
+    src = SOURCES["cincinnati"]
+    url = src["url"]
+    path = book("cincinnati", url, "book-standard-drawings.pdf")
+    titles = {}
+    for t in page_texts(path, 1, 4):
+        for line in t.splitlines():
+            m = re.match(r"^\s*\d+\.\s+(.+?)\s+[\u2013-]\s+(\d{5,6}[A-Z]{0,2})\b", line)
+            if m:
+                titles[m.group(2)] = m.group(1).strip()
+    _, n = outline(path)
+    first = {}
+    for i, t in enumerate(page_texts(path, 5, n), start=5):
+        tail = t[-700:]  # the drawing number sits in the title block, at the end of the page text
+        for num in titles:
+            if num not in first and re.search(rf"\b{num}\b", tail):
+                first[num] = i
+    order = sorted(first.items(), key=lambda kv: kv[1])
+    out = []
+    for j, (num, pg) in enumerate(order):
+        last = order[j + 1][1] - 1 if j + 1 < len(order) else pg
+        out.append(book_item(num, titles[num], "https://www.cincinnati-oh.gov/stormwater/", url, path, pg, max(pg, min(last, pg + 1))))
+    return out
+
+
+ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati}
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
@@ -1023,6 +1070,8 @@ def reclassify():
         if e["source"] == "gdot" and re.match(r"^(ITS|TS)-", e.get("number") or ""):
             continue
         if e["source"] == "wisdot" and re.search(r"curb ramp", e["title"], re.I):
+            continue
+        if e["source"] == "chattanooga" and re.search(r"paver (layout|edge|intersection)", e["title"], re.I):
             continue
         e["title"] = clean_title(e["title"])
         if not e.get("type_fixed"):

@@ -214,7 +214,7 @@
     "catch_basin",
     "manhole"
    ],
-   "automated_download": "TLS certificate error on 2026-12-01; not retried."
+   "automated_download": "TLS error on 2026-12-01 and refused (HTTP 403) on 2026-12-02; collect by hand."
   },
   {
    "id": "mdsha",
@@ -861,6 +861,108 @@
     "frame_grate",
     "end_section"
    ]
+  },
+  {
+   "id": "chattanooga",
+   "name": "City of Chattanooga Construction Standard Drawings (drainage and storm items)",
+   "owner": "City of Chattanooga, Tennessee",
+   "kind": "city",
+   "state": "TN",
+   "url": "https://chattanooga.gov/request-and-report/city-engineering/construction-standard-drawings",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "catch_basin",
+    "manhole",
+    "grate_inlet"
+   ]
+  },
+  {
+   "id": "cincinnati",
+   "name": "Stormwater Management Utility (Cincinnati) Standard Drawing Package",
+   "owner": "City of Cincinnati Stormwater Management Utility",
+   "kind": "city",
+   "state": "OH",
+   "url": "https://www.cincinnati-oh.gov/sites/stormwater/assets/File/standard-drawings-2021-signed/Standard%20Drawing%20Package%20(3-27-23).pdf",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard drawings published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "grate_inlet",
+    "manhole",
+    "end_section"
+   ],
+   "automated_download": "Collected from the owner's combined drawing package; each drawing links to its page."
+  },
+  {
+   "id": "indot",
+   "name": "INDOT Standard Drawings (2024)",
+   "owner": "Indiana Department of Transportation",
+   "kind": "state_dot",
+   "state": "IN",
+   "url": "https://www.in.gov/dot/div/contracts/standards/drawings/sep24/sep.htm",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Public agency standard drawings; terms not yet read because the site refused the collector.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "grate_inlet",
+    "manhole",
+    "erosion_control"
+   ],
+   "automated_download": "Refused (HTTP 403) to the collector on 2026-12-02; collect by hand."
+  },
+  {
+   "id": "adot",
+   "name": "ADOT Construction Standard Drawings",
+   "owner": "Arizona Department of Transportation",
+   "kind": "state_dot",
+   "state": "AZ",
+   "url": "https://azdot.gov/business/engineering-and-construction/roadway-engineering/roadway-design/construction-standard",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "Public agency standard drawings; terms not yet read because the site refused the collector.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "catch_basin",
+    "manhole"
+   ],
+   "automated_download": "Refused (HTTP 403) to the collector on 2026-12-02; collect by hand."
+  },
+  {
+   "id": "mdot-mi",
+   "name": "MDOT Road and Bridge Standard Plans",
+   "owner": "Michigan Department of Transportation",
+   "kind": "state_dot",
+   "state": "MI",
+   "url": "https://mdotjboss.state.mi.us/stdplan/standardPlansHome.htm",
+   "formats": [
+    "pdf"
+   ],
+   "license_level": 2,
+   "license_basis": "MDOT states the plans are for information and not to be sold or distributed for profit; the atlas shows thumbnails and links only.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [
+    "catch_basin",
+    "manhole"
+   ],
+   "automated_download": "The standard plans book is served through a document viewer, not as a direct PDF; not yet collected."
   }
  ]
 }
