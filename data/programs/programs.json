@@ -11934,6 +11934,177 @@
         }
       ],
       "added": "2026-12-02"
+    },
+    {
+      "id": "usgs-vermont-leaf-litter-2024",
+      "title": "USGS, Vermont: crediting fall street cleaning toward Lake Champlain phosphorus targets",
+      "summary": "USGS sampled street sweepings and catch basin material in nine Vermont towns and found fall material carried far more phosphorus than late-summer material. Crediting extra fall sweeping on tree-lined routes, using Wisconsin's leaf method, could meet up to 65% of the towns' required phosphorus reductions (about 25% on average), while catch basin cleaning earns almost nothing.",
+      "kind": "study",
+      "topics": [
+        "leaf_collection",
+        "street_sweeping",
+        "catch_basin_cleaning"
+      ],
+      "evidence": "calculated",
+      "place": {
+        "name": "Nine municipalities in central and northwestern Vermont (seven in the Lake Champlain basin)",
+        "states": [
+          "VT"
+        ],
+        "level": "regional"
+      },
+      "period": "2017–2024",
+      "driver": "Lake Champlain phosphorus TMDL and Vermont MS4 permit",
+      "scale": "Nine municipalities; modeling in the 2.41 km² Englesby Brook basin",
+      "what_they_did": "USGS, with the Chittenden County Regional Planning Commission, South Burlington and Vermont DEC, composited monthly street-cleaning and catch basin samples from September 2017 to November 2018, soaked leaves to measure leachable nutrients, compared routes by tree cover, applied an adapted Wisconsin leaf-management credit and modeled the Englesby Brook basin in WinSLAMM.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Share of required phosphorus reductions from crediting fall street cleaning (routes with 17%+ tree cover)",
+          "value": "up to 65%, about 25% on average",
+          "cite": {
+            "source": "usgs-sir-2023-5104",
+            "at": "Abstract"
+          }
+        },
+        {
+          "label": "Route examples (Table 12)",
+          "value": "Burlington Bay 22.3 kg/yr (62.3% of target); Essex Winooski River 26.7 kg/yr (101%); Essex Lamoille River 4.76 kg/yr (125%)",
+          "cite": {
+            "source": "usgs-sir-2023-5104",
+            "at": "Table 12"
+          }
+        },
+        {
+          "label": "Catch basin cleaning credits",
+          "value": "0.01 to 3.4 kg/yr",
+          "cite": {
+            "source": "usgs-sir-2023-5104",
+            "at": "Estimated load-reduction credits; Table 11"
+          }
+        },
+        {
+          "label": "Modeled phosphorus reduction, Englesby Brook",
+          "value": "0.08–0.10% from catch basin and street cleaning as modeled; about 29% when the fall phosphorus share is applied to weekly sweeping",
+          "cite": {
+            "source": "usgs-sir-2023-5104",
+            "at": "Abstract"
+          }
+        }
+      ],
+      "lessons": [
+        "Target fall sweeping at routes with heavy tree canopy; that is where the phosphorus is.",
+        "Catch basin cleaning earns little phosphorus credit; don't count on it for a TMDL.",
+        "Standard models miss leaf phosphorus; adjust for the fall share or use a leaf credit."
+      ],
+      "caveats": [
+        "Credits are calculated, not measured in streams; the abstract's 65% maximum differs from Table 12's 125% for single drainage areas, which the report does not reconcile.",
+        "One year of sampling."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "usgs-sir-2023-5104",
+          "title": "Estimated Reductions in Phosphorus Loads From Removal of Leaf Litter in the Lake Champlain Drainage Area, Vermont (SIR 2023-5104; Sorenson and others)",
+          "publisher": "U.S. Geological Survey",
+          "date": "2024-08-30",
+          "url": "https://pubs.usgs.gov/publication/sir20235104/full"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "wisconsin-leaf-street-cleaning-usgs",
+          "usgs-madison-weekly-street-cleaning-2023",
+          "south-burlington-salt-reduction"
+        ]
+      },
+      "check": {
+        "status": "second_read",
+        "by": "second read",
+        "date": "2026-12-02",
+        "notes": "Figures confirmed; the abstract and Table 12 give different maximums."
+      },
+      "added": "2026-12-02",
+      "metrics": [
+        {
+          "metric": "phosphorus_reduction_pct",
+          "label": "Modeled: weekly fall sweeping, Englesby Brook, VT",
+          "value": 29,
+          "basis": "stated",
+          "note": "WinSLAMM with the fall phosphorus share applied",
+          "cite": {
+            "source": "usgs-sir-2023-5104",
+            "at": "Abstract"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ann-arbor-phosphorus-ordinance",
+      "title": "Ann Arbor, Michigan: phosphorus in the Huron River fell 28% after a lawn fertilizer ordinance",
+      "summary": "After Ann Arbor limited phosphorus lawn fertilizer in 2006, University of Michigan researchers found phosphorus in the Huron River averaged 28% lower, with the drop visible in the first year. The authors credit the ordinance, along with the education that came with it.",
+      "kind": "study",
+      "topics": [
+        "outreach"
+      ],
+      "evidence": "measured",
+      "place": {
+        "name": "City of Ann Arbor (Huron River)",
+        "states": [
+          "MI"
+        ],
+        "level": "municipality"
+      },
+      "period": "2006–2009",
+      "driver": "Phosphorus in the Huron River and its impoundments",
+      "scale": "Citywide ordinance",
+      "what_they_did": "The city restricted phosphorus in lawn fertilizer in 2006; John Lehman and students at the University of Michigan compared river phosphorus before and after, publishing in Lake and Reservoir Management in 2009.",
+      "cost": null,
+      "results": [
+        {
+          "label": "Huron River phosphorus after the ordinance",
+          "value": "28% lower on average",
+          "cite": {
+            "source": "enn-2009",
+            "at": "article"
+          }
+        }
+      ],
+      "lessons": [
+        "Fertilizer rules can show up in river data quickly.",
+        "Pair the ordinance with education; the authors could not separate the two."
+      ],
+      "caveats": [
+        "Read from a news report of the paper, not the paper itself; the sampling design is not described.",
+        "Before-and-after comparison; other changes may have contributed."
+      ],
+      "quotes": [],
+      "sources": [
+        {
+          "id": "enn-2009",
+          "title": "Do Phosphate Ordinances Make a Difference? (on Lehman, Bell and McDonald, Lake and Reservoir Management, 2009)",
+          "publisher": "Environmental News Network",
+          "date": "2009-08-17",
+          "url": "https://www.enn.com/articles/40358-do-phosphate-oridnances-make-a-difference"
+        }
+      ],
+      "related": {
+        "practices": [],
+        "manual_clauses": [],
+        "programs": [
+          "minnesota-phosphorus-fertilizer-law"
+        ]
+      },
+      "check": {
+        "status": "to_check",
+        "by": null,
+        "date": null,
+        "notes": "From a news report; confirm against the paper (Lake and Reservoir Management, published online August 14, 2009)."
+      },
+      "added": "2026-12-02",
+      "metrics": []
     }
   ]
 }
