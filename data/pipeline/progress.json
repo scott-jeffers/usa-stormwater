@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-08-26T05:25:08.323Z",
+  "updatedAt": "2026-12-02T23:04:12.347Z",
   "jobs": {
     "md-state": {
       "id": "md-state",
@@ -22103,6 +22103,63 @@
         "verify": {
           "status": "pending",
           "updatedAt": "2026-08-26T05:24:18.893Z",
+          "startedAt": null,
+          "completedAt": null,
+          "error": null,
+          "substeps": {},
+          "meta": {}
+        }
+      }
+    },
+    "memphis-tn-2024": {
+      "id": "memphis-tn-2024",
+      "slug": "memphis-tn-2024",
+      "stages": {
+        "prepare": {
+          "status": "done",
+          "updatedAt": "2026-12-02T23:04:10.756Z",
+          "startedAt": null,
+          "completedAt": "2026-12-02T23:04:10.755Z",
+          "error": null,
+          "substeps": {},
+          "meta": {
+            "bootstrapped": true
+          }
+        },
+        "corpus": {
+          "status": "done",
+          "updatedAt": "2026-12-02T23:04:12.347Z",
+          "startedAt": "2026-12-02T23:04:10.763Z",
+          "completedAt": "2026-12-02T23:04:12.347Z",
+          "error": null,
+          "substeps": {
+            "pages": "done",
+            "structure": "done",
+            "chunks": "done",
+            "tagging": "done",
+            "manifest": "done"
+          },
+          "meta": {
+            "pages": 210,
+            "chars": 316187,
+            "chunks": 194,
+            "scope": "volume_only"
+          }
+        },
+        "extract": {
+          "status": "done",
+          "updatedAt": "2026-12-02T23:04:10.756Z",
+          "startedAt": null,
+          "completedAt": "2026-12-02T23:04:10.755Z",
+          "error": null,
+          "substeps": {},
+          "meta": {
+            "bootstrapped": true
+          }
+        },
+        "verify": {
+          "status": "pending",
+          "updatedAt": "2026-12-02T23:04:10.756Z",
           "startedAt": null,
           "completedAt": null,
           "error": null,
