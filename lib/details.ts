@@ -218,7 +218,9 @@ export function downloadLinks(e: DetailEntry): Array<{ label: string; href: stri
   return e.files
     .filter((f) => !f.error)
     .map((f) => ({
-      label: f.book_page
+      label: f.format === "page"
+        ? "Owner's download page"
+        : f.book_page
         ? `PDF, ${f.pages && f.pages > 1 ? `pages ${f.book_page}–${f.book_page + f.pages - 1}` : `page ${f.book_page}`} of the full standard plans book`
         : `${f.format.toUpperCase()}${f.bytes ? ` (${Math.max(1, Math.round(f.bytes / 1024))} KB)` : ""}`,
       href: f.url,

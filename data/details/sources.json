@@ -963,6 +963,255 @@
     "manhole"
    ],
    "automated_download": "The standard plans book is served through a document viewer, not as a direct PDF; not yet collected."
+  },
+  {
+   "id": "waco",
+   "name": "City of Waco Standard Details (storm drainage, general)",
+   "owner": "City of Waco, Texas",
+   "kind": "city",
+   "state": "TX",
+   "url": "https://www.waco-texas.com/Departments/Engineering/Standard-Details-Listing",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.waco-texas.com/Departments/Engineering/Standard-Details-Listing"
+    ],
+    "exclude": "^S-\\d|^W-\\d|water"
+   }
+  },
+  {
+   "id": "roundrock",
+   "name": "City of Round Rock Standard Construction Details (drainage, erosion control)",
+   "owner": "City of Round Rock, Texas",
+   "kind": "city",
+   "state": "TX",
+   "url": "https://www.roundrocktexas.gov/city-departments/transportation/traffic-operations/design-and-construction-standards/standard-construction-details/",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.roundrocktexas.gov/city-departments/transportation/traffic-operations/design-and-construction-standards/standard-construction-details/"
+    ]
+   }
+  },
+  {
+   "id": "arlington-tx",
+   "name": "City of Arlington Paving and Drainage Details",
+   "owner": "City of Arlington, Texas",
+   "kind": "city",
+   "state": "TX",
+   "url": "https://www.arlingtontx.gov/City-Services/Transportation-Streets-Traffic/Streets-and-Traffic/Engineers-Builders-Contractors/PavingDrainageWaterSewer-Details",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.arlingtontx.gov/City-Services/Transportation-Streets-Traffic/Streets-and-Traffic/Engineers-Builders-Contractors/PavingDrainageWaterSewer-Details"
+    ],
+    "exclude": "drive approach|median nose|crosswalk|stop bar|pavement marker|trapped turn|transition from|lane"
+   }
+  },
+  {
+   "id": "nashville-lid",
+   "name": "Metro Nashville Green Infrastructure Practice (GIP) drawings",
+   "owner": "Metro Water Services, Nashville and Davidson County",
+   "kind": "city",
+   "state": "TN",
+   "url": "https://www.nashville.gov/departments/water/developers/low-impact-development",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "City standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.nashville.gov/departments/water/developers/low-impact-development"
+    ]
+   }
+  },
+  {
+   "id": "fulton-ga",
+   "name": "Fulton County Construction Standard Details (storm drainage)",
+   "owner": "Fulton County Public Works, Georgia",
+   "kind": "county",
+   "state": "GA",
+   "url": "https://fultoncountyga.gov/inside-fulton-county/fulton-county-departments/public-works/planning-zoning-and-permitting/permits-and-plan-review/standard-details",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "exclude": "sewer|mandrel|water|valve|grease|lift station|force main|^1\\d\\d",
+    "pages": [
+     "https://fultoncountyga.gov/inside-fulton-county/fulton-county-departments/public-works/planning-zoning-and-permitting/permits-and-plan-review/standard-details"
+    ]
+   }
+  },
+  {
+   "id": "gastonia",
+   "name": "City of Gastonia Storm Drainage Standard Details",
+   "owner": "City of Gastonia, North Carolina",
+   "kind": "city",
+   "state": "NC",
+   "url": "https://gastonianc.gov/storm-drainage",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "exclude": "omitted",
+    "pages": [
+     "https://gastonianc.gov/storm-drainage"
+    ]
+   }
+  },
+  {
+   "id": "vandalia",
+   "name": "City of Vandalia Construction Drawings, Division 600 Storm Drainage",
+   "owner": "City of Vandalia, Ohio",
+   "kind": "city",
+   "state": "OH",
+   "url": "https://vandaliaohio.org/162/Construction-Drawings",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://vandaliaohio.org/162/Construction-Drawings"
+    ]
+   }
+  },
+  {
+   "id": "scottsdale-lid",
+   "name": "City of Scottsdale Low-Impact Development Details",
+   "owner": "City of Scottsdale, Arizona",
+   "kind": "city",
+   "state": "AZ",
+   "url": "https://www.scottsdaleaz.gov/design",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "prefix": "^LID",
+    "pages": [
+     "https://www.scottsdaleaz.gov/design"
+    ]
+   }
+  },
+  {
+   "id": "dublin-ca",
+   "name": "City of Dublin Standard Plans (drainage and stormwater measures)",
+   "owner": "City of Dublin, California",
+   "kind": "city",
+   "state": "CA",
+   "url": "https://dublin.ca.gov/341/Standard-Plans",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "exclude": "driveway|curb ramp|sidewalk|median|street tree|tree well(?!.*bio)|bus|wheel",
+    "pages": [
+     "https://dublin.ca.gov/341/Standard-Plans"
+    ]
+   }
+  },
+  {
+   "id": "colorado-springs",
+   "name": "City of Colorado Springs Standard Details (drainage)",
+   "owner": "City of Colorado Springs, Colorado",
+   "kind": "city",
+   "state": "CO",
+   "url": "https://coloradosprings.gov/public-works/page/standard-details",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "exclude": "utility trench repair|curb & gutter detail|street|trail|sidewalk",
+    "pages": [
+     "https://coloradosprings.gov/public-works/page/standard-details"
+    ]
+   }
+  },
+  {
+   "id": "albuquerque",
+   "name": "City of Albuquerque Standard Drawings (storm drainage, reissued)",
+   "owner": "City of Albuquerque, New Mexico",
+   "kind": "city",
+   "state": "NM",
+   "url": "https://www.cabq.gov/planning/development-review-services/design-review-construction-forms",
+   "formats": [
+    "pdf",
+    "dwg"
+   ],
+   "license_level": 2,
+   "license_basis": "Local government standard details published for designers and contractors; no copying restriction found on the page.",
+   "terms_checked": "2026-12-02",
+   "pilot": false,
+   "detail_types": [],
+   "generic": {
+    "pages": [
+     "https://www.cabq.gov/planning/development-review-services/design-review-construction-forms"
+    ]
+   }
   }
  ]
 }

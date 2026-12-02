@@ -116,6 +116,16 @@ TYPES = [
     ("infiltration_misc", r"infiltration column|infiltration practice"),
     ("frame_grate", r"safety grates?|bicycle-safe grate|beehive grate|manhole covers?|frame and cover|covers? details"),
     ("swale", r"paved waterway"),
+    ("channel", r"lined channel|sloping channel|drop structure|open channels?"),
+    ("energy_dissipation", r"channel protector"),
+    ("erosion_control", r"rock sock|straw wattle|wattle|filter bag|dewatering|construction entrance"),
+    ("curb_inlet", r"curb drain"),
+    ("harvesting", r"harvesting basin"),
+    ("bioretention", r"\bgsi\b|designer notes|edge treatment"),
+    ("outlet_structure", r"outlet detail"),
+    ("manhole", r"top slab"),
+    ("culvert", r"trench backfill|utility trench|pipe trench|trench (detail|section|bedding)|(unpaved|paved|pave) area trench|pipe installation"),
+    ("infiltration_misc", r"^infiltration$"),
     ("underdrain", r"\bunder drain"),
     ("pond", r"detention basin"),
     ("frame_grate", r"bicycle grate"),
@@ -951,7 +961,77 @@ def ad_cincinnati():
     return out
 
 
+# ---------------- Generic listing adapter, configured in sources.json ("generic") ----------------
+# Many agencies publish a plain page of links ("D-12 Flared End Section (PDF)", "SD-301.dwg").
+# A source opts in with  "generic": {"pages": [...], "include": "regex", "exclude": "regex", "prefix": "regex"}.
+
+NUMBER_RE = re.compile(r"^((?:[A-Za-z]{1,5}[- .]?)?\d{1,4}(?:[.-]\d{1,3}){0,3}[A-Za-z]?)\b\s*[-–—:|]?\s*(.*)$")
+NOT_A_DRAWING = re.compile(r"\b(manual|guide|guidance|training|slides|checklist|application|forms?|memo|specifications?|specs|policy|ordinance|report|presentation|brochure|newsletter|index|cover sheet|change log|revisions|schedule|agenda|minutes|fact sheet|faq|instructions|template|worksheet|spreadsheet|calculator|map)\b", re.I)
+NOT_STORM = re.compile(r"curb (and|&) gutter(?! inlet)|antique fixture|fixture|left turn|channelization|drive approach|pavement replacement|resurfacing|micro trench|trenching details for parks|trenching and boring|water ?line|bolt cover|sanitary|sewer service|sewer lateral|water (main|line|meter|service|valve)|fire hydrant|hydrant|gate valve|valve box|meter box|backflow|sidewalk(?! (drain|underdrain|culvert|inlet))|curb ramp|ada ramp|driveway approach|street ?light|lighting|signal|signs?\b|striping|pavement marking|mailbox|bollard|fence(?! at)|bike rack|bus|irrigation(?! sleeve)", re.I)
+STORMY = re.compile(r"storm|drain|inlet|catch basin|manhole|junction|culvert|headwall|endwall|end section|outfall|outlet|riprap|rip rap|swale|ditch|flume|channel|basin|pond|detention|retention|infiltrat|bioretention|bio-?swale|rain garden|planter|green roof|permeable|pervious|porous|filter|sediment|silt|erosion|check dam|inlet protection|construction entrance|wattle|sock|blanket|cleanout|underdrain|trench|dry ?well|pipe|grate|frame|cover|curb opening|curb cut|gutter|spillway|weir|orifice|riser|forebay|cistern|separator|stormceptor|water quality|wetland|tree box|tree trench|bmp|lid\b|gsi\b", re.I)
+
+
+def _clean_label(label: str, href: str) -> str:
+    t = re.sub(r"\((?:pdf|dwg|zip|dgn|cad)[^)]*\)|\[(?:pdf|dwg|zip|dgn)[^\]]*\]|\b\d+(?:\.\d+)?\s*(?:kb|mb)\b|\(\s*\)", "", label, flags=re.I)
+    t = re.sub(r"^(?:pdf|dwg|zip|dgn|cad|download|view)\s*$", "", t.strip(), flags=re.I)
+    if len(t.strip()) < 3:
+        stem = urllib.parse.unquote(href.split("?")[0].rstrip("/").rsplit("/", 1)[-1])
+        stem = re.sub(r"\.(pdf|dwg|zip|dgn)$", "", stem, flags=re.I)
+        if re.fullmatch(r"\d+", stem):  # DocumentCenter ids carry no name
+            return ""
+        t = re.sub(r"[_+]", " ", stem)
+        if " " not in t.strip():
+            t = t.replace("-", " ")
+        t = re.sub(r"\s+\d{1,2}[- ]\d{1,2}[- ]\d{2,4}$", "", t)  # trailing dates in file names
+    return re.sub(r"\s+", " ", t).strip(" -–:")
+
+
+def ad_generic(sid: str):
+    src = SOURCES[sid]
+    cfg = src["generic"]
+    inc = re.compile(cfg["include"], re.I) if cfg.get("include") else STORMY
+    exc = re.compile(cfg["exclude"], re.I) if cfg.get("exclude") else None
+    keep_docs = cfg.get("keep_docs", False)
+    pref = re.compile(cfg["prefix"]) if cfg.get("prefix") else None
+    by = {}
+    for page in cfg.get("pages") or [src["url"]]:
+        for h, label in page_links(page):
+            low = h.lower().split("?")[0]
+            ext = low.rsplit(".", 1)[-1] if "." in low.rsplit("/", 1)[-1] else ""
+            if ext not in ("pdf", "dwg", "zip", "dgn") and not re.search(r"documentcenter/view/\d+|showpublisheddocument|/media/\d+|/download/?$", low):
+                continue
+            title = _clean_label(label, h)
+            if not title:
+                continue
+            m = NUMBER_RE.match(title)
+            number, rest = (m.group(1).strip().upper(), m.group(2).strip()) if m and m.group(2) and re.search(r"[A-Za-z]{3}", m.group(2)) else (None, title)
+            if rest and " " not in rest and rest.count("-") >= 2:
+                rest = rest.replace("-", " ")
+            rest = rest[:1].upper() + rest[1:] if rest else rest
+            if pref and not (number and pref.search(number)):
+                continue
+            full = f"{number or ''} {rest}"
+            if not inc.search(full) or (exc and exc.search(full)) or NOT_STORM.search(full) or (not keep_docs and NOT_A_DRAWING.search(full)):
+                continue
+            key = (number or re.sub(r"[^a-z0-9]+", " ", rest.lower())).strip()
+            fmt = ext if ext in ("pdf", "dwg", "zip", "dgn") else "pdf"
+            e = by.setdefault(key, {"number": number, "title": rest, "page_url": page, "files": []})
+            if not any(f["url"] == h for f in e["files"]):
+                e["files"].append({"url": h, "format": fmt})
+            if cfg.get("type"):
+                e["type"] = cfg["type"]
+    out = list(by.values())
+    for e in out:
+        e["files"].sort(key=lambda f: f["format"] != "pdf")
+        e["drainage"] = True
+    return out
+
+
 ADAPTERS = {"portland-bes": ad_portland, "phila-pwd": ad_phila, "wsdot": ad_wsdot, "fdot": ad_fdot, "mdsha": ad_mdsha, "mndot": ad_mndot, "caltrans": ad_caltrans, "seattle-spu": ad_seattle, "cdot": ad_cdot, "ncdot": ad_ncdot, "ohiodot": ad_ohio, "iowadot": ad_iowa, "savannah": ad_savannah, "phila-gsi": ad_phila_gsi, "ddot-gi": ad_ddot, "gdot": ad_gdot, "oakland": ad_oakland, "boston": ad_boston, "tacoma": ad_tacoma, "edmonds": ad_edmonds, "mde-esc": ad_mde_esc, "wake-esc": ad_wake, "concord-esc": ad_concord, "semswa": ad_semswa, "odot-or": ad_oregon, "mwrd": ad_mwrd, "wisdot": ad_wisdot, "massdot": ad_massdot, "chattanooga": ad_chattanooga, "cincinnati": ad_cincinnati}
+
+for _sid, _s in SOURCES.items():
+    if _s.get("generic") and _sid not in ADAPTERS:
+        ADAPTERS[_sid] = (lambda sid: (lambda: ad_generic(sid)))(_sid)
 
 # Drainage-related filter for DOT sources that publish whole books.
 KEEP = re.compile(r"inlet|catch basin|manhole|junction|structure|grate|frame|culvert|end section|endwall|headwall|underdrain|drain|riprap|outlet|flume|ditch|swale|skimmer|sediment|silt|erosion|check dam|pond|basin|pipe|cleanout", re.I)
@@ -1021,6 +1101,10 @@ def build(source_ids):
                     files.append(rec)
                     continue
                 magic = "pdf" if data.startswith(b"%PDF") else "dwg" if data[:4] == b"AC10" else "zip" if data[:2] == b"PK" else None
+                if magic is None and data.lstrip()[:1] == b"<":
+                    rec["format"] = "page"  # the owner serves a download page, not the file itself
+                    files.append(rec)
+                    continue
                 if magic is None:
                     rec["error"] = "unrecognized file (not PDF, DWG or ZIP)"
                     files.append(rec)
@@ -1073,6 +1157,8 @@ def reclassify():
             continue
         if e["source"] == "chattanooga" and re.search(r"paver (layout|edge|intersection)", e["title"], re.I):
             continue
+        if SOURCES.get(e["source"], {}).get("generic") and NOT_STORM.search(f"{e.get('number') or ''} {e['title']}"):
+            continue
         e["title"] = clean_title(e["title"])
         if not e.get("type_fixed"):
             e["detail_type"] = classify(e["title"])
@@ -1083,8 +1169,25 @@ def reclassify():
     print(len(keep), collections.Counter(e["detail_type"] for e in keep).most_common())
 
 
+def scout(urls):
+    """Try the generic adapter on candidate pages without saving anything."""
+    for u in urls:
+        SOURCES["_scout"] = {"id": "_scout", "url": u, "kind": "city", "state": None, "license_level": 2, "generic": {"pages": [u]}}
+        try:
+            items = ad_generic("_scout")
+            fm = sum(len(i["files"]) for i in items)
+            print(f"{len(items):4d} items {fm:4d} files  {u}")
+            for i in items[:4]:
+                print(f"        {i['number'] or '-':12} {i['title'][:60]:60} {[f['format'] for f in i['files']]}")
+        except Exception as ex:
+            print(f"   ERR {str(ex)[:90]}  {u}")
+    print("refused:", refused)
+
+
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["--reclassify"]:
+    if sys.argv[1:2] == ["--scout"]:
+        scout(sys.argv[2:])
+    elif sys.argv[1:2] == ["--reclassify"]:
         reclassify()
     else:
         build(sys.argv[1:] or [k for k in ADAPTERS])

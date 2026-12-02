@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.12 — 2026-12-02: generic collector and 11 city publishers (1,793 detail sheets)
+
+- **A generic collector** reads any agency page that lists its details as links ("D-12 Flared End Section (PDF)"), configured per publisher in `data/details/sources.json`, with a scout mode (`collect.py --scout URL`) to test candidate pages. It skips non-drawing documents (manuals, checklists, forms) and non-stormwater sheets (water, sanitary sewer, lighting, sidewalks, curb ramps).
+- **New publishers:** City of Waco (35), City of Gastonia NC (31), Fulton County GA (27), Vandalia OH (25), Arlington TX (24), Dublin CA (40, including its green stormwater infrastructure set), Round Rock TX (19), Metro Nashville green infrastructure practices (18), Colorado Springs (12), Scottsdale LID details (10) and Albuquerque (9).
+- Owners who link to a download page rather than the file itself are shown with an "Owner's download page" link.
+- The library now holds 1,793 detail sheets from 46 publishers in 19 states and DC.
+
 ## 2026.12.11 — 2026-12-02: Cincinnati and Chattanooga (1,569 detail sheets)
 
 - **Cincinnati Stormwater Management Utility:** 34 drawings from the standard drawing package (gutter, combination and ditch inlets, wingwall intakes, headwalls, manholes, trash racks, perforated underdrains, trench drains, a detention basin, castings and grates), each linked to its pages in the owner's package.
