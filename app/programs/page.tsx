@@ -143,7 +143,7 @@ export default function ProgramsPage() {
           A record takes the level of its main result. Download every record as{" "}
           <a href="/data/programs/programs.json" className="text-water-link hover:underline">programs.json</a> or{" "}
           <a href="/data/programs/results.csv" className="text-water-link hover:underline">results.csv</a>. Matching standard drawings are in
-          the <Link href="/archive/" className="text-water-link hover:underline">design archive</Link>.
+          the <Link href="/details/" className="text-water-link hover:underline">design library</Link>.
         </p>
       </section>
     </main>

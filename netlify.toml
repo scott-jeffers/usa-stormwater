@@ -35,6 +35,19 @@
   status = 301
   force = true
 
+# Design archive merged into the design library and worked examples (2026-12-02).
+[[redirects]]
+  from = "/archive/*"
+  to = "/details/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/archive"
+  to = "/details/"
+  status = 301
+  force = true
+
 # Pretty URLs for trailingSlash: true static export
 [[redirects]]
   from = "/*"

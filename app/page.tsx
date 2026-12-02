@@ -5,7 +5,8 @@ import { loadManual } from "@/lib/manual/parse";
 import { SiteSearch } from "@/components/SiteSearch";
 import { HomeMap, type MapLayer } from "@/components/HomeMap";
 import { DATASET_VERSION } from "@/lib/dataset";
-import { archiveCounts, loadLibraries, loadExternalPlans } from "@/lib/archive";
+import { archiveCounts, loadExternalPlans } from "@/lib/archive";
+import { loadDetails } from "@/lib/details";
 
 const REPO = "https://github.com/scott-jeffers/usa-stormwater";
 
@@ -28,7 +29,7 @@ export default function HomePage() {
   const nValues = [...all.values()].reduce((n, vs) => n + vs.length, 0);
   const manual = loadManual();
   const arc = archiveCounts();
-  const libraries = loadLibraries().length;
+  const sheets = loadDetails().length;
   const extPlans = loadExternalPlans().length;
 
   const coverage: Record<string, number> = {};
@@ -101,8 +102,8 @@ export default function HomePage() {
             {
               n: "2",
               h: "Links for design work",
-              p: `Where to find the drawings and examples behind the rules: ${libraries} standard-detail libraries, ${arc.drawings} drawings, and ${arc.examples + arc.plans + extPlans} worked examples and sample plans from public agencies, plus calculators for site hydrology, detention outlets, and storm drains, inlets, culverts and channels.`,
-              links: [["/details/", "Standard details"], ["/archive/", "Design archive"], ["/tools/hydrology/", "Hydrology"], ["/tools/compliance/", "Credits"], ["/tools/bioretention/", "Bioretention"], ["/tools/floodplain/", "Floodplain"], ["/tools/detention/", "Detention"], ["/tools/hydraulics/", "Hydraulics"]],
+              p: `The drawings and examples behind the rules: a design library of ${sheets.toLocaleString("en-US")} standard detail sheets and ${arc.drawings.toLocaleString("en-US")} drawings from design manuals, ${(arc.examples + arc.plans + extPlans).toLocaleString("en-US")} worked examples and sample plans, and calculators for site hydrology, detention outlets, and storm drains, inlets, culverts and channels.`,
+              links: [["/details/", "Design library"], ["/examples/", "Worked examples"], ["/tools/hydrology/", "Hydrology"], ["/tools/compliance/", "Credits"], ["/tools/bioretention/", "Bioretention"], ["/tools/floodplain/", "Floodplain"], ["/tools/detention/", "Detention"], ["/tools/hydraulics/", "Hydraulics"]],
             },
             {
               n: "3",

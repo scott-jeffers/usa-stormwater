@@ -13,6 +13,8 @@ export type Library = {
   practices: string[];
   part: string;
   description: string;
+  /** Set when the library is catalogued sheet by sheet in the design library (data/details/sources.json id). */
+  details_source?: string;
 };
 export type ExternalPlan = { id: string; agency: string; state: string; url: string; formats: string[]; kind: string; practices: string[]; description: string };
 

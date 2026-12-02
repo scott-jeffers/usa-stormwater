@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.7 — 2026-12-02: one design library
+
+- **The design archive and the standard details library are now one design library** (/details/). A single search covers the 1,151 standard detail sheets and the 955 drawings printed in 128 design manuals, with one list of types and filters for source (detail sheets or manual figures), publisher and state. Manual figures open the manual's PDF at their page. Filters can be set in a link, for example `/details/?type=bioretention&origin=figure`, and program records now link to the matching type.
+- **Agency detail libraries** that are already catalogued sheet by sheet (Portland, Savannah, Philadelphia's two sets, Boston, Tacoma and Colorado DOT) are no longer listed twice; the other 17 are listed on the design library page as not yet catalogued.
+- **Worked examples and sample plans** have their own page (/examples/). The old /archive/ address redirects to the design library.
+
 ## 2026.12.6 — 2026-12-02: smaller thumbnails
 
 - **Details previews are now 400 px browse thumbnails** (about 12 KB each, 13 MB for the whole library instead of 50 MB). They show what kind of detail a sheet is; selecting one opens the owner's own drawing, at the exact page when the sheet is part of a book. The collector makes thumbnails at this size, and a test keeps them at or under 400 px and 40 KB so the library can grow to tens of thousands of details without bloating the repository.

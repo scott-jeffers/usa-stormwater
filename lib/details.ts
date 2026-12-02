@@ -123,6 +123,53 @@ export const DETAIL_TYPE_CLAUSE: Record<string, string> = {
   disconnection: "3.8.2",
 };
 
+/** Practice tags on figures found in design manuals (data/archive/drawings.json) mapped to detail types, so one filter covers both. */
+export const PRACTICE_TO_TYPE: Record<string, string> = {
+  bioretention: "bioretention",
+  outlet_structure: "outlet_structure",
+  sand_filter: "sand_filter",
+  infiltration_trench: "infiltration_misc",
+  infiltration_basin: "infiltration_misc",
+  permeable_pavement: "permeable_pavement",
+  swale: "swale",
+  wet_pond: "pond",
+  extended_detention: "pond",
+  constructed_wetland: "pond",
+  green_roof: "green_roof",
+  check_dam: "erosion_control",
+  sediment_basin: "erosion_control",
+  sediment_trap: "erosion_control",
+  inlet_protection: "erosion_control",
+  silt_fence: "erosion_control",
+  erosion_blanket: "erosion_control",
+  construction_entrance: "erosion_control",
+  manufactured_treatment: "hydrodynamic_separator",
+};
+
+/** Kinds of publisher, for the "Published by" filter (detail publishers and manual issuers). */
+export const PUBLISHER_KIND_LABEL: Record<string, string> = {
+  federal: "Federal",
+  state_dot: "State DOT",
+  state_agency: "State agency",
+  regional: "Regional or special district",
+  county: "County",
+  city: "City",
+  manufacturer: "Manufacturer",
+};
+
+/** A manual's jurisdiction level as a publisher kind. */
+export function manualKind(level: string | null | undefined): string {
+  if (!level) return "state_agency";
+  if (level === "federal") return "federal";
+  if (level === "state") return "state_agency";
+  if (level === "county") return "county";
+  if (/regional|district|watershed|authority|other/.test(level)) return "regional";
+  return "city";
+}
+
+/** Typed library link for a practice tag (used by other pages). */
+export const libraryHref = (practice: string) => `/details/?type=${PRACTICE_TO_TYPE[practice] ?? practice}`;
+
 export const PARAM_LABEL: Record<string, string> = {
   ponding_depth_in: "Ponding depth (in)",
   freeboard_in: "Freeboard (in)",

@@ -5,6 +5,7 @@ import { pageMeta } from "@/lib/site";
 import { METRICS, TOPICS, getProgram, loadPrograms, type Program } from "@/lib/programs";
 import { BASE_YEAR, adjust, asStated, formatPoint } from "@/lib/programMetrics";
 import { PRACTICE_LABELS } from "@/lib/archive";
+import { libraryHref } from "@/lib/details";
 import { EvidenceChip, KindChip } from "@/components/ProgramChips";
 import { SearchMeta } from "@/components/SiteSearch";
 
@@ -182,7 +183,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
               ))}
               {p.related.practices.map((k) => (
                 <li key={k}>
-                  <Link href="/archive/#drawings" className="text-water-link hover:underline">
+                  <Link href={libraryHref(k)} className="text-water-link hover:underline">
                     Standard drawings: {PRACTICE_LABELS[k] ?? k}
                   </Link>
                 </li>

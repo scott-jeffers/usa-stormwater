@@ -33,6 +33,18 @@ test("license levels: link-only entries show no preview; listed previews exist; 
   }
 });
 
+test("design library: every manual-figure practice maps to a labelled type; every merged archive library names a real source", async () => {
+  const { PRACTICE_TO_TYPE } = await import("../lib/details");
+  const figs = JSON.parse(readFileSync("data/archive/drawings.json", "utf-8")).drawings as { practices: string[] }[];
+  for (const p of new Set(figs.flatMap((f) => f.practices))) {
+    assert.ok(PRACTICE_TO_TYPE[p], `practice ${p} has no detail type`);
+    assert.ok(DETAIL_TYPE_LABEL[PRACTICE_TO_TYPE[p]!], `type ${PRACTICE_TO_TYPE[p]} has no label`);
+  }
+  const ids = new Set(loadDetailSources().map((s) => s.id));
+  const libs = JSON.parse(readFileSync("data/archive/libraries.json", "utf-8")).libraries as { id: string; details_source?: string }[];
+  for (const l of libs) if (l.details_source) assert.ok(ids.has(l.details_source), `${l.id} points at unknown source ${l.details_source}`);
+});
+
 test("thumbnails stay small: at most 400 px wide and 40 KB", async () => {
   const { readdirSync, statSync, readFileSync: rf } = await import("node:fs");
   for (const f of readdirSync("public/details/previews")) {

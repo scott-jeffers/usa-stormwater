@@ -33,7 +33,7 @@ export default async function DetailPage({ params }: { params: Promise<{ id: str
     <main className="w-data mx-auto space-y-6">
       <SearchMeta type="Resource" />
       <nav aria-label="Breadcrumb" className="text-sm text-fg-muted">
-        <Link href="/details/" className="text-water-link">Details library</Link> <span aria-hidden>/</span> {DETAIL_TYPE_LABEL[d.detail_type] ?? d.detail_type}
+        <Link href="/details/" className="text-water-link">Design library</Link> <span aria-hidden>/</span> {DETAIL_TYPE_LABEL[d.detail_type] ?? d.detail_type}
       </nav>
       <header className="w-read space-y-2">
         <h1 className="text-2xl font-semibold tracking-tight text-ink">{d.number ? `${d.number} ` : ""}{d.title}</h1>
