@@ -23,7 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/programs/",
     "/programs/compare/",
     "/details/",
-    "/federal/",
     "/about/",
   ].map((p) => ({ url: `${BASE}${p}` }));
   for (const p of loadPrograms()) pages.push({ url: `${BASE}/programs/${p.id}/` });

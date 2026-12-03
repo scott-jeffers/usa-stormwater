@@ -62,6 +62,19 @@
   status = 301
   force = true
 
+# Federal page folded into the Jurisdictions filter (2026-12-03).
+[[redirects]]
+  from = "/federal/*"
+  to = "/jurisdictions/?level=federal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/federal"
+  to = "/jurisdictions/?level=federal"
+  status = 301
+  force = true
+
 # Pretty URLs for trailingSlash: true static export
 [[redirects]]
   from = "/*"

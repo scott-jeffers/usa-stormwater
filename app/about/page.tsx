@@ -115,7 +115,7 @@ export default function AboutPage() {
         <p className="mt-3">
           Browse{" "}
           <Link
-            href="/federal/"
+            href="/jurisdictions/?level=federal"
             className="font-medium text-water-link hover:underline"
           >
             federal drainage guidance
