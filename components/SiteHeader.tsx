@@ -4,8 +4,8 @@ import { SiteSearch } from "@/components/SiteSearch";
 import { MobileMenu, NavLinks } from "@/components/MobileMenu";
 
 const NAV = [
-  { href: "/requirements/", label: "Requirements" },
   { href: "/jurisdictions/", label: "Jurisdictions" },
+  { href: "/requirements/", label: "Requirements" },
   { href: "/manual/", label: "Model manual" },
   { href: "/programs/", label: "Programs" },
   { href: "/details/", label: "Design library" },
