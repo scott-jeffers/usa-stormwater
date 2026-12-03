@@ -69,7 +69,7 @@ export default function HomePage() {
 
   return (
     <main className="mx-auto max-w-6xl space-y-10">
-      <div className="hero-grid grid items-start gap-8 pt-2 sm:pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-10">
+      <div className="grid items-start gap-8 pt-2 sm:pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-10">
         <section className="space-y-5 lg:pt-4">
           <p className="eyebrow font-semibold uppercase text-water-link">An open research project</p>
           <h1 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl lg:text-[2.5rem] lg:leading-tight">

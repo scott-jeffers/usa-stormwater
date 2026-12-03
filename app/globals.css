@@ -242,11 +242,11 @@ nav[aria-label="Breadcrumb"] a {
 :root { --ev-measured: #047857; --ev-calculated: #0284c7; --ev-reported: #d97706; }
 .dark { --ev-measured: #10b981; --ev-calculated: #0ea5e9; --ev-reported: #d97706; }
 
-/* ---- Blueprint style (2026-12-03): navy masthead, drafting-grid hero,
+/* ---- Blueprint style (2026-12-03): navy masthead,
    cards with a teal top rule, ruled table heads. Done by re-scoping the
    colour tokens, so components keep their utility classes. ---- */
-:root { --masthead: #0a1f33; --grid-line: rgba(11, 110, 138, 0.07); --grid-ground: #eaf1f7; --card-rule: #0b6e8a; }
-.dark { --masthead: #07131f; --grid-line: rgba(103, 232, 249, 0.06); --grid-ground: #0b1824; --card-rule: #22d3ee; }
+:root { --masthead: #0a1f33; --card-rule: #0b6e8a; }
+.dark { --masthead: #07131f; --card-rule: #22d3ee; }
 
 .masthead {
   --surface: var(--masthead);
@@ -269,22 +269,6 @@ nav[aria-label="Breadcrumb"] a {
 .masthead .brand-mark { border-radius: 8px; box-shadow: 0 0 0 1.5px #2b5577; }
 main thead { border-bottom: 2px solid var(--ink); }
 main thead th { color: var(--ink); }
-
-.hero-grid { position: relative; isolation: isolate; }
-.hero-grid::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  top: -3rem;
-  bottom: -2.5rem;
-  left: 50%;
-  width: 100vw;
-  transform: translateX(-50%);
-  background-color: var(--grid-ground);
-  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 24px 24px;
-  border-bottom: 1px solid var(--edge);
-}
 
 .eyebrow { font-size: 0.75rem; letter-spacing: 0.12em; }
 
