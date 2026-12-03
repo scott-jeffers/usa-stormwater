@@ -166,7 +166,7 @@ Remainder to treat (3.3)
 
 Every number in Sections 3, 7 and 8 depends on the rainfall, runoff and timing used to compute it. This section sets where rainfall comes from, which method computes peak flows and hydrographs, and how its inputs are chosen, so that two engineers given the same site get the same answer.
 
-Its numbers come from 229 values read by hand in 122 state, local and federal manuals: 119 from 44 states and three FHWA manuals (Appendix A), plus a text search of the 243 atlas manuals with their own rules for methods and rainfall sources. The methods are those of NRCS TR-55 and the National Engineering Handbook (NEH 630), and FHWA HEC-22 and HDS-2. The atlas's [hydrology calculator](/tools/hydrology/) applies this section and reproduces the worked example in Appendix E.
+Its numbers come from 229 values read by hand in 122 state, local and federal manuals: 119 from 44 states and three FHWA manuals (Appendix A), plus a text search of the 243 atlas manuals with their own rules for methods and rainfall sources. The methods are those of NRCS TR-55 and the National Engineering Handbook (NEH 630), and FHWA HEC-22 and HDS-2. The worked example in Appendix E applies this section.
 
 **4.1 Rainfall data.** [Default, E3] Use the NOAA Atlas 14 partial-duration point estimates (the mean values) for the site, or a state product that the state has adopted in their place. 87 of 253 manuals cite Atlas 14.
 
@@ -285,7 +285,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 - **6.1.5 Media composition.** [Open, E1] The media shall be a uniform blend of washed sand (ASTM C33), topsoil and compost that, tested as placed, is a loamy sand with at least **70% sand**, no more than **5% clay** and **3–5% organic matter** by dry weight. *Evidence:* 22 states give a sand share. Eight states use 85% or more (Virginia, Tennessee, Rhode Island, Vermont, Mississippi and New Jersey, Idaho's Boise and Arizona's Tucson), most of them with 8–12% fines; Kentucky, West Virginia and Alabama's Mobile use 70%; the West Coast uses compost blends of about 60% sand and 40% compost by volume (Washington, California). Organic matter of 3% (lower end of a 3–5% range) is the most common value (consensus, 10 of 17 states). The clay limit ranges from 2% (Maine, Rhode Island, Vermont) to 10% (Kentucky, Michigan, Alabama), median 5%, with a suggestive regional pattern (p = 0.08). *Open question:* allow the 60:40 compost blend where water quality is not limited by phosphorus?
 - **6.1.6 Phosphorus.** [Default, E1] The media shall have a **P-index of 10 to 30**, or 7 to 30 mg/kg of Mehlich-3 phosphorus (7 of 10 states set an upper limit of 30; Pennsylvania and West Virginia use 23 mg/kg, Ohio DOT 60 mg/kg). Where 3.10.1 applies, compost shall be no more than 10% of the media by volume, or the media shall include a phosphorus-sorbing amendment (iron, aluminum or calcium-based) shown by column test to keep effluent phosphorus below influent. *Evidence:* King County, Washington, reports that the 60:40 compost mix has a "known net discharge of phosphorus, nitrate, and copper" and replaced it with high-performance media for phosphorus-sensitive waters; 39 atlas manuals warn of phosphorus leaching from media or compost.
 - **6.1.7 Compost.** [Default, E1] Compost in media and in soil restoration (3.8.4) shall have at least **35% organic matter** by dry weight (7 of 11 states; Washington and Vermont use 40%), a carbon-to-nitrogen ratio below 25:1, no biosolids or manure where 3.10.1 applies, and come from a facility in the US Composting Council's Seal of Testing Assurance program or equivalent (44 atlas manuals refer to it).
-- **6.1.8 Sizing.** [Default, E0] The surface area shall be the larger of (a) the filter area by Darcy's law, Af = WQv·df / [k·(hf + df)·tf], with k half the tested conductivity of 6.1.3, hf half the maximum ponding depth and tf = 2 days; and (b) the area that stores **75% of the WQv** above the underdrain invert in ponding, media voids (0.25) and stone voids (0.40). The ponded water shall drain through the media within 24 hours and all storage within 6.0.1. *Evidence:* Darcy's law sizing appears in the design examples of Rhode Island, Clarksville (Tennessee) and Tarrant County (Texas), and the calculator behind Appendix G reproduces four of them; Rhode Island also requires a volume of at least three-quarters of the WQv.
+- **6.1.8 Sizing.** [Default, E0] The surface area shall be the larger of (a) the filter area by Darcy's law, Af = WQv·df / [k·(hf + df)·tf], with k half the tested conductivity of 6.1.3, hf half the maximum ponding depth and tf = 2 days; and (b) the area that stores **75% of the WQv** above the underdrain invert in ponding, media voids (0.25) and stone voids (0.40). The ponded water shall drain through the media within 24 hours and all storage within 6.0.1. *Evidence:* Darcy's law sizing appears in the design examples of Rhode Island, Clarksville (Tennessee) and Tarrant County (Texas), and the engine behind Appendix G reproduces four of them; Rhode Island also requires a volume of at least three-quarters of the WQv.
 - **6.1.9 Underdrains.** [Default, E1] Underdrains shall be perforated or slotted pipe at least **4 in** in diameter (10 of 16 states; Bellevue and Spokane in Washington, Carson City, Lancaster, San Diego, Santa Barbara and Vermont use 6 in, and Saint Paul 8 in for public practices), at a slope of at least 0.5%, with a cleanout at each end, sized to carry the media's flow at maximum ponding and the tested conductivity, and set in No. 57 stone with at least 3 in of stone above the pipe. Place a 3 in choker course of No. 8 or No. 89 stone between the media and the stone, and do not place geotextile between the media and the stone, where it clogs (14 and 10 atlas manuals). Geotextile may line the sides. An upturned elbow or orifice that holds water in the stone below the outlet makes an internal water storage zone, which this draft encourages where 3.10.2 applies.
 
 > Why (6.1.5–6.1.7): the media does most of bioretention's work, and its recipe decides whether it removes phosphorus or exports it. A sandy media with little compost drains reliably and leaches little; a compost-rich media grows plants well but can release phosphorus for years. Specifying test results, not only a recipe, lets suppliers in any region meet the standard with local sand and compost.
@@ -352,7 +352,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 
 Detention holds runoff and lets it out slowly through a controlled outlet. This section sets what a detention facility must do, how its storage and outlet are sized and checked, and how it passes floods larger than it was designed for. It applies to every practice with an outlet structure: dry and extended detention basins, wet ponds, wetlands, underground tanks and vaults, and rooftop and parking-lot storage.
 
-Its numbers come from 309 values read by hand in 135 state, local and federal manuals across 45 states and DC (Appendix A). One value per state is counted, so a state with many local manuals does not outweigh one with a single manual. The atlas's [detention calculator](/tools/detention/) applies this section and checks a design against it.
+Its numbers come from 309 values read by hand in 135 state, local and federal manuals across 45 states and DC (Appendix A). One value per state is counted, so a state with many local manuals does not outweigh one with a single manual. The worked example in Appendix C applies this section.
 
 **7.1 Pretreatment.** [Default, E3] Provide one of the following ahead of each practice:
 
@@ -448,7 +448,7 @@ Conveyance carries runoff from where it lands to where it is released: gutters a
 
 Every system has two parts. The **minor system** (gutters, inlets, pipes and small channels) carries the design storms of 8.1.1–8.1.5 without surcharge or nuisance flooding. The **major system** (streets, swales, overflow paths and the minor system together) carries the 100-year storm without flooding buildings. Both are designed; the major system is not whatever happens when the minor system is full.
 
-Its numbers come from 379 values read by hand in 119 state, local and federal manuals: 116 from 44 states and three FHWA manuals (Appendix A). One value per state is counted. The methods are those of FHWA HEC-22 (*Urban Drainage Design Manual*, 4th edition, 2024) and HDS-5 (*Hydraulic Design of Highway Culverts*, 3rd edition, 2012), which nearly every manual in the atlas cites. The atlas's [hydraulics calculator](/tools/hydraulics/) applies this section and reproduces the worked example in Appendix D.
+Its numbers come from 379 values read by hand in 119 state, local and federal manuals: 116 from 44 states and three FHWA manuals (Appendix A). One value per state is counted. The methods are those of FHWA HEC-22 (*Urban Drainage Design Manual*, 4th edition, 2024) and HDS-5 (*Hydraulic Design of Highway Culverts*, 3rd edition, 2012), which nearly every manual in the atlas cites. The worked example in Appendix D applies this section.
 
 **8.1 Design storms.** [Default, E1]
 
@@ -838,7 +838,7 @@ These decisions set the size and cost of most practices. Each is marked [Open] i
 
 ## Appendix C: Worked example, detention basin
 
-This example applies Sections 3, 4 and 7 to one site. Every number below is computed by the routing engine behind the site's [detention calculator](/tools/detention/), which loads this example, and the calculation is part of the atlas's automated tests. Rainfall depths are illustrative; use NOAA Atlas 14 for a real site (4.1).
+This example applies Sections 3, 4 and 7 to one site. Every number below is computed by the atlas's routing engine, and the calculation is part of the atlas's automated tests. Rainfall depths are illustrative; use NOAA Atlas 14 for a real site (4.1).
 
 **Site.** 10 acres, hydrologic soil group C, NRCS Type II rainfall. Before development the site is meadow in good condition (CN 71, Tc 0.40 h; 7.2.1). After development it is half impervious (CN 85, Tc 0.15 h).
 
@@ -893,7 +893,7 @@ This example applies Sections 3, 4 and 7 to one site. Every number below is comp
 
 ## Appendix D: Worked example, storm drain, culvert and channel
 
-This example applies Section 8 to a residential street, the storm drain under it, a culvert downstream and the channel between them. Every number below is computed by the engine behind the site's [hydraulics calculator](/tools/hydraulics/), which loads this example, and the calculation is part of the atlas's automated tests. The engine reproduces the worked examples of HEC-22 chapters 5, 7 and 9 and the HDS-5 examples it is tested against. Flows are given rather than computed, to keep the example on hydraulics.
+This example applies Section 8 to a residential street, the storm drain under it, a culvert downstream and the channel between them. Every number below is computed by the atlas's engine, and the calculation is part of the atlas's automated tests. The engine reproduces the worked examples of HEC-22 chapters 5, 7 and 9 and the HDS-5 examples it is tested against. Flows are given rather than computed, to keep the example on hydraulics.
 
 **Street.** A local street with an 8 ft parking lane and 12 ft driving lanes, longitudinal slope 2%, cross slope 2%, n = 0.016, and a 2 ft gutter depressed 2 in. The allowable spread (8.2.1) is the parking lane plus half a driving lane: **14 ft**.
 
@@ -944,7 +944,7 @@ Flow is well below critical (8.6.1). With 1 ft of freeboard above the 100-year d
 
 ## Appendix E: Worked example, site hydrology
 
-This example applies Section 4 to one site before and after development. Every number below is computed by the engine behind the site's [hydrology calculator](/tools/hydrology/), which loads this example, and the calculation is part of the atlas's automated tests. The intensities are HEC-22's illustrative Table 9.8 and the 24-hour depths those of Appendix C; use NOAA Atlas 14 for a real site (4.1).
+This example applies Section 4 to one site before and after development. Every number below is computed by the atlas's engine, and the calculation is part of the atlas's automated tests. The intensities are HEC-22's illustrative Table 9.8 and the 24-hour depths those of Appendix C; use NOAA Atlas 14 for a real site (4.1).
 
 **Site.** 25 acres, hydrologic soil group C. Before development it is meadow (C = 0.25, CN 71). After development 10 acres are impervious (C = 0.90, CN 98; 4.5.1, 4.6.1) and 15 acres are lawn in good condition (C = 0.22, CN 74). The 2-year, 24-hour rainfall is 3.2 in.
 
@@ -977,7 +977,7 @@ Neither sheet-flow segment exceeds 100 ft (4.4.2), and both times exceed the 5-m
 
 ## Appendix F: Worked example, site design and volume credits
 
-This example applies 3.1–3.3, 3.8 and 3.9 to one site. Every number below is computed by the engine behind the site's [compliance calculator](/tools/compliance/), which loads this example, and the calculation is part of the atlas's automated tests.
+This example applies 3.1–3.3, 3.8 and 3.9 to one site. Every number below is computed by the atlas's engine, and the calculation is part of the atlas's automated tests.
 
 **Site.** 2.0 acres (87,120 sq ft) of commercial development on HSG C soils: 0.5 acre of roof, 0.9 acre of parking and 0.6 acre of lawn, so impervious cover is 70%. The water-quality rainfall is 1.0 in (3.2).
 
@@ -1005,7 +1005,7 @@ This example applies 3.1–3.3, 3.8 and 3.9 to one site. Every number below is c
 
 ## Appendix G: Worked example, bioretention and phosphorus
 
-This example designs the underdrained bioretention of Appendix F under 6.1 and checks it against 3.10.1, as if the site drained to a lake impaired for phosphorus. Every number is computed by the engine behind the site's [bioretention calculator](/tools/bioretention/), which loads this example, and the calculation is part of the atlas's automated tests. The same tests check the sizing equation against published examples from Rhode Island, Clarksville (Tennessee) and Tarrant County (Texas).
+This example designs the underdrained bioretention of Appendix F under 6.1 and checks it against 3.10.1, as if the site drained to a lake impaired for phosphorus. Every number is computed by the atlas's engine, and the calculation is part of the atlas's automated tests. The same tests check the sizing equation against published examples from Rhode Island, Clarksville (Tennessee) and Tarrant County (Texas).
 
 **Inputs.** 0.6 acre (26,136 sq ft) of parking drains to the practice. WQv = 1.0 in × 0.95 × 26,136 / 12 = **2,069 cf** (4.2). Media 24 in deep (6.1.1), ponding 12 in (6.1.2), media conductivity tested at 2.0 in/hr (6.1.3), 15 in of No. 57 stone from the underdrain invert up to the choker course, and a 20 in stone sump below the invert on subsoil tested at 0.3 in/hr.
 
@@ -1070,7 +1070,7 @@ These are the material standards that 6.1, 6.2 and 3.8.4 refer to. Each line nam
 
 ## Appendix I: Worked example, floodplain, bridge and tidal outfall
 
-This example applies 8.8–8.10 to a commercial site beside a tidal creek. Every number is computed by the engine behind the site's [floodplain and coastal calculator](/tools/floodplain/), which loads this example, and the calculation is part of the atlas's automated tests, which also reproduce the sea-level-rise examples of Texas DOT and Corpus Christi. Elevations are in feet, NAVD88; the sea-level projection is illustrative.
+This example applies 8.8–8.10 to a commercial site beside a tidal creek. Every number is computed by the atlas's engine, and the calculation is part of the atlas's automated tests, which also reproduce the sea-level-rise examples of Texas DOT and Corpus Christi. Elevations are in feet, NAVD88; the sea-level projection is illustrative.
 
 **Step 1. Lowest floor (8.8.1).** The base flood elevation is 9.0 ft. The building's lowest floor is set at **11.0 ft**, 2.0 ft above it, which meets the 2 ft starting value.
 
@@ -1090,6 +1090,6 @@ Had the designer put all 6,500 cf of cut in the 8–9 ft band, the total would s
 
 **Step 4. Access bridge (8.9.1).** The 100-year water surface at the bridge is 9.8 ft and the mean velocity through the opening 6 ft/s, a velocity head of 0.56 ft, so 2 ft of freeboard governs. The low chord at **12.1 ft** gives 2.3 ft.
 
-**Step 5. Tidal outfall (8.10).** The storm drain discharges to the creek, where MHHW at the nearest tide station is 2.1 ft. The projection for the station gives 0.5 ft of rise by 2025 and 2.45 ft by 2075, so a storm drain built in 2025 with a 50-year life needs an allowance of 2.45 − 0.5 = **1.95 ft**. The design tailwater is the higher of 2.1 + 1.95 = **4.05 ft** and the creek's coincident 10-year stage of 3.6 ft: the tide governs. This tailwater is the starting water surface for the HGL (8.4); the hydraulics calculator's tidal option applies it. The outfall crown is at 3.0 ft, below the design tide, so the outfall gets a tide gate (8.10.3).
+**Step 5. Tidal outfall (8.10).** The storm drain discharges to the creek, where MHHW at the nearest tide station is 2.1 ft. The projection for the station gives 0.5 ft of rise by 2025 and 2.45 ft by 2075, so a storm drain built in 2025 with a 50-year life needs an allowance of 2.45 − 0.5 = **1.95 ft**. The design tailwater is the higher of 2.1 + 1.95 = **4.05 ft** and the creek's coincident 10-year stage of 3.6 ft: the tide governs. This tailwater is the starting water surface for the HGL (8.4). The outfall crown is at 3.0 ft, below the design tide, so the outfall gets a tide gate (8.10.3).
 
 **Result.** The site meets 8.8–8.10. The tide, not the creek, sets the storm drain's tailwater over its service life, which a check against today's tide alone would have missed by almost 2 ft.

@@ -48,7 +48,7 @@ export default function ManualPrintPage() {
               <div>
                 <strong>stormwateratlas.com/manual</strong>
                 <br />
-                Online edition with search, evidence for every number and the detention calculator.
+                Online edition with search and evidence for every number.
               </div>
               <div style={{ textAlign: "right" }}>
                 Text and data: CC BY 4.0

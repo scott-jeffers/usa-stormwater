@@ -102,8 +102,8 @@ export default function HomePage() {
             {
               n: "2",
               h: "Links for design work",
-              p: `The drawings and examples behind the rules: a design library of ${sheets.toLocaleString("en-US")} standard detail sheets and ${arc.drawings.toLocaleString("en-US")} drawings from design manuals, ${(arc.examples + arc.plans + extPlans).toLocaleString("en-US")} worked examples and sample plans, and calculators for site hydrology, detention outlets, and storm drains, inlets, culverts and channels.`,
-              links: [["/details/", "Design library"], ["/examples/", "Worked examples"], ["/tools/hydrology/", "Hydrology"], ["/tools/compliance/", "Credits"], ["/tools/bioretention/", "Bioretention"], ["/tools/floodplain/", "Floodplain"], ["/tools/detention/", "Detention"], ["/tools/hydraulics/", "Hydraulics"]],
+              p: `The drawings and examples behind the rules: a design library of ${sheets.toLocaleString("en-US")} standard detail sheets and ${arc.drawings.toLocaleString("en-US")} drawings from design manuals, ${(arc.examples + arc.plans + extPlans).toLocaleString("en-US")} worked examples and sample plans.`,
+              links: [["/details/", "Design library"], ["/examples/", "Worked examples"]],
             },
             {
               n: "3",

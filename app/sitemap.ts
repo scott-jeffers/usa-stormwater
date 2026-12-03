@@ -23,12 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/programs/",
     "/programs/compare/",
     "/details/",
-    "/tools/detention/",
-    "/tools/hydraulics/",
-    "/tools/hydrology/",
-    "/tools/compliance/",
-    "/tools/bioretention/",
-    "/tools/floodplain/",
     "/federal/",
     "/about/",
   ].map((p) => ({ url: `${BASE}${p}` }));

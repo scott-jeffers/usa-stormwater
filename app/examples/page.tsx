@@ -28,8 +28,7 @@ export default function ExamplesPage() {
         <p className="text-base leading-relaxed text-fg-secondary">
           {counts.examples.toLocaleString()} worked design examples and {(counts.plans + plans.length).toLocaleString()} sample plans and plan-review checklists from U.S.
           stormwater manuals, sorted by practice and topic. Each opens the source PDF at its page. Standard details and drawings are in the{" "}
-          <Link href="/details/" className="text-water-link hover:underline">design library</Link>; the calculators are on{" "}
-          <Link href="/resources/" className="text-water-link hover:underline">resources</Link>.
+          <Link href="/details/" className="text-water-link hover:underline">design library</Link>.
         </p>
         <p className="draft-note">
           Examples were found automatically from page text, so some are missed and a few are mislabelled. The examples belong to the agencies that publish them; the atlas

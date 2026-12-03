@@ -48,6 +48,20 @@
   status = 301
   force = true
 
+# Calculators removed as out of scope (2026-12-03): send old links to the model manual,
+# whose appendices keep the worked examples the calculators reproduced.
+[[redirects]]
+  from = "/tools/*"
+  to = "/manual/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tools"
+  to = "/manual/"
+  status = 301
+  force = true
+
 # Pretty URLs for trailingSlash: true static export
 [[redirects]]
   from = "/*"
