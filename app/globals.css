@@ -4,22 +4,22 @@
 
 :root {
   color-scheme: light;
-  --background: #f7f8fa;
-  --foreground: #111827;
+  --background: #f3f6f9;
+  --foreground: #0f1d2b;
   --surface: #ffffff;
   --surface-muted: #f8fafc;
-  --edge: #e2e8f0;
-  --edge-strong: #cbd5e1;
+  --edge: #dbe3ec;
+  --edge-strong: #b8c6d6;
   --fg-secondary: #475569;
   /* text greys meet WCAG AA (4.5:1) on surface, muted and mist backgrounds */
   --fg-muted: #4b5a6c;
   --fg-subtle: #56657a;
   --fg-faint: #5f6e82;
-  --ink: #0b1c2c;
-  --water: #0e7490;
-  --water-deep: #155e75;
-  --water-link: #0f766e;
-  --mist: #e8f2f5;
+  --ink: #0a1f33;
+  --water: #0b6e8a;
+  --water-deep: #0a5a72;
+  --water-link: #0b6e8a;
+  --mist: #e6f1f6;
   --mist-strong: #d0e8ef;
   --cyan-bright: #22d3ee;
   --code: #0b1c2c;
@@ -241,3 +241,57 @@ nav[aria-label="Breadcrumb"] a {
 /* Evidence levels on the program Compare charts (validated categorical set, light and dark). */
 :root { --ev-measured: #047857; --ev-calculated: #0284c7; --ev-reported: #d97706; }
 .dark { --ev-measured: #10b981; --ev-calculated: #0ea5e9; --ev-reported: #d97706; }
+
+/* ---- Blueprint style (2026-12-03): navy masthead, drafting-grid hero,
+   cards with a teal top rule, ruled table heads. Done by re-scoping the
+   colour tokens, so components keep their utility classes. ---- */
+:root { --masthead: #0a1f33; --grid-line: rgba(11, 110, 138, 0.07); --grid-ground: #eaf1f7; --card-rule: #0b6e8a; }
+.dark { --masthead: #07131f; --grid-line: rgba(103, 232, 249, 0.06); --grid-ground: #0b1824; --card-rule: #22d3ee; }
+
+.masthead {
+  --surface: var(--masthead);
+  --surface-muted: #13304a;
+  --edge: #1e4361;
+  --edge-strong: #2b5577;
+  --foreground: #f1f6fb;
+  --ink: #ffffff;
+  --fg-secondary: #c3d4e4;
+  --fg-muted: #a9bfd3;
+  --fg-subtle: #a9bfd3;
+  --fg-faint: #93abc2;
+  --water: #5cc8e4;
+  --water-deep: #bdeaf6;
+  --water-link: #8fdcef;
+  --mist: #13304a;
+  color-scheme: dark;
+}
+.masthead { background: var(--masthead); border-color: var(--masthead); color: var(--foreground); }
+.masthead .brand-mark { border-radius: 8px; box-shadow: 0 0 0 1.5px #2b5577; }
+main thead { border-bottom: 2px solid var(--ink); }
+main thead th { color: var(--ink); }
+
+.hero-grid { position: relative; isolation: isolate; }
+.hero-grid::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -3rem;
+  bottom: -2.5rem;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background-color: var(--grid-ground);
+  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+  border-bottom: 1px solid var(--edge);
+}
+
+.eyebrow { font-size: 0.75rem; letter-spacing: 0.12em; }
+
+.card-ruled {
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-top: 3px solid var(--card-rule);
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(10, 31, 51, 0.06);
+}

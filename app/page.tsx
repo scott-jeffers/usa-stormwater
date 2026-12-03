@@ -69,9 +69,9 @@ export default function HomePage() {
 
   return (
     <main className="mx-auto max-w-6xl space-y-10">
-      <div className="grid items-start gap-8 pt-2 sm:pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-10">
+      <div className="hero-grid grid items-start gap-8 pt-2 sm:pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-10">
         <section className="space-y-5 lg:pt-4">
-          <p className="text-sm font-semibold uppercase tracking-wide text-water-link">An open research project</p>
+          <p className="eyebrow font-semibold uppercase text-water-link">An open research project</p>
           <h1 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl lg:text-[2.5rem] lg:leading-tight">
             Every U.S. stormwater design manual, read and made searchable
           </h1>
@@ -91,7 +91,7 @@ export default function HomePage() {
 
       <section aria-labelledby="aims" className="space-y-4">
         <h2 id="aims" className="text-lg font-semibold text-ink">What the project does</h2>
-        <ol className="grid gap-px overflow-hidden rounded-md border border-edge bg-edge md:grid-cols-2 lg:grid-cols-4">
+        <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {[
             {
               n: "1",
@@ -118,7 +118,7 @@ export default function HomePage() {
               links: [["/manual/", "Model manual"], ["/manual/evidence/", "Evidence"], [`${REPO}/issues`, "Comment on GitHub"]],
             },
           ].map((a) => (
-            <li key={a.n} className="flex flex-col bg-surface p-5">
+            <li key={a.n} className="card-ruled flex flex-col p-5">
               <span className="num text-sm font-semibold text-fg-faint">{a.n}</span>
               <h3 className="mt-1 font-semibold text-ink">{a.h}</h3>
               <p className="mt-1.5 flex-1 text-sm text-fg-secondary">{a.p}</p>

@@ -14,10 +14,10 @@ const NAV = [
 
 export function SiteHeader() {
   return (
-    <header data-pagefind-ignore="all" className="sticky top-0 z-40 border-b border-edge bg-surface">
+    <header data-pagefind-ignore="all" className="masthead sticky top-0 z-40 border-b">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-3 px-3 sm:gap-5 sm:px-6 lg:px-8">
         <Link href="/" className="flex shrink-0 items-center gap-2 text-ink hover:opacity-80">
-          <BrandMark className="h-7 w-7 shrink-0" />
+          <BrandMark className="brand-mark h-7 w-7 shrink-0" />
           <span className="whitespace-nowrap text-[15px] font-semibold tracking-tight max-[479px]:sr-only">Stormwater Atlas</span>
         </Link>
         <div className="hidden min-w-0 flex-1 md:block">
