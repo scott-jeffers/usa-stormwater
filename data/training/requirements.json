@@ -297,7 +297,7 @@
     },
     {
      "role": "post_construction_inspector",
-     "rule": "Since the 2024 stormwater rule (required from June 2025), permitted stormwater systems must be inspected by a qualified inspector: a PE, someone a PE supervises, or someone with stormwater inspection training.",
+     "rule": "Under the 2024 rule, inspections from June 2025 on must be done and certified by a qualified inspector: a registered professional, someone a registered professional supervises, or someone who completed stormwater inspection training on listed topics within the last five years (Applicant's Handbook Vol. I, 12.5(c)).",
      "programs": [
       "fl-squint"
      ],
@@ -309,7 +309,7 @@
      "quote_check": "exact"
     }
    ],
-   "notes": "DEP is rewriting the generic permit (rulemaking drafts posted 2025); recheck when the new permit takes effect.",
+   "notes": "DEP is rewriting the generic permit (rulemaking drafts posted 2025); recheck when the new permit takes effect. The post-construction rule text is in Applicant's Handbook Vol. I, Section 12.5(c) (DEP's Word comparison copy: https://floridadep.gov/sites/default/files/AH%20Volume%20I%20comparison.docx); the quote comes from DEP's rule summary so the monthly check can read it.",
    "checked": "2026-12-03"
   },
   {
@@ -668,10 +668,10 @@
       "url": "https://www.michigan.gov/egle/about/organization/water-resources/stormwater/construction/operator-certification",
       "label": "EGLE Construction Storm Water Operator Certification page"
      },
-     "quote_check": "reader"
+     "quote_check": "exact"
     }
    ],
-   "notes": "EGLE's site refuses automated requests; the quote was read through a web reader and awaits an exact check.",
+   "notes": "Read in a browser; EGLE's site refuses automated requests, so the monthly check lists it as blocked.",
    "checked": "2026-12-03"
   },
   {
@@ -1222,15 +1222,15 @@
      "role": "construction_inspector",
      "rule": "Knowledge of the permit and the SWP3.",
      "programs": [],
-     "quote": "Personnel conducting these inspections must be knowledgeable of this general permit",
+     "quote": "Personnel conducting these inspections must be knowledgeable of this general permit, the construction activities at the site, and the SWP3 for the site.",
      "source": {
-      "url": "https://www.tceq.texas.gov/downloads/permitting/stormwater/general/construction/txr150000-cgp.pdf",
-      "label": "TXR150000, Part III.F.7(a)(i)"
+      "url": "https://ehs.utexas.edu/sites/default/files/CGP_2023.pdf",
+      "label": "TXR150000 (2023), Part III.F.7 (copy hosted by UT Austin)"
      },
-     "quote_check": "reader"
+     "quote_check": "exact"
     }
    ],
-   "notes": "TCEQ's server failed a certificate check from our tools; the quote was read through a web reader and awaits an exact check.",
+   "notes": "TCEQ's site fails certificate checks in our tools and in a browser; quoted from the copy of the 2023 permit hosted by UT Austin.",
    "checked": "2026-12-03"
   },
   {
@@ -1356,6 +1356,17 @@
      "source": {
       "url": "https://ecology.wa.gov/regulations-permits/permits-certifications/certified-erosion-sediment-control",
       "label": "Ecology, Certified Erosion & Sediment Control"
+     },
+     "quote_check": "exact"
+    },
+    {
+     "role": "post_construction_inspector",
+     "rule": "Western Washington Phase II MS4 permittees inspect permitted stormwater facilities annually using Qualified Personnel: people with professional training in the stormwater work they do. No credential is named.",
+     "programs": [],
+     "quote": "Qualified Personnel means someone who has professional training in the aspects of stormwater management for which they are responsible and are under the functional control of the Permittee.",
+     "source": {
+      "url": "https://fortress.wa.gov/ecy/ezshare/wq/permits/MS4_2024_Phase%20II%20WWA_FinalPermit.pdf",
+      "label": "Western Washington Phase II Municipal Stormwater Permit (2024), definitions"
      },
      "quote_check": "exact"
     }
@@ -1750,6 +1761,14 @@
  ],
  "post_construction_no_credential": [
   {
+   "state": "CT",
+   "note": "The small MS4 general permit names no credential for inspecting post-construction practices.",
+   "source": {
+    "url": "https://nemo.media.uconn.edu/wp-content/uploads/sites/1924/2022/01/MS4permit.pdf",
+    "label": "CT small MS4 general permit (copy hosted by UConn NEMO)"
+   }
+  },
+  {
    "state": "DE",
    "note": "Owners must maintain systems to the approved Operation and Maintenance Plan; no credential named for inspections.",
    "source": {
@@ -1766,14 +1785,6 @@
    }
   },
   {
-   "state": "NH",
-   "note": "Alteration of Terrain permits need an inspection and maintenance mechanism; no credential named for long-term inspections.",
-   "source": {
-    "url": "https://gencourt.state.nh.us/rules/state_agencies/env-wq1500.html",
-    "label": "Env-Wq 1500"
-   }
-  },
-  {
    "state": "NC",
    "note": "State rule sets SCM design and maintenance; local governments decide who signs annual inspections.",
    "source": {
@@ -1782,11 +1793,59 @@
    }
   },
   {
+   "state": "NH",
+   "note": "Alteration of Terrain permits need an inspection and maintenance mechanism; no credential named for long-term inspections.",
+   "source": {
+    "url": "https://gencourt.state.nh.us/rules/state_agencies/env-wq1500.html",
+    "label": "Env-Wq 1500"
+   }
+  },
+  {
+   "state": "NJ",
+   "note": "Owners keep inspection and maintenance logs under the maintenance plan; no credential named.",
+   "source": {
+    "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-8-5-8",
+    "label": "N.J.A.C. 7:8-5.8"
+   }
+  },
+  {
+   "state": "PA",
+   "note": "PCSM plans include a long-term operation and maintenance schedule with inspections; no credential named.",
+   "source": {
+    "url": "https://www.law.cornell.edu/regulations/pennsylvania/25-Pa-Code-SS-102-8",
+    "label": "25 Pa. Code 102.8"
+   }
+  },
+  {
+   "state": "SC",
+   "note": "The small MS4 permit requires trained and qualified inspectors for construction sites; no credential named for long-term inspections.",
+   "source": {
+    "url": "https://www.des.sc.gov/sites/des/files/Documents/BOW/Stormwater/Small_MS4_Permit.pdf",
+    "label": "SC small MS4 general permit SCR030000"
+   }
+  },
+  {
+   "state": "TN",
+   "note": "MS4s must have stormwater control measures inspected at least every five years by the permittee, a licensed PE, a licensed landscape architect or another qualified professional.",
+   "source": {
+    "url": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0400-40-10-.04",
+    "label": "Tenn. Comp. R. & Regs. 0400-40-10-.04"
+   }
+  },
+  {
    "state": "VA",
    "note": "Maintenance agreements must provide for inspections and reports to the program authority; no credential named for owners' inspectors.",
    "source": {
     "url": "https://law.lis.virginia.gov/admincode/title9/agency25/chapter875/section535/",
     "label": "9VAC25-875-535"
+   }
+  },
+  {
+   "state": "VT",
+   "note": "Annual inspection reports may be completed by the permittee, an authorized representative or a stormwater system designer, if qualified to do so; no credential named.",
+   "source": {
+    "url": "https://anrweb.vt.gov/anr/anrdocs/anronline/dec/stormwater/swannualinspectionforminstructions.pdf",
+    "label": "Vermont DEC, annual inspection report instructions"
    }
   }
  ]

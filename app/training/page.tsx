@@ -143,7 +143,7 @@ export default function TrainingPage() {
         <h2 id="post" className="text-xl font-semibold text-ink">After construction: inspecting and maintaining practices</h2>
         <p className="text-sm text-fg-secondary">
           Most states leave long-term inspection of ponds, bioretention and other permanent practices to the owner and the local program, and name no credential. These are the
-          statewide rules found so far that do, and the credentials offered for this work. Many cities and counties set their own requirements.
+          statewide rules found so far that set a qualification, and the credentials offered for this work. Many cities and counties set their own requirements.
         </p>
         <ul className="divide-y divide-edge border-y border-edge text-sm">
           {postRules.map(({ state, r }) => (

@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.37 — 2026-12-04: Training, more post-construction states and exact quotes
+
+- Post-construction: Washington's Phase II MS4 permit requires annual facility inspections by Qualified Personnel with professional stormwater training (no named credential). Connecticut, New Jersey, Pennsylvania, South Carolina, Tennessee and Vermont were checked and name no statewide credential; 11 states are now listed as checked with none.
+- Michigan and Texas quotes now match their sources exactly (Texas from UT Austin's copy of the 2023 permit, since TCEQ's site fails certificate checks). Florida's post-construction entry now states the rule's terms from Applicant's Handbook Vol. I, 12.5(c).
+
 ## 2026.12.36 — 2026-12-04: Training sources baseline and more post-construction coverage
 
 - First run of the training source check (`npm run qa:training`) from a local machine: all 109 sources read or reported, every quote still found, nothing changed. The baseline is committed in data/qa/training-freshness.json; the report is data/qa/TRAINING.md. The script gains `--skip` to run in batches.
