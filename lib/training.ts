@@ -80,6 +80,8 @@ interface RequirementsFile {
   roles: Record<TrainingRole, string>;
   states: StateTraining[];
   programs: TrainingProgram[];
+  /** States checked for a statewide post-construction inspection credential that name none. */
+  post_construction_no_credential?: { state: string; note: string; source: { url: string; label: string } }[];
   generated_at: string;
 }
 
@@ -133,6 +135,7 @@ export function trainingSourceUrls(): string[] {
     ...new Set([
       ...r.states.flatMap((s) => [s.permit.url, ...s.roles.map((x) => x.source.url)]),
       ...r.programs.map((p) => p.url),
+      ...(r.post_construction_no_credential ?? []).map((x) => x.source.url),
       ...m.materials.map((x) => x.url),
     ]),
   ];

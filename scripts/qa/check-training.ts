@@ -5,6 +5,7 @@
  *
  *   npm run qa:training              # every cited URL
  *   npm run qa:training -- --limit=10
+ *   npm run qa:training -- --skip=50     # resume after the first 50 URLs (results merge)
  *
  * Fetches each URL in data/training/*.json (PDFs through unpdf, HTML with tags
  * stripped), normalizes the text (whitespace, curly quotes, dashes) and:
@@ -26,6 +27,8 @@ const MD = path.resolve(process.cwd(), "data/qa/TRAINING.md");
 const UA = "Mozilla/5.0 (compatible; StormwaterAtlas-freshness/1.0; +https://stormwateratlas.com/about/)";
 const limitArg = process.argv.find((a) => a.startsWith("--limit="));
 const limit = limitArg ? Number(limitArg.split("=")[1]) : Infinity;
+const skipArg = process.argv.find((a) => a.startsWith("--skip="));
+const skip = skipArg ? Number(skipArg.split("=")[1]) : 0;
 
 interface Probe {
   url: string;
@@ -92,12 +95,13 @@ async function main() {
   const previous: Record<string, Probe> = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf-8")).urls ?? {} : {};
   const results: Record<string, Probe> = Object.fromEntries(Object.entries(previous).filter(([u]) => urls.includes(u)));
   const texts = new Map<string, string>();
+  const checkedUrls = new Set(urls.slice(skip, skip + limit));
   const broken: Probe[] = [];
   const blocked: Probe[] = [];
   const changedPdf: Probe[] = [];
   const changedHtml: Probe[] = [];
   let n = 0;
-  for (const url of urls) {
+  for (const url of urls.slice(skip)) {
     if (n++ >= limit) break;
     let p: Probe;
     try {
@@ -120,7 +124,7 @@ async function main() {
   const unread: typeof quotes = [];
   for (const q of quotes) {
     const t = texts.get(q.url);
-    if (!t) { unread.push(q); continue; }
+    if (!t) { if (checkedUrls.has(q.url)) unread.push(q); continue; }
     if (!quoteFound(q.quote, t)) missing.push(q);
     else if (q.check === "reader") confirmed.push(q);
   }

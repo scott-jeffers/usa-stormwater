@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.36 — 2026-12-04: Training sources baseline and more post-construction coverage
+
+- First run of the training source check (`npm run qa:training`) from a local machine: all 109 sources read or reported, every quote still found, nothing changed. The baseline is committed in data/qa/training-freshness.json; the report is data/qa/TRAINING.md. The script gains `--skip` to run in batches.
+- Minnesota's quote now matches the source exactly. The CISEC link now points to IECA, which runs the program.
+- Post-construction: Delaware, Maryland, New Hampshire, North Carolina and Virginia were checked and name no statewide credential for long-term inspections; the page now lists them.
+
 ## 2026.12.35 — 2026-12-04: Post-construction inspection credentials
 
 - /training/ adds "After construction: inspecting and maintaining practices". Statewide requirements found: Maine (MS4 municipalities require a qualified Post-Construction Stormwater Inspector; DEP certification recommended for 5-year recertification), Florida (the 2024 stormwater rule requires a qualified inspector: a PE, someone a PE supervises, or someone with stormwater inspection training) and DC (ARCSA-certified Inspector Specialist for rainwater harvesting systems).

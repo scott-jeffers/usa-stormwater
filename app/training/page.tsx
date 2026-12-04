@@ -155,6 +155,15 @@ export default function TrainingPage() {
             </li>
           ))}
         </ul>
+        {req.post_construction_no_credential?.length ? (
+          <p className="text-sm text-fg-secondary">
+            Checked and found no statewide credential for these inspections:{" "}
+            {req.post_construction_no_credential.map((x, i) => (
+              <span key={x.state}>{i ? ", " : ""}<a href={x.source.url} className="text-water-link underline" title={x.note}>{name(x.state)}</a></span>
+            ))}
+            . Other states have not been checked yet.
+          </p>
+        ) : null}
         <h3 className="font-semibold text-ink">Credentials for post-construction inspection and maintenance</h3>
         <ul className="space-y-1 text-sm">
           {postPrograms.map((p) => (

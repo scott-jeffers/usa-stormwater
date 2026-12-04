@@ -692,10 +692,10 @@
       "url": "https://stormwater.pca.state.mn.us/MN_CSW_Permit_Section_21_Training_Requirements",
       "label": "MN CSW Permit, Section 21.3"
      },
-     "quote_check": "reader"
+     "quote_check": "exact"
     }
    ],
-   "notes": "The MPCA manual site refuses automated requests; the quote was read through a web reader and awaits an exact check.",
+   "notes": null,
    "checked": "2026-12-03"
   },
   {
@@ -1457,10 +1457,10 @@
   {
    "id": "cisec",
    "name": "Certified Inspector of Sediment and Erosion Control (CISEC)",
-   "provider": "CISEC, Inc.",
+   "provider": "International Erosion Control Association (IECA)",
    "scope": "national",
    "kind": "certifying_body",
-   "url": "https://www.cisecinc.org/"
+   "url": "https://ehub.ieca.org/CISEC"
   },
   {
    "id": "cpesc",
@@ -1746,6 +1746,48 @@
    "kind": "state",
    "url": "https://ecology.wa.gov/regulations-permits/permits-certifications/certified-erosion-sediment-control",
    "notes": "Certificates last three years from the training date (Ecology)."
+  }
+ ],
+ "post_construction_no_credential": [
+  {
+   "state": "DE",
+   "note": "Owners must maintain systems to the approved Operation and Maintenance Plan; no credential named for inspections.",
+   "source": {
+    "url": "https://www.law.cornell.edu/regulations/delaware/7-Del-Admin-Code-SS-5101-7.0",
+    "label": "7 Del. Admin. Code 5101-7.0"
+   }
+  },
+  {
+   "state": "MD",
+   "note": "Counties and municipalities inspect systems in the first year and at least every 3 years; no credential named.",
+   "source": {
+    "url": "https://dsd.maryland.gov/regulations/Pages/26.17.02.11.aspx",
+    "label": "COMAR 26.17.02.11"
+   }
+  },
+  {
+   "state": "NH",
+   "note": "Alteration of Terrain permits need an inspection and maintenance mechanism; no credential named for long-term inspections.",
+   "source": {
+    "url": "https://gencourt.state.nh.us/rules/state_agencies/env-wq1500.html",
+    "label": "Env-Wq 1500"
+   }
+  },
+  {
+   "state": "NC",
+   "note": "State rule sets SCM design and maintenance; local governments decide who signs annual inspections.",
+   "source": {
+    "url": "https://www.hendersoncountync.gov/sites/default/files/fileattachments/site_development_water_resources/page/119061/15a_ncac_02h_.1050_all.pdf",
+    "label": "15A NCAC 02H .1050 (copy hosted by Henderson County)"
+   }
+  },
+  {
+   "state": "VA",
+   "note": "Maintenance agreements must provide for inspections and reports to the program authority; no credential named for owners' inspectors.",
+   "source": {
+    "url": "https://law.lis.virginia.gov/admincode/title9/agency25/chapter875/section535/",
+    "label": "9VAC25-875-535"
+   }
   }
  ]
 }
