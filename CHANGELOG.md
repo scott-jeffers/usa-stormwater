@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.38 — 2026-12-04: Training, post-construction coverage for 29 states
+
+- Kentucky, Minnesota and Nevada MS4 permits require training for staff who inspect long-term stormwater practices (no named credential); seven states now set some qualification for post-construction inspections (Maine, Florida, DC, Washington, Kentucky, Minnesota, Nevada).
+- Alabama, Arkansas, California, Indiana, Louisiana, Massachusetts, Michigan, Missouri, North Dakota, Ohio and South Dakota were checked and name no credential; 22 states are now listed as checked with none.
+
 ## 2026.12.37 — 2026-12-04: Training, more post-construction states and exact quotes
 
 - Post-construction: Washington's Phase II MS4 permit requires annual facility inspections by Qualified Personnel with professional stormwater training (no named credential). Connecticut, New Jersey, Pennsylvania, South Carolina, Tennessee and Vermont were checked and name no statewide credential; 11 states are now listed as checked with none.
