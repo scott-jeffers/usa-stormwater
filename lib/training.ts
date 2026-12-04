@@ -89,9 +89,9 @@ interface MaterialsFile {
 
 export const STATUS_LABEL: Record<TrainingStatus, string> = {
   state_credential: "State credential required",
-  credential_options: "Credential or training required, several accepted",
-  training_required: "Training required, no named credential",
-  voluntary: "State credential is optional",
+  credential_options: "Several credentials accepted",
+  training_required: "Training required",
+  voluntary: "Optional state credential",
   no_credential: "No credential named",
   not_checked: "Not yet checked",
 };

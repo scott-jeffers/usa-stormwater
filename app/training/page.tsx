@@ -29,7 +29,7 @@ const STATUS_CLASS: Record<TrainingStatus, string> = {
 };
 
 function StatusChip({ status }: { status: TrainingStatus }) {
-  return <span className={`inline-block whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-medium ${STATUS_CLASS[status]}`}>{STATUS_LABEL[status]}</span>;
+  return <span className={`inline-block max-w-full rounded-full px-2 py-0.5 text-xs font-medium leading-snug ${STATUS_CLASS[status]}`}>{STATUS_LABEL[status]}</span>;
 }
 
 export default function TrainingPage() {
@@ -49,7 +49,8 @@ export default function TrainingPage() {
         <h1 className="text-3xl font-semibold tracking-tight text-ink">Training and certification</h1>
         <p className="text-fg-secondary">
           Who needs a credential to inspect a construction site, write a SWPPP or act as the responsible person on site, state by state. Each answer quotes the state&rsquo;s
-          construction general permit or statute and links to it. {checked.length} of {req.states.length} (the 50 states and DC) are checked so far.
+          construction general permit or statute and links to it.{" "}
+          {checked.length === req.states.length ? "All 50 states and DC are checked." : `${checked.length} of ${req.states.length} (the 50 states and DC) are checked so far.`}
         </p>
         <p className="draft-note">
           Version 0. This covers the construction phase only; post-construction inspection and maintenance credentials come next. A permit can change at reissuance, so open the
@@ -61,12 +62,12 @@ export default function TrainingPage() {
         <h2 id="by-state" className="text-xl font-semibold text-ink">State by state</h2>
         <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-fg-secondary">
           {counts.filter(([, n]) => n > 0).map(([s, n]) => (
-            <li key={s} className="flex items-center gap-2"><StatusChip status={s} /> {n}</li>
+            <li key={s} className="flex items-center gap-2" title={req.statuses[s]}><StatusChip status={s} /> {n}</li>
           ))}
         </ul>
         <ul className="border-t border-edge-strong text-sm">
               {states.map((s) => (
-                <li key={s.state} id={s.state.toLowerCase()} className="grid scroll-mt-24 gap-x-4 gap-y-1 border-b border-edge py-3 md:grid-cols-[12rem_minmax(0,1fr)]">
+                <li key={s.state} id={s.state.toLowerCase()} className="grid scroll-mt-24 gap-x-4 gap-y-1 border-b border-edge py-3 md:grid-cols-[13rem_minmax(0,1fr)]">
                   <h3 className="flex flex-wrap items-center gap-2 font-medium text-ink md:block md:space-y-1">
                     <span className="md:block">{name(s.state)}</span> <StatusChip status={s.status} />
                   </h3>

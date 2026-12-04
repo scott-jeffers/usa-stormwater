@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.34 — 2026-12-04: Training and certification, all states checked
+
+- Checked the last six states, reading permits that block automated requests in a browser: Idaho (EPA inspector course or a current inspection certification), Kansas (SWPPP prepared under a licensed Kansas professional or a CPESC), Montana (DEQ-approved SWPPP Preparer and Administrator certification, valid up to 3 years), and New Jersey, Ohio and Wyoming (no credential named). All 50 states and DC are now checked.
+- New Jersey's draft 2027 permit would add required training for site inspectors; noted for recheck.
+- Status labels on /training/ are shorter and wrap on narrow screens; the home page map's selected tab is readable in dark mode.
+
 ## 2026.12.33 — 2026-12-03: Training and certification, 8 more states
 
 - Checked Colorado, Illinois, North Carolina, North Dakota, Rhode Island, South Dakota, West Virginia and Wisconsin against their current construction permits: 45 of 51 are now checked.

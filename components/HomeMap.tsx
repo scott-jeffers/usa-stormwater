@@ -80,7 +80,7 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
                 setK(l.key);
                 setHover(null);
               }}
-              className={`rounded px-2.5 py-1.5 font-medium ${l.key === k ? "bg-water-link text-white" : "text-fg-secondary hover:bg-surface-muted"}`}
+              className={`rounded px-2.5 py-1.5 font-medium ${l.key === k ? "bg-water-link text-surface" : "text-fg-secondary hover:bg-surface-muted hover:text-ink"}`}
             >
               {l.tab}
             </button>

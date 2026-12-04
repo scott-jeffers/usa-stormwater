@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-03",
+ "generated_at": "2026-12-04",
  "scope": "Construction-phase stormwater: who must hold a credential to inspect a site, write a SWPPP or act as the responsible person on site, under each state's construction general permit or statute.",
  "statuses": {
   "state_credential": "The state requires a specific state-run or state-approved credential.",
@@ -361,15 +361,29 @@
   },
   {
    "state": "ID",
-   "status": "not_checked",
-   "headline": null,
+   "status": "credential_options",
+   "headline": "Idaho requires inspectors to have passed EPA's construction inspection course or to hold a current inspection certification or license that covers set topics.",
    "permit": {
-    "name": "IPDES Construction General Permit IDR100000",
-    "url": "https://www.deq.idaho.gov/permits/water-quality-permits-certifications/general-permitting/"
+    "name": "IPDES Construction General Permit IDR100000 (February 10, 2022 – February 9, 2027)",
+    "url": "https://www2.deq.idaho.gov/admin/LEIA/index.html?view=folder&id=2997"
    },
-   "roles": [],
-   "notes": "The permit file sits in DEQ's document library, which our tools cannot open; providers advertise training for the permit's qualified person definition. A reissued CGP is in progress (current one expires February 9, 2027).",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "EPA course and exam, or a current inspection certification or license covering the listed topics.",
+     "programs": [
+      "epa-cgp-inspector"
+     ],
+     "quote": "Any personnel conducting site inspections on your site pursuant to Section 4 must, at a minimum: 1. Complete an EPA construction inspection course developed for the EPA CGP and have passed the exam; or 2. Hold a current valid construction inspection certification or license",
+     "source": {
+      "url": "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/16509",
+      "label": "IDR100000, Section 6.3"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "A reissued CGP is in progress; the current permit expires February 9, 2027.",
+   "checked": "2026-12-04"
   },
   {
    "state": "IL",
@@ -425,15 +439,29 @@
   },
   {
    "state": "KS",
-   "status": "not_checked",
-   "headline": null,
+   "status": "credential_options",
+   "headline": "Kansas requires the stormwater pollution prevention plan to be prepared under a licensed Kansas engineer, geologist, architect or landscape architect, or a CPESC; inspectors need no credential.",
    "permit": {
-    "name": "Construction Stormwater General Permit S-MCST",
+    "name": "Construction Stormwater General Permit S-MCST-2208-1 (effective August 1, 2022)",
     "url": "https://www.kdhe.ks.gov/757/Construction-Stormwater-Program"
    },
-   "roles": [],
-   "notes": "KDHE's site and the KDOT copy of the permit refuse automated requests. KDOT runs its own erosion control certification for KDOT projects (not yet checked).",
-   "checked": null
+   "roles": [
+    {
+     "role": "swppp_preparer",
+     "rule": "Licensed Kansas PE, geologist, architect or landscape architect, or CPESC.",
+     "programs": [
+      "cpesc"
+     ],
+     "quote": "Stormwater Pollution Prevention (SWP2) Plans shall be developed and prepared under the supervision of a licensed Kansas professional engineer, geologist, architect, or landscape architect or a Certified Professional in Erosion and Sediment Control",
+     "source": {
+      "url": "https://www.kdhe.ks.gov/DocumentCenter/View/24184/KDHE-CSGP-2022-PermitPDF",
+      "label": "S-MCST-2208-1, Part 7.1"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "Read in a browser; KDHE refuses automated requests, so the monthly check will list it as blocked. KDOT runs its own erosion control certification for KDOT projects (not yet checked).",
+   "checked": "2026-12-04"
   },
   {
    "state": "KY",
@@ -680,15 +708,42 @@
   },
   {
    "state": "MT",
-   "status": "not_checked",
-   "headline": null,
+   "status": "state_credential",
+   "headline": "Montana requires SWPPP preparers and administrators to hold certification from a DEQ-approved course, valid up to 3 years; only a SWPPP Administrator may inspect.",
    "permit": {
-    "name": "General Permit for Storm Water Discharges Associated with Construction Activity MTR100000",
+    "name": "MTR100000 General Permit for Storm Water Discharges Associated with Construction Activity (effective January 1, 2023)",
     "url": "https://deq.mt.gov/water/assistance"
    },
-   "roles": [],
-   "notes": "Montana DEQ's server fails certificate and robots checks from our tools; the permit is MTR100000 (2023).",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "SWPPP Administrator with DEQ-approved course certification.",
+     "programs": [
+      "mt-swppp"
+     ],
+     "quote": "Inspections must be performed by a SWPPP Administrator as defined in Part 3.",
+     "source": {
+      "url": "https://deq.mt.gov/files/Water/WQInfo/Documents/2021%20Public%20Notices/PN-MT_21-31/FINAL/2023-FPER-MTR100000-S%20Sign.pdf",
+      "label": "MTR100000 (2023), Part 4"
+     },
+     "quote_check": "exact"
+    },
+    {
+     "role": "swppp_preparer",
+     "rule": "DEQ-approved course certification, valid no more than 3 years.",
+     "programs": [
+      "mt-swppp"
+     ],
+     "quote": "SWPPP Preparers and Administrators must obtain certification from a course approved by DEQ and maintain a valid certification",
+     "source": {
+      "url": "https://deq.mt.gov/files/Water/WQInfo/Documents/2021%20Public%20Notices/PN-MT_21-31/FINAL/2023-FPER-MTR100000-S%20Sign.pdf",
+      "label": "MTR100000 (2023), Part 3.2"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "Read in a browser; Montana DEQ's server fails automated certificate checks, so the monthly check may list it as broken.",
+   "checked": "2026-12-04"
   },
   {
    "state": "NC",
@@ -790,15 +845,27 @@
   },
   {
    "state": "NJ",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "New Jersey's current permit requires weekly inspections by the permittee and names no inspector qualification; a 2027 draft would add required training for site inspectors.",
    "permit": {
-    "name": "NJPDES Construction Activity Stormwater General Permit (5G3)",
-    "url": "https://dep.nj.gov/njpdes-stormwater/"
+    "name": "NJPDES Construction Activity Stormwater General Permit 5G3 (effective March 1, 2022)",
+    "url": "https://dep.nj.gov/stormwater/industrial-stormwater/general-permits/construction-activities-5g3/"
    },
-   "roles": [],
-   "notes": "The current 5G3 permit text was not found online; soil erosion plans are certified by soil conservation districts under the Soil Erosion and Sediment Control Act.",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Weekly inspections by the permittee; no qualification named.",
+     "programs": [],
+     "quote": "The permittee shall conduct and document weekly inspections of the areas of industrial activity or small construction activity",
+     "source": {
+      "url": "https://dep.nj.gov/wp-content/uploads/stormwater/5g3_final_permit.pdf",
+      "label": "5G3 (2022), Part IV"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "The draft 2027 permit (NJ0088323) would require stormwater coordinators and site inspectors to receive training on listed topics (Part R); recheck when it is final.",
+   "checked": "2026-12-04"
   },
   {
    "state": "NM",
@@ -892,15 +959,27 @@
   },
   {
    "state": "OH",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "Ohio requires qualified inspection personnel, defined by knowledge and skills, not a credential.",
    "permit": {
-    "name": "Ohio EPA Construction General Permit OHC000006",
-    "url": "https://epa.ohio.gov/divisions-and-offices/surface-water/permitting/construction-site-stormwater"
+    "name": "Ohio EPA Construction General Permit OHC000006 (effective April 23, 2023)",
+    "url": "https://epa.ohio.gov/divisions-and-offices/surface-water/permitting/storm-water-discharges-from-small-and-large-construction-activities--general-permit"
    },
-   "roles": [],
-   "notes": "Ohio EPA's permit PDF links return 404; the permit is OHC000006.",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Qualified inspection personnel (knowledge and skills).",
+     "programs": [],
+     "quote": "“Qualified inspection personnel” means a person knowledgeable in the principles and practice of erosion and sediment controls",
+     "source": {
+      "url": "https://edocpub.epa.ohio.gov/publicportal/ViewDocument.aspx?docid=2282635",
+      "label": "OHC000006, definitions"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "Read in a browser from Ohio EPA's document portal.",
+   "checked": "2026-12-04"
   },
   {
    "state": "OK",
@@ -1294,15 +1373,27 @@
   },
   {
    "state": "WY",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "Wyoming requires a qualified person who is knowledgeable and experienced in erosion and sediment control, with no named credential.",
    "permit": {
-    "name": "Large and Small Construction General Permits",
+    "name": "WYPDES Large Construction General Permit WYR10 (modified December 29, 2021)",
     "url": "https://deq.wyoming.gov/water-quality/wypdes/discharge-permitting/storm-water-permitting/large-and-small-construction-general-permit"
    },
-   "roles": [],
-   "notes": "The DEQ page loads the permit through scripts our tools cannot follow.",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Qualified person (knowledge and experience).",
+     "programs": [],
+     "quote": "A qualified person must be knowledgeable and experienced in the application of erosion and sediment control BMPs and the installation, inspection and maintenance of such controls",
+     "source": {
+      "url": "https://drive.google.com/uc?export=download&id=1_LikmHX_sewN-7WTUDycys5PQOTMSJtB",
+      "label": "Large CGP (with fact sheet), qualified person definition"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "The permit's stated expiration (August 1, 2025) has passed; it appears to be administratively continued. DEQ posts it through Google Drive.",
+   "checked": "2026-12-04"
   }
  ],
  "programs": [
@@ -1445,6 +1536,15 @@
    "scope": "MI",
    "kind": "state",
    "url": "https://www.michigan.gov/egle/about/organization/water-resources/stormwater/construction/operator-certification"
+  },
+  {
+   "id": "mt-swppp",
+   "name": "SWPPP Preparer and SWPPP Administrator certification (DEQ-approved courses)",
+   "provider": "DEQ-approved training providers",
+   "scope": "MT",
+   "kind": "state",
+   "url": "https://deq.mt.gov/water/assistance",
+   "notes": "Valid no more than 3 years (MTR100000, Part 3.2)."
   },
   {
    "id": "ny-esc-certificate",
