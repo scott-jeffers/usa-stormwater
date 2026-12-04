@@ -6,6 +6,9 @@ import path from "node:path";
 import { pageMeta } from "@/lib/site";
 import { DATASET_VERSION, FIELDS } from "@/lib/dataset";
 import { ValuesTable } from "@/components/ValuesTable";
+import { TOOLS } from "@/lib/mcp/server";
+
+const MCP_URL = "https://www.stormwateratlas.com/mcp";
 
 export const metadata: Metadata = pageMeta(
   "/data/",
@@ -42,6 +45,8 @@ const FILES = [
   { href: "/data/programs/results.csv", name: "programs/results.csv", what: "One row per reported result or cost figure in the program records, with its source and page." },
   { href: "/data/programs/metrics.csv", name: "programs/metrics.csv", what: "Comparable numbers behind the program Compare page (cost per greened acre, cost per pound of phosphorus and more): as the source states them and in today's dollars, with the source and page." },
   { href: "/data/model-manual.md", name: "model-manual.md", what: "The draft model manual, as Markdown." },
+  { href: "/data/training/requirements.json", name: "training/requirements.json", what: "Who must hold a credential or training to inspect construction sites, write a SWPPP or inspect permanent practices after construction, by state (and some cities and counties), each quoted from the permit, rule or statute with its link." },
+  { href: "/data/training/materials.json", name: "training/materials.json", what: "Free inspection and maintenance training materials, with the license level that applies to each." },
 ];
 
 export default function DataPage() {
@@ -77,6 +82,43 @@ export default function DataPage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section id="mcp" className="max-w-3xl scroll-mt-24 space-y-3">
+        <h2 className="text-xl font-semibold text-ink">Use it from an AI assistant (MCP)</h2>
+        <p className="text-sm text-fg-secondary">
+          The atlas runs a read-only{" "}
+          <a href="https://modelcontextprotocol.io/" className="text-water-link hover:underline">Model Context Protocol</a>{" "}
+          server, so AI assistants and agents can search the same data and quote it with its source. No key or account.
+          It reads the files above, so its answers always match the current dataset.
+        </p>
+        <p className="rounded-md bg-surface-muted px-4 py-3 font-mono text-sm text-foreground">{MCP_URL}</p>
+        <ul className="list-disc space-y-1 pl-5 text-sm text-fg-secondary">
+          <li>
+            <span className="font-medium text-foreground">Claude, ChatGPT and other apps that take a remote MCP server:</span> add it as a custom
+            connector with the address above.
+          </li>
+          <li>
+            <span className="font-medium text-foreground">Claude Code:</span>{" "}
+            <code className="rounded bg-surface-muted px-1 text-xs">claude mcp add --transport http stormwater-atlas {MCP_URL}</code>
+          </li>
+          <li>
+            <span className="font-medium text-foreground">Tools that only run local servers:</span>{" "}
+            <code className="rounded bg-surface-muted px-1 text-xs">npx mcp-remote {MCP_URL}</code>
+          </li>
+        </ul>
+        <ul className="divide-y divide-edge rounded-lg border border-edge bg-surface">
+          {TOOLS.map((t) => (
+            <li key={t.name} className="flex flex-col gap-0.5 px-4 py-3 sm:flex-row sm:items-baseline sm:gap-4">
+              <code className="shrink-0 font-mono text-sm font-semibold text-foreground sm:w-56">{t.name}</code>
+              <span className="text-sm text-fg-secondary">{t.description}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="text-sm text-fg-muted">
+          The server tells assistants to check each record&rsquo;s coverage basis and quote check, and to have users verify against the
+          agency&rsquo;s current document before design use.
+        </p>
       </section>
 
       <section className="max-w-3xl space-y-2">
