@@ -39,7 +39,7 @@ export default function ManualPrintPage() {
               </p>
               <div className="cover-grid">
                 <div><b>{manual.clauses.length}</b><span>numbered provisions</span></div>
-                <div><b>{count("E1")}</b><span>read by hand in manuals (E1)</span></div>
+                <div><b>{count("E1")}</b><span>AI-reviewed against manuals (E1)</span></div>
                 <div><b>{count("E0")}</b><span>placeholders, no evidence yet (E0)</span></div>
                 <div><b>{open}</b><span>open questions for the committee</span></div>
               </div>

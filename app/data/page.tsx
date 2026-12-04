@@ -13,7 +13,7 @@ const MCP_URL = "https://www.stormwateratlas.com/mcp";
 export const metadata: Metadata = pageMeta(
   "/data/",
   "Data downloads and dictionary",
-  "Download the Stormwater Atlas as CSV or JSON: every manual, every extracted value with its source quote and check status, and the hand-checked values behind the model manual."
+  "Download the Stormwater Atlas as CSV or JSON: every manual, every extracted value with its source quote and check status, and the AI-reviewed values behind the model manual."
 );
 
 function readJson<T>(rel: string): T | null {
@@ -25,17 +25,17 @@ const FILES = [
   { href: "/data/values.csv", name: "values.csv", what: "One row per extracted value: manual, state, field, value, unit, whether it is a minimum, maximum or design value, the hand-review verdict, source quote, page and citation-check result. The main research table." },
   { href: "/data/design-storms.csv", name: "design-storms.csv", what: "One row per design storm per manual, with what it is used for (water quality, channel protection, peak control, conveyance, flood) and the source sentence." },
   { href: "/data/manuals.csv", name: "manuals.csv", what: "One row per manual record: jurisdiction, level, edition, whose rules apply (coverage basis), quote-check counts and source links." },
-  { href: "/data/hand-checks.csv", name: "hand-checks.csv", what: "Values read by hand for the model manual, with verdict, page and quote." },
-  { href: "/data/esc-checks.csv", name: "esc-checks.csv", what: "Construction erosion and sediment control values read by hand from state and local manuals (Part B of the model manual), with page and quote." },
+  { href: "/data/hand-checks.csv", name: "hand-checks.csv", what: "Values reviewed by AI against their source text for the model manual, with verdict, page and quote." },
+  { href: "/data/esc-checks.csv", name: "esc-checks.csv", what: "Construction erosion and sediment control values reviewed by AI against state and local manuals (Part B of the model manual), with page and quote." },
   { href: "/downloads/model-manual.pdf", name: "model-manual.pdf", what: "The draft model manual as a paginated PDF (Letter), with contents, running heads and page numbers. Rebuilt with npm run manual:pdf." },
-  { href: "/data/det-checks.csv", name: "det-checks.csv", what: "Detention, outlet and spillway values read by hand from state, local and federal manuals (Section 7 of the model manual): spillway storm, freeboard, orifice size and coefficient, downstream analysis, pre-development baseline and more, with page and quote." },
-  { href: "/data/hyd-checks.csv", name: "hyd-checks.csv", what: "Hydrology values read by hand from state, local and federal manuals (Section 4 of the model manual): minimum time of concentration, sheet-flow length, rational-method area limit, impervious runoff coefficient and curve number, with page and quote." },
-  { href: "/data/sd-checks.csv", name: "sd-checks.csv", what: "Site-design and volume-credit values read by hand from state and local manuals (3.8–3.9 of the model manual): roof area per downspout, disconnection flow path and slope, soil restoration depth, tree credit and retention credits for each practice, with page and quote." },
-  { href: "/data/pt-checks.csv", name: "pt-checks.csv", what: "Treatment and materials values read by hand from state and local manuals (3.10 and 6.1 of the model manual): phosphorus and nitrogen removal targets, bioretention media sand, clay, organic matter and phosphorus limits, compost organic matter, media permeability and underdrain size, with page and quote." },
+  { href: "/data/det-checks.csv", name: "det-checks.csv", what: "Detention, outlet and spillway values reviewed by AI against state, local and federal manuals (Section 7 of the model manual): spillway storm, freeboard, orifice size and coefficient, downstream analysis, pre-development baseline and more, with page and quote." },
+  { href: "/data/hyd-checks.csv", name: "hyd-checks.csv", what: "Hydrology values reviewed by AI against state, local and federal manuals (Section 4 of the model manual): minimum time of concentration, sheet-flow length, rational-method area limit, impervious runoff coefficient and curve number, with page and quote." },
+  { href: "/data/sd-checks.csv", name: "sd-checks.csv", what: "Site-design and volume-credit values reviewed by AI against state and local manuals (3.8–3.9 of the model manual): roof area per downspout, disconnection flow path and slope, soil restoration depth, tree credit and retention credits for each practice, with page and quote." },
+  { href: "/data/pt-checks.csv", name: "pt-checks.csv", what: "Treatment and materials values reviewed by AI against state and local manuals (3.10 and 6.1 of the model manual): phosphorus and nitrogen removal targets, bioretention media sand, clay, organic matter and phosphorus limits, compost organic matter, media permeability and underdrain size, with page and quote." },
   { href: "/data/details-catalog.csv", name: "details-catalog.csv", what: "The standard details library: one row per detail with its publisher, number, title, type, the model manual clause it carries out, its license level and links to the owner's page and files. No drawing is redistributed in this file." },
   { href: "/data/details-sources.json", name: "details-sources.json", what: "The details sources registry: each publisher's terms, the license level the site applies, when the terms were checked and whether the files can be collected automatically." },
-  { href: "/data/fp-checks.csv", name: "fp-checks.csv", what: "Floodplain and bridge values read by hand from state and local manuals (8.8–8.9 of the model manual): lowest-floor freeboard above the base flood and above stormwater ponding, compensatory storage ratio, allowable rise, bridge design flood and low-chord freeboard, with page and quote." },
-  { href: "/data/conv-checks.csv", name: "conv-checks.csv", what: "Conveyance values read by hand from state, local and federal manuals (Section 8 of the model manual): storm drain, inlet, culvert and channel design storms, pipe size, velocity, cover and access spacing, HGL clearance, culvert headwater and channel freeboard, with page and quote." },
+  { href: "/data/fp-checks.csv", name: "fp-checks.csv", what: "Floodplain and bridge values reviewed by AI against state and local manuals (8.8–8.9 of the model manual): lowest-floor freeboard above the base flood and above stormwater ponding, compensatory storage ratio, allowable rise, bridge design flood and low-chord freeboard, with page and quote." },
+  { href: "/data/conv-checks.csv", name: "conv-checks.csv", what: "Conveyance values reviewed by AI against state, local and federal manuals (Section 8 of the model manual): storm drain, inlet, culvert and channel design storms, pipe size, velocity, cover and access spacing, HGL clearance, culvert headwater and channel freeboard, with page and quote." },
   { href: "/data/dictionary.json", name: "dictionary.json", what: "Every field, its meaning, unit and fill rate." },
   { href: "/data/manuals.json", name: "manuals.json", what: "Index of all records (JSON API). Full records at /data/manuals/{slug}.json." },
   { href: "/data/schema.json", name: "schema.json", what: "Record shape and API endpoints." },
@@ -60,12 +60,12 @@ export default function DataPage() {
         <h1 className="text-3xl font-semibold tracking-tight text-ink">Data</h1>
         <p className="text-base leading-relaxed text-fg-secondary">
           The whole atlas is open for research: {ds?.records ?? "—"} manual records, {ds?.values.toLocaleString() ?? "—"} extracted
-          values each with its source quote, and {ds?.hand_checked_values ?? "—"} values read by hand. Dataset version{" "}
+          values each with its source quote, and {ds?.hand_checked_values ?? "—"} values reviewed in a second AI pass against their source text. Dataset version{" "}
           <span className="font-semibold text-foreground">{DATASET_VERSION}</span>.
         </p>
         <p className="draft-note">
           Values are machine-extracted and checked against their quotes; a quote that matches does not prove the value
-          is the right requirement. Every numeric value was then read by hand against its quote and given a qualifier (minimum, maximum, design value); 48 were corrected and 52 removed. Prose and list fields are weaker (see the audit). Check the source before design use, and see the{" "}
+          is the right requirement. Every numeric value was then re-read against its quote in a second AI review pass and given a qualifier (minimum, maximum, design value); 48 were corrected and 52 removed. Prose and list fields are weaker (see the audit). Check the source before design use, and see the{" "}
           <Link href="/about/" className="text-water-link hover:underline">method</Link>.
         </p>
       </header>

@@ -309,7 +309,7 @@ export default function AboutPage() {
             with a link to the PDF page where it appears.
           </li>
           <li>
-            <strong className="text-emerald-700 dark:text-emerald-300">✓ Checked by eye on the page image</strong>:
+            <strong className="text-emerald-700 dark:text-emerald-300">✓ Checked against the page image</strong>:
             the PDF&rsquo;s text layer drops the numbers here, so a reviewer read the
             rendered page and confirmed the quote word for word.
           </li>
@@ -328,7 +328,7 @@ export default function AboutPage() {
           <p className="mt-3 text-sm text-fg-muted">
             Current results across {qa.records} manuals and {qa.all.toLocaleString()} quotes:{" "}
             {qa.pct(qa.exact + qa.fuzzy)} found in the text
-            {qa.visual > 0 && <>, {qa.visual} checked by eye on the page image</>}
+            {qa.visual > 0 && <>, {qa.visual} checked against the page image</>}
             {qa.unverifiable - qa.visual > 0 && <>, {qa.pct(qa.unverifiable - qa.visual)} couldn&rsquo;t be checked</>}
             , {qa.pct(qa.fail)} not found. {qa.passed} manuals pass with no issues.
             This is a strict machine check. It proves a quote exists, not that it was

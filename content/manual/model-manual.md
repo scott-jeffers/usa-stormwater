@@ -17,7 +17,7 @@ Each provision is numbered (for example **3.2.1**) and tagged with what kind of 
 
 Each provision also carries an evidence grade, explained in Appendix A:
 
-- **E1** the value most states use, from state manuals read by hand against the source text.
+- **E1** the value most states use, from state manuals, each value reviewed by AI against the source text.
 - **E2** the value most manuals use, from Stormwater Atlas records whose quotes were machine-checked against the source PDF.
 - **E3** the share of manuals that state the rule at all, from a text search of 253 manuals.
 - **E0** common engineering practice with no atlas evidence yet. Treat these as placeholders.
@@ -26,23 +26,23 @@ Each provision also carries an evidence grade, explained in Appendix A:
 
 "Shall" marks a requirement and "should" a recommendation. Where a permit, TMDL or local rule is stricter, it controls.
 
-**Changes in Draft 0.10.** Adds floodplains, bridges and tidal outfalls to Section 8. Buildings in the floodplain have their lowest floor 2 ft above the base flood elevation (8.8.1, open) and 1 ft above stormwater ponding and overflow paths (8.8.2); fill is balanced 1:1 by compensatory storage band by band (8.8.3); floodways allow no rise and the flood fringe 1.0 ft (8.8.4). Bridges pass the 100-year flood with 2 ft of freeboard (8.9). Tidal outfalls start from MHHW plus a sea-level-rise allowance over the facility's service life, with backflow prevention (8.10). Its numbers come from 96 values read by hand in 58 manuals across 26 states. Adds Appendix I, a worked example the site's floodplain calculator reproduces; the hydraulics calculator's HGL tab gains a tidal tailwater option.
+**Changes in Draft 0.10.** Adds floodplains, bridges and tidal outfalls to Section 8. Buildings in the floodplain have their lowest floor 2 ft above the base flood elevation (8.8.1, open) and 1 ft above stormwater ponding and overflow paths (8.8.2); fill is balanced 1:1 by compensatory storage band by band (8.8.3); floodways allow no rise and the flood fringe 1.0 ft (8.8.4). Bridges pass the 100-year flood with 2 ft of freeboard (8.9). Tidal outfalls start from MHHW plus a sea-level-rise allowance over the facility's service life, with backflow prevention (8.10). Its numbers come from 96 values reviewed by AI in 58 manuals across 26 states. Adds Appendix I, a worked example the site's floodplain calculator reproduces; the hydraulics calculator's HGL tab gains a tidal tailwater option.
 
-**Changes in Draft 0.9.** Adds treatment targets for impaired and sensitive waters (3.10): 50% phosphorus removal where phosphorus is the concern, nitrogen, bacteria, temperature and chloride. Rewrites bioretention (6.1) with a tested media standard (at least 70% sand, at most 5% clay, 3–5% organic matter, P-index 10–30), compost (at least 35% organic matter), sizing by Darcy's law and by storage, and underdrains of at least 4 in with a choker course and no geotextile under the media. Adds source controls at hotspots (5.6.1). Its numbers come from 142 values read by hand in 70 manuals across 36 states. Adds Appendix G, a worked bioretention and phosphorus example the site's bioretention calculator reproduces, and Appendix H, materials and plants.
+**Changes in Draft 0.9.** Adds treatment targets for impaired and sensitive waters (3.10): 50% phosphorus removal where phosphorus is the concern, nitrogen, bacteria, temperature and chloride. Rewrites bioretention (6.1) with a tested media standard (at least 70% sand, at most 5% clay, 3–5% organic matter, P-index 10–30), compost (at least 35% organic matter), sizing by Darcy's law and by storage, and underdrains of at least 4 in with a choker course and no geotextile under the media. Adds source controls at hotspots (5.6.1). Its numbers come from 142 values reviewed by AI in 70 manuals across 36 states. Adds Appendix G, a worked bioretention and phosphorus example the site's bioretention calculator reproduces, and Appendix H, materials and plants.
 
-**Changes in Draft 0.8.** Adds site design and volume credits to Section 3. Site design (3.8) sets when roofs count as disconnected (1,000 sq ft per downspout, a 40 ft flow path at 5% or less), how compacted soils are restored (12 in tilled, top 8 in amended), and a tree credit of 100 sq ft per tree capped at 25%. A national credit table (3.9) says how much of each practice's storage, or of the runoff from each measure's drainage area, counts as retained toward 3.1. Its numbers come from 97 values read by hand in 38 manuals across 24 states; only four states publish a credit for each practice, so the credits are graded thin. Adds Appendix F, a worked example the site's compliance calculator reproduces.
+**Changes in Draft 0.8.** Adds site design and volume credits to Section 3. Site design (3.8) sets when roofs count as disconnected (1,000 sq ft per downspout, a 40 ft flow path at 5% or less), how compacted soils are restored (12 in tilled, top 8 in amended), and a tree credit of 100 sq ft per tree capped at 25%. A national credit table (3.9) says how much of each practice's storage, or of the runoff from each measure's drainage area, counts as retained toward 3.1. Its numbers come from 97 values reviewed by AI in 38 manuals across 24 states; only four states publish a credit for each practice, so the credits are graded thin. Adds Appendix F, a worked example the site's compliance calculator reproduces.
 
-**Changes in Draft 0.7.** Rewrites Section 4 as a full hydrology standard: rainfall source, temporal distribution and duration (4.1), the choice between the rational method, NRCS hydrographs and continuous simulation (4.3, 4.8), time of concentration by segments with a 100 ft sheet-flow limit and a 5-minute minimum (4.4), rational-method coefficients and frequency factors (4.5), and curve numbers, separate impervious and pervious runoff and unit hydrographs (4.6). Its numbers come from 229 values read by hand in 122 manuals across 44 states. Future rainfall waits for NOAA Atlas 15 (4.1.1), with the rules states already use recorded for the committee. Adds Appendix E, a worked hydrology example the site's hydrology calculator reproduces.
+**Changes in Draft 0.7.** Rewrites Section 4 as a full hydrology standard: rainfall source, temporal distribution and duration (4.1), the choice between the rational method, NRCS hydrographs and continuous simulation (4.3, 4.8), time of concentration by segments with a 100 ft sheet-flow limit and a 5-minute minimum (4.4), rational-method coefficients and frequency factors (4.5), and curve numbers, separate impervious and pervious runoff and unit hydrographs (4.6). Its numbers come from 229 values reviewed by AI in 122 manuals across 44 states. Future rainfall waits for NOAA Atlas 15 (4.1.1), with the rules states already use recorded for the committee. Adds Appendix E, a worked hydrology example the site's hydrology calculator reproduces.
 
-**Changes in Draft 0.6.** Adds Section 8, conveyance: design storms for storm drains, inlets, culverts and channels (8.1), gutter spread and inlets (8.2), storm drain pipes (8.3), the hydraulic grade line by the FHWA access-hole method (8.4), culverts (8.5), open channels (8.6) and outfalls (8.7). Its numbers come from 379 values read by hand in 119 manuals across 44 states. Adds Appendix D, a worked storm drain, culvert and channel design, which the site's hydraulics calculator reproduces. Former Sections 8–16 are now 9–17.
+**Changes in Draft 0.6.** Adds Section 8, conveyance: design storms for storm drains, inlets, culverts and channels (8.1), gutter spread and inlets (8.2), storm drain pipes (8.3), the hydraulic grade line by the FHWA access-hole method (8.4), culverts (8.5), open channels (8.6) and outfalls (8.7). Its numbers come from 379 values reviewed by AI in 119 manuals across 44 states. Adds Appendix D, a worked storm drain, culvert and channel design, which the site's hydraulics calculator reproduces. Former Sections 8–16 are now 9–17.
 
-**Changes in Draft 0.5.** Rewrites Section 7 as a full detention standard: what detention must achieve and against what baseline (7.2), downstream analysis (7.3), sizing and routing (7.4), multi-stage outlets and barrels (7.5), the orifice and weir equations and coefficients (7.6–7.7), emergency spillways (7.8), basin geometry (7.9) and underground and parking-lot storage (7.10). Its numbers come from 309 values read by hand in 135 manuals across 45 states and DC. Adds Appendix C, a worked detention design checked by routing, which the site's detention calculator reproduces.
+**Changes in Draft 0.5.** Rewrites Section 7 as a full detention standard: what detention must achieve and against what baseline (7.2), downstream analysis (7.3), sizing and routing (7.4), multi-stage outlets and barrels (7.5), the orifice and weir equations and coefficients (7.6–7.7), emergency spillways (7.8), basin geometry (7.9) and underground and parking-lot storage (7.10). Its numbers come from 309 values reviewed by AI in 135 manuals across 45 states and DC. Adds Appendix C, a worked detention design checked by routing, which the site's detention calculator reproduces.
 
-**Changes in Draft 0.4.** Adds Part B, construction-phase erosion and sediment control (Sections 13–17). Its numbers come from 154 values read by hand in 68 state and local manuals across 33 states, set against the federal construction permit, which every site of 1 acre or more must already meet.
+**Changes in Draft 0.4.** Adds Part B, construction-phase erosion and sediment control (Sections 13–17). Its numbers come from 154 values reviewed by AI in 68 state and local manuals across 33 states, set against the federal construction permit, which every site of 1 acre or more must already meet.
 
-**Changes in Draft 0.3.** Every numeric value in the atlas (1,107) was read by hand against its source quote and labelled as a minimum, maximum or design value; 48 values were corrected and 52 removed (for example, construction sediment basins and pond maintenance drains that had been read as design rules). The atlas now records what each design storm is for, which settles most of the design-storm evidence in 3.4–3.6. Water-quality depths stated as runoff rather than rainfall are now counted separately (3.2). With the corrected values, maximum drawdown again shows a suggestive regional pattern (6.0.1).
+**Changes in Draft 0.3.** Every numeric value in the atlas (1,107) was re-read against its source quote in a second AI review pass and labelled as a minimum, maximum or design value; 48 values were corrected and 52 removed (for example, construction sediment basins and pond maintenance drains that had been read as design rules). The atlas now records what each design storm is for, which settles most of the design-storm evidence in 3.4–3.6. Water-quality depths stated as runoff rather than rainfall are now counted separately (3.2). With the corrected values, maximum drawdown again shows a suggestive regional pattern (6.0.1).
 
-**Changes from Draft 0.1 to 0.2.** Hand-checked evidence grew from 147 to 249 values (224 kept) across 39 states, and five more criteria were read by hand. Channel-protection detention time (3.4), the TSS target (3.3), the infiltration safety factor (5.3), the pond length-to-width ratio (6.5.3) and the extended-detention release time (6.6.1) are now E1. With 27 states instead of 21, maximum drawdown no longer shows a regional pattern, so Draft 0.2 drops the regional drawdown table and makes drawdown an open question (6.0.1). Each key provision now has a short rationale.
+**Changes from Draft 0.1 to 0.2.** AI-reviewed evidence grew from 147 to 249 values (224 kept) across 39 states, and five more criteria were reviewed. Channel-protection detention time (3.4), the TSS target (3.3), the infiltration safety factor (5.3), the pond length-to-width ratio (6.5.3) and the extended-detention release time (6.6.1) are now E1. With 27 states instead of 21, maximum drawdown no longer shows a regional pattern, so Draft 0.2 drops the regional drawdown table and makes drawdown an open question (6.0.1). Each key provision now has a short rationale.
 
 ## 1 Purpose, scope and applicability
 
@@ -95,11 +95,11 @@ Ten standards apply together. A site meets them in order of preference: design t
 
 - **3.2.1** [Regional] A state may instead adopt a documented 90th-percentile rainfall depth for its climate (Section 11). Connecticut (1.3 in), New York (1.2 in) and Iowa (1.25 in) already do.
 
-**3.3 Treatment of the WQv not retained.** [Default, E1] Remove at least **80% of total suspended solids** (TSS) on an average annual basis (16 of 20 states read by hand; the rest require 85–90%). Use a practice from Section 6 sized for the full WQv, or a verified MTD (6.11).
+**3.3 Treatment of the WQv not retained.** [Default, E1] Remove at least **80% of total suspended solids** (TSS) on an average annual basis (16 of 20 states reviewed; the rest require 85–90%). Use a practice from Section 6 sized for the full WQv, or a verified MTD (6.11).
 
 > Why: 80% TSS is the most widely shared performance target in U.S. manuals. A state with impaired waters may set a higher target or add phosphorus and nitrogen targets.
 
-**3.4 Channel protection.** [Open, E1] Provide **24 hours of extended detention** of the runoff from the 1-year, 24-hour storm (12 of 19 states read by hand use 24 hours; range 12–48 h). Retention of the WQv counts toward this volume.
+**3.4 Channel protection.** [Open, E1] Provide **24 hours of extended detention** of the runoff from the 1-year, 24-hour storm (12 of 19 states reviewed use 24 hours; range 12–48 h). Retention of the WQv counts toward this volume.
 
 > Why: holding the 1-year storm for a day keeps flows below the level that erodes most stream beds for longer than the storm itself lasts.
 
@@ -166,7 +166,7 @@ Remainder to treat (3.3)
 
 Every number in Sections 3, 7 and 8 depends on the rainfall, runoff and timing used to compute it. This section sets where rainfall comes from, which method computes peak flows and hydrographs, and how its inputs are chosen, so that two engineers given the same site get the same answer.
 
-Its numbers come from 229 values read by hand in 122 state, local and federal manuals: 119 from 44 states and three FHWA manuals (Appendix A), plus a text search of the 243 atlas manuals with their own rules for methods and rainfall sources. The methods are those of NRCS TR-55 and the National Engineering Handbook (NEH 630), and FHWA HEC-22 and HDS-2. The worked example in Appendix E applies this section.
+Its numbers come from 229 values reviewed by AI in 122 state, local and federal manuals: 119 from 44 states and three FHWA manuals (Appendix A), plus a text search of the 243 atlas manuals with their own rules for methods and rainfall sources. The methods are those of NRCS TR-55 and the National Engineering Handbook (NEH 630), and FHWA HEC-22 and HDS-2. The worked example in Appendix E applies this section.
 
 **4.1 Rainfall data.** [Default, E3] Use the NOAA Atlas 14 partial-duration point estimates (the mean values) for the site, or a state product that the state has adopted in their place. 87 of 253 manuals cite Atlas 14.
 
@@ -236,11 +236,11 @@ Infiltration is required wherever the tests below allow it, and prohibited where
 
 **5.1 Soil testing.** [Default, E0] Measure the infiltration rate at the proposed practice bottom by a field test, with at least one test per practice and one per 5,000 sq ft of practice footprint.
 
-**5.2 Minimum infiltration rate.** [Default, E1] Infiltration without an underdrain is allowed where the tested rate is **0.5 in/hr or more** (12 of 24 states read by hand use 0.5–0.52 in/hr). Below 0.5 in/hr, use an underdrain. Below 0.1 in/hr, use a lined practice (E0).
+**5.2 Minimum infiltration rate.** [Default, E1] Infiltration without an underdrain is allowed where the tested rate is **0.5 in/hr or more** (12 of 24 states reviewed use 0.5–0.52 in/hr). Below 0.5 in/hr, use an underdrain. Below 0.1 in/hr, use a lined practice (E0).
 
 > Why: at 0.5 in/hr a typical practice drains its design depth within the drawdown limit in 6.0.1 even after the safety factor in 5.3. Slower soils still infiltrate some water, so they keep the practice but add an underdrain.
 
-**5.3 Design infiltration rate.** [Default, E1] Divide the tested rate by a **safety factor of 2** (7 of 8 states read by hand; Ohio DOT uses 1.5).
+**5.3 Design infiltration rate.** [Default, E1] Divide the tested rate by a **safety factor of 2** (7 of 8 states reviewed; Ohio DOT uses 1.5).
 
 > Why: infiltration rates fall as fines collect and as tests overstate long-term rates; a factor of 2 is the value most manuals settle on.
 
@@ -270,7 +270,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 
 **6.0 Rules for every practice.**
 
-- **6.0.1 Maximum drawdown.** [Open, Regional, E1] Practices that hold water after a storm shall drain within **72 hours** (12 of 27 states read by hand). *Open question:* 10 states use 48 hours, most of them in the Northeast (median 48 h), while the arid Southwest and West allow 72–96 h. That regional pattern is suggestive only (p = 0.09) and has moved with each round of corrections (p = 0.05, 0.36, 0.09), so this draft keeps one national value and lets a state in the arid West adopt up to 96 h (11.4).
+- **6.0.1 Maximum drawdown.** [Open, Regional, E1] Practices that hold water after a storm shall drain within **72 hours** (12 of 27 states reviewed). *Open question:* 10 states use 48 hours, most of them in the Northeast (median 48 h), while the arid Southwest and West allow 72–96 h. That regional pattern is suggestive only (p = 0.09) and has moved with each round of corrections (p = 0.05, 0.36, 0.09), so this draft keeps one national value and lets a state in the arid West adopt up to 96 h (11.4).
 - **6.0.2 Pretreatment.** [Default] Every practice shall have pretreatment as set out in Section 7.
 - **6.0.3 Overflow.** [Default] Every practice shall have an overflow that passes the 10-year storm without damage, and a safe path for the 100-year storm (3.6).
 
@@ -279,7 +279,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 **6.1 Bioretention.**
 
 - **6.1.1** [Open, E1] Engineered media at least **18 in** deep, and 24 in where trees are planted. *Open question:* states split evenly: 8 of 20 use 18 in and 8 use 24 in; 4 more require 30–48 in.
-- **6.1.2** [Default, E2] Ponding depth **12 in** maximum (19 of 45 manuals use 12 in; range 3–24 in; 3 of 7 states read by hand). 6 in is recommended next to sidewalks and play areas.
+- **6.1.2** [Default, E2] Ponding depth **12 in** maximum (19 of 45 manuals use 12 in; range 3–24 in; 3 of 7 states reviewed). 6 in is recommended next to sidewalks and play areas.
 - **6.1.3** [Default, E1 (thin)] The media's saturated hydraulic conductivity, tested after mixing by ASTM D2434 or an equivalent method, shall be at least **1 in/hr** and not more than 12 in/hr. Size with half the tested value (5.3). *Evidence:* six states set a minimum from 0.5 in/hr (Indiana's Fort Wayne, Pennsylvania, Tennessee) to 5 in/hr (California and Idaho manuals that use high-compost or sandy mixes), with West Virginia at 2 in/hr.
 - **6.1.4** [Default] An underdrain is required where 5.2 is not met.
 - **6.1.5 Media composition.** [Open, E1] The media shall be a uniform blend of washed sand (ASTM C33), topsoil and compost that, tested as placed, is a loamy sand with at least **70% sand**, no more than **5% clay** and **3–5% organic matter** by dry weight. *Evidence:* 22 states give a sand share. Eight states use 85% or more (Virginia, Tennessee, Rhode Island, Vermont, Mississippi and New Jersey, Idaho's Boise and Arizona's Tucson), most of them with 8–12% fines; Kentucky, West Virginia and Alabama's Mobile use 70%; the West Coast uses compost blends of about 60% sand and 40% compost by volume (Washington, California). Organic matter of 3% (lower end of a 3–5% range) is the most common value (consensus, 10 of 17 states). The clay limit ranges from 2% (Maine, Rhode Island, Vermont) to 10% (Kentucky, Michigan, Alabama), median 5%, with a suggestive regional pattern (p = 0.08). *Open question:* allow the 60:40 compost blend where water quality is not limited by phosphorus?
@@ -313,14 +313,14 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 
 - **6.5.1** [Default, E0] Permanent pool volume at least equal to the WQv.
 - **6.5.2** [Open, E1 (thin)] Permanent pool depth **4 ft minimum and 8 ft maximum**. Only 7 states state a minimum (36–72 in; two each use 36, 48 and 60 in), so this is a starting value.
-- **6.5.3** [Default, E1] Flow-path length-to-width ratio **2:1 minimum** (11 of 21 states read by hand; 6 require 3:1 and 4 accept 1.5:1), and 3:1 preferred.
+- **6.5.3** [Default, E1] Flow-path length-to-width ratio **2:1 minimum** (11 of 21 states reviewed; 6 require 3:1 and 4 accept 1.5:1), and 3:1 preferred.
 - **6.5.4** [Default, E3] Forebay holding at least **10% of the WQv** (45 of 253 manuals).
 
 > Why (6.5.2–6.5.3): a long flow path keeps inflow from short-circuiting to the outlet, and a deep pool keeps settled sediment from being stirred up. 2:1 is the value most states require; 3:1 is where they say performance improves.
 
 **6.6 Extended detention basins.**
 
-- **6.6.1** [Default, E1] Release the WQv over at least **24 hours** (12 of 19 states read by hand; range 12–48 h). This closes Draft 0.1's open question: with more states read, 24 hours is a clear majority.
+- **6.6.1** [Default, E1] Release the WQv over at least **24 hours** (12 of 19 states reviewed; range 12–48 h). This closes Draft 0.1's open question: with more states read, 24 hours is a clear majority.
 - **6.6.2** [Default, E0] Micropool at the outlet to limit clogging.
 
 **6.7 Constructed wetlands.**
@@ -352,7 +352,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 
 Detention holds runoff and lets it out slowly through a controlled outlet. This section sets what a detention facility must do, how its storage and outlet are sized and checked, and how it passes floods larger than it was designed for. It applies to every practice with an outlet structure: dry and extended detention basins, wet ponds, wetlands, underground tanks and vaults, and rooftop and parking-lot storage.
 
-Its numbers come from 309 values read by hand in 135 state, local and federal manuals across 45 states and DC (Appendix A). One value per state is counted, so a state with many local manuals does not outweigh one with a single manual. The worked example in Appendix C applies this section.
+Its numbers come from 309 values reviewed by AI in 135 state, local and federal manuals across 45 states and DC (Appendix A). One value per state is counted, so a state with many local manuals does not outweigh one with a single manual. The worked example in Appendix C applies this section.
 
 **7.1 Pretreatment.** [Default, E3] Provide one of the following ahead of each practice:
 
@@ -448,7 +448,7 @@ Conveyance carries runoff from where it lands to where it is released: gutters a
 
 Every system has two parts. The **minor system** (gutters, inlets, pipes and small channels) carries the design storms of 8.1.1–8.1.5 without surcharge or nuisance flooding. The **major system** (streets, swales, overflow paths and the minor system together) carries the 100-year storm without flooding buildings. Both are designed; the major system is not whatever happens when the minor system is full.
 
-Its numbers come from 379 values read by hand in 119 state, local and federal manuals: 116 from 44 states and three FHWA manuals (Appendix A). One value per state is counted. The methods are those of FHWA HEC-22 (*Urban Drainage Design Manual*, 4th edition, 2024) and HDS-5 (*Hydraulic Design of Highway Culverts*, 3rd edition, 2012), which nearly every manual in the atlas cites. The worked example in Appendix D applies this section.
+Its numbers come from 379 values reviewed by AI in 119 state, local and federal manuals: 116 from 44 states and three FHWA manuals (Appendix A). One value per state is counted. The methods are those of FHWA HEC-22 (*Urban Drainage Design Manual*, 4th edition, 2024) and HDS-5 (*Hydraulic Design of Highway Culverts*, 3rd edition, 2012), which nearly every manual in the atlas cites. The worked example in Appendix D applies this section.
 
 **8.1 Design storms.** [Default, E1]
 
@@ -599,7 +599,7 @@ A stormwater management plan shall show how each standard in Section 3 is met, i
 
 ## 11 Regional adjustments
 
-Of the eleven hand-checked criteria, only maximum drawdown varies with NOAA climate region more than chance would readily explain, and only suggestively (p = 0.09; Appendix A). Regional values are therefore limited to the cases below.
+Of the eleven AI-reviewed criteria, only maximum drawdown varies with NOAA climate region more than chance would readily explain, and only suggestively (p = 0.09; Appendix A). Regional values are therefore limited to the cases below.
 
 **11.1 Adopting a regional value.** [Default] A state may replace a [Regional] value only with a documented local analysis, such as a 90th-percentile rainfall depth computed from at least 30 years of daily records, published with the state's adoption.
 
@@ -637,7 +637,7 @@ Part B sets the minimum controls for keeping soil on a site while it is being bu
 
 Keeping soil in place is cheaper and more reliable than catching it afterwards, so stabilization comes first.
 
-**14.1 Stabilization deadline.** [Default, E1] Begin stabilizing a disturbed area immediately once work there stops and will not resume for 14 days or more, or once it reaches final grade, and complete stabilization **within 14 days** (9 of 15 states read by hand; 5 states require 5–7 days).
+**14.1 Stabilization deadline.** [Default, E1] Begin stabilizing a disturbed area immediately once work there stops and will not resume for 14 days or more, or once it reaches final grade, and complete stabilization **within 14 days** (9 of 15 states reviewed; 5 states require 5–7 days).
 
 > Why: 14 days matches the federal permit, so sites face one deadline rather than two. A shorter deadline helps most on steep or highly erodible sites and in wet seasons.
 
@@ -661,11 +661,11 @@ Where soil does move, catch it on site. The right control depends on how much ar
 | Up to 5 acres | Sediment trap (15.2) |
 | More than 5 acres | Sediment basin (15.1–15.3) |
 
-**15.1 Sediment basin threshold.** [Default, E1] Where more than **5 acres** drain to one point, provide a sediment basin; below that a sediment trap may be used (12 of 19 states read by hand use 5 acres; 5 use the federal 10 acres; Washington and Virginia use 3 acres).
+**15.1 Sediment basin threshold.** [Default, E1] Where more than **5 acres** drain to one point, provide a sediment basin; below that a sediment trap may be used (12 of 19 states reviewed use 5 acres; 5 use the federal 10 acres; Washington and Virginia use 3 acres).
 
 > Why: 5 acres is the most common limit for traps, which lose efficiency on larger areas. The federal permit requires basins only from 10 acres, so this is a stricter, evidence-based default; a state may keep 10 acres if it relies on the federal permit alone.
 
-**15.2 Storage volume.** [Default, E1] Sediment traps and basins shall provide at least **3,600 cubic feet of storage per acre drained** (134 cubic yards), or the runoff from the 2-year, 24-hour storm if that is calculated (8 of 16 states read by hand use 3,600 cf/acre; 7 states give 1,800–2,000 cf/acre, mostly for one of the two zones of a basin or for small traps).
+**15.2 Storage volume.** [Default, E1] Sediment traps and basins shall provide at least **3,600 cubic feet of storage per acre drained** (134 cubic yards), or the runoff from the 2-year, 24-hour storm if that is calculated (8 of 16 states reviewed use 3,600 cf/acre; 7 states give 1,800–2,000 cf/acre, mostly for one of the two zones of a basin or for small traps).
 
 - **15.2.1** [Default, E0] In basins, split the storage equally between a wet sediment-storage zone and a dry dewatering zone (1,800 cf per acre each).
 
@@ -683,7 +683,7 @@ Where soil does move, catch it on site. The right control depends on how much ar
 
 Controls fail quietly, so they must be checked on a fixed schedule and after storms.
 
-**16.1 Inspection frequency.** [Default, E1] A qualified person shall inspect all controls at least **every 7 days** (21 of 23 states read by hand) and **within 24 hours after 0.5 in of rain** or more (9 of 10 states that set a trigger).
+**16.1 Inspection frequency.** [Default, E1] A qualified person shall inspect all controls at least **every 7 days** (21 of 23 states reviewed) and **within 24 hours after 0.5 in of rain** or more (9 of 10 states that set a trigger).
 
 > Why: weekly inspection is close to universal. The 0.5 in trigger catches the storms that overtop or undercut controls.
 
@@ -709,12 +709,12 @@ Some construction controls become permanent practices, so the two parts must be 
 
 The grade counts above are computed from this text. Every provision marked E0 is a placeholder for the committee.
 
-- **E1** state-level manuals whose values were read by hand against their source text: 249 values read, 216 kept, from 39 states ([hand-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/hand-checks.json); [classification](/manual/evidence/)).
-- **E2** values from all atlas manuals whose quote was found word-for-word in the source PDF. Numeric values were also read by hand against their quotes (data/qa/value-review.json); design-storm purposes are assigned automatically from requirement sentences (in a spot check of 30 storms, 21 got a purpose and 16 of those were right).
+- **E1** state-level manuals whose values were reviewed by AI against their source text: 249 values read, 216 kept, from 39 states ([hand-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/hand-checks.json); [classification](/manual/evidence/)).
+- **E2** values from all atlas manuals whose quote was found word-for-word in the source PDF. Numeric values were also re-read against their quotes in a second AI review pass (data/qa/value-review.json); design-storm purposes are assigned automatically from requirement sentences (in a spot check of 30 storms, 21 got a purpose and 16 of those were right).
 - **E3** the number of the 253 distinct manuals whose text states the rule, by text search. This shows how common a rule is, not that the manual requires exactly that value.
 - **E0** common engineering practice with no atlas evidence yet.
 
-In 3.8–3.10, 6.1, Sections 4, 7 and 8 and Part B, E1 means values read by hand in every atlas manual with its own rules (state and local), because many states publish their construction handbooks separately from the manuals in the atlas: 154 values from 68 manuals in 33 states for Part B ([esc-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/esc-checks.json)) 309 values from 135 manuals in 45 states and DC for Section 7 ([det-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/det-checks.json)); 229 values from 122 manuals in 44 states for Section 4 ([hyd-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/hyd-checks.json)); 379 values from 119 manuals in 44 states for Section 8 ([conv-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/conv-checks.json)), where DOT drainage manuals, which the atlas holds for most states, supply much of the evidence; 97 values from 38 manuals in 24 states for 3.8–3.9 ([sd-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/sd-checks.json)); 142 values from 70 manuals in 36 states for 3.10 and 6.1 ([pt-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/pt-checks.json)); and 96 values from 58 manuals in 26 states for 8.8–8.9 ([fp-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/fp-checks.json)).
+In 3.8–3.10, 6.1, Sections 4, 7 and 8 and Part B, E1 means values reviewed by AI in every atlas manual with its own rules (state and local), because many states publish their construction handbooks separately from the manuals in the atlas: 154 values from 68 manuals in 33 states for Part B ([esc-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/esc-checks.json)) 309 values from 135 manuals in 45 states and DC for Section 7 ([det-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/det-checks.json)); 229 values from 122 manuals in 44 states for Section 4 ([hyd-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/hyd-checks.json)); 379 values from 119 manuals in 44 states for Section 8 ([conv-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/conv-checks.json)), where DOT drainage manuals, which the atlas holds for most states, supply much of the evidence; 97 values from 38 manuals in 24 states for 3.8–3.9 ([sd-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/sd-checks.json)); 142 values from 70 manuals in 36 states for 3.10 and 6.1 ([pt-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/pt-checks.json)); and 96 values from 58 manuals in 26 states for 8.8–8.9 ([fp-checks.json](https://github.com/scott-jeffers/usa-stormwater/blob/main/data/national/fp-checks.json)).
 
 | Provision | Value | Grade | Evidence |
 | --- | --- | --- | --- |

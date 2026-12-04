@@ -43,7 +43,7 @@ export const GRADE_STYLE: Record<string, string> = {
   E0: "status-placeholder",
 };
 export const GRADE_MEANING: Record<string, string> = {
-  E1: "Read by hand in state manuals",
+  E1: "AI-reviewed against state manuals",
   E2: "Machine-checked atlas values",
   E3: "How often manuals state the rule",
   E0: "Placeholder: no atlas evidence yet",

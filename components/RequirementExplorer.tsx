@@ -23,7 +23,7 @@ export type Row = {
 const LEVEL: Record<string, string> = { federal: "Federal", state: "State", county: "County", city: "City", special_district: "District", regional: "Regional" };
 const CHECK: Record<string, { label: string; cls: string }> = {
   verified: { label: "Quote and value found", cls: "status-strong" },
-  hand: { label: "Read by hand", cls: "status-strong" },
+  hand: { label: "AI-reviewed", cls: "status-strong" },
   value_not_stated: { label: "Quote found, value not in it", cls: "status-open" },
   unverifiable: { label: "PDF text unreadable", cls: "status-neutral" },
   not_found: { label: "Quote not found", cls: "status-open" },
