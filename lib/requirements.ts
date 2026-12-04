@@ -3,7 +3,7 @@
  *
  * Permanent-practice criteria come from the atlas records (design_parameters,
  * with their qualifier, quote, page and citation check). Construction erosion and
- * sediment control criteria come from the hand-read Part B evidence
+ * sediment control criteria come from the AI-reviewed Part B evidence
  * (data/national/esc-checks.json). Each criterion links to the model-manual
  * clause that sets it.
  */

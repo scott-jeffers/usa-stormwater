@@ -3,7 +3,7 @@
  *
  *   public/data/manuals.csv       one row per manual record
  *   public/data/values.csv        long format: one row per extracted value, with quote, page, check
- *   public/data/hand-checks.csv   values read by hand for the model manual
+ *   public/data/hand-checks.csv   values reviewed by AI for the model manual
  *   public/data/dictionary.json   every field: meaning, unit, type, fill rate
  *   public/data/dataset.json      dataset version, counts, citation
  *   public/data/model-manual.md   the model manual source (public/manual/ would clash with the /manual/ route)

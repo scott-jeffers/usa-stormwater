@@ -3,7 +3,7 @@ import { CRITERIA, GROUPS, allRequirementValues, statsOf, fmtValue, type Require
 
 const CHECK_NOTE: Record<string, string> = {
   verified: "quote and value found in PDF",
-  hand: "read by hand",
+  hand: "AI-reviewed against the source",
   value_not_stated: "value not in the quote",
   not_found: "quote not found in PDF",
   unverifiable: "PDF text unreadable",

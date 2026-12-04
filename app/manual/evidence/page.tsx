@@ -12,7 +12,7 @@ import { STATE_CODE_TO_NAME } from "@/lib/usStates";
 export const metadata: Metadata = pageMeta(
   "/manual/evidence/",
   "Evidence for the model manual",
-  "State-by-state, hand-checked evidence behind each number in the draft model stormwater manual, with agreement and climate tests."
+  "State-by-state, AI-reviewed evidence behind each number in the draft model stormwater manual, with agreement and climate tests."
 );
 
 const fmt = (v: number | null) => (v == null ? "—" : String(Math.round(v * 100) / 100));
@@ -23,7 +23,7 @@ function Evidence({ c }: { c: CriterionEvidence }) {
     <div className="mt-4 space-y-2 border-t border-edge pt-4">
       <p className="text-sm text-fg-secondary">
         <span className="font-medium text-foreground">{cls.label}.</span> {cls.meaning}{" "}
-        {c.states} states (from {c.records} hand-checked manuals); {Math.round(c.agreement * 100)}% use{" "}
+        {c.states} states (from {c.records} AI-reviewed manuals); {Math.round(c.agreement * 100)}% use{" "}
         {withUnit(c.most_common, c.unit)}; range {c.min == null ? "—" : withUnit(c.min, c.unit)} to {c.max == null ? "—" : withUnit(c.max, c.unit)}.
       </p>
       <ValueStrip
@@ -176,7 +176,7 @@ export default function ModelManualPage() {
           Evidence for the model manual
         </h1>
         <p className="text-base leading-relaxed text-fg-secondary">
-          The numbers graded E1 in the draft manual come from manuals read by hand. For each criterion this page shows
+          The numbers graded E1 in the draft manual come from values reviewed by AI against the manuals&rsquo; text. For each criterion this page shows
           what states require, how much they agree, and whether the differences follow climate.
         </p>
         <p className="draft-note">
@@ -204,7 +204,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="part-a"
         title="Part A: permanent stormwater"
-        intro={`State-level manuals read by hand: ${crit.length} criteria, ${states.size} states.`}
+        intro={`State-level manuals reviewed by AI: ${crit.length} criteria, ${states.size} states.`}
         crit={crit}
         clauseMap={CRITERION_CLAUSE}
         clause={clause}
@@ -212,7 +212,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="site-design"
         title="Site design and volume credits (3.8–3.9)"
-        intro={`State and local manuals read by hand: ${sdCrit.length} criteria, ${sdStates.size} states. Only four states publish a retention credit for each practice, so most credit criteria are thin. One value per state is the median of its manuals.`}
+        intro={`State and local manuals reviewed by AI: ${sdCrit.length} criteria, ${sdStates.size} states. Only four states publish a retention credit for each practice, so most credit criteria are thin. One value per state is the median of its manuals.`}
         crit={sdCrit}
         clauseMap={SD_CRITERION_CLAUSE}
         clause={clause}
@@ -220,7 +220,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="treatment"
         title="Treatment targets, media and materials (3.10, 6.1)"
-        intro={`State and local manuals read by hand: ${ptCrit.length} criteria, ${ptStates.size} states. Nutrient targets are thin: only eight states set a phosphorus target and two a nitrogen target. One value per state is the median of its manuals.`}
+        intro={`State and local manuals reviewed by AI: ${ptCrit.length} criteria, ${ptStates.size} states. Nutrient targets are thin: only eight states set a phosphorus target and two a nitrogen target. One value per state is the median of its manuals.`}
         crit={ptCrit}
         clauseMap={PT_CRITERION_CLAUSE}
         clause={clause}
@@ -228,7 +228,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="hydrology"
         title="Hydrology (Section 4)"
-        intro={`State, local and federal manuals read by hand: ${hydCrit.length} criteria, ${hydStates.size} states. One value per state is the median of its manuals; federal manuals are listed in the data but not counted as a state.`}
+        intro={`State, local and federal manuals reviewed by AI: ${hydCrit.length} criteria, ${hydStates.size} states. One value per state is the median of its manuals; federal manuals are listed in the data but not counted as a state.`}
         crit={hydCrit}
         clauseMap={HYD_CRITERION_CLAUSE}
         clause={clause}
@@ -236,7 +236,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="detention"
         title="Detention, outlets and spillways (Section 7)"
-        intro={`State, local and federal manuals read by hand: ${detCrit.length} criteria, ${detStates.size} states. One value per state is the median of its manuals; federal manuals are listed in the data but not counted as a state.`}
+        intro={`State, local and federal manuals reviewed by AI: ${detCrit.length} criteria, ${detStates.size} states. One value per state is the median of its manuals; federal manuals are listed in the data but not counted as a state.`}
         crit={detCrit}
         clauseMap={DET_CRITERION_CLAUSE}
         clause={clause}
@@ -244,7 +244,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="conveyance"
         title="Conveyance: storm drains, inlets, culverts and channels (Section 8)"
-        intro={`State, local and federal manuals read by hand: ${convCrit.length} criteria, ${convStates.size} states. Much of this evidence comes from state DOT drainage manuals. One value per state is the median of its manuals; federal manuals are listed in the data but not counted as a state.`}
+        intro={`State, local and federal manuals reviewed by AI: ${convCrit.length} criteria, ${convStates.size} states. Much of this evidence comes from state DOT drainage manuals. One value per state is the median of its manuals; federal manuals are listed in the data but not counted as a state.`}
         crit={convCrit}
         clauseMap={CONV_CRITERION_CLAUSE}
         clause={clause}
@@ -252,7 +252,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="floodplains"
         title="Floodplains and bridges (8.8–8.9)"
-        intro={`State and local manuals read by hand: ${fpCrit.length} criteria, ${fpStates.size} states. Many states regulate floodplains by ordinances outside the atlas, so most of this evidence comes from city, county and DOT manuals. One value per state is the median of its manuals.`}
+        intro={`State and local manuals reviewed by AI: ${fpCrit.length} criteria, ${fpStates.size} states. Many states regulate floodplains by ordinances outside the atlas, so most of this evidence comes from city, county and DOT manuals. One value per state is the median of its manuals.`}
         crit={fpCrit}
         clauseMap={FP_CRITERION_CLAUSE}
         clause={clause}
@@ -260,7 +260,7 @@ export default function ModelManualPage() {
       <EvidenceGroup
         id="part-b"
         title="Part B: construction erosion and sediment control"
-        intro={`State and local manuals read by hand (many states publish construction handbooks separately): ${escCrit.length} criteria, ${escStates.size} states. One value per state is the median of its manuals.`}
+        intro={`State and local manuals reviewed by AI (many states publish construction handbooks separately): ${escCrit.length} criteria, ${escStates.size} states. One value per state is the median of its manuals.`}
         crit={escCrit}
         clauseMap={ESC_CRITERION_CLAUSE}
         clause={clause}
