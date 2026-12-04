@@ -35,6 +35,14 @@ test("training: every checked state has a headline, a date and a quoted source; 
   }
 });
 
+test("training: post-construction requirements name post-construction credentials", () => {
+  const { states, programs } = loadTrainingRequirements();
+  const post = new Set(programs.filter((p) => p.phase === "post_construction").map((p) => p.id));
+  const rules = states.flatMap((s) => s.roles.filter((r) => r.role === "post_construction_inspector"));
+  assert.ok(rules.length > 0);
+  for (const r of rules) for (const p of r.programs) assert.ok(post.has(p), `${p} is not marked post_construction`);
+});
+
 test("training: program ids are unique and every program is national or a state code", () => {
   const { programs } = loadTrainingRequirements();
   assert.equal(new Set(programs.map((p) => p.id)).size, programs.length);

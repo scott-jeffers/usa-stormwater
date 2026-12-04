@@ -20,7 +20,7 @@ export type TrainingStatus =
   | "no_credential"
   | "not_checked";
 
-export type TrainingRole = "construction_inspector" | "swppp_preparer" | "site_responsible_person" | "program_staff";
+export type TrainingRole = "construction_inspector" | "swppp_preparer" | "site_responsible_person" | "program_staff" | "post_construction_inspector";
 
 export interface TrainingRequirement {
   role: TrainingRole;
@@ -53,6 +53,8 @@ export interface TrainingProgram {
   url: string;
   notes?: string;
   free?: boolean;
+  /** "post_construction" for credentials to inspect and maintain permanent practices; construction phase when absent. */
+  phase?: "post_construction";
 }
 
 export interface TrainingMaterial {

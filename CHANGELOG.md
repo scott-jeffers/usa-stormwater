@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.35 — 2026-12-04: Post-construction inspection credentials
+
+- /training/ adds "After construction: inspecting and maintaining practices". Statewide requirements found: Maine (MS4 municipalities require a qualified Post-Construction Stormwater Inspector; DEP certification recommended for 5-year recertification), Florida (the 2024 stormwater rule requires a qualified inspector: a PE, someone a PE supervises, or someone with stormwater inspection training) and DC (ARCSA-certified Inspector Specialist for rainwater harvesting systems).
+- Seven credentials for this work: NGICP, ARCSA Inspector Specialist, Maine DEP BMP inspection and maintenance certification, UF/IFAS SQuInT, NC State SCM inspection and maintenance certification, Clemson Post-Construction BMP Inspector and University of Minnesota MS4701.
+
 ## 2026.12.34 — 2026-12-04: Training and certification, all states checked
 
 - Checked the last six states, reading permits that block automated requests in a browser: Idaho (EPA inspector course or a current inspection certification), Kansas (SWPPP prepared under a licensed Kansas professional or a CPESC), Montana (DEQ-approved SWPPP Preparer and Administrator certification, valid up to 3 years), and New Jersey, Ohio and Wyoming (no credential named). All 50 states and DC are now checked.

@@ -40,8 +40,11 @@ export default function TrainingPage() {
   const checked = req.states.filter((s) => s.status !== "not_checked");
   const name = (code: string) => STATE_CODE_TO_NAME[code] ?? code;
   const states = [...req.states].sort((a, b) => name(a.state).localeCompare(name(b.state)));
-  const national = req.programs.filter((p) => p.scope === "national");
-  const statePrograms = req.programs.filter((p) => p.scope !== "national");
+  const construction = req.programs.filter((p) => p.phase !== "post_construction");
+  const national = construction.filter((p) => p.scope === "national");
+  const statePrograms = construction.filter((p) => p.scope !== "national");
+  const postPrograms = req.programs.filter((p) => p.phase === "post_construction");
+  const postRules = states.flatMap((s) => s.roles.filter((r) => r.role === "post_construction_inspector").map((r) => ({ state: s.state, r })));
   return (
     <main className="w-data mx-auto space-y-10">
       <SearchMeta type="Resource" />
@@ -53,7 +56,7 @@ export default function TrainingPage() {
           {checked.length === req.states.length ? "All 50 states and DC are checked." : `${checked.length} of ${req.states.length} (the 50 states and DC) are checked so far.`}
         </p>
         <p className="draft-note">
-          Version 0. This covers the construction phase only; post-construction inspection and maintenance credentials come next. A permit can change at reissuance, so open the
+          Version 0. The status for each state covers the construction phase; requirements for inspecting finished practices are in their own section below. A permit can change at reissuance, so open the
           source before relying on an answer. Local programs and state DOT projects often add their own requirements.
         </p>
       </header>
@@ -130,6 +133,33 @@ export default function TrainingPage() {
           {statePrograms.map((p) => (
             <li key={p.id}>
               <span className="text-fg-muted">{p.scope}</span> <a href={p.url} className="text-water-link underline">{p.name}</a> <span className="text-fg-muted">({p.provider})</span>
+              {p.notes ? <span className="text-fg-secondary"> {p.notes}</span> : null}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="post" className="w-read space-y-4">
+        <h2 id="post" className="text-xl font-semibold text-ink">After construction: inspecting and maintaining practices</h2>
+        <p className="text-sm text-fg-secondary">
+          Most states leave long-term inspection of ponds, bioretention and other permanent practices to the owner and the local program, and name no credential. These are the
+          statewide rules found so far that do, and the credentials offered for this work. Many cities and counties set their own requirements.
+        </p>
+        <ul className="divide-y divide-edge border-y border-edge text-sm">
+          {postRules.map(({ state, r }) => (
+            <li key={state} className="space-y-1 py-3">
+              <p className="font-medium text-ink">{name(state)}</p>
+              <p>{r.rule}</p>
+              <blockquote className="text-fg-secondary">&ldquo;{r.quote}&rdquo;</blockquote>
+              <p className="text-xs text-fg-muted"><a href={r.source.url} className="text-water-link underline">{r.source.label}</a></p>
+            </li>
+          ))}
+        </ul>
+        <h3 className="font-semibold text-ink">Credentials for post-construction inspection and maintenance</h3>
+        <ul className="space-y-1 text-sm">
+          {postPrograms.map((p) => (
+            <li key={p.id}>
+              <span className="text-fg-muted">{p.scope === "national" ? "National" : p.scope}</span> <a href={p.url} className="text-water-link underline">{p.name}</a> <span className="text-fg-muted">({p.provider})</span>
               {p.notes ? <span className="text-fg-secondary"> {p.notes}</span> : null}
             </li>
           ))}

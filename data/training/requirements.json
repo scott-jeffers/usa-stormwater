@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated_at": "2026-12-04",
- "scope": "Construction-phase stormwater: who must hold a credential to inspect a site, write a SWPPP or act as the responsible person on site, under each state's construction general permit or statute.",
+ "scope": "Who must hold a credential to inspect a construction site, write a SWPPP, act as the responsible person on site, or inspect permanent stormwater practices after construction, under each state's permits, rules or statutes.",
  "statuses": {
   "state_credential": "The state requires a specific state-run or state-approved credential.",
   "credential_options": "The state requires a credential or training but accepts several, sometimes alongside experience or a license.",
@@ -14,7 +14,8 @@
   "construction_inspector": "Site inspector",
   "swppp_preparer": "SWPPP preparer",
   "site_responsible_person": "Responsible person on site",
-  "program_staff": "Agency program staff"
+  "program_staff": "Agency program staff",
+  "post_construction_inspector": "Post-construction inspector"
  },
  "states": [
   {
@@ -215,6 +216,19 @@
       "label": "EPA 2022 CGP, Part 6.3"
      },
      "quote_check": "exact"
+    },
+    {
+     "role": "post_construction_inspector",
+     "rule": "Rainwater harvesting systems must be maintained by an ARCSA-certified Inspector Specialist (DOEE guidance); other practices are inspected by the owner and DOEE.",
+     "programs": [
+      "arcsa-inspector"
+     ],
+     "quote": "Inspector Specialist, certified by the American Rainwater Catchment Association.",
+     "source": {
+      "url": "https://doee.dc.gov/sites/default/files/dc/sites/ddoe/service_content/attachments/Stormwater%20Management%20Facility%20Self-Inspection%20and%20Self-Reporting%20Guidance%20Manual.pdf",
+      "label": "DOEE, Stormwater Management Facility Self-Inspection and Self-Reporting Guidance Manual"
+     },
+     "quote_check": "exact"
     }
    ],
    "notes": "DOEE's own erosion and sediment control rules may add local requirements; not yet checked.",
@@ -278,6 +292,19 @@
      "source": {
       "url": "https://FLORIDADEP.GOV/sites/default/files/Construction_Generic_Permit_0.pdf",
       "label": "Construction Generic Permit (2015), definition 8.21"
+     },
+     "quote_check": "exact"
+    },
+    {
+     "role": "post_construction_inspector",
+     "rule": "Since the 2024 stormwater rule (required from June 2025), permitted stormwater systems must be inspected by a qualified inspector: a PE, someone a PE supervises, or someone with stormwater inspection training.",
+     "programs": [
+      "fl-squint"
+     ],
+     "quote": "Qualified inspector can be a Professional Engineer (PE), under supervision of a PE, or have specific training in stormwater inspections.",
+     "source": {
+      "url": "https://floridadep.gov/sites/default/files/Stormwater%20Rule%20Update%20052824%20-%20FINAL_0.pdf",
+      "label": "Florida DEP, Stormwater Rule Update (May 2024), Section 12"
      },
      "quote_check": "exact"
     }
@@ -601,6 +628,19 @@
      "source": {
       "url": "https://www.maine.gov/dep/land/stormwater/2024MCGP.pdf",
       "label": "2024 MCGP, Part III(B)"
+     },
+     "quote_check": "exact"
+    },
+    {
+     "role": "post_construction_inspector",
+     "rule": "Maine DEP Certification in Inspection and Maintenance of Stormwater BMPs for post-construction inspections in regulated MS4 municipalities; recommended for 5-year recertification inspections under Chapter 500.",
+     "programs": [
+      "me-bmp-im"
+     ],
+     "quote": "Municipalities that are regulated under the Maine’s MS4 program require that the person who conducts post-construction inspections of Stormwater Best Management Practices (BMPs) at the facilities in their municipality be qualified as a Post-Construction Stormwater Inspector.",
+     "source": {
+      "url": "https://www.maine.gov/dep/land/stormwater/stormwaterbmps/certification/index.html",
+      "label": "Maine DEP, Certification in Inspection and Maintenance of Stormwater BMPs"
      },
      "quote_check": "exact"
     }
@@ -1398,6 +1438,15 @@
  ],
  "programs": [
   {
+   "id": "arcsa-inspector",
+   "name": "ARCSA Inspector Specialist (rainwater harvesting systems)",
+   "provider": "American Rainwater Catchment Systems Association",
+   "scope": "national",
+   "kind": "certifying_body",
+   "url": "https://www.arcsa.org/",
+   "phase": "post_construction"
+  },
+  {
    "id": "cesswi",
    "name": "Certified Erosion, Sediment and Storm Water Inspector (CESSWI)",
    "provider": "EnviroCert International",
@@ -1438,6 +1487,16 @@
    "url": "https://www.epa.gov/npdes/construction-inspection-training-course",
    "notes": "Free online course with an exam; accepted in EPA-permitted areas and named in several state permits.",
    "free": true
+  },
+  {
+   "id": "ngicp",
+   "name": "National Green Infrastructure Certification Program (NGICP)",
+   "provider": "EnviroCert International (founded by WEF and DC Water)",
+   "scope": "national",
+   "kind": "certifying_body",
+   "url": "https://envirocert.org/ngicp-requirements-fees-processes-duplicate/",
+   "notes": "Entry-level certification for green infrastructure construction, inspection and maintenance workers.",
+   "phase": "post_construction"
   },
   {
    "id": "ak-cescl",
@@ -1497,6 +1556,16 @@
    "url": "https://floridadep.gov/DEAR/Florida-Stormwater-Erosion"
   },
   {
+   "id": "fl-squint",
+   "name": "Stormwater Qualified Inspector Training (SQuInT)",
+   "provider": "University of Florida IFAS",
+   "scope": "FL",
+   "kind": "university",
+   "url": "https://blogs.ifas.ufl.edu/clue/?p=1927",
+   "notes": "Online course and exam built for Florida's 2024 rule; certificate valid five years; $100 at launch.",
+   "phase": "post_construction"
+  },
+  {
    "id": "ga-gswcc",
    "name": "GSWCC Erosion and Sediment Control Certification (Levels IA, IB, II)",
    "provider": "Georgia Soil and Water Conservation Commission",
@@ -1530,12 +1599,32 @@
    "url": "https://www.maine.gov/dep/land/training/ecp-certification.html"
   },
   {
+   "id": "me-bmp-im",
+   "name": "Certification in Inspection and Maintenance of Stormwater BMPs",
+   "provider": "Maine DEP",
+   "scope": "ME",
+   "kind": "state",
+   "url": "https://www.maine.gov/dep/land/stormwater/stormwaterbmps/certification/index.html",
+   "notes": "Requires experience and education plus an exam (minimum score 80%).",
+   "phase": "post_construction"
+  },
+  {
    "id": "mi-cswo",
    "name": "Construction Storm Water Operator Certification",
    "provider": "Michigan EGLE",
    "scope": "MI",
    "kind": "state",
    "url": "https://www.michigan.gov/egle/about/organization/water-resources/stormwater/construction/operator-certification"
+  },
+  {
+   "id": "mn-ms4701",
+   "name": "MS4701 Inspection and Maintenance of Permanent Stormwater Treatment Practices",
+   "provider": "University of Minnesota Erosion and Stormwater Management Certification Program",
+   "scope": "MN",
+   "kind": "university",
+   "url": "https://erosion.umn.edu/node/756",
+   "notes": "With a refresher course (MS4702).",
+   "phase": "post_construction"
   },
   {
    "id": "mt-swppp",
@@ -1545,6 +1634,16 @@
    "kind": "state",
    "url": "https://deq.mt.gov/water/assistance",
    "notes": "Valid no more than 3 years (MTR100000, Part 3.2)."
+  },
+  {
+   "id": "nc-scm-im",
+   "name": "Stormwater Control Measure (SCM) Inspection and Maintenance Certification",
+   "provider": "NC State University Cooperative Extension",
+   "scope": "NC",
+   "kind": "university",
+   "url": "https://bae.ncsu.edu/workshops-conferences/stormwater-bmp",
+   "notes": "Not required by state rule; local governments set who may sign annual SCM inspections.",
+   "phase": "post_construction"
   },
   {
    "id": "ny-esc-certificate",
@@ -1579,6 +1678,16 @@
    "scope": "SC",
    "kind": "university",
    "url": "https://www.clemson.edu/extension/cepsci/"
+  },
+  {
+   "id": "sc-pc-bmp",
+   "name": "Post-Construction BMP Inspector",
+   "provider": "Clemson University Cooperative Extension",
+   "scope": "SC",
+   "kind": "university",
+   "url": "https://www.clemson.edu/extension/water/programs/bmp/index.html",
+   "notes": "Clemson states the certificate is educational, not a regulatory certification.",
+   "phase": "post_construction"
   },
   {
    "id": "tn-tnepsc",
