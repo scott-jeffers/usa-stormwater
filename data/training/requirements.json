@@ -7,7 +7,7 @@
   "credential_options": "The state requires a credential or training but accepts several, sometimes alongside experience or a license.",
   "training_required": "The state requires training but names no credential.",
   "voluntary": "A state credential exists but is optional.",
-  "no_credential": "The permit asks for a knowledgeable or qualified person and names no credential.",
+  "no_credential": "The permit names no credential; at most it asks for a knowledgeable or qualified person.",
   "not_checked": "Not yet checked against the permit text."
  },
  "roles": {
@@ -146,15 +146,27 @@
   },
   {
    "state": "CO",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "Colorado requires a Qualified Stormwater Manager to run the plan and inspect, defined by knowledge and skills, not a credential.",
    "permit": {
-    "name": "COR400000 Stormwater Discharges Associated with Construction Activity",
+    "name": "COR400000 General Permit (effective April 1, 2024)",
     "url": "https://cdphe.colorado.gov/cor400000-stormwater-discharge"
    },
-   "roles": [],
-   "notes": "The permit names a Qualified Stormwater Manager role; whether it requires a credential is not yet confirmed. CDOT requires its own Erosion Control Supervisor training on CDOT projects (not yet checked).",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Qualified Stormwater Manager (knowledge and skills).",
+     "programs": [],
+     "quote": "Qualified Stormwater Manager - An individual knowledgeable in the principles and practices of erosion and sediment control and pollution prevention",
+     "source": {
+      "url": "https://oitco.hylandcloud.com/CDPHERMPublicAccess/api/Document/AQfwokluDriUFw9rLI8HeKnA3FOQD9oxLj2WtUV%C3%896urJ3JjLHBBWZPGaal9FHPt1L9vF9iX3AMKBHphEdDOVvyQ%3D/",
+      "label": "COR400000 (2024), definition 28"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "CDOT requires its own Erosion Control Supervisor training on CDOT projects (not yet checked).",
+   "checked": "2026-12-03"
   },
   {
    "state": "CT",
@@ -356,20 +368,36 @@
     "url": "https://www.deq.idaho.gov/permits/water-quality-permits-certifications/general-permitting/"
    },
    "roles": [],
-   "notes": "Training providers advertise courses to meet the permit's qualified person definition; permit text not yet quoted. A reissued CGP is in progress (current permit expires February 9, 2027).",
+   "notes": "The permit file sits in DEQ's document library, which our tools cannot open; providers advertise training for the permit's qualified person definition. A reissued CGP is in progress (current one expires February 9, 2027).",
    "checked": null
   },
   {
    "state": "IL",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "Illinois gives examples of qualified personnel (PE, CPESC, CESSWI, CSI, EPA's course) but any other knowledgeable person also qualifies.",
    "permit": {
-    "name": "ILR10 Construction Site Activities General Permit",
-    "url": "https://epa.illinois.gov/topics/forms/water-permits/storm-water/construction.html"
+    "name": "ILR10 General NPDES Permit for Construction Site Activities (September 13, 2023 – August 31, 2028)",
+    "url": "https://epa.illinois.gov/topics/forms/water-permits/storm-water/general-permits.html"
    },
-   "roles": [],
-   "notes": null,
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Qualified personnel; listed credentials are examples, not requirements.",
+     "programs": [
+      "cpesc",
+      "cesswi",
+      "epa-cgp-inspector"
+     ],
+     "quote": "a person that has successfully completed the Federal CGP inspector Training offered by USEPA, or other knowledgeable person who possesses the skills to assess conditions at the construction site",
+     "source": {
+      "url": "https://epa.illinois.gov/content/dam/soi/en/web/epa/topics/forms/water-permits/storm-water/documents/General-Npdes-Permit-ilr10-Construction.pdf",
+      "label": "ILR10 (2023), Part IV(D)(4)"
+     },
+     "quote_check": "reader"
+    }
+   ],
+   "notes": "The permit PDF is a scan with no text layer; the quote was read by OCR, so the monthly check cannot confirm it.",
+   "checked": "2026-12-03"
   },
   {
    "state": "IN",
@@ -404,7 +432,7 @@
     "url": "https://www.kdhe.ks.gov/757/Construction-Stormwater-Program"
    },
    "roles": [],
-   "notes": "KDOT runs its own erosion control certification for KDOT projects (not yet checked).",
+   "notes": "KDHE's site and the KDOT copy of the permit refuse automated requests. KDOT runs its own erosion control certification for KDOT projects (not yet checked).",
    "checked": null
   },
   {
@@ -659,32 +687,56 @@
     "url": "https://deq.mt.gov/water/assistance"
    },
    "roles": [],
-   "notes": null,
+   "notes": "Montana DEQ's server fails certificate and robots checks from our tools; the permit is MTR100000 (2023).",
    "checked": null
   },
   {
    "state": "NC",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "North Carolina's permit sets inspection duties and records but names no qualification for the inspector.",
    "permit": {
-    "name": "NPDES General Permit NCG010000",
+    "name": "NPDES General Permit NCG010000 (expires March 31, 2029)",
     "url": "https://deq.nc.gov/about/divisions/energy-mineral-and-land-resources/stormwater/stormwater-program/npdes-construction-program"
    },
-   "roles": [],
-   "notes": "A search of the permit text found no inspector qualification language; not yet confirmed by reading. NCDOT runs Level I–III erosion control certification for its own projects (not yet checked).",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Self-inspection by the permittee; no qualification named.",
+     "programs": [],
+     "quote": "The permittee shall record the required observations on the Inspection Record Form provided by the Division or a similar inspection form that includes all the required elements.",
+     "source": {
+      "url": "https://www.deq.nc.gov/energy-mineral-and-land-resources/stormwater/npdes-general-permits/npdes-permit-ncg010000/open",
+      "label": "NCG010000, Part III Section A"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "NCDOT runs Level I–III erosion control certification for its own projects (not yet checked).",
+   "checked": "2026-12-03"
   },
   {
    "state": "ND",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "North Dakota requires inspections by or under the direction of the permittee, by inspectors knowledgeable in their SWPPP role; no credential.",
    "permit": {
-    "name": "NDPDES Construction General Permit NDR11",
+    "name": "NDPDES Construction General Permit NDR11 (April 1, 2025)",
     "url": "https://deq.nd.gov/WQ/2_NDPDES_Permits/8_Stormwater/StW.aspx"
    },
-   "roles": [],
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Permittee or its designee; knowledge of the SWPPP.",
+     "programs": [],
+     "quote": "Inspectors must be knowledgeable in their role of the SWPPP, as outlined in Part II(C)(3)(e) of this permit.",
+     "source": {
+      "url": "https://deq.nd.gov/publications/wq/2_NDPDES/Stormwater/Construction/NDR11per20250401F.pdf",
+      "label": "NDR11 (2025)"
+     },
+     "quote_check": "exact"
+    }
+   ],
    "notes": null,
-   "checked": null
+   "checked": "2026-12-03"
   },
   {
    "state": "NE",
@@ -745,7 +797,7 @@
     "url": "https://dep.nj.gov/njpdes-stormwater/"
    },
    "roles": [],
-   "notes": "Soil erosion plans are certified by soil conservation districts under the Soil Erosion and Sediment Control Act.",
+   "notes": "The current 5G3 permit text was not found online; soil erosion plans are certified by soil conservation districts under the Soil Erosion and Sediment Control Act.",
    "checked": null
   },
   {
@@ -847,7 +899,7 @@
     "url": "https://epa.ohio.gov/divisions-and-offices/surface-water/permitting/construction-site-stormwater"
    },
    "roles": [],
-   "notes": null,
+   "notes": "Ohio EPA's permit PDF links return 404; the permit is OHC000006.",
    "checked": null
   },
   {
@@ -934,15 +986,30 @@
   },
   {
    "state": "RI",
-   "status": "not_checked",
-   "headline": null,
+   "status": "credential_options",
+   "headline": "Rhode Island requires the erosion and sediment control plan to be stamped by a PE, CPESC, CPSWQ or Registered Landscape Architect.",
    "permit": {
-    "name": "RIPDES Construction General Permit (2026)",
+    "name": "RIPDES Construction General Permit",
     "url": "https://dem.ri.gov/programs/water/permits/ripdes/stormwater/construction.php"
    },
-   "roles": [],
-   "notes": "New CGP effective September 27, 2026.",
-   "checked": null
+   "roles": [
+    {
+     "role": "swppp_preparer",
+     "rule": "PE, CPESC, CPSWQ or RLA stamps the SESC plan.",
+     "programs": [
+      "cpesc",
+      "cpswq"
+     ],
+     "quote": "The SESC plan shall be stamped and signed by a Registered Professional Engineer, a Certified Professional in Erosion and Sediment Control (CPESC), a Certified Professional in Stormwater Quality (CPSWQ), or a Registered Landscape Architect certifying that the SESC plan meets all requirements of this permit.",
+     "source": {
+      "url": "https://dem.ri.gov/media/85076/download",
+      "label": "RIPDES CGP (effective September 26, 2025)"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": "Quoted from the 2025 one-year permit; the 2026 CGP took effect September 27, 2026 and has not been read yet. Inspector qualifications not found in the 2025 text.",
+   "checked": "2026-12-03"
   },
   {
    "state": "SC",
@@ -973,15 +1040,27 @@
   },
   {
    "state": "SD",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "South Dakota requires inspectors knowledgeable in erosion and sediment control, with no named credential.",
    "permit": {
     "name": "SDR10 Construction General Permit (2023)",
     "url": "https://danr.sd.gov/OfficeOfWater/SurfaceWaterQuality/stormwater/StormWaterConstruction.aspx"
    },
-   "roles": [],
-   "notes": "A search of the permit text found no inspector qualification language; not yet confirmed by reading.",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Knowledgeable person (staff or third party).",
+     "programs": [],
+     "quote": "You are responsible for ensuring the person who conducts the inspection is knowledgeable in the principles and practice of erosion and sediment controls",
+     "source": {
+      "url": "https://danr.sd.gov/officeofwater/surfacewaterquality/docs/DANR_ConstructionGeneralPermit2023.pdf",
+      "label": "SDR10 (2023), Part 4.1"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": null,
+   "checked": "2026-12-03"
   },
   {
    "state": "TN",
@@ -1167,27 +1246,51 @@
   },
   {
    "state": "WI",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "Wisconsin requires weekly inspections by or for the permittee and names no inspector qualification.",
    "permit": {
-    "name": "Construction Site Storm Water Runoff General Permit WI-S067831-6",
+    "name": "Construction Site Storm Water Runoff General Permit WI-S067831-6 (2021)",
     "url": "https://dnr.wisconsin.gov/topic/stormwater/construction"
    },
-   "roles": [],
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Inspections by or for the permittee; no qualification named.",
+     "programs": [],
+     "quote": "weekly written reports of all inspections conducted by or for the permittee.",
+     "source": {
+      "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Stormwater/FINAL_CSGP_WI-S067831-6_for_reissuance_September_2021_signed.pdf",
+      "label": "WI-S067831-6, recordkeeping"
+     },
+     "quote_check": "exact"
+    }
+   ],
    "notes": null,
-   "checked": null
+   "checked": "2026-12-03"
   },
   {
    "state": "WV",
-   "status": "not_checked",
-   "headline": null,
+   "status": "no_credential",
+   "headline": "West Virginia requires a Qualified Person for inspections, defined by knowledge, education and abilities, not a credential.",
    "permit": {
-    "name": "Construction Stormwater General Permit WV0115924",
+    "name": "Construction Stormwater General Permit WV0115924 (2024)",
     "url": "https://dep.wv.gov/wwe/programs/stormwater/csw/"
    },
-   "roles": [],
-   "notes": "The 2024 permit requires a Qualified Person for inspections, defined in Appendix C; definition not yet quoted.",
-   "checked": null
+   "roles": [
+    {
+     "role": "construction_inspector",
+     "rule": "Qualified Person (knowledge, education and abilities).",
+     "programs": [],
+     "quote": "means a person who is knowledgeable in the principles and practices of sediment and erosion controls, pollution prevention, and possesses the education and abilities to assess conditions at the proposed site",
+     "source": {
+      "url": "https://apps.dep.wv.gov/Documents/DWWM/Stormwater/Reissued%20permit%20WV0115924.pdf",
+      "label": "WV0115924 (2024), definition of Qualified Person"
+     },
+     "quote_check": "exact"
+    }
+   ],
+   "notes": null,
+   "checked": "2026-12-03"
   },
   {
    "state": "WY",
@@ -1198,7 +1301,7 @@
     "url": "https://deq.wyoming.gov/water-quality/wypdes/discharge-permitting/storm-water-permitting/large-and-small-construction-general-permit"
    },
    "roles": [],
-   "notes": null,
+   "notes": "The DEQ page loads the permit through scripts our tools cannot follow.",
    "checked": null
   }
  ],

@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.33 — 2026-12-03: Training and certification, 8 more states
+
+- Checked Colorado, Illinois, North Carolina, North Dakota, Rhode Island, South Dakota, West Virginia and Wisconsin against their current construction permits: 45 of 51 are now checked.
+- Rhode Island requires the erosion and sediment control plan to be stamped by a PE, CPESC, CPSWQ or Registered Landscape Architect. The other seven name no credential; Illinois lists example credentials (PE, CPESC, CESSWI, CSI, EPA's course) but accepts any knowledgeable person.
+- Illinois's permit is a scanned PDF; its quote was read by OCR and is marked as not machine-checkable.
+- Still to check: Idaho, Kansas, Montana, New Jersey, Ohio and Wyoming (their permit files could not be opened by our tools; notes on the page say why).
+
 ## 2026.12.32 — 2026-12-03: Training and certification
 
 - New page, /training/: which credential each state requires to inspect a construction site, write a SWPPP or act as the responsible person on site. Every answer quotes the state's construction general permit or statute and links to it. 37 of 51 (the 50 states and DC) are checked; the other 14 are listed as not yet checked.
