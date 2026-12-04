@@ -2,6 +2,14 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.32 — 2026-12-03: Training and certification
+
+- New page, /training/: which credential each state requires to inspect a construction site, write a SWPPP or act as the responsible person on site. Every answer quotes the state's construction general permit or statute and links to it. 37 of 51 (the 50 states and DC) are checked; the other 14 are listed as not yet checked.
+- Statuses: state credential required (12), credential or training required with several accepted (11), training required with no named credential (1), optional state credential (1), no credential named (12).
+- 28 credentials named in the permits (national certifications, EPA's free inspector course, and state programs), and a short curated list of free training materials, using the design library's license levels. Detail pages for practices with inspection and maintenance training now link to it.
+- A monthly check (`npm run qa:training`, run with the source freshness workflow) re-reads every cited source, confirms each quote is still there and reports changed permits, broken links and blocked sites in data/qa/TRAINING.md and the freshness issue.
+- Downloads: /data/training/requirements.json and /data/training/materials.json.
+
 ## 2026.12.31 — 2026-12-02: New Whiteland, IN stormwater details
 
 - Added the Town of New Whiteland Stormwater Construction Standards details (May 2020): 39 sheets of erosion control (filtration tubes, check dams, construction entrance, inlet protection, pumping bags, silt fence), swales, armored ditches, detention ponds, pipe trench bedding, hybrid ditches, end sections, trash guard, storm manholes, inlets and underdrains.

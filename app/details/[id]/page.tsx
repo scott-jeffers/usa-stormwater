@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { pageMeta } from "@/lib/site";
 import { SearchMeta } from "@/components/SiteSearch";
+import { materialsForType } from "@/lib/training";
 import { DETAIL_TYPE_CLAUSE, DETAIL_TYPE_LABEL, LICENSE_LABEL, PARAM_LABEL, downloadLinks, loadDetailSources, loadDetails } from "@/lib/details";
 
 export function generateStaticParams() {
@@ -29,6 +30,7 @@ export default async function DetailPage({ params }: { params: Promise<{ id: str
   // the thumbnail opens the owner's drawing (the exact page when it sits in a book), never our copy
   const ownerPdf = d.files.find((f) => !f.error && f.format === "pdf")?.url ?? d.page_url;
   const params_ = Object.entries(d.parameters ?? {});
+  const training = materialsForType(d.detail_type);
   return (
     <main className="w-data mx-auto space-y-6">
       <SearchMeta type="Resource" />
@@ -83,6 +85,15 @@ export default async function DetailPage({ params }: { params: Promise<{ id: str
                   </div>
                 ))}
               </dl>
+            </section>
+          ) : null}
+          {training.length ? (
+            <section className="space-y-1">
+              <h2 className="font-semibold text-ink">Inspection and maintenance training</h2>
+              <ul className="space-y-1">
+                {training.map((m) => <li key={m.id}><a href={m.url} className="text-water-link underline">{m.title}</a> <span className="text-fg-muted">({m.publisher})</span></li>)}
+              </ul>
+              <p><Link href="/training/" className="text-water-link underline">Training and certification by state</Link></p>
             </section>
           ) : null}
           {d.keywords?.length ? (

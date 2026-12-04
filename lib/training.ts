@@ -1,0 +1,137 @@
+/**
+ * Training and certification: who must hold a credential to inspect a
+ * construction site, write a SWPPP or act as the responsible person on site in
+ * each state (data/training/requirements.json), and a small curated set of
+ * free or openly licensed training materials (data/training/materials.json).
+ *
+ * Every requirement carries a quote from the permit or statute and the URL it
+ * came from. `scripts/qa/check-training.ts` re-reads each source monthly,
+ * confirms each quote is still there and reports pages that changed.
+ */
+import { existsSync, readFileSync } from "node:fs";
+import path from "node:path";
+import type { LicenseLevel } from "@/lib/details";
+
+export type TrainingStatus =
+  | "state_credential"
+  | "credential_options"
+  | "training_required"
+  | "voluntary"
+  | "no_credential"
+  | "not_checked";
+
+export type TrainingRole = "construction_inspector" | "swppp_preparer" | "site_responsible_person" | "program_staff";
+
+export interface TrainingRequirement {
+  role: TrainingRole;
+  rule: string;
+  programs: string[];
+  quote: string;
+  source: { url: string; label: string };
+  /** "exact": matched in the source text by our own fetch. "reader": read through a web reader, awaiting an exact check. */
+  quote_check: "exact" | "reader";
+  applies_to?: string;
+}
+
+export interface StateTraining {
+  state: string;
+  status: TrainingStatus;
+  headline: string | null;
+  permit: { name: string; url: string };
+  roles: TrainingRequirement[];
+  notes: string | null;
+  checked: string | null;
+}
+
+export interface TrainingProgram {
+  id: string;
+  name: string;
+  provider: string;
+  /** Two-letter state code, or "national". */
+  scope: string;
+  kind: "federal" | "state" | "university" | "certifying_body";
+  url: string;
+  notes?: string;
+  free?: boolean;
+}
+
+export interface TrainingMaterial {
+  id: string;
+  title: string;
+  publisher: string;
+  publisher_kind: string;
+  state?: string;
+  kind: string;
+  audience: string[];
+  /** Design library detail types (lib/details.ts DETAIL_TYPE_LABEL keys) this material covers. */
+  practices: string[];
+  url: string;
+  license_level: LicenseLevel;
+  license_basis: string;
+  terms_checked: string;
+  free?: boolean;
+  summary: string;
+}
+
+interface RequirementsFile {
+  statuses: Record<TrainingStatus, string>;
+  roles: Record<TrainingRole, string>;
+  states: StateTraining[];
+  programs: TrainingProgram[];
+  generated_at: string;
+}
+
+interface MaterialsFile {
+  audiences: Record<string, string>;
+  kinds: Record<string, string>;
+  materials: TrainingMaterial[];
+}
+
+export const STATUS_LABEL: Record<TrainingStatus, string> = {
+  state_credential: "State credential required",
+  credential_options: "Credential or training required, several accepted",
+  training_required: "Training required, no named credential",
+  voluntary: "State credential is optional",
+  no_credential: "No credential named",
+  not_checked: "Not yet checked",
+};
+
+/** Order for legends and sorting, strongest requirement first. */
+export const STATUS_ORDER: TrainingStatus[] = ["state_credential", "credential_options", "training_required", "voluntary", "no_credential", "not_checked"];
+
+const ROOT = process.cwd();
+const read = <T,>(f: string): T | null => {
+  const p = path.join(ROOT, f);
+  return existsSync(p) ? (JSON.parse(readFileSync(p, "utf-8")) as T) : null;
+};
+
+export function loadTrainingRequirements(): RequirementsFile {
+  return read<RequirementsFile>("data/training/requirements.json") ?? { statuses: {} as RequirementsFile["statuses"], roles: {} as RequirementsFile["roles"], states: [], programs: [], generated_at: "" };
+}
+
+export function loadTrainingMaterials(): MaterialsFile {
+  return read<MaterialsFile>("data/training/materials.json") ?? { audiences: {}, kinds: {}, materials: [] };
+}
+
+/** Materials that cover a design library detail type, for cross-links from detail pages. */
+export function materialsForType(detailType: string): TrainingMaterial[] {
+  return loadTrainingMaterials().materials.filter((m) => m.practices.includes(detailType));
+}
+
+/** One state's record, for links from state and jurisdiction pages. */
+export function trainingForState(code: string): StateTraining | undefined {
+  return loadTrainingRequirements().states.find((s) => s.state === code);
+}
+
+/** Every URL the training data cites, for the freshness check. */
+export function trainingSourceUrls(): string[] {
+  const r = loadTrainingRequirements();
+  const m = loadTrainingMaterials();
+  return [
+    ...new Set([
+      ...r.states.flatMap((s) => [s.permit.url, ...s.roles.map((x) => x.source.url)]),
+      ...r.programs.map((p) => p.url),
+      ...m.materials.map((x) => x.url),
+    ]),
+  ];
+}

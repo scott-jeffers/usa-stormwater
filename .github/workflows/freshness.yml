@@ -1,6 +1,7 @@
 name: Source freshness
 
 # Monthly: are the source PDFs still online, and has any agency replaced one?
+# Also re-reads the permits behind /training/ and confirms each quote is still there.
 # Results are committed (data/qa/freshness.json is the baseline the next run
 # compares against) and summarised in a single "Source freshness" issue.
 on:
@@ -29,17 +30,19 @@ jobs:
       - run: npm ci
       - id: check
         run: npm run -s qa:freshness
+      - id: training
+        run: npm run -s qa:training
 
       - name: Commit the new baseline
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/qa/freshness.json data/qa/FRESHNESS.md
+          git add data/qa/freshness.json data/qa/FRESHNESS.md data/qa/training-freshness.json data/qa/TRAINING.md
           git diff --cached --quiet || git commit -m "Source freshness check ($(date -u +%Y-%m-%d))"
           git push
 
       - name: Open or update the freshness issue
-        if: steps.check.outputs.broken != '0' || steps.check.outputs.changed != '0'
+        if: steps.check.outputs.broken != '0' || steps.check.outputs.changed != '0' || steps.training.outputs.training_missing != '0' || steps.training.outputs.training_changed != '0'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -49,6 +52,12 @@ jobs:
             echo "_Blocked_ often means the agency site refuses GitHub's servers, not that the PDF is gone — re-check those from your own computer with \`npm run qa:freshness\`. A _changed_ file is usually a new edition: re-ingest that record, then \`npm run qa\`."
             echo
             sed '1,/^Generated/d' data/qa/FRESHNESS.md
+            echo
+            echo "## Training and certification sources"
+            echo
+            echo "Monthly check of ${{ steps.training.outputs.training_checked }} sources behind /training/: **${{ steps.training.outputs.training_missing }} quotes no longer found**, **${{ steps.training.outputs.training_changed }} permit PDFs changed**."
+            echo
+            sed '1,/^Generated/d' data/qa/TRAINING.md | sed 's/^## /### /'
           } > /tmp/body.md
           num=$(gh issue list --label source-freshness --state open --json number --jq '.[0].number')
           if [ -n "$num" ]; then

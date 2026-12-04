@@ -343,6 +343,14 @@ async function main() {
     );
   }
 
+  // training and certification (state requirements, curated materials)
+  const trainingOut = path.join(PUBLIC_DATA, "training");
+  await mkdir(trainingOut, { recursive: true });
+  for (const f of ["requirements.json", "materials.json"]) {
+    const src = path.resolve(process.cwd(), "data/training", f);
+    if (existsSync(src)) await writeFile(path.join(trainingOut, f), readFileSync(src, "utf-8"), "utf8");
+  }
+
   console.log(
     `export:data — wrote ${manuals.length} manuals` +
       (outline ? `, national outline + ${drafts.length} drafts` : "") +
