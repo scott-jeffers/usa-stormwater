@@ -34,7 +34,7 @@ The project runs on all three with Node 22 (`.nvmrc`). Every pipeline script use
 
 ## Secrets / API keys
 
-- The published site is a **static export**. Builds on Netlify need **no** environment variables.
+- The published site is a **static export** plus one read-only function (`/mcp`). Builds on Netlify need **no** environment variables.
 - Keep any local secrets in `.env.local` (gitignored). Never commit `.env` / `.env.local`.
 - Do **not** add `GEMINI_API_KEY`, `CURSOR_API_KEY`, or any AI key in Netlify → Site settings → Environment variables.
 - Never name a secret `NEXT_PUBLIC_*` — that prefix embeds the value in client JavaScript.
@@ -239,6 +239,7 @@ Do not paste API keys into Netlify env settings for this project.
 - **PDF of the model manual** (`/downloads/model-manual.pdf`): paginated by Paged.js on `/manual/print/` and printed with Chrome by `npm run manual:pdf` after a build (set `CHROME_PATH` if needed). Commit the PDF with any manual change; a test fails if its version lags the manual.
 - **Design library** (`/details/`, `/details/{id}/`): one search over standard detail sheets and the figures in design manuals (filter by type, source, publisher kind and state; filters can be set in the link, e.g. `/details/?type=bioretention&origin=figure`). Standard stormwater details from state DOTs, cities and manufacturers. Publishers and their terms are in `data/details/sources.json`; each gets a license level (1 host the file and preview, 2 host a preview and link to the owner's file, 3 link only, 4 excluded) and the registry's level overrides the catalog. `scripts/details/collect.py` builds `data/details/catalog.json` and grayscale 400 px browse thumbnails in `public/details/previews/` (about 12 KB each; a test fails above 40 KB or 400 px, so the repo stays small; the readable copy is always the owner's PDF, which the thumbnail opens) (run it on a machine that can reach the agency sites; it uses an honest User-Agent, obeys robots.txt, waits 1.5 s between requests, stops at a 401/403/429 and records the host as refused). `DETAILS_BUDGET` time-boxes a run and it resumes where it stopped; `--reclassify` re-applies the type rules offline. CAD files (DWG, DGN) are linked, never downloaded, unless `DETAILS_CAD=1`; originals go to the gitignored `data/details/originals/`. Link-only entries added by hand are in `data/details/manual-entries.json`. `tests/details.test.ts` checks sources, ids, clause links and that no link-only entry has a preview.
 - **Calculation engines** (`lib/detention`, `lib/hydrology`, `lib/credits`, `lib/bioretention`, `lib/floodplain`, `lib/hydraulics`): compute the worked examples in model manual Appendices C–I and are tested against HEC-1, HEC-22, HDS-4, HDS-5 and published state examples (`tests/*.test.ts`). The interactive calculators that used them were removed as out of scope; `/tools/*` redirects to `/manual/`.
+- **MCP server** (`/mcp`): a read-only Model Context Protocol server for AI assistants (Streamable HTTP, JSON responses, stateless, no key). It is the one dynamic part of the site: a Netlify Function (`netlify/functions/mcp.mts`) rewritten to `/mcp` in `netlify.toml`, with the protocol and tools in `lib/mcp/server.ts`. It holds no data of its own and reads the deploy's own `/data/*` files (cached five minutes per function instance), so it needs no environment variables and always matches the published dataset. Tests: `tests/mcp.test.ts`. Setup for users is on `/data/#mcp`.
 - Retired `/national/*` URLs redirect in `netlify.toml`.
 
 ## Project structure
@@ -258,6 +259,8 @@ data/corpus/            Per-manual pages/chunks (gitignored)
 data/national/          Model-manual evidence (hand checks, classification) + retired draft sections
 data/coverage/          Target jurisdictions + gap reports
 samples/                Local PDFs/text (gitignored)
+lib/mcp/                MCP server (protocol + tools over /data files)
+netlify/functions/      Netlify Functions (mcp.mts → /mcp)
 netlify.toml            Netlify build + publish config
 ```
 

@@ -5,6 +5,10 @@
   command = "npm run build"
   publish = "out"
 
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
 [build.environment]
   NODE_VERSION = "22"
   # Do NOT set GEMINI_API_KEY (or any AI keys) here. The site is a static
@@ -73,6 +77,19 @@
   from = "/federal"
   to = "/jurisdictions/?level=federal"
   status = 301
+  force = true
+
+# MCP server for AI tools (netlify/functions/mcp.mts). Must come before the 404 catch-all.
+[[redirects]]
+  from = "/mcp"
+  to = "/.netlify/functions/mcp"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/mcp/"
+  to = "/.netlify/functions/mcp"
+  status = 200
   force = true
 
 # Pretty URLs for trailingSlash: true static export

@@ -148,6 +148,15 @@ export default function AboutPage() {
           quote was found in the source PDF.
         </p>
         <p className="mt-3 text-sm text-fg-muted">
+          AI assistants can also connect to the atlas&rsquo;s read-only MCP server at{" "}
+          <code className="rounded bg-surface-muted px-1">https://www.stormwateratlas.com/mcp</code>{" "}
+          (no key). Setup and the list of tools are on the{" "}
+          <Link href="/data/#mcp" className="font-medium text-water-link hover:underline">
+            Data page
+          </Link>
+          .
+        </p>
+        <p className="mt-3 text-sm text-fg-muted">
           Discovery file for crawlers:{" "}
           <a
             href="/llms.txt"
@@ -199,6 +208,14 @@ export default function AboutPage() {
               <EndpointRow
                 path="/data/national/draft/{sectionId}.json"
                 desc="One drafted section (survey, recommendation, citations)"
+              />
+              <EndpointRow
+                path="/mcp"
+                desc="MCP server for AI assistants (Streamable HTTP, read-only; setup on /data/)"
+              />
+              <EndpointRow
+                path="/data/training/requirements.json"
+                desc="Inspector and SWPPP credential rules by state, each quoted from its permit or rule"
               />
               <EndpointRow
                 path="/llms.txt"
