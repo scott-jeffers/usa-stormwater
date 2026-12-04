@@ -68,10 +68,12 @@ export function htmlText(html: string): string {
     .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)));
 }
 
-/** A quote is found when its normalized text, or its text with PDF line-break hyphens removed, is in the source. */
+/** A quote is found when its normalized text is in the source, allowing for PDF line-break hyphens ("inspec- tion", "post- construction"). */
 export function quoteFound(quote: string, sourceNorm: string): boolean {
   const q = normalize(quote);
   if (sourceNorm.includes(q)) return true;
+  // "post- construction" split across a line break: try joining as a hyphenated word, then as one word.
+  if (sourceNorm.replace(/- /g, "-").includes(q.replace(/- /g, "-"))) return true;
   return sourceNorm.replace(/- /g, "").includes(q.replace(/- /g, ""));
 }
 

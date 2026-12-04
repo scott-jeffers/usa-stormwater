@@ -44,6 +44,8 @@ export default function TrainingPage() {
   const national = construction.filter((p) => p.scope === "national");
   const statePrograms = construction.filter((p) => p.scope !== "national");
   const postPrograms = req.programs.filter((p) => p.phase === "post_construction");
+  const postChecked = new Set([...states.filter((s) => s.roles.some((r) => r.role === "post_construction_inspector")).map((s) => s.state), ...(req.post_construction_no_credential ?? []).map((x) => x.state)]);
+  const postUnchecked = states.map((s) => s.state).filter((c) => !postChecked.has(c));
   const postRules = states.flatMap((s) => s.roles.filter((r) => r.role === "post_construction_inspector").map((r) => ({ state: s.state, r })));
   return (
     <main className="w-data mx-auto space-y-10">
@@ -148,7 +150,7 @@ export default function TrainingPage() {
         <ul className="divide-y divide-edge border-y border-edge text-sm">
           {postRules.map(({ state, r }) => (
             <li key={state} className="space-y-1 py-3">
-              <p className="font-medium text-ink">{name(state)}</p>
+              <p className="font-medium text-ink">{name(state)}{r.applies_to ? <span className="font-normal text-fg-muted"> · {r.applies_to}</span> : null}</p>
               <p>{r.rule}</p>
               <blockquote className="text-fg-secondary">&ldquo;{r.quote}&rdquo;</blockquote>
               <p className="text-xs text-fg-muted"><a href={r.source.url} className="text-water-link underline">{r.source.label}</a></p>
@@ -161,7 +163,7 @@ export default function TrainingPage() {
             {req.post_construction_no_credential.map((x, i) => (
               <span key={x.state}>{i ? ", " : ""}<a href={x.source.url} className="text-water-link underline" title={x.note}>{name(x.state)}</a></span>
             ))}
-            . Other states have not been checked yet.
+            .{postUnchecked.length ? <> Not yet checked: {postUnchecked.map(name).join(", ")}.</> : null}
           </p>
         ) : null}
         <h3 className="font-semibold text-ink">Credentials for post-construction inspection and maintenance</h3>

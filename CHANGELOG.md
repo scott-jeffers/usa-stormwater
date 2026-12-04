@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.39 — 2026-12-04: Training, post-construction coverage for 44 states
+
+- New York (training on MS4 procedures and a DEC-endorsed program before any post-construction inspection, refreshed every five years), Colorado, Idaho, Montana, Oregon and Rhode Island require training or qualified staff for post-construction inspections; 13 jurisdictions now set some qualification.
+- Alaska, Arizona, Georgia, Hawaii, Illinois, Mississippi, New Mexico, Utah and Wisconsin were checked and name no credential (31 in all).
+- The training page lists the seven states not yet checked (Iowa, Kansas, Nebraska, Oklahoma, Texas, West Virginia, Wyoming).
+- The source check now matches quotes where a PDF splits a hyphenated word across lines ("Post- Construction").
+
 ## 2026.12.38 — 2026-12-04: Training, post-construction coverage for 29 states
 
 - Kentucky, Minnesota and Nevada MS4 permits require training for staff who inspect long-term stormwater practices (no named credential); seven states now set some qualification for post-construction inspections (Maine, Florida, DC, Washington, Kentucky, Minnesota, Nevada).

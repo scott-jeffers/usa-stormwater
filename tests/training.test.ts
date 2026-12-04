@@ -66,5 +66,6 @@ test("training check: quote matching survives curly quotes, dashes, spacing and 
   const src = normalize("The  Construction Stormwater General\nPermit requires that site inspec- tions be conducted by a “Certified” lead – always.");
   assert.ok(quoteFound("site inspections be conducted by a \"Certified\" lead - always.", src));
   assert.ok(!quoteFound("site inspections may be conducted by anyone", src));
+  assert.ok(quoteFound("the Post-Construction Site measure", normalize("for the Post- Construction Site measure")));
   assert.equal(normalize(htmlText("<p>A&nbsp;<b>qualified</b> person</p><script>x()</script>")), "a qualified person");
 });
