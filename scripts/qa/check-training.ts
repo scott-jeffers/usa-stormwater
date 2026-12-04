@@ -92,7 +92,10 @@ async function fetchText(url: string): Promise<{ status: number; kind: "pdf" | "
 
 async function main() {
   const req = loadTrainingRequirements();
-  const quotes = req.states.flatMap((s) => s.roles.map((r) => ({ state: s.state, role: r.role, url: r.source.url, quote: r.quote, check: r.quote_check })));
+  const quotes = [
+    ...req.states.flatMap((s) => s.roles.map((r) => ({ state: s.state, role: r.role, url: r.source.url, quote: r.quote, check: r.quote_check }))),
+    ...(req.local ?? []).map((l) => ({ state: `${l.state} ${l.jurisdiction}`, role: l.role, url: l.source.url, quote: l.quote, check: l.quote_check })),
+  ];
   const urls = trainingSourceUrls();
   const previous: Record<string, Probe> = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf-8")).urls ?? {} : {};
   const results: Record<string, Probe> = Object.fromEntries(Object.entries(previous).filter(([u]) => urls.includes(u)));

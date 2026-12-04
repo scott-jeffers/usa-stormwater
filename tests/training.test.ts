@@ -43,6 +43,19 @@ test("training: post-construction requirements name post-construction credential
   for (const r of rules) for (const p of r.programs) assert.ok(post.has(p), `${p} is not marked post_construction`);
 });
 
+test("training: local requirements are quoted, sourced and point at known programs and states", () => {
+  const { local, programs, roles } = loadTrainingRequirements();
+  const ids = new Set(programs.map((p) => p.id));
+  const codes = new Set(US_STATES.map((s) => s.code));
+  for (const l of local ?? []) {
+    assert.ok(codes.has(l.state), `${l.jurisdiction}: state ${l.state}`);
+    assert.ok(roles[l.role], `${l.jurisdiction}: role`);
+    assert.ok(l.quote.length >= 30 && /^https:\/\//.test(l.source.url) && l.source.label, `${l.jurisdiction}: quote and source`);
+    assert.ok(["exact", "reader"].includes(l.quote_check) && l.checked, `${l.jurisdiction}: check`);
+    for (const p of l.programs) assert.ok(ids.has(p), `${l.jurisdiction}: unknown program ${p}`);
+  }
+});
+
 test("training: program ids are unique and every program is national or a state code", () => {
   const { programs } = loadTrainingRequirements();
   assert.equal(new Set(programs.map((p) => p.id)).size, programs.length);

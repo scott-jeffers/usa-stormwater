@@ -1857,6 +1857,27 @@
    "kind": "state",
    "url": "https://ecology.wa.gov/regulations-permits/permits-certifications/certified-erosion-sediment-control",
    "notes": "Certificates last three years from the training date (Ecology)."
+  },
+  {
+   "id": "louisville-msd-qpci",
+   "name": "MSD Qualified Post-Construction Inspector (QPCI)",
+   "provider": "Louisville and Jefferson County Metropolitan Sewer District",
+   "scope": "KY",
+   "kind": "local",
+   "url": "https://louisvillemsd.org/node/29187",
+   "phase": "post_construction",
+   "free": true,
+   "notes": "Online training and quiz (80% to pass); MSD posts a list of qualified inspectors."
+  },
+  {
+   "id": "charlotte-scm-inspector",
+   "name": "City of Charlotte SCM inspector certification",
+   "provider": "City of Charlotte Storm Water Services",
+   "scope": "NC",
+   "kind": "local",
+   "url": "https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations/SCMmaintenance",
+   "phase": "post_construction",
+   "notes": "Everyone who submits annual SCM inspection reports attends the city's certification training."
   }
  ],
  "post_construction_no_credential": [
@@ -1933,6 +1954,15 @@
    }
   },
   {
+   "state": "IA",
+   "note": "No small MS4 general permit: Iowa DNR issues individual MS4 permits, so any post-construction inspection requirement is set city by city.",
+   "source": {
+    "url": "https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/ms4-required-permitees",
+    "label": "Iowa DNR list of required MS4 permittees"
+   },
+   "basis": "individual_permits"
+  },
+  {
    "state": "IL",
    "note": "The small MS4 general permit requires O&M training only; no post-construction credential.",
    "source": {
@@ -1947,6 +1977,15 @@
     "url": "https://in.gov/idem/stormwater/files/final_gen_permit_ms4.pdf",
     "label": "IDEM MS4 general permit (effective December 18, 2021)"
    }
+  },
+  {
+   "state": "KS",
+   "note": "No small MS4 general permit: KDHE issues individual MS4 permits, so any post-construction inspection requirement is set city by city.",
+   "source": {
+    "url": "https://www.kdhe.ks.gov/756/Stormwater-Programs",
+    "label": "KDHE stormwater programs"
+   },
+   "basis": "individual_permits"
   },
   {
    "state": "LA",
@@ -2013,6 +2052,15 @@
    }
   },
   {
+   "state": "NE",
+   "note": "Nebraska's MS4s hold individual permits, so any post-construction inspection requirement is set city by city.",
+   "source": {
+    "url": "https://dee.nebraska.gov/sites/default/files/publications/Appendix%20F%20-%20MS4s%20in%20the%20State%20of%20Nebraska.pdf",
+    "label": "NDEE list of MS4s in Nebraska"
+   },
+   "basis": "individual_permits"
+  },
+  {
    "state": "NH",
    "note": "Alteration of Terrain permits need an inspection and maintenance mechanism; no credential named for long-term inspections.",
    "source": {
@@ -2042,6 +2090,14 @@
    "source": {
     "url": "https://codes.ohio.gov/assets/laws/administrative-code/authenticated/3745/0/39/3745-39-04_20250123.pdf",
     "label": "Ohio Admin. Code 3745-39-04 (January 23, 2025)"
+   }
+  },
+  {
+   "state": "OK",
+   "note": "The small MS4 general permit requires staff training only for industrial and construction inspections; no post-construction credential.",
+   "source": {
+    "url": "https://oklahoma.gov/content/dam/ok/en/deq/documents/water-division/OKR04-Final-Permit-6.1.21.pdf",
+    "label": "OKR04 small MS4 general permit (effective June 1, 2021; stated expiration May 31, 2026)"
    }
   },
   {
@@ -2107,6 +2163,183 @@
     "url": "https://mosinee.wi.us/_files/ugd/3fe12a_a12a4dc850a64fa2aa0b86d171f622a2.pdf",
     "label": "WPDES MS4 general permit WI-S050075-2 (copy hosted by Mosinee)"
    }
+  },
+  {
+   "state": "WY",
+   "note": "The small MS4 general permit names no post-construction training or credential.",
+   "source": {
+    "url": "https://drive.google.com/file/d/1BnsqzQ_SVwm7YqjmqzZYvRCh-x99ztZh/view",
+    "label": "WYPDES small MS4 general permit (2008, posted on DEQ's Google Drive)"
+   }
+  }
+ ],
+ "local": [
+  {
+   "jurisdiction": "Charlotte",
+   "state": "NC",
+   "kind": "city",
+   "role": "post_construction_inspector",
+   "rule": "Annual SCM inspection reports must come from a PE, a registered landscape architect, or someone who has completed the city's certification program; all who submit reports attend the city's certification training.",
+   "programs": [
+    "charlotte-scm-inspector"
+   ],
+   "quote": "All annual inspection reports are to be completed by a Professional Engineer or Registered Landscape Architect, or other qualified individual that has completed the certification program approved by the City.",
+   "source": {
+    "url": "https://www.charlottenc.gov/files/sharedassets/city/services/stormwater/documents/regulations/post-construction-administrative-manual-city-of-charlotte-udo.pdf",
+    "label": "Post-Construction Stormwater Regulations Administrative Manual (June 2023)"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  },
+  {
+   "jurisdiction": "Wake County",
+   "state": "NC",
+   "kind": "county",
+   "role": "post_construction_inspector",
+   "rule": "Subdivisions and non-residential sites must use a certified BMP inspector for SCM inspections; homeowners may self-inspect.",
+   "programs": [],
+   "quote": "Subdivisions and non-residential sites must use an appropriate professional (certified BMP inspector)",
+   "source": {
+    "url": "https://www.wake.gov/departments-government/watershed-management/about-watershed-management/stormwater-management/post-construction-stormwater",
+    "label": "Wake County post-construction stormwater page"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  },
+  {
+   "jurisdiction": "Chapel Hill",
+   "state": "NC",
+   "kind": "city",
+   "role": "post_construction_inspector",
+   "rule": "SCM inspections must be done by a licensed NC professional engineer or landscape architect with inspection and maintenance training.",
+   "programs": [],
+   "quote": "Inspections must be performed by a licensed North Carolina Professional Engineer or Landscape Architect with qualified professional stormwater management inspection and maintenance training.",
+   "source": {
+    "url": "https://www.chapelhillnc.gov/Business-and-Development/Stormwater-Construction-Regulations/Stormwater-Control-Measures-SCMs",
+    "label": "Town of Chapel Hill SCM page"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  },
+  {
+   "jurisdiction": "Louisville (MSD)",
+   "state": "KY",
+   "kind": "utility",
+   "role": "post_construction_inspector",
+   "rule": "Required annual inspections of post-construction BMPs must be done by an MSD Qualified Post-Construction Inspector (QPCI).",
+   "programs": [
+    "louisville-msd-qpci"
+   ],
+   "quote": "Required annual inspections of post-construction best management practices must be completed by a Qualified Post-Construction Inspector (QPCI) per the Long Term Maintenance and Operation Agreement (LTMOA).",
+   "source": {
+    "url": "https://louisvillemsd.org/node/29187",
+    "label": "Louisville MSD Post-Construction: Inspection page"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  },
+  {
+   "jurisdiction": "Omaha",
+   "state": "NE",
+   "kind": "city",
+   "role": "post_construction_inspector",
+   "rule": "Annual BMP inspections must be done by a professional qualified in BMP function and maintenance; the inspector's qualifications go on the certification form.",
+   "programs": [],
+   "quote": "Annual review and inspection of BMPs shall be done by a professional qualified in stormwater BMP function and maintenance.",
+   "source": {
+    "url": "https://www.omahastormwater.org/download/255/post-construction/4105/pcsmp-bmp-certification.pdf",
+    "label": "Omaha PCSMP BMP certification form"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  },
+  {
+   "jurisdiction": "San Antonio",
+   "state": "TX",
+   "kind": "city",
+   "role": "post_construction_inspector",
+   "rule": "Inspection reports for structural stormwater practices must come from a registered design professional licensed in Texas.",
+   "programs": [],
+   "quote": "The person responsible for maintenance of any structural storm water management practice installed pursuant to the Ordinance shall submit to the Director of Public Works Department or designee an inspection report from a registered design professional licensed by the State of Texas for performing inspection services in their area of competence.",
+   "source": {
+    "url": "https://www.sa.gov/files/assets/main/v/1/pwd/documents/stormwater/lid_bmp_cert_form.pdf",
+    "label": "San Antonio post-construction certification form (2021)"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  },
+  {
+   "jurisdiction": "Arlington",
+   "state": "TX",
+   "kind": "city",
+   "role": "post_construction_inspector",
+   "rule": "Structural control inspections must be done by a Qualified Professional: a licensed PE or landscape architect, a CPESC, or a manager of a TCEQ-regulated dam.",
+   "programs": [
+    "cpesc"
+   ],
+   "quote": "Currently the qualifications required to meet the definition of a Qualified Professional (QP) to inspect Structural Controls are: Licensed Professional Engineer; Licensed Landscape Architect; Certified Professional in Erosion and Sediment Control (CPESC); or Dam/lake managers responsible for TCEQ regulated dams.",
+   "source": {
+    "url": "https://www.arlingtontx.gov/Government/Departments/Department-Directory/Stormwater-Management/Environmental-Compliance/Structural-Controls-Program",
+    "label": "City of Arlington Structural Controls Program"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  },
+  {
+   "jurisdiction": "Spokane",
+   "state": "WA",
+   "kind": "city",
+   "role": "post_construction_inspector",
+   "rule": "Private stormwater facilities need an annual certification from a qualified third-party stormwater professional licensed to do business in Washington.",
+   "programs": [],
+   "quote": "Spokane Municipal Code Section 17D.060.140.E1 requires the annual certification of applicable private stormwater facilities by a qualified third party professional stormwater inspector.",
+   "source": {
+    "url": "https://my.spokanecity.org/publicworks/stormwater/private-facilities-certification/",
+    "label": "City of Spokane Private Stormwater Facility Annual Certification Program"
+   },
+   "quote_check": "exact",
+   "checked": "2026-12-04"
+  }
+ ],
+ "local_checked_none": [
+  {
+   "jurisdiction": "Atlanta",
+   "state": "GA"
+  },
+  {
+   "jurisdiction": "Nashville",
+   "state": "TN",
+   "note": "Links to Tennessee's certified SCM inspector list but does not require one."
+  },
+  {
+   "jurisdiction": "Fairfax County",
+   "state": "VA",
+   "note": "The county inspects private facilities itself."
+  },
+  {
+   "jurisdiction": "Philadelphia",
+   "state": "PA"
+  },
+  {
+   "jurisdiction": "Denver",
+   "state": "CO"
+  },
+  {
+   "jurisdiction": "Houston",
+   "state": "TX"
+  },
+  {
+   "jurisdiction": "Lincoln",
+   "state": "NE"
+  },
+  {
+   "jurisdiction": "Colorado Springs",
+   "state": "CO"
+  },
+  {
+   "jurisdiction": "Columbus",
+   "state": "GA",
+   "note": "A knowledgeable and qualified person; no credential."
   }
  ]
 }

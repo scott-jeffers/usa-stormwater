@@ -44,6 +44,12 @@ export default function TrainingPage() {
   const national = construction.filter((p) => p.scope === "national");
   const statePrograms = construction.filter((p) => p.scope !== "national");
   const postPrograms = req.programs.filter((p) => p.phase === "post_construction");
+  const local = [...(req.local ?? [])].sort((a, b) => name(a.state).localeCompare(name(b.state)) || a.jurisdiction.localeCompare(b.jurisdiction));
+  const localByState = new Map<string, typeof local>();
+  for (const l of local) localByState.set(l.state, [...(localByState.get(l.state) ?? []), l]);
+  const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const noneList = (req.post_construction_no_credential ?? []).filter((x) => x.basis !== "individual_permits");
+  const cityByCity = (req.post_construction_no_credential ?? []).filter((x) => x.basis === "individual_permits");
   const postChecked = new Set([...states.filter((s) => s.roles.some((r) => r.role === "post_construction_inspector")).map((s) => s.state), ...(req.post_construction_no_credential ?? []).map((x) => x.state)]);
   const postUnchecked = states.map((s) => s.state).filter((c) => !postChecked.has(c));
   const postRules = states.flatMap((s) => s.roles.filter((r) => r.role === "post_construction_inspector").map((r) => ({ state: s.state, r })));
@@ -59,7 +65,7 @@ export default function TrainingPage() {
         </p>
         <p className="draft-note">
           Version 0. The status for each state covers the construction phase; requirements for inspecting finished practices are in their own section below. A permit can change at reissuance, so open the
-          source before relying on an answer. Local programs and state DOT projects often add their own requirements.
+          source before relying on an answer. Local programs and state DOT projects often add their own requirements; a first set of <a href="#local" className="text-water-link underline">local requirements</a> is listed below.
         </p>
       </header>
 
@@ -108,6 +114,11 @@ export default function TrainingPage() {
                             </div>
                           ))}
                           {s.notes ? <p className="text-xs text-fg-muted">{s.notes}</p> : null}
+                          {(localByState.get(s.state) ?? []).length > 0 && (
+                            <p className="text-xs text-fg-muted">
+                              Local requirements: {(localByState.get(s.state) ?? []).map((l, j) => <span key={l.jurisdiction}>{j ? ", " : ""}<a href={`#local-${l.state.toLowerCase()}-${slug(l.jurisdiction)}`} className="text-water-link underline">{l.jurisdiction}</a></span>)}
+                            </p>
+                          )}
                           <p className="text-xs text-fg-muted">Permit: <a href={s.permit.url} className="text-water-link underline">{s.permit.name}</a>. Checked {s.checked}.</p>
                         </div>
                       </details>
@@ -157,14 +168,48 @@ export default function TrainingPage() {
             </li>
           ))}
         </ul>
-        {req.post_construction_no_credential?.length ? (
+        {noneList.length ? (
           <p className="text-sm text-fg-secondary">
             Checked and found no statewide credential for these inspections:{" "}
-            {req.post_construction_no_credential.map((x, i) => (
+            {noneList.map((x, i) => (
               <span key={x.state}>{i ? ", " : ""}<a href={x.source.url} className="text-water-link underline" title={x.note}>{name(x.state)}</a></span>
             ))}
             .{postUnchecked.length ? <> Not yet checked: {postUnchecked.map(name).join(", ")}.</> : null}
           </p>
+        ) : null}
+        {cityByCity.length ? (
+          <p className="text-sm text-fg-secondary">
+            No statewide MS4 general permit, so each city sets its own:{" "}
+            {cityByCity.map((x, i) => (
+              <span key={x.state}>{i ? ", " : ""}<a href={x.source.url} className="text-water-link underline" title={x.note}>{name(x.state)}</a></span>
+            ))}
+            .
+          </p>
+        ) : null}
+        {local.length ? (
+          <div className="space-y-3">
+            <h3 id="local" className="font-semibold text-ink">Local requirements</h3>
+            <p className="text-sm text-fg-secondary">
+              Where the state is silent, cities, counties and utilities often decide who may inspect a permanent practice. This is a first set drawn from large programs, not a
+              complete list; {local.length} of the {local.length + (req.local_checked_none?.length ?? 0)} programs checked so far set a qualification.
+            </p>
+            <ul className="divide-y divide-edge border-y border-edge text-sm">
+              {local.map((l) => (
+                <li key={`${l.state}-${l.jurisdiction}`} id={`local-${l.state.toLowerCase()}-${slug(l.jurisdiction)}`} className="scroll-mt-24 space-y-1 py-3">
+                  <p className="font-medium text-ink">{l.jurisdiction}, {name(l.state)}</p>
+                  <p>{l.rule}</p>
+                  <blockquote className="text-fg-secondary">&ldquo;{l.quote}&rdquo;</blockquote>
+                  <p className="text-xs text-fg-muted">
+                    <a href={l.source.url} className="text-water-link underline">{l.source.label}</a>
+                    {l.programs.length > 0 && <> · Credential: {l.programs.map((id, j) => { const p = programs.get(id); return <span key={id}>{j ? ", " : ""}{p ? <a href={p.url} className="text-water-link underline">{p.name}</a> : id}</span>; })}</>}
+                  </p>
+                </li>
+              ))}
+            </ul>
+            {req.local_checked_none?.length ? (
+              <p className="text-xs text-fg-muted">Checked and found no named qualification: {req.local_checked_none.map((x) => `${x.jurisdiction}, ${x.state}`).join("; ")}.</p>
+            ) : null}
+          </div>
         ) : null}
         <h3 className="font-semibold text-ink">Credentials for post-construction inspection and maintenance</h3>
         <ul className="space-y-1 text-sm">

@@ -49,7 +49,7 @@ export interface TrainingProgram {
   provider: string;
   /** Two-letter state code, or "national". */
   scope: string;
-  kind: "federal" | "state" | "university" | "certifying_body";
+  kind: "federal" | "state" | "university" | "certifying_body" | "local";
   url: string;
   notes?: string;
   free?: boolean;
@@ -75,13 +75,25 @@ export interface TrainingMaterial {
   summary: string;
 }
 
+export interface LocalRequirement extends TrainingRequirement {
+  jurisdiction: string;
+  state: string;
+  kind: "city" | "county" | "utility";
+  checked: string;
+}
+
 interface RequirementsFile {
   statuses: Record<TrainingStatus, string>;
   roles: Record<TrainingRole, string>;
   states: StateTraining[];
   programs: TrainingProgram[];
   /** States checked for a statewide post-construction inspection credential that name none. */
-  post_construction_no_credential?: { state: string; note: string; source: { url: string; label: string } }[];
+  /** basis "individual_permits": the state has no MS4 general permit, so requirements are set city by city. */
+  post_construction_no_credential?: { state: string; note: string; source: { url: string; label: string }; basis?: "individual_permits" }[];
+  /** City, county and utility requirements (a curated set of large MS4s, not a census). */
+  local?: LocalRequirement[];
+  /** Local programs checked that name no credential, kept so the hit rate is visible. */
+  local_checked_none?: { jurisdiction: string; state: string; note?: string }[];
   generated_at: string;
 }
 
@@ -136,6 +148,7 @@ export function trainingSourceUrls(): string[] {
       ...r.states.flatMap((s) => [s.permit.url, ...s.roles.map((x) => x.source.url)]),
       ...r.programs.map((p) => p.url),
       ...(r.post_construction_no_credential ?? []).map((x) => x.source.url),
+      ...(r.local ?? []).map((x) => x.source.url),
       ...m.materials.map((x) => x.url),
     ]),
   ];

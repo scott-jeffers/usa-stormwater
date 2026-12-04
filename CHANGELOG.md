@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.40 — 2026-12-04: Training, local requirements and post-construction for 49 states
+
+- New local layer (`local` in requirements.json): 8 cities, counties and utilities that set who may inspect permanent stormwater practices, each quoted and linked — Charlotte, Wake County and Chapel Hill (NC), Louisville MSD (KY), Omaha (NE), San Antonio and Arlington (TX), Spokane (WA). Two local credentials added: MSD's Qualified Post-Construction Inspector and Charlotte's SCM inspector certification. Nine more programs were checked and name no qualification; they are listed so the hit rate is visible.
+- Oklahoma and Wyoming checked: no post-construction credential. Iowa, Kansas and Nebraska have no MS4 general permit and are shown as set city by city.
+- Post-construction now covers every state except Texas and West Virginia.
+- The monthly source check also re-reads the local quotes.
+
 ## 2026.12.39 — 2026-12-04: Training, post-construction coverage for 44 states
 
 - New York (training on MS4 procedures and a DEC-endorsed program before any post-construction inspection, refreshed every five years), Colorado, Idaho, Montana, Oregon and Rhode Island require training or qualified staff for post-construction inspections; 13 jurisdictions now set some qualification.
