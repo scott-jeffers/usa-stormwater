@@ -79,6 +79,13 @@
   status = 301
   force = true
 
+# Human review of the paper sample (netlify/functions/review.mts). Before the 404 catch-all.
+[[redirects]]
+  from = "/api/review"
+  to = "/.netlify/functions/review"
+  status = 200
+  force = true
+
 # MCP server for AI tools (netlify/functions/mcp.mts). Must come before the 404 catch-all.
 [[redirects]]
   from = "/mcp"
@@ -113,3 +120,9 @@
     Access-Control-Allow-Origin = "*"
     Cache-Control = "public, max-age=300"
     X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/review/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
