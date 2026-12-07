@@ -74,7 +74,7 @@ function QaChip({ qa, pdfUrl }: { qa: ExcerptQa | undefined; pdfUrl?: string | n
       if (qa.visual_check)
         return (
           <p className={`${base} text-emerald-700 dark:text-emerald-300`}>
-            <span aria-hidden>✓</span> Checked by eye on the page image (the PDF&rsquo;s text layer drops these numbers)
+            <span aria-hidden>✓</span> Checked against the page image (the PDF&rsquo;s text layer drops these numbers)
             {pageLink && <> · {pageLink}</>}
           </p>
         );

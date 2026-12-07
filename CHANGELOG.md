@@ -6,6 +6,10 @@ Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest versi
 
 - New unlisted page /review/ for the paper's human-checked sample (100 values). The reviewer opens it from a private link, records a verdict for each value against the manual, and every answer is saved as it is made (Netlify Blobs, through netlify/functions/review.mts at /api/review). Answers need the reviewer's key; only its SHA-256 hash is in the code. The page is left out of the sitemap, search index and robots, and AI review verdicts are not shown.
 
+## Site, 2026-12-04: Review wording
+
+- The site, the model manual, /llms.txt and the MCP server no longer say values were "read by hand" or "checked by eye". All extraction, review and audit work was done by AI; the second review pass that re-read every numeric value against its quote is now described as an AI review. File and field names (hand-checks.csv, hand_review, hand_checked_values) are unchanged so existing links and scripts keep working.
+
 ## Site, 2026-12-04: MCP server for AI assistants (dataset unchanged, 2026.12.40)
 
 - New read-only Model Context Protocol server at https://www.stormwateratlas.com/mcp (Streamable HTTP, no key), served by a Netlify Function (`netlify/functions/mcp.mts`, logic in `lib/mcp/`). Eight tools: search_jurisdictions, get_jurisdiction, search_requirements, compare_jurisdictions, get_training_requirements, search_design_details, search_model_manual, get_dataset_info. It reads the published /data files, so it always matches the current dataset, leaves out stand-in records by default and tells assistants to check coverage basis and quote checks.
