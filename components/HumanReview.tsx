@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
-import { answersCsv, SAMPLE, VERDICT_LABEL, VERDICTS, type Answer, type SampleItem, type Verdict } from "@/lib/review/core";
+import { answersCsv, reviewerName, SAMPLE, VERDICT_LABEL, VERDICTS, type Answer, type SampleItem, type Verdict } from "@/lib/review/core";
 
 const STORAGE_KEY = "atlas-review-key";
 const ITEMS: SampleItem[] = SAMPLE.items;
@@ -17,6 +17,10 @@ const DOT: Record<Verdict, string> = {
 
 type SaveState = { kind: "idle" } | { kind: "saving" } | { kind: "saved"; at: string } | { kind: "error"; message: string };
 type Status = "idle" | "loading" | "denied" | "ready" | "offline";
+type Reviewer = { id: string; name: string };
+type Loaded = { status: Status; answers?: Answer[]; you?: Reviewer };
+
+const REFRESH_MS = 45_000;
 
 function readStoredKey(): string {
   try {
@@ -52,13 +56,13 @@ function formatMinutes(seconds: number): string {
   return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${m % 60} min`;
 }
 
-async function fetchAnswers(key: string): Promise<{ status: Status; answers?: Answer[] }> {
+async function fetchAnswers(key: string): Promise<Loaded> {
   try {
     const res = await fetch("/api/review", { headers: { "X-Review-Key": key }, cache: "no-store" });
     if (res.status === 401) return { status: "denied" };
     if (!res.ok) return { status: "offline" };
-    const data = (await res.json()) as { answers: Answer[] };
-    return { status: "ready", answers: data.answers };
+    const data = (await res.json()) as { answers: Answer[]; you: Reviewer };
+    return { status: "ready", answers: data.answers, you: data.you };
   } catch {
     return { status: "offline" };
   }
@@ -70,21 +74,46 @@ export function HumanReview() {
   const [key, setKey] = useState("");
   const [keyInput, setKeyInput] = useState("");
   const [status, setStatus] = useState<Status>("idle");
-  const [answers, setAnswers] = useState<Map<string, Answer>>(new Map());
+  const [all, setAll] = useState<Answer[]>([]);
+  const [you, setYou] = useState<Reviewer>({ id: "", name: "" });
   const [index, setIndex] = useState(0);
   const tried = useRef("");
 
-  const apply = useCallback((k: string, result: { status: Status; answers?: Answer[] }) => {
+  // Your own answers, and everyone else's, by item.
+  const answers = useMemo(() => new Map(all.filter((a) => a.reviewer === you.id).map((a) => [a.id, a])), [all, you.id]);
+  const others = useMemo(() => {
+    const m = new Map<string, Answer[]>();
+    for (const a of all) if (a.reviewer !== you.id) m.set(a.id, [...(m.get(a.id) ?? []), a]);
+    return m;
+  }, [all, you.id]);
+  const isDone = useCallback((id: string, mine = answers) => mine.has(id) || others.has(id), [answers, others]);
+
+  const apply = useCallback((k: string, result: Loaded) => {
     setStatus(result.status);
     if (result.status === "denied") storeKey("");
-    if (result.status !== "ready" || !result.answers) return;
-    const map = new Map(result.answers.map((a) => [a.id, a]));
-    setAnswers(map);
-    const firstOpen = ITEMS.findIndex((i) => !map.has(i.id));
+    if (result.status !== "ready" || !result.answers || !result.you) return;
+    const me = result.you;
+    setAll(result.answers);
+    setYou(me);
+    const done = new Set(result.answers.map((a) => a.id));
+    const firstOpen = ITEMS.findIndex((i) => !done.has(i.id));
     setIndex(firstOpen === -1 ? 0 : firstOpen);
     storeKey(k);
     setKey(k);
   }, []);
+
+  // Pick up the other reviewer's work every so often, so you skip what they have done.
+  const refresh = useCallback(async () => {
+    if (!key) return;
+    const r = await fetchAnswers(key);
+    if (r.status === "ready" && r.answers) setAll(r.answers);
+  }, [key]);
+
+  useEffect(() => {
+    if (status !== "ready") return;
+    const t = window.setInterval(() => void refresh(), REFRESH_MS);
+    return () => window.clearInterval(t);
+  }, [status, refresh]);
 
   // Open with the key from the link or this browser, once. The address bar is
   // cleaned so the key is not shared by accident when the URL is copied.
@@ -102,12 +131,12 @@ export function HumanReview() {
   };
 
   const onSaved = (answer: Answer, advance: boolean) => {
-    const next = new Map(answers);
-    next.set(answer.id, answer);
-    setAnswers(next);
+    setAll((prev) => [...prev.filter((a) => !(a.id === answer.id && a.reviewer === answer.reviewer)), answer]);
+    void refresh();
     if (!advance) return;
-    const after = ITEMS.findIndex((i, j) => j > index && !next.has(i.id));
-    const target = after !== -1 ? after : ITEMS.findIndex((i) => !next.has(i.id));
+    const mine = new Map(answers).set(answer.id, answer);
+    const after = ITEMS.findIndex((i, j) => j > index && !isDone(i.id, mine));
+    const target = after !== -1 ? after : ITEMS.findIndex((i) => !isDone(i.id, mine));
     if (target !== -1) setIndex(target);
   };
 
@@ -124,30 +153,36 @@ export function HumanReview() {
     return () => window.removeEventListener("keydown", onKey);
   }, [status]);
 
+  // One verdict per item for the tallies: yours where you gave one, else the other reviewer's.
+  const verdictFor = useCallback((id: string) => answers.get(id) ?? others.get(id)?.[0], [answers, others]);
+
   const tally = useMemo(() => {
     const t: Record<Verdict, number> = { correct: 0, partly: 0, wrong: 0, not_found: 0 };
-    let seconds = 0;
-    for (const a of answers.values()) {
-      t[a.verdict]++;
-      seconds += a.seconds;
+    for (const i of ITEMS) {
+      const a = verdictFor(i.id);
+      if (a) t[a.verdict]++;
     }
-    return { ...t, seconds };
-  }, [answers]);
+    let seconds = 0;
+    for (const a of answers.values()) seconds += a.seconds;
+    const byReviewer = new Map<string, number>();
+    for (const a of all) byReviewer.set(a.reviewer, (byReviewer.get(a.reviewer) ?? 0) + 1);
+    return { ...t, seconds, byReviewer };
+  }, [answers, all, verdictFor]);
 
   const byParam = useMemo(() => {
     const rows = new Map<string, { n: number } & Record<Verdict, number>>();
     for (const i of ITEMS) {
       const r = rows.get(i.param) ?? { n: 0, correct: 0, partly: 0, wrong: 0, not_found: 0 };
       r.n++;
-      const a = answers.get(i.id);
+      const a = verdictFor(i.id);
       if (a) r[a.verdict]++;
       rows.set(i.param, r);
     }
     return [...rows.entries()].sort((a, b) => a[0].localeCompare(b[0]));
-  }, [answers]);
+  }, [verdictFor]);
 
   const download = () => {
-    const blob = new Blob([answersCsv([...answers.values()])], { type: "text/csv" });
+    const blob = new Blob([answersCsv(all)], { type: "text/csv" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
@@ -199,7 +234,9 @@ export function HumanReview() {
   }
 
   const item = ITEMS[index]!;
-  const done = answers.size;
+  const done = ITEMS.filter((i) => isDone(i.id)).length;
+  const otherIds = [...tally.byReviewer.keys()].filter((r) => r !== you.id);
+  const split = [`you ${answers.size}`, ...otherIds.map((r) => `${reviewerName(r)} ${tally.byReviewer.get(r)}`)].join(", ");
 
   return (
     <div className="space-y-6">
@@ -207,33 +244,36 @@ export function HumanReview() {
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h1 className="text-2xl font-semibold text-ink">Human review</h1>
           <p className="text-sm text-fg-secondary">
-            <span className="font-semibold text-foreground">{done}</span> of {ITEMS.length} done · {formatMinutes(tally.seconds)} so far
+            Signed in as <span className="font-semibold text-foreground">{you.name}</span> · <span className="font-semibold text-foreground">{done}</span> of {ITEMS.length} done
+            {otherIds.length ? ` (${split})` : ""} · your time {formatMinutes(tally.seconds)}
           </p>
         </div>
         <div className="h-2 overflow-hidden rounded-full bg-surface-muted" role="progressbar" aria-label="Review progress" aria-valuemin={0} aria-valuemax={ITEMS.length} aria-valuenow={done}>
           <div className="h-full bg-water transition-all" style={{ width: `${(done / ITEMS.length) * 100}%` }} />
         </div>
         <p className="text-sm text-fg-muted">
-          Check each value against the manual: the number and unit, the kind (minimum, maximum or design value) and that it is the requirement named. Answers save as you go. Keys: 1–4 pick a verdict, Enter saves and moves on, ← → step through.
+          Check each value against the manual: the number and unit, the kind (minimum, maximum or design value) and that it is the requirement named. Answers save as you go, and values another reviewer has done are skipped. Keys: 1–4 pick a verdict, Enter saves and moves on, ← → step through.
         </p>
       </header>
 
-      <ItemCard key={item.id} item={item} index={index} answer={answers.get(item.id)} reviewKey={key} onSaved={onSaved} onStep={(d) => setIndex((i) => Math.min(Math.max(i + d, 0), ITEMS.length - 1))} />
+      <ItemCard key={item.id} item={item} index={index} answer={answers.get(item.id)} others={others.get(item.id) ?? []} reviewKey={key} onSaved={onSaved} onStep={(d) => setIndex((i) => Math.min(Math.max(i + d, 0), ITEMS.length - 1))} />
 
       <section className="space-y-3" aria-label="All items">
         <h2 className="text-lg font-semibold text-ink">All items</h2>
         <div className="grid grid-cols-10 gap-1.5 sm:grid-cols-20">
           {ITEMS.map((i, j) => {
-            const a = answers.get(i.id);
+            const mine = answers.get(i.id);
+            const a = mine ?? others.get(i.id)?.[0];
+            const who = a ? (mine ? "you" : reviewerName(a.reviewer)) : "";
             return (
               <button
                 key={i.id}
                 type="button"
                 onClick={() => setIndex(j)}
-                title={`${i.id} · ${i.param} · ${i.jurisdiction}${a ? ` · ${VERDICT_LABEL[a.verdict]}` : ""}`}
-                aria-label={`${i.id}${a ? `, ${VERDICT_LABEL[a.verdict]}` : ", not done"}`}
+                title={`${i.id} · ${i.param} · ${i.jurisdiction}${a ? ` · ${VERDICT_LABEL[a.verdict]} (${who})` : ""}`}
+                aria-label={`${i.id}${a ? `, ${VERDICT_LABEL[a.verdict]} by ${who}` : ", not done"}`}
                 aria-current={j === index ? "true" : undefined}
-                className={`h-8 rounded text-[11px] font-medium ${a ? DOT[a.verdict] : "border border-edge-strong bg-background text-fg-muted"} ${j === index ? "ring-2 ring-water ring-offset-1 ring-offset-background" : ""}`}
+                className={`h-8 rounded text-[11px] font-medium ${a ? `${DOT[a.verdict]}${mine ? "" : " opacity-45"}` : "border border-edge-strong bg-background text-fg-muted"} ${j === index ? "ring-2 ring-water ring-offset-1 ring-offset-background" : ""}`}
               >
                 {j + 1}
               </button>
@@ -247,6 +287,7 @@ export function HumanReview() {
               {VERDICT_LABEL[v]} {tally[v]}
             </span>
           ))}
+          {otherIds.length ? <span className="text-fg-muted">Faded squares were done by {otherIds.map((r) => reviewerName(r)).join(" and ")}.</span> : null}
         </div>
       </section>
 
@@ -298,6 +339,7 @@ function ItemCard({
   item,
   index,
   answer,
+  others,
   reviewKey,
   onSaved,
   onStep,
@@ -305,6 +347,7 @@ function ItemCard({
   item: SampleItem;
   index: number;
   answer: Answer | undefined;
+  others: Answer[];
   reviewKey: string;
   onSaved: (a: Answer, advance: boolean) => void;
   onStep: (delta: number) => void;
@@ -392,6 +435,11 @@ function ItemCard({
         </p>
       </div>
       <div className="space-y-4 px-5 py-5">
+        {others.length ? (
+          <p className="rounded-md bg-surface-muted px-3 py-2 text-sm text-fg-secondary">
+            Already reviewed by {others.map((o) => `${reviewerName(o.reviewer)} (${VERDICT_LABEL[o.verdict]})`).join(", ")}. You can add your own verdict too; both are kept.
+          </p>
+        ) : null}
         <p className="text-foreground">
           <span className="font-semibold">
             {item.jurisdiction}, {item.state}
