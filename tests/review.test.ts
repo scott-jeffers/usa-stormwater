@@ -1,10 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { answersCsv, handleReview, keyIsValid, KEY_SHA256, SAMPLE, type Answer, type ReviewStore } from "../lib/review/core";
+import { answersCsv, handleReview, REVIEWERS, reviewerForKey, SAMPLE, type Answer, type ReviewStore } from "../lib/review/core";
 
 const KEY = "test-key-for-review";
-const HASH = createHash("sha256").update(KEY).digest("hex");
+const KEY2 = "second-test-key";
+const sha = (k: string) => createHash("sha256").update(k).digest("hex");
+const TEST_REVIEWERS = { [sha(KEY)]: { id: "scott", name: "Scott" }, [sha(KEY2)]: { id: "reviewer2", name: "Reviewer 2" } };
 
 function memStore(): ReviewStore & { data: Map<string, Answer> } {
   const data = new Map<string, Answer>();
@@ -25,7 +27,7 @@ async function call(store: ReviewStore, init: { method?: string; key?: string | 
     headers,
     body: init.body === undefined ? undefined : JSON.stringify(init.body),
   });
-  const res = await handleReview(req, store, () => now, HASH);
+  const res = await handleReview(req, store, () => now, TEST_REVIEWERS);
   return { status: res.status, body: res.status === 405 ? null : await res.json() };
 }
 
@@ -38,11 +40,13 @@ test("sample is 100 blinded items with unique ids", () => {
   }
 });
 
-test("the real key hash is a SHA-256 and rejects wrong keys", async () => {
-  assert.match(KEY_SHA256, /^[0-9a-f]{64}$/);
-  assert.equal(await keyIsValid("wrong"), false);
-  assert.equal(await keyIsValid(null), false);
-  assert.equal(await keyIsValid(KEY, HASH), true);
+test("real reviewer hashes are SHA-256 and wrong keys match no one", async () => {
+  assert.ok(Object.keys(REVIEWERS).length >= 2);
+  for (const h of Object.keys(REVIEWERS)) assert.match(h, /^[0-9a-f]{64}$/);
+  assert.equal(new Set(Object.values(REVIEWERS).map((r) => r.id)).size, Object.keys(REVIEWERS).length);
+  assert.equal(await reviewerForKey("wrong"), null);
+  assert.equal(await reviewerForKey(null), null);
+  assert.equal((await reviewerForKey(KEY2, TEST_REVIEWERS))?.id, "reviewer2");
 });
 
 test("requests without the key are refused", async () => {
@@ -91,9 +95,36 @@ test("bad input is refused and nothing is stored", async () => {
 });
 
 test("CSV export has every sample row and the saved verdicts", () => {
-  const csv = answersCsv([{ id: "S002", verdict: "wrong", actual: 'says "12 in"', notes: "", seconds: 60, first_saved_at: "", saved_at: "2026-12-07T17:00:00Z", saves: 1 }]);
+  const csv = answersCsv([{ id: "S002", reviewer: "scott", verdict: "wrong", actual: 'says "12 in"', notes: "", seconds: 60, first_saved_at: "", saved_at: "2026-12-07T17:00:00Z", saves: 1 }]);
   const lines = csv.trim().split("\n");
   assert.equal(lines.length, 101);
   const s2 = lines.find((l) => l.startsWith("S002,"))!;
-  assert.match(s2, /,wrong,"says ""12 in""",/);
+  assert.match(s2, /,Scott,wrong,"says ""12 in""",/);
+});
+
+test("two reviewers keep separate answers, and old answers stay with the first reviewer", async () => {
+  const store = memStore();
+  // An answer saved before reviewers existed, under the plain id.
+  store.data.set("S001", { id: "S001", verdict: "correct", actual: "", notes: "", seconds: 22, first_saved_at: "2026-12-08T02:01:00Z", saved_at: "2026-12-08T02:01:00Z", saves: 1 } as Answer);
+
+  const before = await call(store, {});
+  assert.equal(before.body.you.id, "scott");
+  assert.deepEqual(before.body.answers.map((a: Answer) => [a.id, a.reviewer]), [["S001", "scott"]]);
+
+  // The second reviewer answers the same item and a new one.
+  await call(store, { method: "POST", key: KEY2, body: { id: "S001", verdict: "wrong", seconds: 10 } });
+  await call(store, { method: "POST", key: KEY2, body: { id: "S004", verdict: "partly", seconds: 30 } });
+  // The first reviewer re-saves the legacy item: time carries over, record moves to the new key.
+  const resave = await call(store, { method: "POST", body: { id: "S001", verdict: "correct", seconds: 8 } });
+  assert.equal(resave.body.answer.seconds, 30);
+  assert.equal(resave.body.answer.saves, 2);
+  assert.ok(store.data.has("scott/S001") && store.data.has("reviewer2/S001") && store.data.has("reviewer2/S004"));
+
+  const all = await call(store, { key: KEY2 });
+  assert.equal(all.body.you.name, "Reviewer 2");
+  const got = all.body.answers.map((a: Answer) => `${a.id}:${a.reviewer}:${a.verdict}`);
+  assert.deepEqual(got, ["S001:reviewer2:wrong", "S001:scott:correct", "S004:reviewer2:partly"]);
+
+  const csv = answersCsv(all.body.answers, TEST_REVIEWERS);
+  assert.equal(csv.trim().split("\n").length, 1 + 100 + 1, "one extra row where both reviewers answered S001");
 });

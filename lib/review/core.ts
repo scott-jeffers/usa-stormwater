@@ -26,6 +26,8 @@ export const VERDICT_LABEL: Record<Verdict, string> = {
 
 export type Answer = {
   id: string;
+  /** Who gave this verdict (see REVIEWERS). */
+  reviewer: string;
   verdict: Verdict;
   actual: string;
   notes: string;
@@ -36,8 +38,21 @@ export type Answer = {
   saves: number;
 };
 
-/** SHA-256 of the reviewer's key. The key is given to the reviewer, never committed. */
-export const KEY_SHA256 = "8e22c0b9d1ce2fc6a1a478eae884e81d920837791ceb85918e89f2ad2e0cfd2f";
+/**
+ * Reviewers, by the SHA-256 of their key. Each key is given to one reviewer and
+ * never committed. Answers are stored per reviewer, so two people can work at once.
+ */
+export const REVIEWERS: Record<string, { id: string; name: string }> = {
+  "8e22c0b9d1ce2fc6a1a478eae884e81d920837791ceb85918e89f2ad2e0cfd2f": { id: "scott", name: "Scott" },
+  "8fe29c21e923adc74bfe99049c979e0142e07b36bbc1d03537ffe0e52c937dab": { id: "reviewer2", name: "Reviewer 2" },
+};
+
+/** Answers saved before reviewers were added (stored as plain "S001") belong to this reviewer. */
+export const LEGACY_REVIEWER = "scott";
+
+export function reviewerName(id: string, reviewers = REVIEWERS): string {
+  return Object.values(reviewers).find((r) => r.id === id)?.name ?? id;
+}
 
 /** Minimal key-value store (Netlify Blobs in production, a Map in tests). */
 export interface ReviewStore {
@@ -54,12 +69,16 @@ async function sha256Hex(text: string): Promise<string> {
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-export async function keyIsValid(key: string | null, expected = KEY_SHA256): Promise<boolean> {
-  if (!key || key.length > 200) return false;
+/** The reviewer a key belongs to, or null. */
+export async function reviewerForKey(key: string | null, reviewers = REVIEWERS): Promise<{ id: string; name: string } | null> {
+  if (!key || key.length > 200) return null;
   const got = await sha256Hex(key);
-  let diff = 0;
-  for (let i = 0; i < expected.length; i++) diff |= got.charCodeAt(i) ^ expected.charCodeAt(i);
-  return diff === 0 && got.length === expected.length;
+  for (const [hash, reviewer] of Object.entries(reviewers)) {
+    let diff = got.length ^ hash.length;
+    for (let i = 0; i < hash.length; i++) diff |= got.charCodeAt(i) ^ hash.charCodeAt(i);
+    if (diff === 0) return reviewer;
+  }
+  return null;
 }
 
 function text(v: unknown, field: string): string {
@@ -72,7 +91,7 @@ function text(v: unknown, field: string): string {
 class BadRequest extends Error {}
 
 /** Validates a POST body and merges it into what is already stored for that item. */
-export function mergeAnswer(body: unknown, previous: Answer | null, now: Date): Answer {
+export function mergeAnswer(body: unknown, previous: Answer | null, now: Date, reviewer: string): Answer {
   if (!body || typeof body !== "object") throw new BadRequest("Send a JSON object");
   const b = body as Record<string, unknown>;
   const id = typeof b.id === "string" ? b.id : "";
@@ -84,6 +103,7 @@ export function mergeAnswer(body: unknown, previous: Answer | null, now: Date): 
   const at = now.toISOString();
   return {
     id,
+    reviewer,
     verdict,
     actual: text(b.actual, "actual"),
     notes: text(b.notes, "notes"),
@@ -100,21 +120,50 @@ function json(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), { status, headers: HEADERS });
 }
 
+/** Storage key for one reviewer's answer to one item. */
+export function storeKey(reviewer: string, id: string): string {
+  return `${reviewer}/${id}`;
+}
+
+/** Splits a storage key into reviewer and item; plain "S001" keys are the legacy reviewer's. */
+function parseKey(key: string): { reviewer: string; id: string } | null {
+  const [a, b] = key.includes("/") ? key.split("/", 2) : [LEGACY_REVIEWER, key];
+  return a && b && ITEM_IDS.has(b) ? { reviewer: a, id: b } : null;
+}
+
+/** One reviewer's saved answer, falling back to a legacy record for the legacy reviewer. */
+async function getAnswer(store: ReviewStore, reviewer: string, id: string): Promise<Answer | null> {
+  const a = await store.get(storeKey(reviewer, id));
+  if (a) return a;
+  return reviewer === LEGACY_REVIEWER ? store.get(id) : null;
+}
+
 export async function loadAll(store: ReviewStore): Promise<Answer[]> {
-  const keys = (await store.list()).filter((k) => ITEM_IDS.has(k));
-  const answers = await Promise.all(keys.map((k) => store.get(k)));
-  return answers.filter((a): a is Answer => a !== null).sort((a, b) => a.id.localeCompare(b.id));
+  const keys = await store.list();
+  const out = new Map<string, Answer>();
+  // Newer per-reviewer records win over legacy ones for the same reviewer and item.
+  const ordered = [...keys.filter((k) => !k.includes("/")), ...keys.filter((k) => k.includes("/"))];
+  for (const k of ordered) {
+    const parsed = parseKey(k);
+    if (!parsed) continue;
+    const a = await store.get(k);
+    if (a) out.set(storeKey(parsed.reviewer, parsed.id), { ...a, reviewer: a.reviewer ?? parsed.reviewer });
+  }
+  return [...out.values()].sort((a, b) => a.id.localeCompare(b.id) || a.reviewer.localeCompare(b.reviewer));
 }
 
 /**
- * GET  /api/review            all saved answers
- * POST /api/review            save one answer: {id, verdict, actual?, notes?, seconds?}
- * Both need the key in the X-Review-Key header.
+ * GET  /api/review            every reviewer's saved answers, and who you are
+ * POST /api/review            save one of your answers: {id, verdict, actual?, notes?, seconds?}
+ * Both need a reviewer's key in the X-Review-Key header.
  */
-export async function handleReview(req: Request, store: ReviewStore, now = () => new Date(), keyHash = KEY_SHA256): Promise<Response> {
-  if (!(await keyIsValid(req.headers.get("x-review-key"), keyHash))) return json({ error: "This page is private." }, 401);
+export async function handleReview(req: Request, store: ReviewStore, now = () => new Date(), reviewers = REVIEWERS): Promise<Response> {
+  const me = await reviewerForKey(req.headers.get("x-review-key"), reviewers);
+  if (!me) return json({ error: "This page is private." }, 401);
 
-  if (req.method === "GET") return json({ answers: await loadAll(store), total: SAMPLE.items.length });
+  if (req.method === "GET") {
+    return json({ you: me, reviewers: Object.values(reviewers), answers: await loadAll(store), total: SAMPLE.items.length });
+  }
 
   if (req.method === "POST") {
     let body: unknown;
@@ -125,9 +174,9 @@ export async function handleReview(req: Request, store: ReviewStore, now = () =>
     }
     try {
       const id = typeof (body as { id?: unknown })?.id === "string" ? (body as { id: string }).id : "";
-      const previous = ITEM_IDS.has(id) ? await store.get(id) : null;
-      const answer = mergeAnswer(body, previous, now());
-      await store.set(answer.id, answer);
+      const previous = ITEM_IDS.has(id) ? await getAnswer(store, me.id, id) : null;
+      const answer = mergeAnswer(body, previous, now(), me.id);
+      await store.set(storeKey(me.id, answer.id), answer);
       return json({ answer });
     } catch (err) {
       if (err instanceof BadRequest) return json({ error: err.message }, 400);
@@ -138,19 +187,29 @@ export async function handleReview(req: Request, store: ReviewStore, now = () =>
   return new Response(null, { status: 405, headers: { Allow: "GET, POST" } });
 }
 
-/** CSV of the sample joined with the reviewer's answers, for the paper. */
-export function answersCsv(answers: Answer[]): string {
-  const byId = new Map(answers.map((a) => [a.id, a]));
-  const cols = ["id", "param", "jurisdiction", "state", "manual", "value", "unit", "qualifier", "verdict", "actual", "notes", "seconds", "saved_at", "pdf_url"];
+/** CSV of the sample joined with every reviewer's answers: one row per answer, one per unanswered item. */
+export function answersCsv(answers: Answer[], reviewers = REVIEWERS): string {
+  const cols = ["id", "param", "jurisdiction", "state", "manual", "value", "unit", "qualifier", "reviewer", "verdict", "actual", "notes", "seconds", "saved_at", "pdf_url"];
   const esc = (v: unknown) => {
     const s = v === undefined || v === null ? "" : String(v);
     return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   };
   const lines = [cols.join(",")];
   for (const i of SAMPLE.items) {
-    const a = byId.get(i.id);
-    const row: Record<string, unknown> = { ...i, verdict: a?.verdict ?? "", actual: a?.actual ?? "", notes: a?.notes ?? "", seconds: a?.seconds ?? "", saved_at: a?.saved_at ?? "" };
-    lines.push(cols.map((c) => esc(row[c])).join(","));
+    const mine = answers.filter((a) => a.id === i.id);
+    const rows = mine.length ? mine : [null];
+    for (const a of rows) {
+      const row: Record<string, unknown> = {
+        ...i,
+        reviewer: a ? reviewerName(a.reviewer, reviewers) : "",
+        verdict: a?.verdict ?? "",
+        actual: a?.actual ?? "",
+        notes: a?.notes ?? "",
+        seconds: a?.seconds ?? "",
+        saved_at: a?.saved_at ?? "",
+      };
+      lines.push(cols.map((c) => esc(row[c])).join(","));
+    }
   }
   return lines.join("\n") + "\n";
 }

@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## Site, 2026-12-07: Two reviewers on the review page
+
+- The private review page now takes one key per reviewer and stores each person's answers separately (`reviewer/S001` in the store), so two people can review at once. Each page skips values someone else has done, shows both reviewers' progress, refreshes every 45 seconds, and lets a reviewer add their own verdict to an item the other has done (both are kept, for an agreement check). Answers saved before this change stay with the first reviewer. The CSV download has a reviewer column.
+
 ## Site, 2026-12-07: Private human review page
 
 - New unlisted page /review/ for the paper's human-checked sample (100 values). The reviewer opens it from a private link, records a verdict for each value against the manual, and every answer is saved as it is made (Netlify Blobs, through netlify/functions/review.mts at /api/review). Answers need the reviewer's key; only its SHA-256 hash is in the code. The page is left out of the sitemap, search index and robots, and AI review verdicts are not shown.
