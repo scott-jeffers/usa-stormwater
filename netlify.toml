@@ -86,6 +86,12 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/api/paper-notes"
+  to = "/.netlify/functions/paper-notes"
+  status = 200
+  force = true
+
 # MCP server for AI tools (netlify/functions/mcp.mts). Must come before the 404 catch-all.
 [[redirects]]
   from = "/mcp"
