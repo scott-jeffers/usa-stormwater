@@ -1,11 +1,11 @@
 # Stormwater Atlas
 
-**[stormwateratlas.com](https://stormwateratlas.com)** — a zero-cost, one-stop shop for U.S. stormwater design manual requirements. **Cursor agents** extract structured, evidence-cited data from PDF manuals (no Gemini / cloud API key). A statically-exported Next.js dashboard on **Netlify** lets you search, filter, and browse everything that's been ingested.
+**[stormwateratlas.com](https://stormwateratlas.com)** — a zero-cost, one-stop shop for U.S. stormwater design manual requirements. **Cursor agents** extract structured, evidence-cited data from PDF manuals (no Gemini / cloud API key). A statically-exported Next.js dashboard on **Cloudflare Workers** lets you search, filter, and browse everything that's been ingested.
 
 The project is intentionally split into two decoupled halves:
 
 1. **Local prepare + Cursor extract** — download a PDF, extract plain text locally (`unpdf`), then have a Cursor agent write validated JSON into `data/documents/`.
-2. **Static web dashboard** (`app/`) — reads every JSON file in `data/documents/` at build time and renders a searchable, filterable, map-based dashboard plus a detail page per manual (`output: 'export'` → Netlify).
+2. **Static web dashboard** (`app/`) — reads every JSON file in `data/documents/` at build time and renders a searchable, filterable, map-based dashboard plus a detail page per manual (`output: 'export'` → Cloudflare Workers static assets).
 
 ## Setup
 
@@ -34,9 +34,9 @@ The project runs on all three with Node 22 (`.nvmrc`). Every pipeline script use
 
 ## Secrets / API keys
 
-- The published site is a **static export** plus one read-only function (`/mcp`). Builds on Netlify need **no** environment variables.
+- The published site is a **static export** plus one read-only function (`/mcp`). Builds need **no** environment variables beyond the two Cloudflare deploy secrets.
 - Keep any local secrets in `.env.local` (gitignored). Never commit `.env` / `.env.local`.
-- Do **not** add `GEMINI_API_KEY`, `CURSOR_API_KEY`, or any AI key in Netlify → Site settings → Environment variables.
+- Do **not** add `GEMINI_API_KEY`, `CURSOR_API_KEY`, or any AI key to the hosting or GitHub Actions settings.
 - Never name a secret `NEXT_PUBLIC_*` — that prefix embeds the value in client JavaScript.
 - For local Cursor SDK automation, run `npm run pipeline:cursor-login` once (paid Cursor account browser login). No Integrations API key required.
 
@@ -59,7 +59,7 @@ The project runs on all three with Node 22 (`.nvmrc`). Every pipeline script use
    npm run save -- path/to/draft.json --slug=portland-or "--url=https://..." "--landing-page=https://..."
    ```
 5. For cities, add coords to `lib/cityCoords.generated.ts` so map dots appear.
-6. Commit and push `data/documents/` (and queue notes) when ready — Netlify redeploys from `main`.
+6. Commit and push `data/documents/` (and queue notes) when ready — GitHub Actions redeploys from `main`.
 
 ## Overnight / batch download
 
@@ -211,22 +211,19 @@ npm run agency:backfill
 
 DOT manuals show an amber highway badge in the dashboard; filter with **Agency → DOT**.
 
-## One-time Netlify setup (custom domain)
+## Hosting (Cloudflare Workers, deployed from GitHub Actions)
 
-`netlify.toml` is already in the repo, so connecting GitHub is enough for builds.
+The site is built in GitHub Actions (`.github/workflows/deploy.yml`) and deployed to the Cloudflare Worker `stormwater-atlas` with `wrangler deploy`: the static export in `out/` is served as Workers static assets, and `worker/index.ts` handles the two dynamic routes. Pushes to `main` go to production; pull requests from this repo upload a preview version at `pr-<number>-stormwater-atlas.<subdomain>.workers.dev` (the link is in the run summary).
 
-1. In [Netlify](https://app.netlify.com): **Add new site → Import an existing project → GitHub** → select this repo.
-2. Confirm build settings (auto-detected from `netlify.toml`):
-   - **Build command:** `npm run build`
-   - **Publish directory:** `out`
-   - **Node version:** 22
-3. Deploy. You get a `*.netlify.app` URL immediately.
-4. **Domain management → Add custom domain** → `stormwateratlas.com` (and optionally `www`).
-5. At your domain registrar, use the DNS records Netlify shows (typically Netlify DNS nameservers, or an apex `A`/`ALIAS` + `www` `CNAME` to your Netlify site).
-6. Enable **HTTPS** (Netlify provisions the certificate automatically once DNS is verified).
-7. Push to `main` — each push rebuilds and publishes `https://stormwateratlas.com/`.
+- **Config:** `wrangler.jsonc` (Worker name, assets directory, the `REVIEW` KV binding). Redirects and headers are `public/_redirects` and `public/_headers`, which the build copies into `out/` and Workers static assets apply.
+- **Worker:** `worker/mcp.ts` serves `/mcp`; `worker/review.ts` serves `/api/review` (answers in the `stormwater-review` KV namespace; previews use a `preview:` key prefix). Every other request is a static file, which never runs the Worker and is not billed.
+- **Plan:** Workers Paid ($5/month), which allows 100,000 static files per version (the free plan's 20,000 is too few for this site). The workflow warns above 90,000.
+- **Secrets:** repository secrets `CLOUDFLARE_API_TOKEN` (account permissions Workers Scripts: Edit, Workers KV Storage: Edit) and `CLOUDFLARE_ACCOUNT_ID`. No other environment variables are needed.
+- **Domain:** DNS for `stormwateratlas.com` is on Cloudflare (registrar: Porkbun). `www.stormwateratlas.com` is a Custom Domain on the Worker; the bare domain redirects to `www` with a Cloudflare redirect rule.
+- **Local preview of the production setup:** `npm run build`, then `npx wrangler dev`.
+- **Review answers from Netlify:** `.github/workflows/migrate-review.yml` (needs a `REVIEW_KEY` secret) copies them into KV; safe to re-run.
 
-Do not paste API keys into Netlify env settings for this project.
+`netlify.toml` and `netlify/functions/` are the previous Netlify setup, kept until the move is verified.
 
 ## Site
 
@@ -239,8 +236,8 @@ Do not paste API keys into Netlify env settings for this project.
 - **PDF of the model manual** (`/downloads/model-manual.pdf`): paginated by Paged.js on `/manual/print/` and printed with Chrome by `npm run manual:pdf` after a build (set `CHROME_PATH` if needed). Commit the PDF with any manual change; a test fails if its version lags the manual.
 - **Design library** (`/details/`, `/details/{id}/`): one search over standard detail sheets and the figures in design manuals (filter by type, source, publisher kind and state; filters can be set in the link, e.g. `/details/?type=bioretention&origin=figure`). Standard stormwater details from state DOTs, cities and manufacturers. Publishers and their terms are in `data/details/sources.json`; each gets a license level (1 host the file and preview, 2 host a preview and link to the owner's file, 3 link only, 4 excluded) and the registry's level overrides the catalog. `scripts/details/collect.py` builds `data/details/catalog.json` and grayscale 400 px browse thumbnails in `public/details/previews/` (about 12 KB each; a test fails above 40 KB or 400 px, so the repo stays small; the readable copy is always the owner's PDF, which the thumbnail opens) (run it on a machine that can reach the agency sites; it uses an honest User-Agent, obeys robots.txt, waits 1.5 s between requests, stops at a 401/403/429 and records the host as refused). `DETAILS_BUDGET` time-boxes a run and it resumes where it stopped; `--reclassify` re-applies the type rules offline. CAD files (DWG, DGN) are linked, never downloaded, unless `DETAILS_CAD=1`; originals go to the gitignored `data/details/originals/`. Link-only entries added by hand are in `data/details/manual-entries.json`. `tests/details.test.ts` checks sources, ids, clause links and that no link-only entry has a preview.
 - **Calculation engines** (`lib/detention`, `lib/hydrology`, `lib/credits`, `lib/bioretention`, `lib/floodplain`, `lib/hydraulics`): compute the worked examples in model manual Appendices C–I and are tested against HEC-1, HEC-22, HDS-4, HDS-5 and published state examples (`tests/*.test.ts`). The interactive calculators that used them were removed as out of scope; `/tools/*` redirects to `/manual/`.
-- **MCP server** (`/mcp`): a read-only Model Context Protocol server for AI assistants (Streamable HTTP, JSON responses, stateless, no key). It is the one dynamic part of the site: a Netlify Function (`netlify/functions/mcp.mts`) rewritten to `/mcp` in `netlify.toml`, with the protocol and tools in `lib/mcp/server.ts`. It holds no data of its own and reads the deploy's own `/data/*` files (cached five minutes per function instance), so it needs no environment variables and always matches the published dataset. Tests: `tests/mcp.test.ts`. Setup for users is on `/data/#mcp`.
-- Retired `/national/*` URLs redirect in `netlify.toml`.
+- **MCP server** (`/mcp`): a read-only Model Context Protocol server for AI assistants (Streamable HTTP, JSON responses, stateless, no key). It is the one dynamic part of the site: a Cloudflare Worker route (`worker/mcp.ts`), with the protocol and tools in `lib/mcp/server.ts`. It holds no data of its own and reads the deploy's own `/data/*` files (through the Worker's `ASSETS` binding, cached five minutes per function instance), so it needs no environment variables and always matches the published dataset. Tests: `tests/mcp.test.ts`. Setup for users is on `/data/#mcp`.
+- Retired `/national/*` URLs redirect in `public/_redirects`.
 
 ## Project structure
 
@@ -260,8 +257,9 @@ data/national/          Model-manual evidence (hand checks, classification) + re
 data/coverage/          Target jurisdictions + gap reports
 samples/                Local PDFs/text (gitignored)
 lib/mcp/                MCP server (protocol + tools over /data files)
-netlify/functions/      Netlify Functions (mcp.mts → /mcp)
-netlify.toml            Netlify build + publish config
+worker/                 Cloudflare Worker (mcp.ts → /mcp, review.ts → /api/review)
+wrangler.jsonc          Cloudflare Worker config (assets, KV binding)
+netlify/, netlify.toml  Previous Netlify setup (kept until the move is verified)
 ```
 
 ## License

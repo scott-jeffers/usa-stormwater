@@ -6,7 +6,7 @@
  * no data of its own: every tool reads the same CSV and JSON that people and
  * scripts download, so answers always match the published dataset.
  *
- * Served by netlify/functions/mcp.mts at https://www.stormwateratlas.com/mcp
+ * Served by worker/mcp.ts (Cloudflare Worker) at https://www.stormwateratlas.com/mcp
  */
 import { parseCsv } from "./csv";
 
