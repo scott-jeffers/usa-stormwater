@@ -1,17 +1,20 @@
 name: Migrate review answers
 
-# One-time: copies the human review answers from the old Netlify site into the
-# Cloudflare KV namespace. Run it from the Actions tab just before switching DNS
-# (while www.stormwateratlas.com still points at Netlify), and again after if
-# anyone saved answers in between. Needs a REVIEW_KEY repository secret (any
-# reviewer's key) plus the two Cloudflare secrets.
+# One-time: copies the human review answers from the old Netlify site
+# (Netlify Blobs) into the Cloudflare KV namespace. Safe to re-run.
+#
+# The Netlify function picks the production store by hostname, so the answers
+# are read as https://www.stormwateratlas.com/api/review but sent to Netlify's
+# load balancer (75.2.60.5) with curl --resolve, since DNS now points at
+# Cloudflare. Needs a REVIEW_KEY repository secret (any reviewer's key) plus the
+# two Cloudflare secrets.
 
 on:
   workflow_dispatch:
     inputs:
-      source:
-        description: Site to read answers from (the Netlify site)
-        default: https://www.stormwateratlas.com
+      netlify_ip:
+        description: Netlify load balancer IP to read the old answers from
+        default: 75.2.60.5
       dry_run:
         description: Only count what would be copied
         type: boolean
@@ -19,6 +22,10 @@ on:
 
 permissions:
   contents: read
+
+defaults:
+  run:
+    shell: bash
 
 jobs:
   migrate:
@@ -30,11 +37,21 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - name: Copy answers to KV
+      - name: Read answers from the Netlify site
         env:
           REVIEW_KEY: ${{ secrets.REVIEW_KEY }}
+          NETLIFY_IP: ${{ inputs.netlify_ip }}
+        run: |
+          curl -fsS --resolve "www.stormwateratlas.com:443:$NETLIFY_IP" \
+            -H "X-Review-Key: $REVIEW_KEY" \
+            https://www.stormwateratlas.com/api/review -o answers.json
+          node -e 'const b=require("./answers.json"); console.log(b.answers.length + " answers read")'
+      - name: Copy answers to KV
+        env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          SOURCE: ${{ inputs.source }}
           DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
-        run: npx tsx scripts/migrate-review-to-kv.ts --source "$SOURCE" $DRY_RUN
+        run: npx tsx scripts/migrate-review-to-kv.ts --answers-file answers.json $DRY_RUN
+      - name: Delete the answers file
+        if: always()
+        run: rm -f answers.json

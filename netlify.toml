@@ -1,9 +1,14 @@
-# Netlify — static Next.js export (output: "export" → ./out)
-# Connect this GitHub repo in Netlify; settings below are picked up automatically.
+# RETIRED: the site now deploys to Cloudflare Workers from GitHub Actions
+# (.github/workflows/deploy.yml). Netlify keeps serving its last deploy at
+# stormwateratlas.netlify.app as a fallback; `ignore` below makes Netlify skip
+# every new build so it uses no build credits. Delete this file and netlify/
+# once the Netlify site is shut down.
 
 [build]
   command = "npm run build"
   publish = "out"
+  # Always skip: exit 0 tells Netlify there is nothing to build.
+  ignore = "exit 0"
 
 [functions]
   directory = "netlify/functions"

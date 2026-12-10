@@ -6,6 +6,8 @@
  * Run by .github/workflows/migrate-review.yml, or locally:
  *   REVIEW_KEY=... CLOUDFLARE_API_TOKEN=... CLOUDFLARE_ACCOUNT_ID=... \
  *   npx tsx scripts/migrate-review-to-kv.ts [--source https://www.stormwateratlas.com] [--dry-run]
+ * or, with the GET /api/review response already saved to a file:
+ *   npx tsx scripts/migrate-review-to-kv.ts --answers-file answers.json [--dry-run]
  *
  * Safe to re-run: each answer is written under its reviewer/item key, and an
  * answer already in KV is only replaced when the source copy was saved later.
@@ -25,15 +27,22 @@ function need(name: string): string {
 }
 
 const source = arg("--source") ?? "https://www.stormwateratlas.com";
+const answersFile = arg("--answers-file");
 const dryRun = process.argv.includes("--dry-run");
 const namespace = readFileSync("wrangler.jsonc", "utf8").match(/"binding":\s*"REVIEW",\s*"id":\s*"([0-9a-f]{32})"/)?.[1];
 if (!namespace) throw new Error("Could not find the REVIEW KV namespace id in wrangler.jsonc");
 
 async function main() {
-  const res = await fetch(new URL("/api/review", source), { headers: { "X-Review-Key": need("REVIEW_KEY") } });
-  if (!res.ok) throw new Error(`GET ${source}/api/review answered HTTP ${res.status}`);
-  const body = (await res.json()) as { answers: Answer[]; total: number };
-  console.log(`Read ${body.answers.length} answers from ${source} (sample of ${body.total}).`);
+  let body: { answers: Answer[]; total: number };
+  if (answersFile) {
+    body = JSON.parse(readFileSync(answersFile, "utf8"));
+  } else {
+    const res = await fetch(new URL("/api/review", source), { headers: { "X-Review-Key": need("REVIEW_KEY") } });
+    if (!res.ok) throw new Error(`GET ${source}/api/review answered HTTP ${res.status}`);
+    body = (await res.json()) as typeof body;
+  }
+  if (!Array.isArray(body.answers)) throw new Error("No answers array in the source response");
+  console.log(`Read ${body.answers.length} answers from ${answersFile ?? source} (sample of ${body.total}).`);
 
   const api = `https://api.cloudflare.com/client/v4/accounts/${need("CLOUDFLARE_ACCOUNT_ID")}/storage/kv/namespaces/${namespace}`;
   const auth = { Authorization: `Bearer ${need("CLOUDFLARE_API_TOKEN")}` };
