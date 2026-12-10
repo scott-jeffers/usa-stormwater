@@ -10,7 +10,7 @@ Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest versi
 ## 2026.12.41 — 2026-12-10: Corrections from the human check
 
 - Two values the paper's human check found wrong are corrected. Clean Water Services (oregon-manual) maximum bioretention ponding depth is 6 in, not 3 in (manual page 31; the old value had no quote). Mississippi (ms-state-vol2) separation to the seasonal high water table is 24 in, not 36 in: the manual states "a minimum depth to groundwater of 2 feet", and the earlier AI correction to 3 ft had taken the narrower dry-retention rule. Both fixes are in data/qa/value-review.json, so `qa:apply-review` keeps them. The model manual now reads 9 of 24 states for the 24 in separation (5.4) and a ponding range of 6 to 24 in (6.1.2).
-- Working PDF links for Carson City (carsoncity.gov) and Riverside County (the Moreno Valley copy, now on moval.org).
+- Working PDF links for Carson City (carsoncity.gov), Riverside County (the Moreno Valley copy, now on moval.org) and Anchorage (the December 2017 final of Stormwater Manual Volume 1 on muni.org; the 2015 draft link is gone). Clean Water Services' ponding value now carries its page-31 quote.
 - Requirement statistics leave out water-quality depths stated as runoff, so the water-quality rainfall depth range on the home page and /requirements/ no longer includes Pittsburgh's 2 in runoff depth.
 - The home page says what it counts: requirement values, plus the total of extracted values that /data/dataset.json and the paper report.
 - CITATION.cff now names this version and describes the second pass as an AI review.
