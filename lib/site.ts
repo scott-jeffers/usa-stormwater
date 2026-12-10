@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-/** The host Netlify serves (the bare domain redirects here). */
+/** The canonical host (the bare domain redirects here). */
 export const SITE_URL = "https://www.stormwateratlas.com";
 export const SITE_NAME = "Stormwater Atlas";
 

@@ -6,7 +6,7 @@
  * sittings and the results read back for the paper. The key itself is never
  * stored here, only its SHA-256 hash.
  *
- * Served by netlify/functions/review.mts at /api/review.
+ * Served by worker/review.ts (Cloudflare Worker) at /api/review.
  */
 import sample from "./sample.json";
 
@@ -54,7 +54,7 @@ export function reviewerName(id: string, reviewers = REVIEWERS): string {
   return Object.values(reviewers).find((r) => r.id === id)?.name ?? id;
 }
 
-/** Minimal key-value store (Netlify Blobs in production, a Map in tests). */
+/** Minimal key-value store (Workers KV in production, a Map in tests). */
 export interface ReviewStore {
   get(key: string): Promise<Answer | null>;
   set(key: string, value: Answer): Promise<void>;

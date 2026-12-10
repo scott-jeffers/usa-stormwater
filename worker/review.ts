@@ -1,0 +1,54 @@
+/**
+ * Saves the human review of the paper's sample (/api/review).
+ * Answers live in Workers KV (the REVIEW binding). Production and previews use
+ * separate key prefixes, so testing a preview never touches the real review.
+ */
+import { handleReview, type Answer, type ReviewStore } from "../lib/review/core";
+import type { Env, KVNamespace } from "./types";
+
+const PRODUCTION_HOSTS = new Set(["www.stormwateratlas.com", "stormwateratlas.com"]);
+const PREVIEW_PREFIX = "preview:";
+
+function storeFor(req: Request, kv: KVNamespace): ReviewStore {
+  const prefix = PRODUCTION_HOSTS.has(new URL(req.url).hostname) ? "" : PREVIEW_PREFIX;
+  return {
+    get: async (key) => ((await kv.get(prefix + key, "json")) as Answer | null) ?? null,
+    set: async (key, value) => {
+      await kv.put(prefix + key, JSON.stringify(value));
+    },
+    list: async () => {
+      const names: string[] = [];
+      let cursor: string | undefined;
+      do {
+        const page = await kv.list({ prefix, cursor });
+        for (const k of page.keys) {
+          // Production lists everything without a prefix, so skip the preview keys.
+          if (!prefix && k.name.startsWith(PREVIEW_PREFIX)) continue;
+          names.push(k.name.slice(prefix.length));
+        }
+        cursor = page.list_complete ? undefined : page.cursor;
+      } while (cursor);
+      return names;
+    },
+  };
+}
+
+function unavailable(): Response {
+  return new Response(JSON.stringify({ error: "Could not reach the review store. Try again." }), {
+    status: 503,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
+}
+
+export async function review(request: Request, env: Env): Promise<Response> {
+  if (!env.REVIEW) {
+    console.error("review: REVIEW KV binding is missing");
+    return unavailable();
+  }
+  try {
+    return await handleReview(request, storeFor(request, env.REVIEW));
+  } catch (err) {
+    console.error("review failed", err);
+    return unavailable();
+  }
+}

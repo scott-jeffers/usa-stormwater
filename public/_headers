@@ -1,0 +1,16 @@
+# Response headers for static files on Workers static assets (mirrors netlify.toml).
+# Worker responses (/mcp, /api/review) set their own headers.
+
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Allow tools and AIs to fetch JSON cross-origin
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+
+/review/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store

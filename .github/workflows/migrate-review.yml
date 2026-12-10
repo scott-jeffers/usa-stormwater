@@ -1,0 +1,40 @@
+name: Migrate review answers
+
+# One-time: copies the human review answers from the old Netlify site into the
+# Cloudflare KV namespace. Run it from the Actions tab just before switching DNS
+# (while www.stormwateratlas.com still points at Netlify), and again after if
+# anyone saved answers in between. Needs a REVIEW_KEY repository secret (any
+# reviewer's key) plus the two Cloudflare secrets.
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Site to read answers from (the Netlify site)
+        default: https://www.stormwateratlas.com
+      dry_run:
+        description: Only count what would be copied
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Copy answers to KV
+        env:
+          REVIEW_KEY: ${{ secrets.REVIEW_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SOURCE: ${{ inputs.source }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: npx tsx scripts/migrate-review-to-kv.ts --source "$SOURCE" $DRY_RUN

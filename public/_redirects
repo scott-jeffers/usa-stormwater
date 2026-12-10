@@ -1,0 +1,20 @@
+# Redirects for Workers static assets (mirrors netlify.toml). Copied into ./out by the build.
+# Unknown paths fall through to /404.html automatically.
+
+# Retired pages (2026-11 redesign): send old links somewhere useful.
+/national/model-manual/*  /manual/evidence/  301
+/national/practices/*     /requirements/     301
+/national/*               /manual/           301
+/national                 /manual/           301
+
+# Design archive merged into the design library and worked examples (2026-12-02).
+/archive/*                /details/          301
+/archive                  /details/          301
+
+# Calculators removed as out of scope (2026-12-03).
+/tools/*                  /manual/           301
+/tools                    /manual/           301
+
+# Federal page folded into the Jurisdictions filter (2026-12-03).
+/federal/*                /jurisdictions/?level=federal  301
+/federal                  /jurisdictions/?level=federal  301
