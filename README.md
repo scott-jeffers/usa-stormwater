@@ -213,16 +213,17 @@ DOT manuals show an amber highway badge in the dashboard; filter with **Agency �
 
 ## Hosting (Cloudflare Workers, deployed from GitHub Actions)
 
-The site is built in GitHub Actions (`.github/workflows/deploy.yml`) and deployed to the Cloudflare Worker `stormwater-atlas` with `wrangler deploy`: the static export in `out/` is served as Workers static assets, and `worker/index.ts` handles the two dynamic routes. Pushes to `main` go to production; pull requests from this repo upload a preview version at `pr-<number>-stormwater-atlas.<subdomain>.workers.dev` (the link is in the run summary).
+The site is built in GitHub Actions (`.github/workflows/deploy.yml`) and deployed to the Cloudflare Worker `stormwater-atlas` with `wrangler deploy`: the static export in `out/` is served as Workers static assets, and `worker/index.ts` handles the dynamic routes. Pushes to `main` go to production; pull requests from this repo upload a preview version at `pr-<number>-stormwater-atlas.<subdomain>.workers.dev` (the link is in the run summary).
 
 - **Config:** `wrangler.jsonc` (Worker name, assets directory, the `REVIEW` KV binding). Redirects and headers are `public/_redirects` and `public/_headers`, which the build copies into `out/` and Workers static assets apply.
-- **Worker:** `worker/mcp.ts` serves `/mcp`; `worker/review.ts` serves `/api/review` (answers in the `stormwater-review` KV namespace; previews use a `preview:` key prefix). Every other request is a static file, which never runs the Worker and is not billed.
+- **Worker:** `worker/mcp.ts` serves `/mcp`; `worker/review.ts` serves `/api/review` (answers in the `stormwater-review` KV namespace; previews use a `preview:` key prefix); `worker/paper.ts` serves the paper's private reading page at `/paper/` and its reader notes at `/api/paper` (see below). Every other request is a static file, which never runs the Worker and is not billed.
 - **Plan:** Workers Paid ($5/month), which allows 100,000 static files per version (the free plan's 20,000 is too few for this site). The workflow warns above 90,000.
-- **Cost guards:** Billing → Spend limits blocks the Worker (not the static site) once Workers or Durable Objects usage passes $1 in a month, with an email at $0.50; an account-wide budget alert emails at $1. `wrangler.jsonc` caps CPU at 1 s per request, and `/api/review` rejects requests without a reviewer key before touching KV.
+- **Cost guards:** Billing → Spend limits blocks the Worker (not the static site) once Workers or Durable Objects usage passes $1 in a month, with an email at $0.50; an account-wide budget alert emails at $1. `wrangler.jsonc` caps CPU at 1 s per request, and `/api/review`, `/api/paper` and `/paper/` reject requests without a key before touching KV.
 - **Secrets:** repository secrets `CLOUDFLARE_API_TOKEN` (account permissions Workers Scripts: Edit, Workers KV Storage: Edit) and `CLOUDFLARE_ACCOUNT_ID`. No other environment variables are needed.
 - **Domain:** DNS for `stormwateratlas.com` is on Cloudflare (registrar: Porkbun). `www.stormwateratlas.com` is a Custom Domain on the Worker; the bare domain redirects to `www` with a Cloudflare redirect rule.
 - **Local preview of the production setup:** `npm run build`, then `npx wrangler dev`.
 - **Review answers from Netlify:** `.github/workflows/migrate-review.yml` (needs a `REVIEW_KEY` secret) copies them into KV; safe to re-run.
+- **Paper reading page (`/paper/`):** the page, PDF and Word file are built in the private `stormwater-atlas-paper-submission` repo, whose Action uploads them to the same KV namespace under `paper:site:`; this repo only serves them (`lib/paper/core.ts`). Readers open `/paper/?k=<reader key>` once; the key goes into a cookie and the address bar drops it. Notes are saved under `paper:note:<id>` with their edit history (previews use `preview:paper:note:`). Scott's `/review/` key opens the page as owner, which shows every reader's notes and a CSV download (`/api/paper?format=csv`). Only key hashes are in the code.
 
 `netlify.toml` and `netlify/functions/` are the previous Netlify setup, kept until the move is verified.
 
@@ -258,7 +259,7 @@ data/national/          Model-manual evidence (hand checks, classification) + re
 data/coverage/          Target jurisdictions + gap reports
 samples/                Local PDFs/text (gitignored)
 lib/mcp/                MCP server (protocol + tools over /data files)
-worker/                 Cloudflare Worker (mcp.ts → /mcp, review.ts → /api/review)
+worker/                 Cloudflare Worker (mcp.ts → /mcp, review.ts → /api/review, paper.ts → /paper/ and /api/paper)
 wrangler.jsonc          Cloudflare Worker config (assets, KV binding)
 netlify/, netlify.toml  Previous Netlify setup (kept until the move is verified)
 ```
