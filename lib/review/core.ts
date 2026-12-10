@@ -43,7 +43,7 @@ export type Answer = {
  * never committed. Answers are stored per reviewer, so two people can work at once.
  */
 export const REVIEWERS: Record<string, { id: string; name: string }> = {
-  "8e22c0b9d1ce2fc6a1a478eae884e81d920837791ceb85918e89f2ad2e0cfd2f": { id: "scott", name: "Scott" },
+  "e967ab7b4fc102bd795fe8d761f1889176da4a4867ffba54a65c87759091cf83": { id: "scott", name: "Scott" },
   "8fe29c21e923adc74bfe99049c979e0142e07b36bbc1d03537ffe0e52c937dab": { id: "reviewer2", name: "Reviewer 2" },
 };
 
