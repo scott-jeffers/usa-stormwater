@@ -3,24 +3,26 @@
  * Answers live in Workers KV (the REVIEW binding). Production and previews use
  * separate key prefixes, so testing a preview never touches the real review.
  */
-import { handleReview, type Answer, type ReviewStore } from "../lib/review/core";
+import { handleBlind } from "../lib/review/blind-server";
+import { handleReview } from "../lib/review/core";
 import type { Env, KVNamespace } from "./types";
 
 const PRODUCTION_HOSTS = new Set(["www.stormwateratlas.com", "stormwateratlas.com"]);
 const PREVIEW_PREFIX = "preview:";
 
-function storeFor(req: Request, kv: KVNamespace): ReviewStore {
+function storeFor<T>(req: Request, kv: KVNamespace) {
   const prefix = PRODUCTION_HOSTS.has(new URL(req.url).hostname) ? "" : PREVIEW_PREFIX;
   return {
-    get: async (key) => ((await kv.get(prefix + key, "json")) as Answer | null) ?? null,
-    set: async (key, value) => {
+    get: async (key: string) => ((await kv.get(prefix + key, "json")) as T | null) ?? null,
+    set: async (key: string, value: T) => {
       await kv.put(prefix + key, JSON.stringify(value));
     },
-    list: async () => {
+    /** Keys under `under` (all keys when omitted), without the preview prefix. */
+    list: async (under = "") => {
       const names: string[] = [];
       let cursor: string | undefined;
       do {
-        const page = await kv.list({ prefix, cursor });
+        const page = await kv.list({ prefix: prefix + under, cursor });
         for (const k of page.keys) {
           // Production lists everything without a prefix, so skip the preview keys.
           if (!prefix && k.name.startsWith(PREVIEW_PREFIX)) continue;
@@ -46,6 +48,8 @@ export async function review(request: Request, env: Env): Promise<Response> {
     return unavailable();
   }
   try {
+    // The blind inter-rater check (?set=blind) keeps its answers under "blind/".
+    if (new URL(request.url).searchParams.get("set") === "blind") return await handleBlind(request, storeFor(request, env.REVIEW));
     return await handleReview(request, storeFor(request, env.REVIEW));
   } catch (err) {
     console.error("review failed", err);

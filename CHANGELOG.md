@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## Site, 2026-12-10: Blind inter-rater check on the review page
+
+- The private /review/ page has a second tab, "Blind check (20)" (or open the review link with `?blind`). Each reviewer reads the manual and records the value for 20 sampled requirements before seeing what the AI extracted; the answer locks on submit, then the extracted value and quote are shown and the reviewer gives the usual verdict. Each reviewer's answers stay hidden from the other until both have done all 20; then the tab shows percent agreement and Cohen's kappa (blind outcome against the AI value, and verdicts) and a CSV download.
+- The 20 values are new: drawn from the 336 analyzed values not in the 100-value check, stratified by parameter (4 drawdown, 4 water-table separation, 3 water-quality depth, 3 extended-detention, 2 infiltration rate, 2 media depth, 2 ponding; seed 20261210, `scripts/qa/draw-blind-sample.ts`). The extracted values are kept out of the page's JavaScript and served by the Worker only after a reviewer submits. Answers are stored under `blind/` in the same KV namespace; the 100-value answers are untouched.
+
 ## Site, 2026-12-10: Richer error reports and a weekly flag check
 
 - "Report an error in this value" now prefills the GitHub issue with the value the site shows, the cited PDF page and a link to it, and the record page's address; the form has a new "Suggested correction" box and a "Page in the source manual" field. Reports still go straight to GitHub, so they cost nothing on Cloudflare.
