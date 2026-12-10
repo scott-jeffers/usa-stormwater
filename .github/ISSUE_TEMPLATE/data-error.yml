@@ -7,7 +7,8 @@ body:
     attributes:
       value: |
         Thanks — corrections are checked against the source manual before they go live.
-        If you came from a "Report an error" link, the record and field are already filled in.
+        If you came from a "Report an error" link, the record, field, current value and source page are already filled in.
+        A weekly check re-reads the source manual and comments here with what it finds; a person makes the final call.
   - type: input
     id: record
     attributes:
@@ -20,16 +21,41 @@ body:
     id: field
     attributes:
       label: Field
-      description: Which value is wrong (e.g. `design_storms`), or "other".
+      description: Which value is wrong (e.g. `design_parameters.max_drawdown_hours`), or "other".
+  - type: input
+    id: current
+    attributes:
+      label: Value shown on the site
+      description: Filled in automatically when you use a "Report an error" link.
+  - type: input
+    id: suggested
+    attributes:
+      label: Suggested correction
+      description: What the value should be, e.g. `48 hours` or `2-, 10- and 100-year`. Leave blank if you're not sure.
   - type: textarea
     id: problem
     attributes:
-      label: What is wrong, and what should it say?
+      label: What is wrong?
       description: Please cite the manual section or PDF page if you can.
     validations:
       required: true
   - type: input
+    id: page
+    attributes:
+      label: Page in the source manual
+      description: The PDF page or section where the correct value is stated, e.g. `PDF p. 37` or `Section 4.2`.
+  - type: input
     id: source
     attributes:
       label: Source link (optional)
-      description: A link to the current manual or the page that shows the correct value.
+      description: A link to the current manual or the page that shows the correct value, if it isn't the one below.
+  - type: input
+    id: source_pdf
+    attributes:
+      label: Source the site cites
+      description: Filled in automatically.
+  - type: input
+    id: site_page
+    attributes:
+      label: Page on Stormwater Atlas
+      description: Filled in automatically.
