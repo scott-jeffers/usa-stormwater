@@ -19,6 +19,11 @@ concurrency:
 permissions:
   contents: read
 
+defaults:
+  run:
+    # pipefail, so a failing wrangler command fails the step even when piped to tee.
+    shell: bash
+
 env:
   # 4.34+ is needed for more than 20,000 static files on the Workers Paid plan.
   WRANGLER: npx --yes wrangler@4
@@ -60,6 +65,13 @@ jobs:
         env:
           ALIAS: pr-${{ github.event.pull_request.number }}
         run: |
-          $WRANGLER versions upload --preview-alias "$ALIAS" --message "PR #${{ github.event.pull_request.number }}" | tee deploy.log
+          if ! $WRANGLER versions upload --preview-alias "$ALIAS" --message "PR #${{ github.event.pull_request.number }}" 2>&1 | tee deploy.log; then
+            if grep -q "does not yet exist" deploy.log; then
+              echo "::warning::No preview: the Worker doesn't exist until the first production deploy from main."
+              echo "No preview yet: the Worker is created by the first production deploy." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            exit 1
+          fi
           url=$(grep -oE "https://$ALIAS-[a-zA-Z0-9.-]+\.workers\.dev" deploy.log | head -n1)
           echo "Preview: ${url:-see the log above}" >> "$GITHUB_STEP_SUMMARY"
