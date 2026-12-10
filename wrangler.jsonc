@@ -10,7 +10,11 @@
     "binding": "ASSETS",
     // Matches the static export (trailingSlash: true): /about -> /about/.
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    // /paper/ is served by the Worker from KV (worker/paper.ts). Without this,
+    // browser navigations to a path with no static file get the 404 page and
+    // never reach the Worker.
+    "run_worker_first": ["/paper", "/paper/*"]
   },
   // Human review answers (worker/review.ts). Previews use a "preview:" key prefix.
   "kv_namespaces": [{ "binding": "REVIEW", "id": "137dc920c62d45cbb7e061793e20dea4" }],
