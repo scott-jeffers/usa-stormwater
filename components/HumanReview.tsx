@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { BlindReview } from "@/components/BlindReview";
 import { answersCsv, reviewerName, SAMPLE, VERDICT_LABEL, VERDICTS, type Answer, type SampleItem, type Verdict } from "@/lib/review/core";
 
 const STORAGE_KEY = "atlas-review-key";
@@ -77,6 +78,8 @@ export function HumanReview() {
   const [all, setAll] = useState<Answer[]>([]);
   const [you, setYou] = useState<Reviewer>({ id: "", name: "" });
   const [index, setIndex] = useState(0);
+  // ?blind in the link opens the blind inter-rater check.
+  const [tab, setTab] = useState<"sample" | "blind">(() => (typeof window !== "undefined" && new URLSearchParams(window.location.search).has("blind") ? "blind" : "sample"));
   const tried = useRef("");
 
   // Your own answers, and everyone else's, by item.
@@ -121,7 +124,7 @@ export function HumanReview() {
     if (!startKey || tried.current === startKey) return;
     tried.current = startKey;
     storeKey(startKey);
-    if (window.location.hash) history.replaceState(null, "", window.location.pathname);
+    if (window.location.hash) history.replaceState(null, "", window.location.pathname + window.location.search);
     void fetchAnswers(startKey).then((r) => apply(startKey, r));
   }, [startKey, apply]);
 
@@ -142,7 +145,7 @@ export function HumanReview() {
 
   // ← → step through items when not typing.
   useEffect(() => {
-    if (status !== "ready") return;
+    if (status !== "ready" || tab !== "sample") return;
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
       if (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -151,7 +154,7 @@ export function HumanReview() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [status]);
+  }, [status, tab]);
 
   // One verdict per item for the tallies: yours where you gave one, else the other reviewer's.
   const verdictFor = useCallback((id: string) => answers.get(id) ?? others.get(id)?.[0], [answers, others]);
@@ -233,6 +236,45 @@ export function HumanReview() {
     );
   }
 
+  const tabs = (
+    <nav className="flex gap-2 border-b border-edge" aria-label="Review sets">
+      {(
+        [
+          ["sample", `100-value check`],
+          ["blind", `Blind check (20)`],
+        ] as const
+      ).map(([t, label]) => (
+        <button
+          key={t}
+          type="button"
+          onClick={() => {
+            setTab(t);
+            history.replaceState(null, "", window.location.pathname + (t === "blind" ? "?blind" : ""));
+          }}
+          aria-current={tab === t ? "page" : undefined}
+          className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${tab === t ? "border-water text-ink" : "border-transparent text-fg-muted hover:text-foreground"}`}
+        >
+          {label}
+        </button>
+      ))}
+    </nav>
+  );
+
+  if (tab === "blind") {
+    return (
+      <div className="space-y-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h1 className="text-2xl font-semibold text-ink">Blind check</h1>
+          <p className="text-sm text-fg-secondary">
+            Signed in as <span className="font-semibold text-foreground">{you.name}</span>
+          </p>
+        </div>
+        {tabs}
+        <BlindReview reviewKey={key} />
+      </div>
+    );
+  }
+
   const item = ITEMS[index]!;
   const done = ITEMS.filter((i) => isDone(i.id)).length;
   const otherIds = [...tally.byReviewer.keys()].filter((r) => r !== you.id);
@@ -248,6 +290,7 @@ export function HumanReview() {
             {otherIds.length ? ` (${split})` : ""} · your time {formatMinutes(tally.seconds)}
           </p>
         </div>
+        {tabs}
         <div className="h-2 overflow-hidden rounded-full bg-surface-muted" role="progressbar" aria-label="Review progress" aria-valuemin={0} aria-valuemax={ITEMS.length} aria-valuenow={done}>
           <div className="h-full bg-water transition-all" style={{ width: `${(done / ITEMS.length) * 100}%` }} />
         </div>
