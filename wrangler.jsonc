@@ -14,5 +14,8 @@
   },
   // Human review answers (worker/review.ts). Previews use a "preview:" key prefix.
   "kv_namespaces": [{ "binding": "REVIEW", "id": "137dc920c62d45cbb7e061793e20dea4" }],
+  // Cost guard: no single request may use more than 1 s of CPU (default 30 s).
+  // A cold MCP call parses ~1.5 MB of CSV in well under 100 ms.
+  "limits": { "cpu_ms": 1000 },
   "observability": { "enabled": true }
 }

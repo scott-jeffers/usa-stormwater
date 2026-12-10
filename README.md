@@ -218,6 +218,7 @@ The site is built in GitHub Actions (`.github/workflows/deploy.yml`) and deploye
 - **Config:** `wrangler.jsonc` (Worker name, assets directory, the `REVIEW` KV binding). Redirects and headers are `public/_redirects` and `public/_headers`, which the build copies into `out/` and Workers static assets apply.
 - **Worker:** `worker/mcp.ts` serves `/mcp`; `worker/review.ts` serves `/api/review` (answers in the `stormwater-review` KV namespace; previews use a `preview:` key prefix). Every other request is a static file, which never runs the Worker and is not billed.
 - **Plan:** Workers Paid ($5/month), which allows 100,000 static files per version (the free plan's 20,000 is too few for this site). The workflow warns above 90,000.
+- **Cost guards:** Billing → Spend limits blocks the Worker (not the static site) once Workers or Durable Objects usage passes $1 in a month, with an email at $0.50; an account-wide budget alert emails at $1. `wrangler.jsonc` caps CPU at 1 s per request, and `/api/review` rejects requests without a reviewer key before touching KV.
 - **Secrets:** repository secrets `CLOUDFLARE_API_TOKEN` (account permissions Workers Scripts: Edit, Workers KV Storage: Edit) and `CLOUDFLARE_ACCOUNT_ID`. No other environment variables are needed.
 - **Domain:** DNS for `stormwateratlas.com` is on Cloudflare (registrar: Porkbun). `www.stormwateratlas.com` is a Custom Domain on the Worker; the bare domain redirects to `www` with a Cloudflare redirect rule.
 - **Local preview of the production setup:** `npm run build`, then `npx wrangler dev`.
