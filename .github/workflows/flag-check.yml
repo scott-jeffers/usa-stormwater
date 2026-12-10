@@ -1,0 +1,40 @@
+name: Flag check
+
+# Weekly: re-check every open "Report a data error" issue (label data-error)
+# against its source manual, then comment and set one "flag: ..." label
+# (likely correct / likely wrong / needs review / could not check).
+# Never edits the dataset; a person decides. Runs only on GitHub, so flags
+# cost nothing on Cloudflare. Unchanged flags are not re-commented.
+on:
+  schedule:
+    - cron: "23 13 * * 1" # Mondays 13:23 UTC (8:23 AM Eastern in winter)
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Check one issue number (blank = all open flags)"
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: flag-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Check open flags
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ISSUE: ${{ inputs.issue }}
+        run: npm run -s qa:flags -- ${ISSUE:+--issue=$ISSUE}

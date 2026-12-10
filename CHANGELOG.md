@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## Site, 2026-12-10: Richer error reports and a weekly flag check
+
+- "Report an error in this value" now prefills the GitHub issue with the value the site shows, the cited PDF page and a link to it, and the record page's address; the form has a new "Suggested correction" box and a "Page in the source manual" field. Reports still go straight to GitHub, so they cost nothing on Cloudflare.
+- New weekly GitHub Action (`flag-check.yml`, Mondays; `npm run qa:flags` locally) re-checks each open `data-error` issue against the source PDF, comments with what it found, and labels it `flag: likely correct`, `flag: likely wrong`, `flag: needs review` or `flag: could not check`. It never edits the dataset.
+
 ## Site, 2026-12-07: Two reviewers on the review page
 
 - The private review page now takes one key per reviewer and stores each person's answers separately (`reviewer/S001` in the store), so two people can review at once. Each page skips values someone else has done, shows both reviewers' progress, refreshes every 45 seconds, and lets a reviewer add their own verdict to an item the other has done (both are kept, for an agreement check). Answers saved before this change stay with the first reviewer. The CSV download has a reviewer column.

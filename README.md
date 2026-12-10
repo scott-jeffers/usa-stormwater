@@ -163,7 +163,14 @@ npm run qa:freshness    # are the source PDFs still there, and have any changed?
 
 Quotes whose digits the PDF's text layer drops can be checked by eye against the rendered page and recorded in `data/qa/visual-checks.json`; the site then labels them "checked by eye on the page image". When one text reading drops a digit and the other shows a *different* number, the check reports a contradiction rather than "couldn't check".
 
-Readers can report a wrong value with the "Report an error" links on each record page; they open a prefilled GitHub issue (`.github/ISSUE_TEMPLATE/data-error.yml`, label `data-error`).
+Readers can report a wrong value with the "Report an error" links on each record page; they open a prefilled GitHub issue (`.github/ISSUE_TEMPLATE/data-error.yml`, label `data-error`) with the record, field, current value, cited PDF page and a "Suggested correction" box. Nothing goes through Cloudflare; reporters need a GitHub account.
+
+```bash
+npm run qa:flags -- --dry-run     # re-check open data-error issues, print the results
+GITHUB_TOKEN=$(gh auth token) npm run qa:flags   # ...and comment + label them
+```
+
+`qa:flags` (also weekly on GitHub, Mondays, `.github/workflows/flag-check.yml`) re-matches the record's citation against the source PDF and looks for the suggested numbers next to words that name the field, converting units ("2 days" for an hours field). It comments on each issue and sets one label: `flag: likely correct`, `flag: likely wrong`, `flag: needs review` or `flag: could not check` (usually an agency site that blocks GitHub's servers: re-run from your own computer, which also uses `data/corpus/` when present). It never edits the data and only comments again when the issue, the record or the source changes.
 
 ## Finding missing manuals (coverage gaps)
 

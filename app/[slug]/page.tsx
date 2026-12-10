@@ -294,7 +294,7 @@ export default async function ManualDetailPage({
                   Compare with others
                 </Link>
                 <a
-                  href={reportErrorHref(slug)}
+                  href={reportErrorHref(slug, undefined, undefined, { sourceUrl: primarySourceUrl })}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-medium text-fg-subtle hover:text-water-link hover:underline"

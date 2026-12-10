@@ -110,6 +110,14 @@ export function FieldWithEvidence({
   const notFound = isFieldNotFound(fieldsNotFound, fieldPath);
   const warnings = (qa?.warnings ?? []).filter((w) => w.field === fieldPath);
   const empty = notFound || value === null || value === undefined || value === "";
+  // Context for the prefilled GitHub issue: the value as shown and where it comes from.
+  const first = matches[0];
+  const firstQa = first ? qa?.excerpts[first.i] : undefined;
+  const reportCtx = {
+    current: empty ? "Not found in document" : typeof value === "string" || typeof value === "number" ? String(value) : null,
+    page: firstQa?.page != null ? `PDF p. ${firstQa.page}` : first?.ev.page_or_section ?? null,
+    sourceUrl: pageHref(pdfUrl, firstQa?.page ?? null) ?? pdfUrl ?? null,
+  };
 
   return (
     <div className="group grid grid-cols-1 gap-3 border-b border-edge py-4 last:border-b-0 sm:grid-cols-2">
@@ -150,7 +158,7 @@ export function FieldWithEvidence({
         {slug && (
           <p className="text-[11px] text-fg-faint transition-opacity sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-within:opacity-100">
             <a
-              href={reportErrorHref(slug, fieldPath, label)}
+              href={reportErrorHref(slug, fieldPath, label, reportCtx)}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-water-link hover:underline"
