@@ -5,6 +5,11 @@
   "name": "stormwater-atlas",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
+  // Serve only on stormwateratlas.com. Without this, every deploy turns the
+  // public *.workers.dev URL back on (it defaults to on when no routes are listed).
+  "workers_dev": false,
+  // Keep per-PR preview URLs; their default follows workers_dev.
+  "preview_urls": true,
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
