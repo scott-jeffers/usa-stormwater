@@ -144,7 +144,9 @@ function median(xs: number[]): number {
 }
 
 /** Manuals with their own rules: one value per source document (members of a shared manual and stand-ins are not counted again). */
-export const countsTowardStats = (v: RequirementValue) => v.basis === "own" || v.basis === "issuer";
+// Stats use records with their own rules only; water-quality runoff depths stay listed but are
+// left out of the rainfall-depth stats, so the range matches the paper's rainfall-basis analysis.
+export const countsTowardStats = (v: RequirementValue) => (v.basis === "own" || v.basis === "issuer") && v.basisNote !== "runoff";
 
 export function statsOf(values: RequirementValue[]): RequirementStats | null {
   const own = values.filter(countsTowardStats);

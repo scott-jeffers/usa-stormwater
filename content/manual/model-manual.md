@@ -244,7 +244,7 @@ Infiltration is required wherever the tests below allow it, and prohibited where
 
 > Why: infiltration rates fall as fines collect and as tests overstate long-term rates; a factor of 2 is the value most manuals settle on.
 
-**5.4 Separation from the seasonal high water table.** [Open, E1] The bottom of an infiltrating practice shall be at least **24 in** above the SHWT and bedrock (8 of 24 states; the most common single value).
+**5.4 Separation from the seasonal high water table.** [Open, E1] The bottom of an infiltrating practice shall be at least **24 in** above the SHWT and bedrock (9 of 24 states; the most common single value).
 
 - *Open question:* 15 states require 30–60 in, mostly for infiltration basins and trenches. The committee should decide whether basins and trenches need 36 in.
 
@@ -279,7 +279,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 **6.1 Bioretention.**
 
 - **6.1.1** [Open, E1] Engineered media at least **18 in** deep, and 24 in where trees are planted. *Open question:* states split evenly: 8 of 20 use 18 in and 8 use 24 in; 4 more require 30–48 in.
-- **6.1.2** [Default, E2] Ponding depth **12 in** maximum (19 of 45 manuals use 12 in; range 3–24 in; 3 of 7 states reviewed). 6 in is recommended next to sidewalks and play areas.
+- **6.1.2** [Default, E2] Ponding depth **12 in** maximum (19 of 45 manuals use 12 in; range 6–24 in; 3 of 7 states reviewed). 6 in is recommended next to sidewalks and play areas.
 - **6.1.3** [Default, E1 (thin)] The media's saturated hydraulic conductivity, tested after mixing by ASTM D2434 or an equivalent method, shall be at least **1 in/hr** and not more than 12 in/hr. Size with half the tested value (5.3). *Evidence:* six states set a minimum from 0.5 in/hr (Indiana's Fort Wayne, Pennsylvania, Tennessee) to 5 in/hr (California and Idaho manuals that use high-compost or sandy mixes), with West Virginia at 2 in/hr.
 - **6.1.4** [Default] An underdrain is required where 5.2 is not met.
 - **6.1.5 Media composition.** [Open, E1] The media shall be a uniform blend of washed sand (ASTM C33), topsoil and compost that, tested as placed, is a loamy sand with at least **70% sand**, no more than **5% clay** and **3–5% organic matter** by dry weight. *Evidence:* 22 states give a sand share. Eight states use 85% or more (Virginia, Tennessee, Rhode Island, Vermont, Mississippi and New Jersey, Idaho's Boise and Arizona's Tucson), most of them with 8–12% fines; Kentucky, West Virginia and Alabama's Mobile use 70%; the West Coast uses compost blends of about 60% sand and 40% compost by volume (Washington, California). Organic matter of 3% (lower end of a 3–5% range) is the most common value (consensus, 10 of 17 states). The clay limit ranges from 2% (Maine, Rhode Island, Vermont) to 10% (Kentucky, Michigan, Alabama), median 5%, with a suggestive regional pattern (p = 0.08). *Open question:* allow the 60:40 compost blend where water quality is not limited by phosphorus?
@@ -749,7 +749,7 @@ In 3.8–3.10, 6.1, Sections 4, 7 and 8 and Part B, E1 means values reviewed by 
 | 4.6.1 Impervious CN | 98 | E1 | 26 of 26 states |
 | 5.2 Min soil infiltration rate | 0.5 in/hr | E1 | 12 of 24 states within 10%; range 0.09–2 in/hr |
 | 5.3 Infiltration safety factor | 2 | E1 | 7 of 8 states |
-| 5.4 Water-table separation | 24 in | E1 | 8 of 24 states; range 18–60 in |
+| 5.4 Water-table separation | 24 in | E1 | 9 of 24 states; range 18–60 in |
 | 6.0.1 Max drawdown | 72 h | E1 | 12 of 27 states; 10 use 48 h; suggestive climate pattern (p = 0.09) |
 | 6.1.1 Bioretention media | 18 in | E1 | 8 of 20 states; 8 more use 24 in |
 | 6.5.2 Pool depth | 4–8 ft | E1 (thin) | 7 states state a minimum; 36–72 in |
@@ -757,7 +757,7 @@ In 3.8–3.10, 6.1, Sections 4, 7 and 8 and Part B, E1 means values reviewed by 
 | 6.6.1 ED release time | 24 h | E1 | 12 of 19 states |
 | 3.4 Channel-protection storm | 1-yr | E2 | 13 of 45 state manuals; 20 use 2-yr peak control instead |
 | 3.5–3.6 Design storms | 2-, 10-, 100-yr | E2 | by purpose: 2- and 10-yr peak control in 20 and 15 of 45 state manuals; 100-yr flood safety in 28 |
-| 6.1.2 Ponding depth | 12 in max | E2 | 19 of 45 manuals; range 3–24 in |
+| 6.1.2 Ponding depth | 12 in max | E2 | 19 of 45 manuals; range 6–24 in |
 | 6.2.1 Pavement storage | 9 in | E2 | median of 12 manuals; range 4–18 in |
 | 6.4.1 Swale bottom width | 2 ft min | E2 | 19 of 23 manuals |
 | 6.4.2 Swale slope | 0.5–4% | E2 | 27 of 34 manuals |
