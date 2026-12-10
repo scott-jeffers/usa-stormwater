@@ -127,3 +127,13 @@ test("long text is cut and the owner can download a CSV", async () => {
   assert.deepEqual((await call(store, { query: "?format=csv" })).body, { ok: true, role: "reader" });
   assert.equal(notesCsv([]).trim().split("\n").length, 1);
 });
+
+test("every Worker route is listed in run_worker_first", async () => {
+  const { readFileSync } = await import("node:fs");
+  const cfg = readFileSync("wrangler.jsonc", "utf8");
+  const list = JSON.parse(cfg.match(/"run_worker_first":\s*(\[[^\]]*\])/)![1]) as string[];
+  const covered = (path: string) => list.some((p) => (p.endsWith("/*") ? path.startsWith(p.slice(0, -1)) : path === p));
+  for (const path of ["/mcp", "/mcp/", "/api/review", "/api/paper", "/paper", "/paper/", "/paper/paper.pdf"]) {
+    assert.ok(covered(path), `${path} is not in run_worker_first`);
+  }
+});
