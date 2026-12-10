@@ -2242,10 +2242,9 @@
   },
   "ms-state-vol2|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 24,
-   "corrected_value": 36.0,
-   "note": "Quote: at least three feet"
+   "note": "Human check 2026-12-09: the manual states 2 ft (\"minimum depth to groundwater of 2 feet\"). The earlier AI correction to 36 in took the 3 ft dry-retention rule, which is narrower."
   },
   "mt-deq8|shwt_separation_inches": {
    "qualifier": "min",
@@ -3310,9 +3309,10 @@
   },
   "oregon-manual|bioretention_ponding_depth_inches": {
    "qualifier": "max",
-   "verdict": "weak",
+   "verdict": "corrected",
    "value": 3,
-   "note": "No quote"
+   "corrected_value": 6,
+   "note": "Human check 2026-12-09: the manual states no more than 6 inches of water will pond (page 31). The extracted 3 in had no supporting quote."
   },
   "pa-bmp-2006|bioretention_ponding_depth_inches": {
    "qualifier": "max",

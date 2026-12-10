@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import Link from "next/link";
 import { getManualListItems } from "@/lib/data";
 import { CRITERIA, allRequirementValues, statsOf, fmtValue, fmtRange } from "@/lib/requirements";
@@ -27,6 +29,8 @@ export default function HomePage() {
   const states = stateSet.has("DC") ? `${stateSet.size - 1} states and DC` : `${stateSet.size} states`;
   const all = allRequirementValues();
   const nValues = [...all.values()].reduce((n, vs) => n + vs.length, 0);
+  // Total extracted values (text fields included), as in /data/dataset.json and the paper.
+  const datasetValues = (JSON.parse(readFileSync(path.join(process.cwd(), "public/data/dataset.json"), "utf-8")) as { values: number }).values;
   const manual = loadManual();
   const arc = archiveCounts();
   const sheets = loadDetails().length;
@@ -76,14 +80,14 @@ export default function HomePage() {
             Every U.S. stormwater design manual, read and made searchable
           </h1>
           <p className="text-lg text-fg-secondary">
-            Stormwater Atlas collects the country&rsquo;s stormwater design manuals and reads what each one actually requires: {sources} manuals across {states} so far, with every value tied to the sentence and PDF page it came from.
+            Stormwater Atlas collects the country&rsquo;s stormwater design manuals and reads what each one actually requires: {sources} manuals with their own rules across {states} so far, with every value tied to the sentence and PDF page it came from.
           </p>
           <p className="text-fg-secondary">
             The goal is a shared, checkable record that engineers can use in design today, and a starting point for a conversation about a national stormwater standard.
           </p>
           <SiteSearch variant="hero" />
           <p className="text-sm text-fg-muted">
-            <span className="num">{nValues.toLocaleString("en-US")}</span> values · <span className="num">{manuals.length}</span> jurisdictions · dataset {DATASET_VERSION} · CC BY 4.0
+            <span className="num">{nValues.toLocaleString("en-US")}</span> requirement values · <span className="num">{manuals.length}</span> jurisdictions · dataset {DATASET_VERSION} · CC BY 4.0
           </p>
         </section>
         <HomeMap layers={layers} />
@@ -96,7 +100,7 @@ export default function HomePage() {
             {
               n: "1",
               h: "A database of manuals",
-              p: `${manuals.length} federal, state, county and city jurisdictions, with ${nValues.toLocaleString("en-US")} design values read from their manuals. Each value carries its quote, its page and whether it was checked against the PDF.`,
+              p: `${manuals.length} federal, state, county and city jurisdictions, with ${nValues.toLocaleString("en-US")} values for ${CRITERIA.length} design requirements read from their manuals (${datasetValues.toLocaleString("en-US")} extracted values in all, counting text fields). Each value carries its quote, its page and whether it was checked against the PDF.`,
               links: [["/requirements/", "Requirements"], ["/jurisdictions/", "Jurisdictions"], ["/compare/", "Compare"]],
             },
             {

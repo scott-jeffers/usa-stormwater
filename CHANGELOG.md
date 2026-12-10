@@ -7,6 +7,14 @@ Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest versi
 - "Report an error in this value" now prefills the GitHub issue with the value the site shows, the cited PDF page and a link to it, and the record page's address; the form has a new "Suggested correction" box and a "Page in the source manual" field. Reports still go straight to GitHub, so they cost nothing on Cloudflare.
 - New weekly GitHub Action (`flag-check.yml`, Mondays; `npm run qa:flags` locally) re-checks each open `data-error` issue against the source PDF, comments with what it found, and labels it `flag: likely correct`, `flag: likely wrong`, `flag: needs review` or `flag: could not check`. It never edits the dataset.
 
+## 2026.12.41 — 2026-12-10: Corrections from the human check
+
+- Two values the paper's human check found wrong are corrected. Clean Water Services (oregon-manual) maximum bioretention ponding depth is 6 in, not 3 in (manual page 31; the old value had no quote). Mississippi (ms-state-vol2) separation to the seasonal high water table is 24 in, not 36 in: the manual states "a minimum depth to groundwater of 2 feet", and the earlier AI correction to 3 ft had taken the narrower dry-retention rule. Both fixes are in data/qa/value-review.json, so `qa:apply-review` keeps them. The model manual now reads 9 of 24 states for the 24 in separation (5.4) and a ponding range of 6 to 24 in (6.1.2).
+- Working PDF links for Carson City (carsoncity.gov), Riverside County (the Moreno Valley copy, now on moval.org) and Anchorage (the December 2017 final of Stormwater Manual Volume 1 on muni.org; the 2015 draft link is gone). Clean Water Services' ponding value now carries its page-31 quote.
+- Requirement statistics leave out water-quality depths stated as runoff, so the water-quality rainfall depth range on the home page and /requirements/ no longer includes Pittsburgh's 2 in runoff depth.
+- The home page says what it counts: requirement values, plus the total of extracted values that /data/dataset.json and the paper report.
+- CITATION.cff now names this version and describes the second pass as an AI review.
+
 ## Site, 2026-12-07: Two reviewers on the review page
 
 - The private review page now takes one key per reviewer and stores each person's answers separately (`reviewer/S001` in the store), so two people can review at once. Each page skips values someone else has done, shows both reviewers' progress, refreshes every 45 seconds, and lets a reviewer add their own verdict to an item the other has done (both are kept, for an agreement check). Answers saved before this change stay with the first reviewer. The CSV download has a reviewer column.
