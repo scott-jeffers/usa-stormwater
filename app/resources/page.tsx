@@ -20,9 +20,9 @@ const ITEMS = [
 
 export default function ResourcesPage() {
   return (
-    <main className="w-read mx-auto space-y-8">
+    <main className="w-read space-y-8">
       <SearchMeta type="Resource" />
-      <h1 className="text-3xl font-semibold tracking-tight text-ink">Resources</h1>
+      <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Resources</h1>
       <ul className="divide-y divide-edge border-y border-edge">
         {ITEMS.map((i) => (
           <li key={i.href} className="py-4">

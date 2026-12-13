@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { TileMap, type Tile } from "@/components/TileMap";
+import { StateMap, type StateFill } from "@/components/StateMap";
 import { STATE_CODE_TO_NAME } from "@/lib/usStates";
 
 export type Row = {
@@ -20,7 +20,7 @@ export type Row = {
   check: string;
 };
 
-const LEVEL: Record<string, string> = { federal: "Federal", state: "State", county: "County", city: "City", special_district: "District", regional: "Regional" };
+const LEVEL: Record<string, string> = { federal: "Federal", state: "State", county: "County", city: "City", municipality: "City", special_district: "District", regional: "Regional" };
 const CHECK: Record<string, { label: string; cls: string }> = {
   verified: { label: "Quote and value found", cls: "status-strong" },
   hand: { label: "AI-reviewed", cls: "status-strong" },
@@ -32,14 +32,14 @@ const CHECK: Record<string, { label: string; cls: string }> = {
 };
 const BASIS: Record<string, string> = { own: "Own manual", issuer: "Issuing agency", state_manual: "Uses state manual", regional_manual: "Uses regional manual", stand_in: "Stand-in" };
 
-const RAMP = ["#bfe3ea", "#86c7d4", "#45a8ba", "#17788b", "#0c5568"];
+const RAMP = ["#d5eef3", "#9dd3e0", "#5bb2c7", "#1e8aa5", "#0b5c73"];
 
 function fmt(v: number, unit: string) {
   const n = Number.isInteger(v) ? String(v) : String(Math.round(v * 1000) / 1000);
   return unit === "ratio" ? `${n}:1` : unit === "%" ? `${n}%` : unit === "cf/acre" ? Number(n).toLocaleString("en-US") : n;
 }
 
-export function RequirementExplorer({ rows, unit, byState, criterionKey }: { rows: Row[]; unit: string; byState: Record<string, number>; criterionKey: string }) {
+export function RequirementExplorer({ rows, unit, byState, criterionKey, chart }: { rows: Row[]; unit: string; byState: Record<string, number>; criterionKey: string; chart?: React.ReactNode }) {
   const [state, setState] = useState<string | null>(null);
   const [level, setLevel] = useState("");
   const [ownOnly, setOwnOnly] = useState(true);
@@ -58,7 +58,7 @@ export function RequirementExplorer({ rows, unit, byState, criterionKey }: { row
     return [1, 2, 3, 4].map((i) => s[Math.floor((i * s.length) / RAMP.length)]!);
   }, [vals]);
   const colorOf = (v: number | undefined) => {
-    if (v === undefined) return "var(--surface-muted)";
+    if (v === undefined) return "var(--edge)";
     if (breaks.length <= RAMP.length && vals.length && new Set(vals).size <= RAMP.length) {
       const i = breaks.indexOf(v);
       return RAMP[Math.round((i / Math.max(1, breaks.length - 1)) * (RAMP.length - 1))]!;
@@ -99,34 +99,42 @@ export function RequirementExplorer({ rows, unit, byState, criterionKey }: { row
   );
 
   return (
-    <div className="space-y-6">
-      <figure className="space-y-2">
-        <div className="max-w-2xl">
-          <TileMap
-            tiles={Object.fromEntries(Object.entries(byState).map(([code, v]): [string, Tile] => [code, { fill: colorOf(v), value: fmt(v, unit), label: `${fmt(v, unit)} ${unit === "ratio" || unit === "%" || unit === "cf/acre" ? "" : unit}`.trim() }]))}
-            ariaLabel="Typical value in each state"
+    <div className="space-y-14">
+      <div className={chart ? "grid grid-cols-1 gap-10 lg:grid-cols-2" : undefined}>
+      {chart && <div className="min-w-0">{chart}</div>}
+      <figure className="min-w-0 space-y-4">
+        <div className="space-y-1.5">
+          <h2 className="text-[22px] font-bold text-ink">By state</h2>
+          <p className="text-[15px] text-fg-subtle">Typical value in each state (the median of its manuals). Select a state to filter the list below.</p>
+        </div>
+        <div className={chart ? undefined : "max-w-2xl"}>
+          <StateMap
+            states={Object.fromEntries(Object.entries(byState).map(([code, v]): [string, StateFill] => [code, { fill: colorOf(v), label: `${fmt(v, unit)} ${unit === "ratio" || unit === "%" || unit === "cf/acre" ? (unit === "cf/acre" ? "cf/acre" : "") : unit}`.trim() }]))}
+            ariaLabel="Typical value in each state. Select a state to filter the list."
             onSelect={(code) => setState(state === code ? null : code)}
             selected={state}
           />
         </div>
-        <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-fg-muted">
-          <span>Typical value per state (median of its manuals). Select a state to filter the table.</span>
-          <span className="flex items-center gap-1">
-            <span className="inline-block h-3 w-3 rounded-sm border border-edge" style={{ background: "var(--surface-muted)" }} /> no value
-          </span>
+        <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[13px] text-fg-subtle">
           {(new Set(vals).size <= RAMP.length ? [...new Set(vals)].sort((a, b) => a - b) : [Math.min(...vals), ...breaks]).map((b, i, arr) => (
-            <span key={i} className="flex items-center gap-1">
-              <span className="inline-block h-3 w-3 rounded-sm" style={{ background: colorOf(b) }} />
+            <span key={i} className="flex items-center gap-1.5">
+              <span className="inline-block h-3.5 w-3.5 rounded" style={{ background: colorOf(b) }} />
               <span className="num">{new Set(vals).size <= RAMP.length ? fmt(b, unit) : i === arr.length - 1 ? `≥ ${fmt(b, unit)}` : `${fmt(b, unit)}–`}</span>
             </span>
           ))}
+          <span className="flex items-center gap-1.5">
+            <span className="inline-block h-3.5 w-3.5 rounded border border-edge-strong" style={{ background: "var(--edge)" }} /> no value yet
+          </span>
         </figcaption>
       </figure>
+      </div>
 
+      <section aria-labelledby="all" className="space-y-5">
+      <h2 id="all" className="text-[22px] font-bold text-ink">Every value</h2>
       <div className="flex flex-wrap items-end gap-3 text-sm" data-no-print>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">State</span>
-          <select value={state ?? ""} onChange={(e) => setState(e.target.value || null)} className="rounded-md border border-edge-strong bg-surface px-2 py-1.5">
+          <span className="text-[13px] font-medium text-fg-subtle">State</span>
+          <select value={state ?? ""} onChange={(e) => setState(e.target.value || null)} className="h-10 border border-edge-strong bg-surface px-3">
             <option value="">All states</option>
             {Object.keys(byState)
               .sort()
@@ -136,8 +144,8 @@ export function RequirementExplorer({ rows, unit, byState, criterionKey }: { row
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Level</span>
-          <select value={level} onChange={(e) => setLevel(e.target.value)} className="rounded-md border border-edge-strong bg-surface px-2 py-1.5">
+          <span className="text-[13px] font-medium text-fg-subtle">Level</span>
+          <select value={level} onChange={(e) => setLevel(e.target.value)} className="h-10 border border-edge-strong bg-surface px-3">
             <option value="">All levels</option>
             {levels.map((l) => (
               <option key={l} value={l}>{LEVEL[l] ?? l}</option>
@@ -149,14 +157,14 @@ export function RequirementExplorer({ rows, unit, byState, criterionKey }: { row
           <span>Include jurisdictions that use another manual</span>
         </label>
         <span className="pb-2 text-fg-muted" aria-live="polite">{shown.length} values</span>
-        <a href={csv} download={`${criterionKey}${state ? `-${state}` : ""}.csv`} className="ml-auto pb-2 font-medium text-water-link hover:underline">
+        <a href={csv} download={`${criterionKey}${state ? `-${state}` : ""}.csv`} className="ml-auto inline-flex h-10 items-center rounded-[10px] border border-edge-strong px-3.5 font-semibold text-ink hover:border-water hover:text-water-link">
           Download these rows (CSV)
         </a>
       </div>
 
       <div className="overflow-x-auto">
-        <table className="data-table">
-          <thead className="sticky top-14 bg-background">
+        <table className="data-table text-[15px]">
+          <thead>
             <tr>
               {th("state", "State")}
               {th("name", "Jurisdiction")}
@@ -207,6 +215,7 @@ export function RequirementExplorer({ rows, unit, byState, criterionKey }: { row
           </tbody>
         </table>
       </div>
+      </section>
     </div>
   );
 }

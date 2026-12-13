@@ -63,10 +63,10 @@ export function PagedManual({ version }: { version: string }) {
           {failed ? "Could not paginate in this browser; the download below still works." : pages ? `${version} · ${pages} pages` : "Laying out pages…"}
         </span>
         <span className="ml-auto flex gap-2">
-          <a href="/downloads/model-manual.pdf" download className="h-9 rounded-md bg-water-link px-4 font-medium leading-9 text-white">
+          <a href="/downloads/model-manual.pdf" download className="h-9 rounded-[10px] bg-water-link px-4 font-medium leading-9 text-white">
             Download PDF
           </a>
-          <button type="button" onClick={() => window.print()} disabled={!pages} className="h-9 rounded-md border border-edge-strong px-4 font-medium disabled:opacity-50">
+          <button type="button" onClick={() => window.print()} disabled={!pages} className="h-9 rounded-[10px] border border-edge-strong px-4 font-medium disabled:opacity-50">
             Print
           </button>
         </span>

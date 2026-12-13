@@ -1,23 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { IBM_Plex_Mono, IBM_Plex_Sans, IBM_Plex_Sans_Condensed } from "next/font/google";
+import { IBM_Plex_Mono, Public_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
+import { DATASET_VERSION } from "@/lib/dataset";
 import "./globals.css";
 
-const sans = IBM_Plex_Sans({
+const sans = Public_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-plex-sans",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-public-sans",
 });
 
-// Page titles only: the condensed cut echoes the lettering on engineering drawings.
-const condensed = IBM_Plex_Sans_Condensed({
-  subsets: ["latin"],
-  weight: ["600"],
-  variable: "--font-plex-condensed",
-});
-
+// Code samples and file names only.
 const mono = IBM_Plex_Mono({
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -57,22 +52,22 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${sans.variable} ${condensed.variable} ${mono.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
       </head>
       <body className="min-h-screen font-sans text-foreground antialiased">
         <a
           href="#content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-surface focus:px-3 focus:py-2 focus:text-sm focus:font-medium focus:text-water-link focus:shadow"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-[10px] focus:bg-surface focus:px-3 focus:py-2 focus:text-sm focus:font-medium focus:text-water-link focus:shadow"
         >
           Skip to content
         </a>
         <SiteHeader />
-        <div className="mx-auto flex min-h-[calc(100vh-3.5rem)] max-w-6xl flex-col px-4 py-8 sm:px-6 lg:px-8">
-          <div id="content" data-pagefind-body className="flex-1">{children}</div>
-          <Footer />
+        <div className="page-wrap min-h-[calc(100svh-4.25rem)] pt-10 pb-20">
+          <div id="content" data-pagefind-body>{children}</div>
         </div>
+        <Footer />
       </body>
     </html>
   );
@@ -80,19 +75,21 @@ export default function RootLayout({
 
 function Footer() {
   return (
-    <footer data-pagefind-ignore="all" className="mt-16 border-t border-edge pt-6 pb-2 text-xs text-fg-subtle">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <p>
-          <span className="font-semibold text-fg-muted">
-            Stormwater Atlas
-          </span>{" "}
-          — data extracted from public agency manuals for research reference
-          only; always verify against the current official document.{" "}
-          <Link href="/about/" className="text-water-link hover:underline">
-            About &amp; data API
+    <footer data-pagefind-ignore="all" className="border-t border-edge bg-surface-muted">
+      <div className="page-wrap flex flex-wrap items-start justify-between gap-4 pt-8 pb-10 text-sm text-fg-subtle">
+        <p className="max-w-[70ch] leading-relaxed">
+          Research, not regulation. Values are read from published manuals and may be out of date or misread; confirm against the
+          agency&apos;s current manual before you design with one.{" "}
+          <Link href="/about/" className="text-water-link">
+            About the data
           </Link>
         </p>
-        <p>stormwateratlas.com</p>
+        <p>
+          <Link href="/data/" className="text-water-link">
+            Dataset version {DATASET_VERSION}
+          </Link>
+          , CC BY 4.0
+        </p>
       </div>
     </footer>
   );

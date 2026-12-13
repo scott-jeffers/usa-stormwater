@@ -57,7 +57,7 @@ export default function DataPage() {
     <main className="w-data mx-auto space-y-10">
       <SearchMeta type="Resource" />
       <header className="max-w-3xl space-y-3">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">Data</h1>
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Data</h1>
         <p className="text-base leading-relaxed text-fg-secondary">
           The whole atlas is open for research: {ds?.records ?? "—"} manual records, {ds?.values.toLocaleString() ?? "—"} extracted
           values each with its source quote, and {ds?.hand_checked_values ?? "—"} values reviewed in a second AI pass against their source text. Dataset version{" "}
@@ -92,7 +92,7 @@ export default function DataPage() {
           server, so AI assistants and agents can search the same data and quote it with its source. No key or account.
           It reads the files above, so its answers always match the current dataset.
         </p>
-        <p className="rounded-md bg-surface-muted px-4 py-3 font-mono text-sm text-foreground">{MCP_URL}</p>
+        <p className="rounded-[10px] bg-surface-muted px-4 py-3 font-mono text-sm text-foreground">{MCP_URL}</p>
         <ul className="list-disc space-y-1 pl-5 text-sm text-fg-secondary">
           <li>
             <span className="font-medium text-foreground">Claude, ChatGPT and other apps that take a remote MCP server:</span> add it as a custom
@@ -123,7 +123,7 @@ export default function DataPage() {
 
       <section className="max-w-3xl space-y-2">
         <h2 className="text-xl font-semibold text-ink">Cite and reuse</h2>
-        <p className="rounded-md bg-surface-muted px-4 py-3 font-mono text-sm text-foreground">{ds?.citation}</p>
+        <p className="rounded-[10px] bg-surface-muted px-4 py-3 font-mono text-sm text-foreground">{ds?.citation}</p>
         <p className="text-sm text-fg-secondary">
           The data and the draft manual are licensed{" "}
           <a href="https://creativecommons.org/licenses/by/4.0/" className="text-water-link hover:underline">CC BY 4.0</a>: reuse them freely,

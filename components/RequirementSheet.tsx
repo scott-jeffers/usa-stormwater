@@ -26,7 +26,7 @@ export function RequirementSheet({ slugs, name }: { slugs: string[]; name: strin
   if (!rows.length) {
     return (
       <section aria-labelledby="req" className="space-y-2">
-        <h2 id="req" className="text-lg font-semibold text-ink">Requirements</h2>
+        <h2 id="req" className="text-[22px] font-bold text-ink">Requirements in this manual</h2>
         <p className="text-sm text-fg-muted">
           None of the {CRITERIA.length} tracked requirements has been read from this manual yet. The design criteria found in it are listed below.
         </p>
@@ -34,18 +34,18 @@ export function RequirementSheet({ slugs, name }: { slugs: string[]; name: strin
     );
   }
   return (
-    <section aria-labelledby="req" className="space-y-3">
+    <section aria-labelledby="req" className="space-y-4">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 id="req" className="text-lg font-semibold text-ink">Requirements</h2>
-        <p className="text-sm text-fg-muted">{rows.length} of {CRITERIA.length} tracked requirements stated in {name}&rsquo;s manual</p>
+        <h2 id="req" className="text-[22px] font-bold text-ink">Requirements in this manual</h2>
+        <p className="text-sm text-fg-subtle">{rows.length} of the {CRITERIA.length} requirements the atlas tracks, as stated in {name}&rsquo;s manual</p>
       </div>
       <div className="overflow-x-auto">
-        <table className="data-table">
+        <table className="data-table text-[15px]">
           <thead>
             <tr>
               <th>Requirement</th>
               <th className="text-right">This manual</th>
-              <th className="text-right">Most common nationally</th>
+              <th className="text-right">Most manuals</th>
               <th>Source</th>
               <th>Model manual</th>
             </tr>
@@ -56,7 +56,7 @@ export function RequirementSheet({ slugs, name }: { slugs: string[]; name: strin
             return (
               <tbody key={g}>
                 <tr>
-                  <th colSpan={5} scope="colgroup" className="bg-surface-muted text-sm font-semibold text-ink">{g}</th>
+                  <th colSpan={5} scope="colgroup" className="!pt-5 text-[13px] font-semibold !text-fg-subtle">{g}</th>
                 </tr>
                 {gr.map(({ key, v }) => {
                   const c = CRITERIA.find((x) => x.key === key)!;
@@ -66,10 +66,10 @@ export function RequirementSheet({ slugs, name }: { slugs: string[]; name: strin
                   return (
                     <tr key={key} className="align-top">
                       <td className="min-w-[12rem]">
-                        <Link href={`/requirements/${key}/`} className="font-medium text-water-link hover:underline">{c.label}</Link>
+                        <Link href={`/requirements/${key}/`} className="font-bold text-ink hover:text-water-link">{c.label}</Link>
                       </td>
                       <td className="whitespace-nowrap text-right">
-                        <span className="num font-semibold text-ink">{fmtValue(v.value, c.unit)}</span>
+                        <span className="num text-lg font-extrabold text-ink">{fmtValue(v.value, c.unit)}</span>
                         {v.qualifier && v.qualifier !== "design" ? <span className="ml-1 text-xs text-fg-muted">{v.qualifier}</span> : null}
                         {v.basisNote === "runoff" ? <div className="text-xs text-fg-muted">of runoff</div> : null}
                       </td>
@@ -77,8 +77,11 @@ export function RequirementSheet({ slugs, name }: { slugs: string[]; name: strin
                         {s ? (
                           <>
                             <span className="num">{fmtValue(s.mode, c.unit)}</span>
-                            <div className={`text-xs ${diff === "same" ? "text-fg-muted" : "font-medium text-fg-secondary"}`}>
-                              {diff === "same" ? "same" : `this is ${diff}`} · {s.n} manuals
+                            <div className="mt-1 flex items-center justify-end gap-1.5 text-xs text-fg-subtle">
+                              <span className={`status-chip !mr-0 ${diff === "same" ? "status-good" : diff === "higher" ? "status-regional" : "status-open"}`}>
+                                {diff === "same" ? "Same" : diff === "higher" ? "Higher" : "Lower"}
+                              </span>
+                              <span>{s.n} manuals</span>
                             </div>
                           </>
                         ) : "—"}

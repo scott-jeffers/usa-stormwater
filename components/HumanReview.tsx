@@ -218,7 +218,7 @@ export function HumanReview() {
         {!showForm ? null : status === "offline" ? (
           <>
             <p className="text-sm text-fg-secondary">Could not reach the review store. Check your connection and try again.</p>
-            <button type="button" onClick={() => openWith(keyInput.trim() || readStoredKey())} className="h-10 rounded-md bg-ink px-4 text-sm font-medium text-background">
+            <button type="button" onClick={() => openWith(keyInput.trim() || readStoredKey())} className="h-10 rounded-[10px] bg-ink px-4 text-sm font-medium text-background">
               Try again
             </button>
           </>
@@ -239,9 +239,9 @@ export function HumanReview() {
               onChange={(e) => setKeyInput(e.target.value)}
               placeholder="Review key"
               aria-label="Review key"
-              className="h-10 w-full rounded-md border border-edge-strong bg-background px-3 text-sm text-foreground"
+              className="h-10 w-full rounded-[10px] border border-edge-strong bg-background px-3 text-sm text-foreground"
             />
-            <button type="submit" className="h-10 rounded-md bg-ink px-4 text-sm font-medium text-background">
+            <button type="submit" className="h-10 rounded-[10px] bg-ink px-4 text-sm font-medium text-background">
               Open review
             </button>
           </form>
@@ -493,7 +493,7 @@ function ItemCard({
       </div>
       <div className="space-y-4 px-5 py-5">
         {others.length ? (
-          <p className="rounded-md bg-surface-muted px-3 py-2 text-sm text-fg-secondary">
+          <p className="rounded-[10px] bg-surface-muted px-3 py-2 text-sm text-fg-secondary">
             Already reviewed by {others.map((o) => `${reviewerName(o.reviewer)} (${VERDICT_LABEL[o.verdict]})`).join(", ")}. You can add your own verdict too; both are kept.
           </p>
         ) : null}
@@ -516,7 +516,7 @@ function ItemCard({
         <blockquote className="border-l-4 border-edge-strong pl-4 italic text-foreground">&ldquo;{item.quote}&rdquo;</blockquote>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
           <span className="text-fg-muted">Where: {item.page_or_section || "not stated"}</span>
-          <a href={item.pdf_url} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center rounded-md border border-edge-strong px-3 font-medium text-water-link hover:bg-surface-muted">
+          <a href={item.pdf_url} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center rounded-[10px] border border-edge-strong px-3 font-medium text-water-link hover:bg-surface-muted">
             Open PDF{/^\d+$/.test(item.pdf_page) ? ` at page ${item.pdf_page}` : ""} ↗
           </a>
           <a href={item.atlas_url} target="_blank" rel="noopener noreferrer" className="text-water-link hover:underline">
@@ -535,7 +535,7 @@ function ItemCard({
                   type="button"
                   aria-pressed={on}
                   onClick={() => setVerdict(v)}
-                  className={`h-11 rounded-md border text-sm font-medium transition-colors ${on ? `${DOT[v]} border-transparent` : "border-edge-strong bg-background text-foreground hover:bg-surface-muted"}`}
+                  className={`h-11 rounded-[10px] border text-sm font-medium transition-colors ${on ? `${DOT[v]} border-transparent` : "border-edge-strong bg-background text-foreground hover:bg-surface-muted"}`}
                 >
                   <span className="mr-1 opacity-60">{i + 1}</span> {VERDICT_LABEL[v]}
                 </button>
@@ -550,22 +550,22 @@ function ItemCard({
         <div className="grid gap-3 sm:grid-cols-2">
           <label className="block space-y-1 text-sm">
             <span className="font-medium text-foreground">What the manual actually says{verdict && verdict !== "correct" ? "" : " (if different)"}</span>
-            <input value={actual} onChange={(e) => setActual(e.target.value)} maxLength={2000} className="h-10 w-full rounded-md border border-edge-strong bg-background px-3 text-foreground" />
+            <input value={actual} onChange={(e) => setActual(e.target.value)} maxLength={2000} className="h-10 w-full rounded-[10px] border border-edge-strong bg-background px-3 text-foreground" />
           </label>
           <label className="block space-y-1 text-sm">
             <span className="font-medium text-foreground">Notes</span>
-            <textarea value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={2000} rows={2} className="w-full rounded-md border border-edge-strong bg-background px-3 py-2 text-foreground" />
+            <textarea value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={2000} rows={2} className="w-full rounded-[10px] border border-edge-strong bg-background px-3 py-2 text-foreground" />
           </label>
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
-          <button type="button" onClick={() => void submit(true)} disabled={!verdict || save.kind === "saving"} className="h-10 rounded-md bg-ink px-5 text-sm font-medium text-background disabled:opacity-40">
+          <button type="button" onClick={() => void submit(true)} disabled={!verdict || save.kind === "saving"} className="h-10 rounded-[10px] bg-ink px-5 text-sm font-medium text-background disabled:opacity-40">
             {save.kind === "saving" ? "Saving…" : "Save and next"}
           </button>
-          <button type="button" onClick={() => onStep(-1)} disabled={index === 0} className="h-10 rounded-md border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
+          <button type="button" onClick={() => onStep(-1)} disabled={index === 0} className="h-10 rounded-[10px] border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
             ← Previous
           </button>
-          <button type="button" onClick={() => onStep(1)} disabled={index === ITEMS.length - 1} className="h-10 rounded-md border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
+          <button type="button" onClick={() => onStep(1)} disabled={index === ITEMS.length - 1} className="h-10 rounded-[10px] border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
             Skip →
           </button>
           <span className="text-sm" aria-live="polite">

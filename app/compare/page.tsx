@@ -18,7 +18,7 @@ export default function ComparePage() {
     <main className="w-data mx-auto space-y-8">
       <SearchMeta type="Resource" />
       <header className="max-w-3xl space-y-3">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">
           Compare jurisdictions
         </h1>
         <p className="text-base leading-relaxed text-fg-secondary">

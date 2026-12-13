@@ -38,7 +38,7 @@ export default async function DetailPage({ params }: { params: Promise<{ id: str
         <Link href="/details/" className="text-water-link">Design library</Link> <span aria-hidden>/</span> {DETAIL_TYPE_LABEL[d.detail_type] ?? d.detail_type}
       </nav>
       <header className="w-read space-y-2">
-        <h1 className="text-2xl font-semibold tracking-tight text-ink">{d.number ? `${d.number} ` : ""}{d.title}</h1>
+        <h1 className="text-3xl sm:text-4xl lg:text-[2.75rem]">{d.number ? `${d.number} ` : ""}{d.title}</h1>
         <p className="text-fg-secondary">Published by {s.owner}{d.state ? ` (${d.state})` : ""}. {LICENSE_LABEL[d.license_level]}.</p>
       </header>
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem]">

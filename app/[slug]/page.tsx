@@ -100,7 +100,7 @@ export default async function ManualDetailPage({
             Jurisdictions
           </Link>
         </nav>
-        <div className="rounded-md border border-dashed border-edge-strong bg-surface p-10 text-center text-fg-muted">
+        <div className="rounded-[10px] border border-dashed border-edge-strong bg-surface p-10 text-center text-fg-muted">
           No manuals ingested yet. Run{" "}
           <code className="rounded bg-surface-muted px-1.5 py-0.5">
             npm run ingest -- path/to/manual.pdf
@@ -202,29 +202,29 @@ export default async function ManualDetailPage({
     });
 
   return (
-    <main className="w-data mx-auto space-y-8">
+    <main className="space-y-12">
       <SearchMeta type="Jurisdiction" />
-      <nav aria-label="Breadcrumb" className="text-sm text-fg-muted">
-        <Link href="/jurisdictions/" className="font-medium text-water-link hover:underline">
+      <nav aria-label="Breadcrumb" className="!mb-6 text-sm text-fg-subtle">
+        <Link href="/jurisdictions/">
           Jurisdictions
         </Link>
         {meta.state_code ? (
           <>
             {" "}<span aria-hidden>/</span>{" "}
-            <Link href={`/jurisdictions/?state=${meta.state_code}`} className="font-medium text-water-link hover:underline">
+            <Link href={`/jurisdictions/?state=${meta.state_code}`}>
               {STATE_CODE_TO_NAME[meta.state_code] ?? meta.state_code}
             </Link>
           </>
         ) : null}
       </nav>
 
-      <header className="border-b border-edge pb-6">
+      <header>
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <h1 className="text-3xl font-semibold tracking-tight text-ink">
+            <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">
               {meta.jurisdiction_name}
             </h1>
-            <p className="mt-1 text-sm text-fg-secondary">
+            <p className="page-lead mt-3">
               {shared?.basis === "stand_in" && repManual ? (
                 <>
                   <span className="font-medium text-amber-800 dark:text-amber-200">Placeholder:</span>{" "}
@@ -234,7 +234,7 @@ export default async function ManualDetailPage({
                 meta.document_title
               )}
             </p>
-            <p className="mt-1 text-xs text-fg-subtle">
+            <p className="mt-1.5 text-sm text-fg-subtle">
               {edition ? (
                 <>
                   Edition: {edition}
@@ -248,7 +248,7 @@ export default async function ManualDetailPage({
                 <>Edition date not stated in the document</>
               )}
             </p>
-            <div className="mt-3 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-wrap gap-2">
               <LevelBadge level={meta.jurisdiction_level} />
               <AgencyBadge category={agencyCategory} />
               <StateBadge stateCode={meta.state_code} showName />
@@ -266,15 +266,15 @@ export default async function ManualDetailPage({
               )}
             </div>
             {(source.document_url || source.landing_page_url) && (
-              <div className="mt-4 flex flex-wrap gap-3 text-sm">
+              <div className="mt-6 flex flex-wrap gap-2.5 text-sm">
                 {source.document_url && (
                   <a
                     href={source.document_url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-water-link hover:text-water-deep hover:underline"
+                    className="inline-flex h-10 items-center rounded-[10px] bg-water px-4 font-semibold text-surface hover:bg-water-deep"
                   >
-                    Open source PDF ↗
+                    Open the manual (PDF) ↗
                   </a>
                 )}
                 {source.landing_page_url && (
@@ -282,22 +282,22 @@ export default async function ManualDetailPage({
                     href={source.landing_page_url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-water-link hover:text-water-deep hover:underline"
+                    className="inline-flex h-10 items-center rounded-[10px] border border-edge-strong bg-surface px-3.5 font-semibold text-ink hover:border-water hover:text-water-link"
                   >
-                    Official agency page ↗
+                    Agency page ↗
                   </a>
                 )}
                 <Link
                   href={`/compare/?m=${slug}`}
-                  className="font-medium text-water-link hover:text-water-deep hover:underline"
+                  className="inline-flex h-10 items-center rounded-[10px] border border-edge-strong bg-surface px-3.5 font-semibold text-ink hover:border-water hover:text-water-link"
                 >
-                  Compare with others
+                  Compare with other manuals
                 </Link>
                 <a
                   href={reportErrorHref(slug, undefined, undefined, { sourceUrl: primarySourceUrl })}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-medium text-fg-subtle hover:text-water-link hover:underline"
+                  className="inline-flex h-10 items-center rounded-[10px] border border-edge-strong bg-surface px-3.5 font-semibold text-ink hover:border-water hover:text-water-link"
                 >
                   Report an error ↗
                 </a>
@@ -315,7 +315,7 @@ export default async function ManualDetailPage({
 
         {shared && repManual && (
           <div
-            className={`mt-4 rounded-md border p-3 text-sm ${
+            className={`mt-6 rounded-2xl border px-5 py-4 text-[15px] leading-relaxed ${
               shared.basis === "stand_in"
                 ? "border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-500/30 dark:bg-amber-950/40 dark:text-amber-100"
                 : "border-edge bg-mist/40 text-fg-secondary"
@@ -353,7 +353,7 @@ export default async function ManualDetailPage({
         )}
         {shared && !repManual && !shared.isRepresentative && (
           <div
-            className={`mt-4 rounded-md border p-3 text-sm ${
+            className={`mt-6 rounded-2xl border px-5 py-4 text-[15px] leading-relaxed ${
               shared.basis === "stand_in"
                 ? "border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-500/30 dark:bg-amber-950/40 dark:text-amber-100"
                 : "border-edge bg-mist/40 text-fg-secondary"
@@ -398,7 +398,7 @@ export default async function ManualDetailPage({
         )}
 
         {failedQa.length > 0 && (
-          <div className="mt-4 rounded-md border border-rose-200 bg-rose-50 p-3 text-sm text-rose-900 dark:border-rose-500/30 dark:bg-rose-950/40 dark:text-rose-100">
+          <div className="mt-6 rounded-2xl border border-rose-200 bg-rose-50 px-5 py-4 text-[15px] text-rose-900 dark:border-rose-500/30 dark:bg-rose-950/40 dark:text-rose-100">
             <p className="font-medium">
               {failedQa.length} cited quote{failedQa.length === 1 ? " was" : "s were"} not found
               word-for-word in the source manual.
@@ -413,7 +413,7 @@ export default async function ManualDetailPage({
           </div>
         )}
 
-        <div className="mt-4 text-xs leading-relaxed text-fg-muted">
+        <div className={`mt-6 rounded-2xl px-5 py-4 text-[15px] leading-relaxed ${quality.needs_human_review ? "bg-[var(--st-open-bg)] text-[var(--st-open-fg)]" : "panel text-fg-secondary"}`}>
           <p>
             Automated extraction, {quality.confidence} confidence
             {quality.needs_human_review ? ", not yet reviewed by a person" : ""}. Check each quote
@@ -431,14 +431,14 @@ export default async function ManualDetailPage({
         </div>
 
         {designEv.fieldsNotFound.length > 0 && (
-          <div className="mt-3 text-xs text-fg-muted">
+          <div className="mt-3 text-sm text-fg-subtle">
             <span className="font-medium text-fg-secondary">Fields not found in document: </span>
             {designEv.fieldsNotFound.map(humanizeField).join(", ")}
           </div>
         )}
 
         {relatedFederal.length > 0 && (
-          <div className="mt-4 border-t border-edge pt-3 text-xs text-fg-muted">
+          <div className="mt-5 border-t border-edge pt-4 text-sm text-fg-subtle">
             <span className="font-medium text-fg-secondary">
               Other federal manuals:{" "}
             </span>
@@ -453,7 +453,7 @@ export default async function ManualDetailPage({
           </div>
         )}
         {relatedInState.length > 0 && (
-          <div className="mt-4 border-t border-edge pt-3 text-xs text-fg-muted">
+          <div className="mt-5 border-t border-edge pt-4 text-sm text-fg-subtle">
             <span className="font-medium text-fg-secondary">
               Other manuals in {STATE_CODE_TO_NAME[meta.state_code!] ?? meta.state_code}:{" "}
             </span>
@@ -477,8 +477,8 @@ export default async function ManualDetailPage({
 
       <RequirementSheet slugs={[slug, designSlug]} name={meta.jurisdiction_name} />
 
-      <section className="border-t border-edge pt-6">
-        <h2 className="text-lg font-semibold text-ink">Design criteria found in the manual</h2>
+      <section className="border-t border-edge-strong pt-5">
+        <h2 className="text-[22px] font-bold text-ink">Design criteria found in the manual</h2>
         {repManual && (
           <p className="mt-1 text-xs text-fg-muted">
             From the{" "}
@@ -541,8 +541,8 @@ export default async function ManualDetailPage({
       </section>
 
       {paramRows.length > 0 && (
-        <section className="border-t border-edge pt-6">
-          <h2 className="text-lg font-semibold text-ink">Other design parameters</h2>
+        <section className="border-t border-edge-strong pt-5">
+          <h2 className="text-[22px] font-bold text-ink">Other design parameters</h2>
           <p className="mt-1 text-xs text-fg-muted">
             Numeric values extracted from the manual. Site-wide values (water-quality depth,
             drawdown, groundwater separation) size the whole site, not one practice.
@@ -563,8 +563,8 @@ export default async function ManualDetailPage({
       )}
 
       {storms.length > 0 && (
-        <section className="border-t border-edge pt-6">
-          <h2 className="text-lg font-semibold text-ink">Design storms by purpose</h2>
+        <section className="border-t border-edge-strong pt-5">
+          <h2 className="text-[22px] font-bold text-ink">Design storms by purpose</h2>
           <p className="mt-1 text-xs text-fg-muted">
             What each named storm is used for, from the manual&rsquo;s own requirement sentences. Assigned automatically; check the quote.
           </p>
@@ -593,7 +593,7 @@ export default async function ManualDetailPage({
         </section>
       )}
 
-      <details className="group rounded-md border border-edge bg-surface p-6">
+      <details className="group panel p-6">
         <summary className="cursor-pointer list-none text-lg font-semibold text-ink">
           <span aria-hidden className="mr-2 inline-block transition-transform group-open:rotate-90">›</span>
           Document details

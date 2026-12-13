@@ -11,8 +11,8 @@ export const metadata: Metadata = pageMeta(
 
 export default function SearchPage() {
   return (
-    <main className="w-read mx-auto space-y-6" data-pagefind-ignore="all">
-      <h1 className="text-3xl font-semibold tracking-tight text-ink">Search</h1>
+    <main className="w-read space-y-6" data-pagefind-ignore="all">
+      <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Search</h1>
       <Suspense fallback={<p className="text-fg-muted">Loading…</p>}>
         <SearchResults />
       </Suspense>

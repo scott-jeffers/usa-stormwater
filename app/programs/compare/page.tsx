@@ -18,13 +18,13 @@ export default function ComparePage() {
   const withMetrics = programs.filter((p) => p.metrics.length > 0).length;
   const total = programs.reduce((n, p) => n + p.metrics.length, 0);
   return (
-    <main className="mx-auto max-w-5xl space-y-10">
+    <main className="max-w-5xl space-y-10">
       <SearchMeta type="Resource" />
       <nav aria-label="Breadcrumb" className="text-sm text-fg-muted">
         <Link href="/programs/" className="text-water-link hover:underline">Program results</Link> / Compare
       </nav>
       <header className="w-read space-y-3">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">Compare program results</h1>
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Compare program results</h1>
         <p className="text-base leading-relaxed text-fg-secondary">
           The same question asked of every program that answers it. Each row is one record, placed on a shared scale, so you can see
           the spread and where a program sits in it. {total} numbers from {withMetrics} of {programs.length} records.

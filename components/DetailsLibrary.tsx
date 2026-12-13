@@ -25,7 +25,7 @@ export interface LibraryItem {
 export interface ManualRef { slug: string; name: string; state: string | null; kind: string }
 type Figure = { id: string; slug: string; page: number; title: string; kind: string[]; practices: string[]; pdf: string | null };
 
-const IN = "h-9 w-full rounded-md border border-edge-strong bg-surface px-2 text-sm focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30";
+const IN = "h-9 w-full rounded-[10px] border border-edge-strong bg-surface px-2 text-sm focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30";
 const PAGE = 60;
 
 export function DetailsLibrary({
@@ -126,18 +126,18 @@ export function DetailsLibrary({
     <div className="space-y-5">
       <form className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5" onSubmit={(e) => e.preventDefault()} aria-label="Filter the design library">
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Search</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Search</span>
           <input value={q} onChange={(e) => reset(setQ)(e.target.value)} placeholder="e.g. planter, curb inlet, SW-208" className={IN} type="search" />
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Type</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Type</span>
           <select value={type} onChange={(e) => reset(setType)(e.target.value)} className={IN}>
             <option value="">All types</option>
             {types.map((t) => <option key={t.id} value={t.id}>{t.label} ({t.c})</option>)}
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Source</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Source</span>
           <select value={origin} onChange={(e) => reset(setOrigin)(e.target.value)} className={IN}>
             <option value="">Sheets and manual figures</option>
             <option value="sheet">Standard detail sheets</option>
@@ -145,14 +145,14 @@ export function DetailsLibrary({
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Published by</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Published by</span>
           <select value={kind} onChange={(e) => reset(setKind)(e.target.value)} className={IN}>
             <option value="">All publishers</option>
             {kinds.map(([k, v]) => <option key={k} value={k}>{v}</option>)}
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">State</span>
+          <span className="text-[13px] font-medium text-fg-subtle">State</span>
           <select value={state} onChange={(e) => reset(setState)(e.target.value)} className={IN}>
             <option value="">All states</option>
             {states.map((s) => <option key={s} value={s}>{s}</option>)}
@@ -163,29 +163,29 @@ export function DetailsLibrary({
         {shown.length.toLocaleString()} of {all.length.toLocaleString()} drawings
         {figures.length === 0 ? " (loading figures from design manuals…)" : ""}
       </p>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <ul className="grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {shown.slice(0, limit).map((i) => {
           const body = (
             <>
-              <div className={`flex items-center justify-center overflow-hidden border-b border-edge ${i.origin === "figure" ? "h-14 bg-surface-muted" : "aspect-[4/3] bg-white"}`}>
+              <div className={`flex items-center justify-center overflow-hidden rounded-xl border border-edge ${i.origin === "figure" ? "h-14 bg-surface-muted" : "aspect-[4/3] bg-white p-2"}`}>
                 {i.preview ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={i.preview} alt="" loading="lazy" className="h-full w-full object-contain" />
                 ) : (
-                  <span className="px-4 text-center text-xs text-fg-muted">
+                  <span className="px-4 text-center text-[13px] text-fg-subtle">
                     {i.origin === "figure" ? `Figure in a design manual · opens the PDF at page ${i.page} ↗` : i.level >= 3 ? "Link to the owner's drawing" : `No preview yet (${i.formats.join(", ").toUpperCase() || "file"})`}
                   </span>
                 )}
               </div>
-              <div className="space-y-1 p-3">
-                <p className="text-sm font-medium text-ink group-hover:underline">{i.number ? `${i.number} ` : ""}{i.title}</p>
-                <p className="text-xs text-fg-secondary">{i.sourceName}{i.origin === "figure" ? ` (manual, p. ${i.page})` : ""}</p>
-                <p className="text-xs text-fg-muted">{i.types.map((t) => typeLabels[t] ?? t).join(", ")}{i.state ? ` · ${i.state}` : ""}</p>
+              <div className="space-y-1 pt-3">
+                <p className="text-[15px] font-bold leading-snug text-ink group-hover:text-water-link">{i.number ? `${i.number} ` : ""}{i.title}</p>
+                <p className="text-[13px] text-fg-secondary">{i.sourceName}{i.origin === "figure" ? ` (manual, p. ${i.page})` : ""}</p>
+                <p className="text-[13px] text-fg-subtle">{i.types.map((t) => typeLabels[t] ?? t).join(", ")}{i.state ? ` · ${i.state}` : ""}</p>
               </div>
             </>
           );
           return (
-            <li key={i.id} className="flex flex-col overflow-hidden rounded-lg border border-edge bg-surface">
+            <li key={i.id} className="flex flex-col">
               {i.origin === "figure" ? (
                 <a href={i.href} target="_blank" rel="noreferrer" className="group flex flex-1 flex-col">{body}</a>
               ) : (
@@ -196,7 +196,7 @@ export function DetailsLibrary({
         })}
       </ul>
       {shown.length > limit && (
-        <button type="button" onClick={() => setLimit(limit + PAGE * 2)} className="rounded-md border border-edge-strong px-4 py-2 text-sm text-ink hover:bg-surface-muted">
+        <button type="button" onClick={() => setLimit(limit + PAGE * 2)} className="h-10 rounded-[10px] border border-edge-strong px-4 text-sm font-semibold text-ink hover:border-water hover:text-water-link">
           Show more ({(shown.length - limit).toLocaleString()} left)
         </button>
       )}
