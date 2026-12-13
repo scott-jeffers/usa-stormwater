@@ -178,7 +178,7 @@ export function SiteSearch({ variant = "header", autoFocus = false }: { variant?
               >
                 <div className="flex items-baseline justify-between gap-3">
                   <span className="font-medium text-foreground">{h.title}</span>
-                  <span className="shrink-0 text-[11px] font-medium uppercase tracking-wide text-fg-faint">{h.type}</span>
+                  <span className="shrink-0 text-xs font-medium text-fg-faint">{h.type}</span>
                 </div>
                 <div className="mt-0.5 line-clamp-2 text-xs text-fg-muted">
                   <Excerpt html={h.excerpt} />
@@ -196,7 +196,7 @@ export function SiteSearch({ variant = "header", autoFocus = false }: { variant?
               }}
               className="cursor-pointer border-t border-edge px-3 py-2 text-xs font-medium text-water-link"
             >
-              All results for “{q.trim()}” →
+              All results for “{q.trim()}”
             </li>
           )}
         </ul>

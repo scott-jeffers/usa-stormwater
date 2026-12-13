@@ -81,6 +81,8 @@ export function HumanReview() {
   // ?blind in the link opens the blind inter-rater check.
   const [tab, setTab] = useState<"sample" | "blind">(() => (typeof window !== "undefined" && new URLSearchParams(window.location.search).has("blind") ? "blind" : "sample"));
   const tried = useRef("");
+  // The review store can take a few seconds to wake up; after 3 s say so and offer the key form.
+  const [slow, setSlow] = useState(false);
 
   // Your own answers, and everyone else's, by item.
   const answers = useMemo(() => new Map(all.filter((a) => a.reviewer === you.id).map((a) => [a.id, a])), [all, you.id]);
@@ -127,6 +129,14 @@ export function HumanReview() {
     if (window.location.hash) history.replaceState(null, "", window.location.pathname + window.location.search);
     void fetchAnswers(startKey).then((r) => apply(startKey, r));
   }, [startKey, apply]);
+
+  useEffect(() => {
+    if (status === "ready") return;
+    const busy = status === "loading" || (status === "idle" && startKey !== "");
+    if (!busy) return;
+    const t = window.setTimeout(() => setSlow(true), 3000);
+    return () => window.clearTimeout(t);
+  }, [status, startKey]);
 
   const openWith = (k: string) => {
     setStatus("loading");
@@ -196,12 +206,16 @@ export function HumanReview() {
 
   if (status !== "ready") {
     const busy = status === "loading" || (status === "idle" && startKey !== "");
+    const showForm = !busy || slow;
     return (
       <div className="mx-auto max-w-md space-y-4 rounded-lg border border-edge bg-surface p-6">
         <h1 className="text-xl font-semibold text-ink">Human review</h1>
-        {busy ? (
-          <p className="text-sm text-fg-secondary">Loading your review…</p>
-        ) : status === "offline" ? (
+        {busy && (
+          <p className="text-sm text-fg-secondary" role="status">
+            {slow ? "Still connecting to the review store. It can take a little while the first time." : "Loading your review…"}
+          </p>
+        )}
+        {!showForm ? null : status === "offline" ? (
           <>
             <p className="text-sm text-fg-secondary">Could not reach the review store. Check your connection and try again.</p>
             <button type="button" onClick={() => openWith(keyInput.trim() || readStoredKey())} className="h-10 rounded-md bg-ink px-4 text-sm font-medium text-background">
@@ -217,7 +231,7 @@ export function HumanReview() {
             }}
           >
             <p className="text-sm text-fg-secondary">
-              {status === "denied" ? "That key did not work. " : ""}This page is private. Open it from your review link, or paste the review key.
+              {status === "denied" ? "That key did not work. " : ""}{busy ? "If it doesn't open, paste your review key here." : "This page is private. Open it from your review link, or paste the review key."}
             </p>
             <input
               type="password"

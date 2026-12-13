@@ -90,7 +90,7 @@ export default function TrainingPage() {
                         <div className="mt-2 space-y-3">
                           {s.roles.map((r, i) => (
                             <div key={i} className="space-y-1 border-l-2 border-edge pl-3">
-                              <p className="text-xs uppercase tracking-wide text-fg-muted">{req.roles[r.role] ?? r.role}{r.applies_to ? ` · ${r.applies_to}` : ""}</p>
+                              <p className="text-xs font-medium text-fg-muted">{req.roles[r.role] ?? r.role}{r.applies_to ? ` · ${r.applies_to}` : ""}</p>
                               <p>{r.rule}</p>
                               <blockquote className="text-fg-secondary">&ldquo;{r.quote}&rdquo;</blockquote>
                               <p className="text-xs text-fg-muted">

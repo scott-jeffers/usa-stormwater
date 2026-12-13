@@ -77,7 +77,7 @@ export function SearchResults() {
           <li key={h.url + i} className="py-3">
             <div className="flex items-baseline justify-between gap-3">
               <Link href={h.url} className="font-medium text-water-link hover:underline">{h.title}</Link>
-              <span className="shrink-0 text-[11px] font-medium uppercase tracking-wide text-fg-faint">{h.type}</span>
+              <span className="shrink-0 text-xs font-medium text-fg-faint">{h.type}</span>
             </div>
             <p className="mt-1 text-sm text-fg-secondary"><Excerpt html={h.excerpt} /></p>
           </li>

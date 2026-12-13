@@ -24,7 +24,6 @@ const FEATURED = ["wqv_depth_inches", "max_drawdown_hours", "bioretention_media_
 export default function HomePage() {
   const manuals = getManualListItems();
   const own = manuals.filter((m) => m.coverage_basis === "own" || m.coverage_basis === "issuer");
-  const sources = new Set(own.map((m) => m.document_url ?? m.landing_page_url ?? m.slug)).size;
   const stateSet = new Set(manuals.map((m) => m.state_code).filter(Boolean));
   const states = stateSet.has("DC") ? `${stateSet.size - 1} states and DC` : `${stateSet.size} states`;
   const all = allRequirementValues();
@@ -72,70 +71,69 @@ export default function HomePage() {
   ];
 
   return (
-    <main className="mx-auto max-w-6xl space-y-10">
-      <div className="grid items-start gap-8 pt-2 sm:pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-10">
-        <section className="space-y-5 lg:pt-4">
-          <p className="eyebrow font-semibold uppercase text-water-link">An open research project</p>
-          <h1 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl lg:text-[2.5rem] lg:leading-tight">
+    <main className="mx-auto max-w-6xl space-y-12">
+      {/* Phones: headline, one sentence, then the map. Wide screens: text on the left, map on the right. */}
+      <div className="grid grid-cols-1 items-start gap-8 pt-2 sm:pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-x-10 lg:gap-y-5">
+        <section className="space-y-5 lg:col-start-1 lg:row-start-1 lg:pt-4">
+          <h1 className="text-[2.25rem] font-semibold leading-[1.05] text-ink sm:text-5xl lg:text-[2.875rem]">
             Every U.S. stormwater design manual, read and made searchable
           </h1>
           <p className="text-lg text-fg-secondary">
-            Stormwater Atlas collects the country&rsquo;s stormwater design manuals and reads what each one actually requires: {sources} manuals with their own rules across {states} so far, with every value tied to the sentence and PDF page it came from.
+            Stormwater Atlas collects the country&rsquo;s stormwater design manuals and reads what each one actually requires, with every value tied to the sentence and PDF page it came from.
           </p>
+        </section>
+        <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+          <HomeMap layers={layers} />
+        </div>
+        <section className="space-y-5 lg:col-start-1 lg:row-start-2">
           <p className="text-fg-secondary">
-            The goal is a shared, checkable record that engineers can use in design today, and a starting point for a conversation about a national stormwater standard.
+            So far it holds <span className="num">{manuals.length}</span> manual records across {states}, and <span className="num">{own.length}</span> of them set their own rules. The goal is a shared, checkable record that engineers can use in design today, and a starting point for a conversation about a national stormwater standard.
           </p>
           <SiteSearch variant="hero" />
           <p className="text-sm text-fg-muted">
-            <span className="num">{nValues.toLocaleString("en-US")}</span> requirement values · <span className="num">{manuals.length}</span> jurisdictions · dataset {DATASET_VERSION} · CC BY 4.0
+            <Link href="/data/" className="text-water-link">Dataset version {DATASET_VERSION}</Link>, free to reuse under CC BY 4.0.
           </p>
         </section>
-        <HomeMap layers={layers} />
       </div>
 
-      <section aria-labelledby="aims" className="space-y-4">
+      <section aria-labelledby="aims" className="space-y-5">
         <h2 id="aims" className="text-lg font-semibold text-ink">What the project does</h2>
-        <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-x-12 gap-y-8 md:grid-cols-2">
           {[
             {
-              n: "1",
               h: "A database of manuals",
-              p: `${manuals.length} federal, state, county and city jurisdictions, with ${nValues.toLocaleString("en-US")} values for ${CRITERIA.length} design requirements read from their manuals (${datasetValues.toLocaleString("en-US")} extracted values in all, counting text fields). Each value carries its quote, its page and whether it was checked against the PDF.`,
+              p: `${manuals.length} manual records from federal, state, county and city agencies, ${own.length} of them with their own rules. ${datasetValues.toLocaleString("en-US")} values were extracted in all, and ${nValues.toLocaleString("en-US")} of them are for the ${CRITERIA.length} design requirements this site tracks. Each value carries its quote, its page and whether it was checked against the PDF.`,
               links: [["/requirements/", "Requirements"], ["/jurisdictions/", "Jurisdictions"], ["/compare/", "Compare"]],
             },
             {
-              n: "2",
               h: "Links for design work",
               p: `The drawings and examples behind the rules: a design library of ${sheets.toLocaleString("en-US")} standard detail sheets and ${arc.drawings.toLocaleString("en-US")} drawings from design manuals, ${(arc.examples + arc.plans + extPlans).toLocaleString("en-US")} worked examples and sample plans.`,
               links: [["/details/", "Design library"], ["/examples/", "Worked examples"]],
             },
             {
-              n: "3",
               h: "Open data and an API",
               p: "Everything is published as CSV and JSON at stable addresses, with no key or account, under CC BY 4.0, for spreadsheets, scripts, research and other tools.",
               links: [["/data/", "Data and API"], ["/data/values.csv", "values.csv"]],
             },
             {
-              n: "4",
               h: "Toward a national standard",
               p: `A draft model manual (${manual.clauses.length} clauses) built from what the manuals agree on, with each number graded by how much evidence supports it. It is published for review and comment.`,
               links: [["/manual/", "Model manual"], ["/manual/evidence/", "Evidence"], [`${REPO}/issues`, "Comment on GitHub"]],
             },
           ].map((a) => (
-            <li key={a.n} className="card-ruled flex flex-col p-5">
-              <span className="num text-sm font-semibold text-fg-faint">{a.n}</span>
-              <h3 className="mt-1 font-semibold text-ink">{a.h}</h3>
-              <p className="mt-1.5 flex-1 text-sm text-fg-secondary">{a.p}</p>
-              <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+            <li key={a.h} className="border-t-2 border-ink pt-4">
+              <h3 className="font-semibold text-ink">{a.h}</h3>
+              <p className="mt-1.5 max-w-prose text-sm text-fg-secondary">{a.p}</p>
+              <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
                 {a.links.map(([href, label]) => (
-                  <a key={href} href={href} className="font-medium text-water-link">
-                    {label} →
+                  <a key={href} href={href} className="font-medium text-water-link underline decoration-1 underline-offset-2">
+                    {label}
                   </a>
                 ))}
               </p>
             </li>
           ))}
-        </ol>
+        </ul>
         <p className="text-sm text-fg-muted">
           This is research, not regulation. Values are read from published documents and may be out of date or misread; confirm against the agency&rsquo;s current manual before using one in design, and{" "}
           <a href={`${REPO}/issues/new`} className="text-water-link">report anything wrong</a>.
@@ -171,7 +169,7 @@ export default function HomePage() {
             </tbody>
           </table>
         </div>
-        <p className="text-sm"><Link href="/requirements/" className="font-medium text-water-link hover:underline">All {CRITERIA.length} requirements →</Link></p>
+        <p className="text-sm"><Link href="/requirements/" className="font-medium text-water-link hover:underline">All {CRITERIA.length} requirements</Link></p>
       </section>
 
     </main>

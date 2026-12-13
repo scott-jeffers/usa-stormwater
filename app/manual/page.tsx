@@ -24,7 +24,7 @@ export default function ManualPage() {
     <main className="mx-auto max-w-6xl lg:grid lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-10">
       <nav aria-label="Contents" className="no-print hidden lg:block">
         <div className="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pb-6 text-sm">
-          <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-fg-muted">Contents</p>
+          <p className="mb-2 text-sm font-semibold text-ink">Contents</p>
           <ol className="space-y-1">
             {manual.sections.map((s) => (
               <li key={s.id}>
@@ -55,6 +55,9 @@ export default function ManualPage() {
               </div>
             ))}
           </dl>
+          <p className="mt-3 text-sm text-fg-secondary">
+            E0 provisions are common engineering practice that the atlas has not yet measured in state manuals. They keep the draft complete, and each will be graded as the atlas adds the matching requirement.
+          </p>
           <p className="mt-4 text-sm text-fg-secondary">
             Evidence:{" "}
             <Link href="/manual/evidence/" className="text-water-link hover:underline">state-by-state classification</Link>

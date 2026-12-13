@@ -72,8 +72,8 @@
 
 @theme inline {
   --font-sans: var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
-  /* one family: headings use the same sans, heavier */
-  --font-display: var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  /* one family: page titles use the condensed cut of the same sans */
+  --font-display: var(--font-plex-condensed), var(--font-plex-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -104,6 +104,9 @@ body {
 
 /* reference look: no drop shadows on surfaces */
 .shadow-sm, .shadow, .shadow-md { box-shadow: none !important; }
+
+/* page titles: IBM Plex Sans Condensed, set a little looser than the body */
+main h1 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.005em; }
 
 /* values set in the mono face line up in columns */
 .num { font-variant-numeric: tabular-nums lining-nums; }
@@ -174,10 +177,8 @@ blockquote {
   color: var(--fg-muted);
 }
 .manual .why-label {
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
   color: var(--fg-faint);
 }
 
@@ -268,8 +269,6 @@ nav[aria-label="Breadcrumb"] a {
 .masthead { background: var(--masthead); border-color: var(--masthead); color: var(--foreground); }
 main thead { border-bottom: 2px solid var(--ink); }
 main thead th { color: var(--ink); }
-
-.eyebrow { font-size: 0.75rem; letter-spacing: 0.12em; }
 
 .card-ruled {
   background: var(--surface);

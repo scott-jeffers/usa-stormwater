@@ -56,7 +56,7 @@ export function RequirementSheet({ slugs, name }: { slugs: string[]; name: strin
             return (
               <tbody key={g}>
                 <tr>
-                  <th colSpan={5} scope="colgroup" className="bg-surface-muted text-xs font-semibold uppercase tracking-wide text-fg-muted">{g}</th>
+                  <th colSpan={5} scope="colgroup" className="bg-surface-muted text-sm font-semibold text-ink">{g}</th>
                 </tr>
                 {gr.map(({ key, v }) => {
                   const c = CRITERIA.find((x) => x.key === key)!;

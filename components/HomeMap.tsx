@@ -70,7 +70,7 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
     <section aria-labelledby="map-h" className="space-y-3">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h2 id="map-h" className="text-base font-semibold text-ink">{layer.title}</h2>
-        <div role="group" aria-label="Map layer" className="flex flex-wrap gap-1 rounded-md border border-edge bg-surface p-1 text-sm">
+        <div role="group" aria-label="Map layer" className="flex max-w-full gap-0.5 overflow-x-auto rounded-md border border-edge bg-surface p-1 text-[13px]">
           {layers.map((l) => (
             <button
               key={l.key}
@@ -80,7 +80,7 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
                 setK(l.key);
                 setHover(null);
               }}
-              className={`rounded px-2.5 py-1.5 font-medium ${l.key === k ? "bg-water-link text-surface" : "text-fg-secondary hover:bg-surface-muted hover:text-ink"}`}
+              className={`shrink-0 whitespace-nowrap rounded px-2 py-1.5 font-medium ${l.key === k ? "bg-water-link text-surface" : "text-fg-secondary hover:bg-surface-muted hover:text-ink"}`}
             >
               {l.tab}
             </button>
@@ -96,7 +96,7 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
               <span className="num font-semibold text-water-link">{f(layer.byState[shown]!)}</span>
               {layer.unit !== "count" && <span className="text-xs text-fg-muted">median of {layer.nByState[shown]} manual{layer.nByState[shown] === 1 ? "" : "s"}</span>}
               <Link href={layer.stateHref.replace("{state}", shown)} className="ml-auto text-xs font-medium text-water-link underline">
-                Open {shown} →
+                Open {STATE_CODE_TO_NAME[shown]}
               </Link>
             </>
           ) : hover ? (
@@ -173,7 +173,7 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
         <span>
           {layer.note}{" "}
           <Link href={layer.href} className="font-medium text-water-link underline">
-            {layer.unit === "count" ? "All jurisdictions" : "Every value"} →
+            {layer.unit === "count" ? "All jurisdictions" : "Every value"}
           </Link>
         </span>
       </div>

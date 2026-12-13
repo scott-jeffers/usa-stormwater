@@ -1,6 +1,7 @@
 /**
- * Server-rendered dot strip: one dot per manual on a 0..max scale, the most
- * common value in the accent colour. Read at a glance; hover gives the value.
+ * Server-rendered dot strip: one dot per manual on a 0..max scale, stacked at
+ * each value, the most common value in the accent colour. The tallest columns
+ * carry their count and value; hover gives each manual.
  */
 interface Props {
   label: string;
@@ -24,8 +25,18 @@ export function ValueStrip({ label, unit, values, mode }: Props) {
   // Stack step shrinks for tall columns so the strip stays under ~110 px.
   const step = Math.max(2.2, Math.min(7, 96 / tallest));
   const r = Math.min(3.5, Math.max(1.6, step / 2));
-  const x0 = 12, x1 = 560, base = 14 + tallest * step;
+  const x0 = 24, x1 = 560, base = 26 + tallest * step;
   const sx = (v: number) => x0 + (max ? (v / max) * (x1 - x0) : 0);
+  // Label the min, the max and the three tallest columns (value under the axis,
+  // count over the column), skipping any that would collide with one already placed.
+  const peaks = [...counts.entries()].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, 3).map(([v]) => v);
+  if (mode != null && !peaks.includes(mode)) peaks.unshift(mode);
+  const axisLabels: number[] = [];
+  for (const v of [...(mode != null ? [mode] : []), ...peaks, min, max]) {
+    if (axisLabels.includes(v)) continue;
+    if (axisLabels.some((u) => Math.abs(sx(u) - sx(v)) < 34)) continue;
+    axisLabels.push(v);
+  }
   const seen = new Map<number, number>();
   return (
     <svg viewBox={`0 0 640 ${base + 26}`} role="img" aria-label={`${label}: ${values.length} manuals, ${fmt(min)} to ${fmt(max)} ${unit}`} className="h-auto w-full max-w-2xl">
@@ -40,14 +51,12 @@ export function ValueStrip({ label, unit, values, mode }: Props) {
           </circle>
         );
       })}
-      <text x={sx(min)} y={base + 18} textAnchor="middle" className="fill-fg-subtle" fontSize={12}>{fmt(min)}</text>
-      <text x={x1 + 8} y={base + 4} className="fill-fg-subtle" fontSize={12}>{withUnit(max, unit)}</text>
-      {mode != null && Math.abs(sx(mode) - sx(min)) > 28 && (
-        <text x={sx(mode)} y={base + 18} textAnchor="middle" className="fill-water" fontSize={12} fontWeight={600}>{fmt(mode)}</text>
-      )}
-      {mode != null && (
-        <text x={sx(mode) + 8} y={base - 6 - ((counts.get(mode) ?? 1) - 1) * step + 4} className="fill-fg-subtle" fontSize={11}>{counts.get(mode)} manuals</text>
-      )}
+      {axisLabels.map((v) => (
+        <text key={`a${v}`} x={sx(v)} y={base + 18} textAnchor="middle" className={v === mode ? "fill-water" : "fill-fg-subtle"} fontSize={12} fontWeight={v === mode ? 600 : 400}>{v === max ? withUnit(v, unit) : fmt(v)}</text>
+      ))}
+      {peaks.map((v) => (
+        <text key={`c${v}`} x={sx(v)} y={base - 6 - ((counts.get(v) ?? 1) - 1) * step - r - 4} textAnchor="middle" className={v === mode ? "fill-water" : "fill-fg-subtle"} fontSize={11} fontWeight={v === mode ? 600 : 400}>{counts.get(v)}</text>
+      ))}
     </svg>
   );
 }
