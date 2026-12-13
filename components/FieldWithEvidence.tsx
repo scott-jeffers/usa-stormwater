@@ -122,7 +122,7 @@ export function FieldWithEvidence({
   return (
     <div className="group grid grid-cols-1 gap-3 border-b border-edge py-4 last:border-b-0 sm:grid-cols-2">
       <div>
-        <div className="text-xs font-medium uppercase tracking-wide text-fg-subtle">
+        <div className="text-sm font-medium text-fg-subtle">
           {label}
         </div>
         <div className="mt-1 text-sm text-foreground">

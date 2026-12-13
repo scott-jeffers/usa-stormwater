@@ -58,7 +58,7 @@ export default async function RequirementPage({ params }: { params: Promise<{ ke
             ["Coverage", `${s.n} manuals`, `${s.states} states`],
           ].map(([k, v, sub]) => (
             <div key={k} className="bg-surface p-4">
-              <div className="text-xs font-medium uppercase tracking-wide text-fg-muted">{k}</div>
+              <div className="text-sm font-medium text-fg-muted">{k}</div>
               <div className="num mt-1 text-2xl font-semibold text-ink">{v}</div>
               <div className="text-xs text-fg-muted">{sub}</div>
             </div>
@@ -84,7 +84,7 @@ export default async function RequirementPage({ params }: { params: Promise<{ ke
       {own.length > 1 && (
         <section aria-labelledby="dist" className="space-y-2">
           <h2 id="dist" className="text-lg font-semibold text-ink">Distribution</h2>
-          <p className="text-sm text-fg-muted">One dot per manual; the most common value is highlighted.</p>
+          <p className="text-sm text-fg-muted">One dot per manual, stacked at its value. The number over a column is how many manuals use that value; the most common is highlighted.</p>
           <ValueStrip label={c.label} unit={c.unit} values={own.map((v) => ({ name: v.name, value: v.value }))} mode={s?.mode ?? null} />
         </section>
       )}

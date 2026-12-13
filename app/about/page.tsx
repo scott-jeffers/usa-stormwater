@@ -170,7 +170,7 @@ export default function AboutPage() {
       <Section title="Endpoints">
         <div className="overflow-x-auto rounded-md border border-edge bg-surface">
           <table className="w-full min-w-[520px] text-left text-sm">
-            <thead className="border-b border-edge bg-surface-muted/80 text-xs uppercase tracking-wide text-fg-muted">
+            <thead className="border-b border-edge bg-surface-muted/80 text-xs font-semibold text-fg-muted">
               <tr>
                 <th className="px-4 py-3 font-medium">URL</th>
                 <th className="px-4 py-3 font-medium">What you get</th>

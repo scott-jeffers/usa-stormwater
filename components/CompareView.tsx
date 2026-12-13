@@ -186,7 +186,7 @@ export function CompareView({ params, national }: { params: Array<{ key: string;
           <table className="w-full border-collapse text-sm">
             <thead>
               <tr className="border-b border-edge bg-mist text-left align-top">
-                <th scope="col" className="sticky left-0 z-10 w-28 bg-mist px-3 py-3 text-xs font-medium uppercase tracking-wide text-fg-subtle sm:w-44 sm:px-4">
+                <th scope="col" className="sticky left-0 z-10 w-28 bg-mist px-3 py-3 text-xs font-semibold text-fg-subtle sm:w-44 sm:px-4">
                   Requirement
                 </th>
                 {chosen.map((r) => (
@@ -199,7 +199,7 @@ export function CompareView({ params, national }: { params: Array<{ key: string;
                   </th>
                 ))}
                 {showNational && (
-                  <th scope="col" className="min-w-[150px] border-l border-edge px-4 py-3 text-xs font-medium uppercase tracking-wide text-fg-subtle">
+                  <th scope="col" className="min-w-[150px] border-l border-edge px-4 py-3 text-xs font-semibold text-fg-subtle">
                     Most common nationally
                   </th>
                 )}
@@ -291,7 +291,7 @@ function Row({
   }
   return (
     <tr className="border-b border-edge last:border-b-0">
-      <th scope="row" className="sticky left-0 z-10 bg-surface px-3 py-3 text-left text-[11px] font-medium uppercase tracking-wide text-fg-subtle sm:px-4 sm:text-xs">
+      <th scope="row" className="sticky left-0 z-10 bg-surface px-3 py-3 text-left text-xs font-medium text-fg-subtle sm:px-4 sm:text-xs">
         {label}
       </th>
       {rows.map((r, i) => {
