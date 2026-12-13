@@ -68,9 +68,10 @@ export function HomeMap({ layers, aside }: { layers: MapLayer[]; aside?: React.R
 
   return (
     <section aria-labelledby="map-h" className="panel space-y-6 p-5 sm:p-8">
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <h2 id="map-h" className="text-[22px] font-bold text-ink">{layer.title}</h2>
-        <div role="group" aria-label="Map layer" className="flex max-w-full gap-1 overflow-x-auto rounded-xl bg-[#e9eef2] p-1 text-sm dark:bg-surface">
+      {/* Tabs first and the title under them, in a box tall enough for the longest title,
+          so switching layers never moves the tabs, the map or the legend. */}
+      <div className="space-y-4">
+        <div role="group" aria-label="Map layer" className="flex w-fit max-w-full gap-1 overflow-x-auto rounded-xl bg-[#e9eef2] p-1 text-sm font-semibold dark:bg-surface">
           {layers.map((l) => (
             <button
               key={l.key}
@@ -80,12 +81,13 @@ export function HomeMap({ layers, aside }: { layers: MapLayer[]; aside?: React.R
                 setK(l.key);
                 setHover(null);
               }}
-              className={`h-9 shrink-0 whitespace-nowrap rounded-[9px] px-3.5 ${l.key === k ? "bg-surface font-semibold text-ink shadow-[0_1px_2px_rgba(16,42,67,0.12)] dark:bg-surface-muted" : "font-medium text-fg-secondary hover:text-ink"}`}
+              className={`h-9 shrink-0 whitespace-nowrap rounded-[9px] px-3.5 ${l.key === k ? "bg-surface text-ink shadow-[0_1px_2px_rgba(16,42,67,0.12)] dark:bg-surface-muted" : "text-fg-secondary hover:text-ink"}`}
             >
               {l.tab}
             </button>
           ))}
         </div>
+        <h2 id="map-h" className="flex min-h-[5.75rem] items-start text-[22px] font-bold leading-snug text-ink sm:min-h-[3.75rem] lg:min-h-0">{layer.title}</h2>
       </div>
 
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
@@ -157,7 +159,7 @@ export function HomeMap({ layers, aside }: { layers: MapLayer[]; aside?: React.R
           </Geographies>
         </ComposableMap>
 
-      <div className="flex flex-wrap items-center justify-between gap-3 text-[13px] text-fg-subtle">
+      <div className="flex min-h-[8rem] flex-wrap content-start items-start justify-between gap-3 text-[13px] text-fg-subtle sm:min-h-[3.25rem]">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           {cls.legend.map((b, i) => (
             <span key={i} className="flex items-center gap-1">
