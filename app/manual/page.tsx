@@ -41,7 +41,7 @@ export default function ManualPage() {
       <article className="manual max-w-[48rem]">
         <SearchMeta type="Model manual" />
         <header className="border-b border-edge-strong pb-8">
-          <p className="status-chip status-open">{manual.version}, {manual.status.replace(/\.$/, "")}</p>
+          <p className="status-chip status-open !whitespace-normal">{manual.version}, {manual.status.replace(/\.$/, "")}</p>
           <h1 className="mt-4 text-4xl sm:text-5xl lg:text-[3.25rem]">{manual.title}</h1>
           <p className="page-lead mt-3">
             A complete draft that a state could adopt by reference. Every number is a proposal for committee review, and each one says how much

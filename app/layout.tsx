@@ -64,7 +64,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <SiteHeader />
-        <div className="page-wrap min-h-[calc(100vh-4.25rem)] pt-10 pb-20">
+        <div className="page-wrap min-h-[calc(100svh-4.25rem)] pt-10 pb-20">
           <div id="content" data-pagefind-body>{children}</div>
         </div>
         <Footer />

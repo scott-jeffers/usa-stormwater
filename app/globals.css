@@ -280,3 +280,10 @@ main header h1 + p,
 main > h1 + p { font-size: 1.125rem; line-height: 1.6; color: var(--fg-secondary); max-width: 62ch; }
 @media (min-width: 640px) { main header h1 + p, main > h1 + p { font-size: 1.1875rem; } }
 main header:has(> h1) { display: flex; flex-direction: column; gap: 0.875rem; }
+
+/* iPhone Safari zooms the page when a field under 16px gets focus; keep fields at 16px on phones. */
+@media (max-width: 639px) {
+  input:not([type=checkbox]):not([type=radio]):not([type=range]),
+  select,
+  textarea { font-size: 16px !important; }
+}
