@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ComposableMap, Geographies, Geography } from "react-simple-maps";
-import { FIPS_TO_STATE_CODE, STATE_CODE_TO_NAME } from "@/lib/usStates";
+import { TileMap, type Tile } from "@/components/TileMap";
+import { STATE_CODE_TO_NAME } from "@/lib/usStates";
 
 export type Row = {
   slug: string;
@@ -32,7 +32,7 @@ const CHECK: Record<string, { label: string; cls: string }> = {
 };
 const BASIS: Record<string, string> = { own: "Own manual", issuer: "Issuing agency", state_manual: "Uses state manual", regional_manual: "Uses regional manual", stand_in: "Stand-in" };
 
-const RAMP = ["#d7eef2", "#a5d4de", "#5ab8c5", "#1f8fa3", "#0e5f73"];
+const RAMP = ["#bfe3ea", "#86c7d4", "#45a8ba", "#17788b", "#0c5568"];
 
 function fmt(v: number, unit: string) {
   const n = Number.isInteger(v) ? String(v) : String(Math.round(v * 1000) / 1000);
@@ -101,42 +101,14 @@ export function RequirementExplorer({ rows, unit, byState, criterionKey }: { row
   return (
     <div className="space-y-6">
       <figure className="space-y-2">
-        <ComposableMap projection="geoAlbersUsa" width={960} height={520} className="h-auto w-full max-w-3xl" aria-label="Map of the typical value in each state">
-          <Geographies geography="/geo/states-10m.json">
-            {({ geographies }) =>
-              geographies.map((geo) => {
-                const code = FIPS_TO_STATE_CODE[String(geo.id).padStart(2, "0")];
-                const v = code ? byState[code] : undefined;
-                const sel = state && code === state;
-                const name = code ? STATE_CODE_TO_NAME[code] : geo.properties.name;
-                return (
-                  <Geography
-                    key={geo.rsmKey}
-                    geography={geo}
-                    tabIndex={code && v !== undefined ? 0 : -1}
-                    role={code && v !== undefined ? "button" : undefined}
-                    aria-label={code ? `${name}: ${v === undefined ? "no value" : `${fmt(v, unit)} ${unit === "ratio" || unit === "%" ? "" : unit}`}${v !== undefined ? ". Press to filter the table" : ""}` : undefined}
-                    aria-pressed={code && v !== undefined ? !!sel : undefined}
-                    onClick={() => code && v !== undefined && setState(sel ? null : code)}
-                    onKeyDown={(e) => {
-                      if ((e.key === "Enter" || e.key === " ") && code && v !== undefined) {
-                        e.preventDefault();
-                        setState(sel ? null : code);
-                      }
-                    }}
-                    style={{
-                      default: { fill: colorOf(v), stroke: sel ? "var(--foreground)" : "var(--surface)", strokeWidth: sel ? 2 : 0.75, outline: "none", cursor: v !== undefined ? "pointer" : "default" },
-                      hover: { fill: colorOf(v), stroke: "var(--foreground)", strokeWidth: v !== undefined ? 1.5 : 0.75, outline: "none" },
-                      pressed: { fill: colorOf(v), stroke: "var(--foreground)", strokeWidth: 2, outline: "none" },
-                    }}
-                  >
-                    <title>{`${name}: ${v === undefined ? "no value" : fmt(v, unit)}`}</title>
-                  </Geography>
-                );
-              })
-            }
-          </Geographies>
-        </ComposableMap>
+        <div className="max-w-2xl">
+          <TileMap
+            tiles={Object.fromEntries(Object.entries(byState).map(([code, v]): [string, Tile] => [code, { fill: colorOf(v), value: fmt(v, unit), label: `${fmt(v, unit)} ${unit === "ratio" || unit === "%" || unit === "cf/acre" ? "" : unit}`.trim() }]))}
+            ariaLabel="Typical value in each state"
+            onSelect={(code) => setState(state === code ? null : code)}
+            selected={state}
+          />
+        </div>
         <figcaption className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-fg-muted">
           <span>Typical value per state (median of its manuals). Select a state to filter the table.</span>
           <span className="flex items-center gap-1">
