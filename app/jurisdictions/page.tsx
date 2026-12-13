@@ -13,12 +13,13 @@ export const metadata: Metadata = pageMeta(
 export default function JurisdictionsPage() {
   const rows = jurisdictionRows();
   return (
-    <main className="w-data mx-auto space-y-6">
+    <main className="space-y-9">
       <SearchMeta type="Resource" />
-      <header className="w-read space-y-2">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">Jurisdictions</h1>
-        <p className="text-fg-secondary">
-          Each jurisdiction links to its manual and to the requirements read from it. Filters are kept in the address, so a filtered list can be bookmarked or shared.
+      <header className="space-y-3.5">
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Jurisdictions</h1>
+        <p className="page-lead">
+          {rows.length} manual records from states, counties, cities and districts. Select a state on the map or filter the list; the address keeps your
+          filters, so a filtered list can be bookmarked or shared.
         </p>
       </header>
       <JurisdictionsExplorer rows={rows} />

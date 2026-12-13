@@ -1,29 +1,27 @@
 import Link from "next/link";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { HeaderSearch } from "@/components/HeaderSearch";
 import { MobileMenu, NavLinks } from "@/components/MobileMenu";
 
 const NAV = [
-  { href: "/jurisdictions/", label: "Jurisdictions" },
   { href: "/requirements/", label: "Requirements" },
+  { href: "/jurisdictions/", label: "Jurisdictions" },
   { href: "/manual/", label: "Model manual" },
-  { href: "/programs/", label: "Programs" },
   { href: "/details/", label: "Design library" },
+  { href: "/programs/", label: "Programs" },
   { href: "/resources/", label: "Resources" },
 ];
 
 export function SiteHeader() {
   return (
-    <header data-pagefind-ignore="all" className="masthead sticky top-0 z-40 border-b">
-      <div className="mx-auto flex h-14 max-w-6xl items-center gap-3 px-3 sm:gap-5 sm:px-6 lg:px-8">
+    <header data-pagefind-ignore="all" className="sticky top-0 z-40 border-b border-edge bg-surface/95 backdrop-blur">
+      <div className="page-wrap flex h-[4.25rem] items-center gap-3 sm:gap-6">
         <Link href="/" className="flex shrink-0 items-center gap-2 text-ink hover:opacity-80">
           <BrandMark className="h-7 w-7 shrink-0" />
-          <span className="whitespace-nowrap text-[15px] font-semibold tracking-tight max-[359px]:sr-only">Stormwater Atlas</span>
+          <span className="whitespace-nowrap text-[17px] font-bold tracking-tight max-[359px]:sr-only">Stormwater Atlas</span>
         </Link>
-        <HeaderSearch />
         <NavLinks items={NAV} />
-        <div className="ml-auto flex items-center gap-1 lg:ml-0">
-          <Link href="/search/" aria-label="Search" className="flex h-10 w-10 items-center justify-center rounded-md text-fg-secondary hover:bg-surface-muted xl:hidden">
+        <div className="ml-auto flex items-center gap-2 lg:ml-0">
+          <Link href="/search/" aria-label="Search" className="flex h-11 w-11 items-center justify-center rounded-[10px] border border-edge text-fg-secondary hover:bg-surface-muted">
             <svg viewBox="0 0 20 20" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
               <circle cx="9" cy="9" r="6" />
               <path d="m14 14 4 4" strokeLinecap="round" />

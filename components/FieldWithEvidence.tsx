@@ -143,7 +143,7 @@ export function FieldWithEvidence({
           matches.slice(0, MAX_EXCERPTS).map(({ ev, i }) => (
             <blockquote
               key={i}
-              className="rounded-md border border-edge border-l-4 border-l-water/40 bg-mist/40 px-3 py-2 text-xs text-fg-secondary"
+              className="rounded-[10px] border border-edge border-l-4 border-l-water/40 bg-mist/40 px-3 py-2 text-xs text-fg-secondary"
             >
               <p className="italic">&ldquo;{displayQuote(ev.excerpt)}&rdquo;</p>
               {ev.page_or_section && (

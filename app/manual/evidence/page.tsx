@@ -164,7 +164,7 @@ export default function ModelManualPage() {
   const states = new Set(crit.flatMap((c) => c.by_state.map((s) => s.state)));
   const escStates = new Set(escCrit.flatMap((c) => c.by_state.map((s) => s.state)));
   return (
-    <main className="mx-auto max-w-3xl space-y-10">
+    <main className="max-w-3xl space-y-10">
       <SearchMeta type="Model manual" />
       <header className="space-y-3">
         <p className="text-sm font-medium">
@@ -172,7 +172,7 @@ export default function ModelManualPage() {
             ← {manual.title}, {manual.version}
           </Link>
         </p>
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">
           Evidence for the model manual
         </h1>
         <p className="text-base leading-relaxed text-fg-secondary">

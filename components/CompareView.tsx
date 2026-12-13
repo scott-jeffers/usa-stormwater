@@ -6,7 +6,7 @@ import type { CappedList, CompareRow } from "@/lib/compare";
 
 const MAX = 4;
 const CONTROL =
-  "h-9 w-full rounded-md border border-edge-strong bg-surface px-3 text-sm text-foreground focus:border-water focus:outline-none focus:ring-2 focus:ring-water/20";
+  "h-9 w-full rounded-[10px] border border-edge-strong bg-surface px-3 text-sm text-foreground focus:border-water focus:outline-none focus:ring-2 focus:ring-water/20";
 
 const BASIS: Record<string, string> = {
   own: "Own manual",
@@ -104,7 +104,7 @@ export function CompareView({ params, national }: { params: Array<{ key: string;
 
   return (
     <div className="space-y-6">
-      <div className="rounded-md border border-edge bg-surface p-4">
+      <div className="rounded-[10px] border border-edge bg-surface p-4">
         <label htmlFor="compare-search" className="mb-1 block text-xs font-medium text-fg-muted">
           Add a jurisdiction ({chosen.length} of {MAX})
         </label>
@@ -126,7 +126,7 @@ export function CompareView({ params, national }: { params: Array<{ key: string;
           {suggestions.length > 0 && (
             <ul
               id="compare-suggestions"
-              className="absolute z-20 mt-1 w-full overflow-hidden rounded-md border border-edge-strong bg-surface "
+              className="absolute z-20 mt-1 w-full overflow-hidden rounded-[10px] border border-edge-strong bg-surface "
             >
               {suggestions.map((r) => (
                 <li key={r.slug}>
@@ -178,11 +178,11 @@ export function CompareView({ params, national }: { params: Array<{ key: string;
       )}
 
       {chosen.length === 0 ? (
-        <div className="rounded-md border border-dashed border-edge-strong bg-surface p-10 text-center text-sm text-fg-muted">
+        <div className="rounded-[10px] border border-dashed border-edge-strong bg-surface p-10 text-center text-sm text-fg-muted">
           {rows ? "Search above to add the first jurisdiction." : "Loading records…"}
         </div>
       ) : (
-        <div className="overflow-x-auto rounded-md border border-edge bg-surface">
+        <div className="overflow-x-auto rounded-[10px] border border-edge bg-surface">
           <table className="w-full border-collapse text-sm">
             <thead>
               <tr className="border-b border-edge bg-mist text-left align-top">

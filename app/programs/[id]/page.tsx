@@ -72,7 +72,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
     ["Cost", p.cost?.summary ?? "Not reported in the sources"],
   ];
   return (
-    <main className="w-read mx-auto space-y-10">
+    <main className="w-read space-y-10">
       <SearchMeta type="Program" />
       <nav aria-label="Breadcrumb" className="text-sm text-fg-muted">
         <Link href="/programs/" className="text-water-link hover:underline">Program results</Link>
@@ -84,7 +84,7 @@ export default async function ProgramPage({ params }: { params: Promise<{ id: st
 
       {/* layer 1: the headline */}
       <header className="space-y-4">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">{p.title}</h1>
+        <h1 className="text-3xl sm:text-4xl lg:text-[2.75rem]">{p.title}</h1>
         <div className="flex flex-wrap gap-2">
           <EvidenceChip level={p.evidence} />
           <KindChip kind={p.kind} />

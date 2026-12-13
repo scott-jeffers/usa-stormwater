@@ -6,11 +6,11 @@ import { CRITERIA, allRequirementValues, statsOf, fmtValue, fmtRange } from "@/l
 import { loadManual } from "@/lib/manual/parse";
 import { SiteSearch } from "@/components/SiteSearch";
 import { HomeMap, type MapLayer } from "@/components/HomeMap";
-import { DATASET_VERSION } from "@/lib/dataset";
+import { RangeBar } from "@/components/RangeBar";
+import { STATE_CODE_TO_NAME } from "@/lib/usStates";
 import { archiveCounts, loadExternalPlans } from "@/lib/archive";
 import { loadDetails } from "@/lib/details";
 
-const REPO = "https://github.com/scott-jeffers/usa-stormwater";
 
 const MAP_LAYERS: Array<[string, string]> = [
   ["wqv_depth_inches", "Water-quality depth"],
@@ -70,108 +70,122 @@ export default function HomePage() {
     }),
   ];
 
-  return (
-    <main className="mx-auto max-w-6xl space-y-12">
-      {/* Phones: headline, one sentence, then the map. Wide screens: text on the left, map on the right. */}
-      <div className="grid grid-cols-1 items-start gap-8 pt-2 sm:pt-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-x-10 lg:gap-y-5">
-        <section className="space-y-5 lg:col-start-1 lg:row-start-1 lg:pt-4">
-          <h1 className="text-[2.25rem] font-semibold leading-[1.05] text-ink sm:text-5xl lg:text-[2.875rem]">
-            Every U.S. stormwater design manual, read and made searchable
-          </h1>
-          <p className="text-lg text-fg-secondary">
-            Stormwater Atlas collects the country&rsquo;s stormwater design manuals and reads what each one actually requires, with every value tied to the sentence and PDF page it came from.
-          </p>
-        </section>
-        <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1">
-          <HomeMap layers={layers} />
-        </div>
-        <section className="space-y-5 lg:col-start-1 lg:row-start-2">
-          <p className="text-fg-secondary">
-            So far it holds <span className="num">{manuals.length}</span> manual records across {states}, and <span className="num">{own.length}</span> of them set their own rules. The goal is a shared, checkable record that engineers can use in design today, and a starting point for a conversation about a national stormwater standard.
-          </p>
-          <SiteSearch variant="hero" />
-          <p className="text-sm text-fg-muted">
-            <Link href="/data/" className="text-water-link">Dataset version {DATASET_VERSION}</Link>, free to reuse under CC BY 4.0.
-          </p>
-        </section>
-      </div>
+  const top = Object.entries(coverage).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 6);
+  const topMax = top[0]?.[1] ?? 1;
 
-      <section aria-labelledby="aims" className="space-y-5">
-        <h2 id="aims" className="text-lg font-semibold text-ink">What the project does</h2>
-        <ul className="grid gap-x-12 gap-y-8 md:grid-cols-2">
-          {[
-            {
-              h: "A database of manuals",
-              p: `${manuals.length} manual records from federal, state, county and city agencies, ${own.length} of them with their own rules. ${datasetValues.toLocaleString("en-US")} values were extracted in all, and ${nValues.toLocaleString("en-US")} of them are for the ${CRITERIA.length} design requirements this site tracks. Each value carries its quote, its page and whether it was checked against the PDF.`,
-              links: [["/requirements/", "Requirements"], ["/jurisdictions/", "Jurisdictions"], ["/compare/", "Compare"]],
-            },
-            {
-              h: "Links for design work",
-              p: `The drawings and examples behind the rules: a design library of ${sheets.toLocaleString("en-US")} standard detail sheets and ${arc.drawings.toLocaleString("en-US")} drawings from design manuals, ${(arc.examples + arc.plans + extPlans).toLocaleString("en-US")} worked examples and sample plans.`,
-              links: [["/details/", "Design library"], ["/examples/", "Worked examples"]],
-            },
-            {
-              h: "Open data and an API",
-              p: "Everything is published as CSV and JSON at stable addresses, with no key or account, under CC BY 4.0, for spreadsheets, scripts, research and other tools.",
-              links: [["/data/", "Data and API"], ["/data/values.csv", "values.csv"]],
-            },
-            {
-              h: "Toward a national standard",
-              p: `A draft model manual (${manual.clauses.length} clauses) built from what the manuals agree on, with each number graded by how much evidence supports it. It is published for review and comment.`,
-              links: [["/manual/", "Model manual"], ["/manual/evidence/", "Evidence"], [`${REPO}/issues`, "Comment on GitHub"]],
-            },
-          ].map((a) => (
-            <li key={a.h} className="border-t-2 border-ink pt-4">
-              <h3 className="font-semibold text-ink">{a.h}</h3>
-              <p className="mt-1.5 max-w-prose text-sm text-fg-secondary">{a.p}</p>
-              <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-                {a.links.map(([href, label]) => (
-                  <a key={href} href={href} className="font-medium text-water-link underline decoration-1 underline-offset-2">
-                    {label}
-                  </a>
-                ))}
-              </p>
+  const tiles = [
+    {
+      h: "Look up a requirement",
+      p: `Compare ${CRITERIA.length} design requirements across ${own.length} manuals, each value with its quote and page.`,
+      href: "/requirements/",
+    },
+    {
+      h: "Find a manual",
+      p: `${manuals.length} records from federal, state, county and city agencies, and ${datasetValues.toLocaleString("en-US")} values read from them.`,
+      href: "/jurisdictions/",
+    },
+    {
+      h: "Read the model manual",
+      p: `A draft national manual with ${manual.clauses.length} provisions, each graded by how much evidence supports it.`,
+      href: "/manual/",
+    },
+    {
+      h: "Get drawings and data",
+      p: `${sheets.toLocaleString("en-US")} standard details, ${arc.drawings.toLocaleString("en-US")} manual drawings, ${(arc.examples + arc.plans + extPlans).toLocaleString("en-US")} worked examples, and every value as CSV or JSON.`,
+      href: "/details/",
+    },
+  ];
+
+  return (
+    <main className="space-y-16 sm:space-y-[4.5rem]">
+      <section className="space-y-6 pt-4 sm:pt-10">
+        <h1 className="max-w-[17ch] text-[2.5rem] sm:text-6xl lg:text-[4.25rem] lg:leading-[1.04]">
+          Every U.S. stormwater design manual, read and made searchable
+        </h1>
+        <p className="page-lead text-lg sm:text-xl">
+          Stormwater Atlas reads what each manual actually requires and ties every value to the sentence and PDF page it came from.{" "}
+          <span className="num">{manuals.length}</span> manual records so far across {states}, <span className="num">{own.length}</span> of them with their own rules.
+        </p>
+        <div className="max-w-[45rem] pt-2">
+          <SiteSearch variant="hero" />
+        </div>
+      </section>
+
+      <HomeMap
+        layers={layers}
+        aside={
+          <div className="space-y-4">
+            <h3 className="text-[15px] font-semibold text-fg-secondary">Most manuals with their own rules</h3>
+            <ul className="space-y-3">
+              {top.map(([code, n]) => (
+                <li key={code}>
+                  <Link href={`/jurisdictions/?state=${code}`} className="grid grid-cols-[7rem_minmax(0,1fr)_1.75rem] items-center gap-3 text-[15px] text-ink hover:text-water-link">
+                    <span className="font-medium">{STATE_CODE_TO_NAME[code]}</span>
+                    <span className="relative h-2 overflow-hidden rounded bg-edge">
+                      <span className="absolute inset-y-0 left-0 rounded bg-water" style={{ width: `${(100 * n) / topMax}%` }} />
+                    </span>
+                    <span className="num text-right font-semibold">{n}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-fg-subtle">
+              Every state and DC has at least one. <Link href="/jurisdictions/">All jurisdictions</Link>
+            </p>
+          </div>
+        }
+      />
+
+      <section aria-labelledby="go" className="space-y-7">
+        <h2 id="go" className="text-[22px] font-bold text-ink">What you can do here</h2>
+        <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {tiles.map((t) => (
+            <li key={t.h}>
+              <Link href={t.href} className="flex h-full flex-col gap-2.5 border-t-2 border-ink pt-4 text-ink hover:text-water-link">
+                <span className="text-[17px] font-bold">{t.h}</span>
+                <span className="text-[15px] leading-relaxed text-fg-secondary">{t.p}</span>
+              </Link>
             </li>
           ))}
         </ul>
-        <p className="text-sm text-fg-muted">
-          This is research, not regulation. Values are read from published documents and may be out of date or misread; confirm against the agency&rsquo;s current manual before using one in design, and{" "}
-          <a href={`${REPO}/issues/new`} className="text-water-link">report anything wrong</a>.
-        </p>
       </section>
 
-      <section aria-labelledby="glance" className="space-y-3">
-        <h2 id="glance" className="text-lg font-semibold text-ink">At a glance</h2>
+      <section aria-labelledby="glance" className="space-y-5">
+        <div className="flex flex-wrap items-baseline justify-between gap-4">
+          <h2 id="glance" className="text-[22px] font-bold text-ink">At a glance</h2>
+          <Link href="/requirements/" className="text-[15px] font-semibold text-water-link">All {CRITERIA.length} requirements</Link>
+        </div>
         <div className="overflow-x-auto">
-          <table className="data-table">
+          <table className="w-full min-w-[34rem] border-collapse text-[15px]">
             <thead>
-              <tr>
-                <th>Requirement</th>
-                <th className="text-right">Most common</th>
-                <th className="hidden text-right sm:table-cell">Range</th>
-                <th className="hidden text-right sm:table-cell">Manuals</th>
+              <tr className="text-left text-[13px]">
+                <th className="pb-3 pr-4">Requirement</th>
+                <th className="pb-3 pr-4 text-right">Most common</th>
+                <th className="hidden w-[34%] px-4 pb-3 sm:table-cell">Range across manuals</th>
+                <th className="pb-3 pl-4 text-right">Manuals</th>
               </tr>
             </thead>
             <tbody>
               {FEATURED.map((k) => {
                 const c = CRITERIA.find((x) => x.key === k)!;
-                const s = statsOf(all.get(k) ?? []);
-                if (!s) return null;
+                const st = statsOf(all.get(k) ?? []);
+                if (!st) return null;
                 return (
-                  <tr key={k}>
-                    <td><Link href={`/requirements/${k}/`} className="font-medium text-water-link hover:underline">{c.label}</Link></td>
-                    <td className="num whitespace-nowrap text-right font-medium">{fmtValue(s.mode, c.unit)}</td>
-                    <td className="num hidden whitespace-nowrap text-right text-fg-secondary sm:table-cell">{fmtRange(s.min, s.max, c.unit)}</td>
-                    <td className="num hidden text-right sm:table-cell">{s.n}</td>
+                  <tr key={k} className="border-b border-edge">
+                    <td className="py-4 pr-4"><Link href={`/requirements/${k}/`} className="font-semibold text-ink hover:text-water-link">{c.label}</Link></td>
+                    <td className="num whitespace-nowrap py-4 pr-4 text-right font-bold">{fmtValue(st.mode, c.unit)}</td>
+                    <td className="hidden px-4 py-4 sm:table-cell">
+                      <RangeBar min={st.min} max={st.max} mode={st.mode} lo={st.min.toLocaleString("en-US")} hi={fmtValue(st.max, c.unit)} label={`From ${fmtRange(st.min, st.max, c.unit)}; most common ${fmtValue(st.mode, c.unit)}`} />
+                    </td>
+                    <td className="num py-4 pl-4 text-right text-fg-secondary">{st.n}</td>
                   </tr>
                 );
               })}
             </tbody>
           </table>
         </div>
-        <p className="text-sm"><Link href="/requirements/" className="font-medium text-water-link hover:underline">All {CRITERIA.length} requirements</Link></p>
+        <p className="text-[13px] text-fg-subtle">The dot marks the most common value on the range from the lowest to the highest.</p>
       </section>
-
     </main>
   );
 }

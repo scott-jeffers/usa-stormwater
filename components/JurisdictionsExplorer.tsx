@@ -25,6 +25,7 @@ const LEVEL: Record<string, string> = {
   county: "County",
   municipality: "City",
   special_district: "District",
+  other: "Other",
 };
 const BASIS: Record<string, string> = {
   own: "Own manual",
@@ -34,7 +35,7 @@ const BASIS: Record<string, string> = {
   stand_in: "Stand-in (no manual found yet)",
 };
 const PAGE = 50;
-const CONTROL = "h-10 rounded-md border border-edge-strong bg-surface px-3 text-sm text-foreground focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30";
+const CONTROL = "h-10 rounded-[10px] border border-edge-strong bg-surface px-3 text-sm text-foreground focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30";
 
 type Filters = { q: string; state: string; level: string; basis: string; sort: string; page: number };
 const DEFAULTS: Filters = { q: "", state: "", level: "", basis: "", sort: "name", page: 1 };
@@ -116,23 +117,49 @@ export function JurisdictionsExplorer({ rows }: { rows: JurisdictionRow[] }) {
   const levels = [...new Set(rows.map((r) => r.level))].sort((a, b) => Object.keys(LEVEL).indexOf(a) - Object.keys(LEVEL).indexOf(b));
   const states = Object.keys(counts).sort();
   const active = f.q || f.state || f.level || f.basis;
+  const levelCounts = levels.map((l): [string, number] => [l, rows.filter((r) => r.level === l).length]).sort((a, b) => b[1] - a[1]);
+  const levelMax = Math.max(1, ...levelCounts.map(([, n]) => n));
+  const basisCounts = {
+    own: rows.filter((r) => r.basis === "own" || r.basis === "issuer").length,
+    state: rows.filter((r) => r.basis === "state_manual").length,
+    regional: rows.filter((r) => r.basis === "regional_manual").length,
+    stand: rows.filter((r) => r.basis === "stand_in").length,
+  };
 
   return (
     <div className="space-y-5">
-      <details className="group rounded-md border border-edge bg-surface" open>
-        <summary className="cursor-pointer select-none px-4 py-2.5 text-sm font-medium text-fg-secondary">Map: select a state to filter</summary>
-        <div className="border-t border-edge p-2">
+      <section aria-label="Map" className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+        <div className="panel min-w-0 p-4 sm:p-6">
           <CoverageMap counts={counts} selectedState={f.state || null} onSelectState={(s) => set({ state: s ?? "" })} localities={markers} />
         </div>
-      </details>
+        <div className="space-y-4">
+          <h2 className="text-[22px] font-bold text-ink">What is here</h2>
+          <ul className="space-y-3.5">
+            {levelCounts.map(([l, n]) => (
+              <li key={l} className="grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1.5 text-[15px]">
+                <span>{LEVEL[l] ?? l}</span>
+                <span className="num text-right font-bold">{n}</span>
+                <span className="col-span-2 block h-1.5 overflow-hidden rounded-full bg-edge">
+                  <span className="block h-full rounded-full bg-water" style={{ width: `${Math.max(2, (100 * n) / levelMax)}%` }} />
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-sm leading-relaxed text-fg-subtle">
+            {basisCounts.own} records set their own rules. {basisCounts.state} adopt a state manual, {basisCounts.regional} a regional one, and {basisCounts.stand} are stand-ins until the local manual is found.
+          </p>
+        </div>
+      </section>
+
+      <h2 id="find" className="!mt-12 text-[22px] font-bold text-ink">Find a jurisdiction</h2>
 
       <div className="flex flex-wrap items-end gap-3">
         <label className="flex min-w-[14rem] flex-1 flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Find a jurisdiction</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Find a jurisdiction</span>
           <input type="search" value={f.q} onChange={(e) => set({ q: e.target.value })} placeholder="City, county, state or manual title" className={`${CONTROL} w-full`} />
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">State</span>
+          <span className="text-[13px] font-medium text-fg-subtle">State</span>
           <select value={f.state} onChange={(e) => set({ state: e.target.value })} className={CONTROL}>
             <option value="">All states</option>
             {states.map((s) => (
@@ -141,7 +168,7 @@ export function JurisdictionsExplorer({ rows }: { rows: JurisdictionRow[] }) {
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Level</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Level</span>
           <select value={f.level} onChange={(e) => set({ level: e.target.value })} className={CONTROL}>
             <option value="">All levels</option>
             {levels.map((l) => (
@@ -150,7 +177,7 @@ export function JurisdictionsExplorer({ rows }: { rows: JurisdictionRow[] }) {
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Manual</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Manual</span>
           <select value={f.basis} onChange={(e) => set({ basis: e.target.value })} className={CONTROL}>
             <option value="">Any</option>
             <option value="own">Has its own manual</option>
@@ -159,7 +186,7 @@ export function JurisdictionsExplorer({ rows }: { rows: JurisdictionRow[] }) {
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Sort</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Sort</span>
           <select value={f.sort} onChange={(e) => set({ sort: e.target.value })} className={CONTROL}>
             <option value="name">Name</option>
             <option value="state">State</option>
@@ -180,7 +207,7 @@ export function JurisdictionsExplorer({ rows }: { rows: JurisdictionRow[] }) {
       </p>
 
       <div className="overflow-x-auto">
-        <table className="data-table">
+        <table className="data-table text-[15px]">
           <thead>
             <tr>
               <th>Jurisdiction</th>
@@ -195,7 +222,7 @@ export function JurisdictionsExplorer({ rows }: { rows: JurisdictionRow[] }) {
             {slice.map((r) => (
               <tr key={r.slug} className="align-top">
                 <td className="min-w-[12rem]">
-                  <Link href={`/${r.slug}/`} className="font-medium text-water-link hover:underline">{r.name}</Link>
+                  <Link href={`/${r.slug}/`} className="font-bold text-ink hover:text-water-link">{r.name}</Link>
                 </td>
                 <td className="whitespace-nowrap text-fg-secondary">{LEVEL[r.level] ?? r.level}</td>
                 <td className="whitespace-nowrap">{r.state ?? "—"}</td>
@@ -221,11 +248,11 @@ export function JurisdictionsExplorer({ rows }: { rows: JurisdictionRow[] }) {
 
       {pages > 1 && (
         <nav aria-label="Pages" className="flex items-center justify-between text-sm">
-          <button type="button" disabled={page <= 1} onClick={() => setF((x) => ({ ...x, page: page - 1 }))} className="h-10 rounded-md border border-edge-strong px-4 font-medium disabled:opacity-40">
+          <button type="button" disabled={page <= 1} onClick={() => setF((x) => ({ ...x, page: page - 1 }))} className="h-10 rounded-[10px] border border-edge-strong px-4 font-semibold disabled:opacity-40">
             ← Previous
           </button>
           <span className="text-fg-muted">Page {page} of {pages}</span>
-          <button type="button" disabled={page >= pages} onClick={() => setF((x) => ({ ...x, page: page + 1 }))} className="h-10 rounded-md border border-edge-strong px-4 font-medium disabled:opacity-40">
+          <button type="button" disabled={page >= pages} onClick={() => setF((x) => ({ ...x, page: page + 1 }))} className="h-10 rounded-[10px] border border-edge-strong px-4 font-semibold disabled:opacity-40">
             Next →
           </button>
         </nav>

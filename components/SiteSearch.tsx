@@ -114,6 +114,7 @@ export function SiteSearch({ variant = "header", autoFocus = false }: { variant?
       <label htmlFor={`${listId}-input`} className="sr-only">
         Search requirements, manuals and the model manual
       </label>
+      <div className={hero ? "flex gap-2.5" : undefined}>
       <input
         id={`${listId}-input`}
         ref={input}
@@ -121,7 +122,7 @@ export function SiteSearch({ variant = "header", autoFocus = false }: { variant?
         value={q}
         autoFocus={autoFocus}
         autoComplete="off"
-        placeholder={hero ? "Search requirements, places, clauses" : "Search  ( / )"}
+        placeholder={hero ? "Try “drawdown time Virginia”" : "Search  ( / )"}
         onChange={(e) => {
           setQ(e.target.value);
           setOpen(true);
@@ -149,15 +150,21 @@ export function SiteSearch({ variant = "header", autoFocus = false }: { variant?
         aria-activedescendant={active >= 0 ? `${listId}-${active}` : undefined}
         className={
           hero
-            ? "w-full rounded-md border border-edge-strong bg-surface px-4 py-3.5 text-base text-foreground placeholder:text-fg-faint focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30"
-            : "w-full rounded-md border border-edge bg-surface-muted px-3 py-1.5 text-sm text-foreground placeholder:text-fg-faint focus:border-water-link focus:bg-surface focus:outline-none focus:ring-2 focus:ring-water-link/30"
+            ? "h-14 w-full min-w-0 flex-1 rounded-xl border border-edge-strong bg-surface px-4 text-[17px] text-foreground placeholder:text-fg-faint focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30"
+            : "w-full rounded-[10px] border border-edge bg-surface-muted px-3 py-1.5 text-sm text-foreground placeholder:text-fg-faint focus:border-water-link focus:bg-surface focus:outline-none focus:ring-2 focus:ring-water-link/30"
         }
       />
+      {hero && (
+        <button type="button" onClick={submit} className="h-14 shrink-0 rounded-xl bg-water px-6 text-base font-semibold text-surface hover:bg-water-deep">
+          Search
+        </button>
+      )}
+      </div>
       {open && q.trim().length >= 2 && hits && (
         <ul
           id={listId}
           role="listbox"
-          className="absolute left-0 right-0 top-full z-50 mt-1 max-h-[70vh] overflow-auto rounded-md border border-edge-strong bg-surface py-1 text-sm"
+          className="absolute left-0 right-0 top-full z-50 mt-1 max-h-[70vh] overflow-auto rounded-xl border border-edge shadow-[0_8px_24px_rgba(16,42,67,0.12)] bg-surface py-1 text-sm"
         >
           {unavailable ? (
             <li className="px-3 py-2 text-fg-muted">Search is available on the published site.</li>

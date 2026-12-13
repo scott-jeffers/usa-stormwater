@@ -19,10 +19,10 @@ export default function ProgramsPage() {
   const topics = Object.entries(TOPICS) as [Topic, string][];
   const count = (t: Topic) => programs.filter((p) => p.topics.includes(t)).length;
   return (
-    <main className="w-read mx-auto space-y-10">
+    <main className="w-read space-y-10">
       <SearchMeta type="Resource" />
       <header className="space-y-3">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">Program results</h1>
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Program results</h1>
         <p className="text-base leading-relaxed text-fg-secondary">
           What other agencies have tried, what it cost and whether it worked: street sweeping, catch basin cleaning, trash control and
           the other programs a design manual doesn&rsquo;t cover. Each record starts with a two-line summary, then the numbers, then

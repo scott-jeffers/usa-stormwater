@@ -39,60 +39,64 @@ export default async function RequirementPage({ params }: { params: Promise<{ ke
   const own = values.filter((v) => v.basis === "own" || v.basis === "issuer");
 
   return (
-    <main className="w-data mx-auto space-y-8">
+    <main className="space-y-14">
       <SearchMeta type="Requirement" />
-      <nav aria-label="Breadcrumb" className="text-sm text-fg-muted">
-        <Link href="/requirements/" className="text-water-link hover:underline">Requirements</Link> <span aria-hidden>/</span> {c.group}
-      </nav>
-      <header className="w-read space-y-2">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">{c.label}</h1>
-        <p className="text-fg-secondary">{c.means}</p>
+      <header className="space-y-3.5">
+        <nav aria-label="Breadcrumb" className="text-sm text-fg-subtle">
+          <Link href="/requirements/">Requirements</Link> <span aria-hidden>/</span> {c.group}
+        </nav>
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">{c.label}</h1>
+        <p className="page-lead">{c.means}</p>
+        {s ? (
+          <section aria-label="Summary" className="!mt-8 grid grid-cols-2 gap-y-6 border-y border-edge py-6 lg:grid-cols-4">
+            {[
+              ["Most common", fmtValue(s.mode, c.unit), `${s.modeCount} of ${s.n} manuals`],
+              ["Median", fmtValue(s.median, c.unit), "each manual counted once"],
+              ["Range", fmtRange(s.min, s.max, c.unit), "lowest to highest"],
+              ["Coverage", `${s.n} manuals`, `in ${s.states} states`],
+            ].map(([k, v, sub], i) => (
+              <div key={k} className={`pr-6 ${i % 2 ? "border-l border-edge pl-6" : ""} ${i === 2 ? "lg:border-l lg:border-edge lg:pl-6" : ""}`}>
+                <div className="text-sm text-fg-subtle">{k}</div>
+                <div className="num mt-1 text-[1.75rem] font-extrabold leading-tight tracking-tight text-ink sm:text-[2.125rem]">{v}</div>
+                <div className="text-sm text-fg-subtle">{sub}</div>
+              </div>
+            ))}
+          </section>
+        ) : (
+          <p className="text-fg-muted">No manual with its own rules states this value yet.</p>
+        )}
       </header>
 
-      {s ? (
-        <section aria-label="Summary" className="grid gap-px overflow-hidden rounded-md border border-edge bg-edge sm:grid-cols-4">
-          {[
-            ["Most common", fmtValue(s.mode, c.unit), `${s.modeCount} of ${s.n} manuals`],
-            ["Median", fmtValue(s.median, c.unit), "each manual counted once"],
-            ["Range", fmtRange(s.min, s.max, c.unit), "lowest to highest"],
-            ["Coverage", `${s.n} manuals`, `${s.states} states`],
-          ].map(([k, v, sub]) => (
-            <div key={k} className="bg-surface p-4">
-              <div className="text-sm font-medium text-fg-muted">{k}</div>
-              <div className="num mt-1 text-2xl font-semibold text-ink">{v}</div>
-              <div className="text-xs text-fg-muted">{sub}</div>
-            </div>
-          ))}
-        </section>
-      ) : (
-        <p className="text-fg-muted">No manual with its own rules states this value yet.</p>
-      )}
-
       {clause && (
-        <section aria-labelledby="mm" className="w-read rounded-md border-l-4 border-water bg-surface p-4">
-          <h2 id="mm" className="text-sm font-semibold text-ink">
+        <section aria-labelledby="mm" className="panel-accent max-w-[54rem] space-y-2 px-7 py-6">
+          <h2 id="mm" className="text-base font-bold text-ink">
             Proposed in the model manual,{" "}
-            <Link href={`/manual/#${clauseId(clause.number)}`} className="text-water-link hover:underline">§{clause.number}{clause.title ? ` ${clause.title}` : ""}</Link>
+            <Link href={`/manual/#${clauseId(clause.number)}`} className="text-water-link underline decoration-1 underline-offset-2">§{clause.number}{clause.title ? ` ${clause.title}` : ""}</Link>
           </h2>
-          <p className="mt-1 text-sm text-fg-secondary">
+          <p className="leading-relaxed text-fg-secondary">
             {clause.tags.map((t) => <Chip key={t} kind={TAG_STYLE[t]!} label={t} />)}{" "}
             {clause.grade ? <Chip kind={GRADE_STYLE[clause.grade]!} label={clause.grade} title={GRADE_MEANING[clause.grade]} /> : null} {inline(clause.text)}
           </p>
         </section>
       )}
 
-      {own.length > 1 && (
-        <section aria-labelledby="dist" className="space-y-2">
-          <h2 id="dist" className="text-lg font-semibold text-ink">Distribution</h2>
-          <p className="text-sm text-fg-muted">One dot per manual, stacked at its value. The number over a column is how many manuals use that value; the most common is highlighted.</p>
-          <ValueStrip label={c.label} unit={c.unit} values={own.map((v) => ({ name: v.name, value: v.value }))} mode={s?.mode ?? null} />
-        </section>
-      )}
-
-      <section aria-labelledby="all" className="space-y-3">
-        <h2 id="all" className="text-lg font-semibold text-ink">Every value</h2>
-        <RequirementExplorer rows={values} unit={c.unit} byState={s?.byState ?? {}} criterionKey={c.key} />
-      </section>
+      <RequirementExplorer
+        rows={values}
+        unit={c.unit}
+        byState={s?.byState ?? {}}
+        criterionKey={c.key}
+        chart={
+          own.length > 1 ? (
+            <section aria-labelledby="dist" className="space-y-4">
+              <div className="space-y-1.5">
+                <h2 id="dist" className="text-[22px] font-bold text-ink">How the manuals compare</h2>
+                <p className="text-[15px] text-fg-subtle">One dot per manual, stacked at its value. The most common value is highlighted.</p>
+              </div>
+              <ValueStrip label={c.label} unit={c.unit} values={own.map((v) => ({ name: v.name, value: v.value }))} mode={s?.mode ?? null} />
+            </section>
+          ) : undefined
+        }
+      />
     </main>
   );
 }

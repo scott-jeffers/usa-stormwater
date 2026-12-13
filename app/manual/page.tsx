@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMeta } from "@/lib/site";
 import { loadManual, clauseId } from "@/lib/manual/parse";
-import { Chip, GRADE_MEANING, ManualBlock } from "@/components/ManualText";
+import { GRADE_MEANING, ManualBlock } from "@/components/ManualText";
 import { ManualTools } from "@/components/ManualTools";
 import { SearchMeta } from "@/components/SiteSearch";
 
@@ -14,21 +14,21 @@ export const metadata: Metadata = pageMeta(
   "A complete draft model stormwater design manual for U.S. states, with every number tagged by how strong its evidence is."
 );
 
-const GRADE_KIND: Record<string, string> = { E1: "status-strong", E2: "status-good", E3: "status-neutral", E0: "status-placeholder" };
+const GRADE_BAR: Record<string, string> = { E1: "#0b5c73", E2: "#1e8aa5", E3: "#9dd3e0", E0: "#c9d3dc" };
 
 export default function ManualPage() {
   const graded = manual.clauses.filter((c) => c.grade);
   const counts = (["E1", "E2", "E3", "E0"] as const).map((g) => ({ g, n: graded.filter((c) => c.grade === g).length }));
   const open = manual.clauses.filter((c) => c.tags.includes("Open"));
   return (
-    <main className="mx-auto max-w-6xl lg:grid lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-10">
+    <main className="lg:grid lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-16">
       <nav aria-label="Contents" className="no-print hidden lg:block">
-        <div className="sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto pb-6 text-sm">
-          <p className="mb-2 text-sm font-semibold text-ink">Contents</p>
-          <ol className="space-y-1">
+        <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pb-6 text-sm">
+          <p className="mb-2 px-2.5 text-sm font-semibold text-fg-subtle">Contents</p>
+          <ol className="space-y-0.5">
             {manual.sections.map((s) => (
               <li key={s.id}>
-                <a href={`#${s.id}`} className="block rounded px-2 py-1 text-fg-secondary hover:bg-surface-muted hover:text-foreground">
+                <a href={`#${s.id}`} className="block rounded-lg px-2.5 py-1.5 leading-snug text-fg-secondary hover:bg-surface-muted hover:text-ink">
                   {s.number ? <span className="mr-1.5 tabular-nums text-fg-faint">{s.number}</span> : null}
                   {s.title}
                 </a>
@@ -38,23 +38,35 @@ export default function ManualPage() {
         </div>
       </nav>
 
-      <article className="manual max-w-3xl">
+      <article className="manual max-w-[48rem]">
         <SearchMeta type="Model manual" />
-        <header className="border-b border-edge-strong pb-6">
-          <p className="draft-marker">{manual.version} · {manual.status}</p>
-          <h1 className="mt-3 text-3xl font-semibold tracking-tight text-ink sm:text-4xl">{manual.title}</h1>
-          <p className="mt-2 text-fg-secondary">
-            {manual.date} · {manual.clauses.length} numbered provisions · {open.length} open questions
+        <header className="border-b border-edge-strong pb-8">
+          <p className="status-chip status-open">{manual.version}, {manual.status.replace(/\.$/, "")}</p>
+          <h1 className="mt-4 text-4xl sm:text-5xl lg:text-[3.25rem]">{manual.title}</h1>
+          <p className="page-lead mt-3">
+            A complete draft that a state could adopt by reference. Every number is a proposal for committee review, and each one says how much
+            evidence from real manuals stands behind it.
           </p>
-          <dl className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-            {counts.map(({ g, n }) => (
-              <div key={g} className="rounded-md border border-edge bg-surface px-3 py-2">
-                <dt><Chip kind={GRADE_KIND[g]!} label={g} /></dt>
-                <dd className="mt-1 text-2xl font-semibold tabular-nums text-foreground">{n}</dd>
-                <dd className="text-xs text-fg-muted">{GRADE_MEANING[g]}</dd>
-              </div>
-            ))}
-          </dl>
+          <p className="mt-2 text-sm text-fg-subtle">
+            Dated {manual.date}. {manual.clauses.length} numbered provisions, {open.length} open questions.
+          </p>
+          <section aria-label="Evidence behind the provisions" className="panel mt-7 space-y-3.5 p-6">
+            <h2 className="text-base font-bold text-ink">How well each of the {graded.length} graded provisions is backed</h2>
+            <div className="flex h-3.5 gap-0.5 overflow-hidden rounded-full" aria-hidden>
+              {counts.map(({ g, n }) => (
+                <span key={g} style={{ flex: n, background: GRADE_BAR[g] }} />
+              ))}
+            </div>
+            <dl className="grid gap-x-6 gap-y-2 text-sm sm:grid-cols-2">
+              {counts.map(({ g, n }) => (
+                <div key={g} className="flex items-baseline gap-2.5">
+                  <span className="inline-block h-2.5 w-2.5 shrink-0 rounded-[3px]" style={{ background: GRADE_BAR[g] }} aria-hidden />
+                  <dt className="font-bold text-ink">{g}</dt>
+                  <dd className="text-fg-secondary">{GRADE_MEANING[g]} <span className="num text-fg-subtle">{n}</span></dd>
+                </div>
+              ))}
+            </dl>
+          </section>
           <p className="mt-3 text-sm text-fg-secondary">
             E0 provisions are common engineering practice that the atlas has not yet measured in state manuals. They keep the draft complete, and each will be graded as the atlas adds the matching requirement.
           </p>
@@ -82,8 +94,8 @@ export default function ManualPage() {
         </header>
 
         {manual.sections.map((s) => (
-          <section key={s.id} id={s.id} className="scroll-mt-20 border-b border-edge py-8 last:border-0">
-            <h2 className="text-2xl font-semibold text-ink">
+          <section key={s.id} id={s.id} className="scroll-mt-24 border-b border-edge py-10 last:border-0">
+            <h2 className="text-[1.75rem] font-extrabold tracking-tight text-ink">
               {s.number ? <span className="mr-2 tabular-nums text-fg-faint">{s.number}</span> : null}
               {s.title}
             </h2>

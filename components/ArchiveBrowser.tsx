@@ -42,12 +42,12 @@ export function ArchiveBrowser({ practices, manuals, mode }: { practices: Record
   }, [rows, practice, state, kind, q, bySlug, mode]);
 
   const kinds = mode === "drawings" ? ["section", "plan", "profile", "detail", "schematic"] : ["worked_example", "sample_plan", "checklist"];
-  const sel = "rounded-md border border-edge-strong bg-surface px-2 py-1.5";
+  const sel = "rounded-[10px] border border-edge-strong bg-surface px-2 py-1.5";
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-end gap-3 text-sm">
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Practice</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Practice</span>
           <select value={practice} onChange={(e) => { setPractice(e.target.value); setLimit(60); }} className={sel}>
             <option value="">All practices</option>
             {Object.entries(practices).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
@@ -55,21 +55,21 @@ export function ArchiveBrowser({ practices, manuals, mode }: { practices: Record
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Type</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Type</span>
           <select value={kind} onChange={(e) => { setKind(e.target.value); setLimit(60); }} className={sel}>
             <option value="">All types</option>
             {kinds.map((k) => <option key={k} value={k}>{KIND_LABEL[k] ?? k[0]!.toUpperCase() + k.slice(1)}</option>)}
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">State</span>
+          <span className="text-[13px] font-medium text-fg-subtle">State</span>
           <select value={state} onChange={(e) => { setState(e.target.value); setLimit(60); }} className={sel}>
             <option value="">All states</option>
             {states.map((s) => <option key={s} value={s}>{s}</option>)}
           </select>
         </label>
         <label className="flex min-w-[12rem] flex-1 flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Search titles</span>
+          <span className="text-[13px] font-medium text-fg-subtle">Search titles</span>
           <input value={q} onChange={(e) => { setQ(e.target.value); setLimit(60); }} placeholder="e.g. outlet, planter, skimmer" className={sel} />
         </label>
         <span className="pb-1.5 text-fg-muted" aria-live="polite">{rows ? `${shown.length} found` : "Loading…"}</span>
@@ -101,7 +101,7 @@ export function ArchiveBrowser({ practices, manuals, mode }: { practices: Record
         })}
       </ul>
       {shown.length > limit && (
-        <button type="button" onClick={() => setLimit((l) => l + 120)} className="rounded-md border border-edge-strong bg-surface px-3 py-1.5 text-sm font-medium text-water-link hover:bg-surface-muted">
+        <button type="button" onClick={() => setLimit((l) => l + 120)} className="rounded-[10px] border border-edge-strong bg-surface px-3 py-1.5 text-sm font-medium text-water-link hover:bg-surface-muted">
           Show more ({shown.length - limit} left)
         </button>
       )}

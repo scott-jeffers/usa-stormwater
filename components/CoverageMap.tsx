@@ -13,20 +13,20 @@ import { FIPS_TO_STATE_CODE, STATE_CODE_TO_NAME } from "@/lib/usStates";
 const GEO_URL = "/geo/states-10m.json";
 
 const MAP_FILLS_LIGHT = {
-  empty: "#e8eef2",
-  one: "#a5d4de",
-  few: "#5ab8c5",
-  many: "#0e7490",
-  selected: "#0b1c2c",
-  hover: "#155e75",
-  pressed: "#0b1c2c",
+  empty: "#eef1f4",
+  one: "#dcebf0",
+  few: "#c6e1e9",
+  many: "#a9d2de",
+  selected: "#0b5c73",
+  hover: "#5bb2c7",
+  pressed: "#0b5c73",
   stroke: "#ffffff",
-  city: "#0f766e",
-  citySelected: "#0b1c2c",
-  county: "#0369a1",
-  countySelected: "#0b1c2c",
-  district: "#6366f1",
-  districtSelected: "#0b1c2c",
+  city: "#0e7490",
+  citySelected: "#102a43",
+  county: "#102a43",
+  countySelected: "#0e7490",
+  district: "#e0a82e",
+  districtSelected: "#102a43",
   markerHalo: "#ffffff",
 };
 
@@ -118,8 +118,8 @@ export function CoverageMap({
   const MAP_FILLS = dark ? MAP_FILLS_DARK : MAP_FILLS_LIGHT;
 
   return (
-    <div className="rounded-md border border-edge bg-surface p-3 sm:p-4">
-      <p className="mb-2 text-xs text-fg-muted">
+    <div>
+      <p className="mb-2 text-[13px] text-fg-subtle">
         Click a state to filter the list. Click a pin (city, county, or district)
         to open that manual. The map stays at national scale.
       </p>
@@ -268,7 +268,7 @@ export function CoverageMap({
         })}
       </ComposableMap>
 
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-fg-muted">
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[13px] text-fg-subtle">
         <div className="flex flex-wrap items-center gap-3">
           <span className="flex items-center gap-1">
             <span
@@ -310,7 +310,7 @@ export function CoverageMap({
           <button
             type="button"
             onClick={() => onSelectState(null)}
-            className="inline-flex h-9 shrink-0 items-center justify-center rounded-md border border-water/30 bg-surface px-3.5 text-sm font-medium text-water-link transition-colors hover:border-water hover:bg-mist hover:text-water-deep focus:outline-none focus:ring-2 focus:ring-water/20"
+            className="inline-flex h-9 shrink-0 items-center justify-center rounded-[10px] border border-water/30 bg-surface px-3.5 text-sm font-medium text-water-link transition-colors hover:border-water hover:bg-mist hover:text-water-deep focus:outline-none focus:ring-2 focus:ring-water/20"
           >
             Clear map selection
           </button>

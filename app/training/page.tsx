@@ -57,7 +57,7 @@ export default function TrainingPage() {
     <main className="w-data mx-auto space-y-10">
       <SearchMeta type="Resource" />
       <header className="w-read space-y-3">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">Training and certification</h1>
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Training and certification</h1>
         <p className="text-fg-secondary">
           Who needs a credential to inspect a construction site, write a SWPPP or act as the responsible person on site, state by state. Each answer quotes the state&rsquo;s
           construction general permit or statute and links to it.{" "}

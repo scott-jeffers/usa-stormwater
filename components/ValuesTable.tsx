@@ -78,14 +78,14 @@ export function ValuesTable({ fields }: { fields: Array<{ key: string; label: st
     <div className="space-y-3">
       <div className="flex flex-wrap items-end gap-3 text-sm">
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">Field</span>
-          <select value={field} onChange={(e) => setField(e.target.value)} className="rounded-md border border-edge-strong bg-surface px-2 py-1.5">
+          <span className="text-[13px] font-medium text-fg-subtle">Field</span>
+          <select value={field} onChange={(e) => setField(e.target.value)} className="rounded-[10px] border border-edge-strong bg-surface px-2 py-1.5">
             {fields.map((f) => <option key={f.key} value={f.key}>{f.label}</option>)}
           </select>
         </label>
         <label className="flex flex-col gap-1">
-          <span className="text-xs font-medium text-fg-muted">State</span>
-          <select value={state} onChange={(e) => setState(e.target.value)} className="rounded-md border border-edge-strong bg-surface px-2 py-1.5">
+          <span className="text-[13px] font-medium text-fg-subtle">State</span>
+          <select value={state} onChange={(e) => setState(e.target.value)} className="rounded-[10px] border border-edge-strong bg-surface px-2 py-1.5">
             <option value="">All states</option>
             {states.map((s) => <option key={s} value={s}>{s}</option>)}
           </select>

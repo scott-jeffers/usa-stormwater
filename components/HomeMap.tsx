@@ -22,7 +22,7 @@ export type MapLayer = {
   note: string;
 };
 
-const RAMP = ["#bfe3ea", "#86c7d4", "#45a8ba", "#1a8296", "#0c5568"];
+const RAMP = ["#d5eef3", "#9dd3e0", "#5bb2c7", "#1e8aa5", "#0b5c73"];
 const NONE = "var(--edge)";
 
 function fmt(v: number, unit: string) {
@@ -54,7 +54,7 @@ function classes(vals: number[]) {
   return { color, legend: lo.map((v, i) => ({ v, label: i === lo.length - 1 ? "≥" : null })) };
 }
 
-export function HomeMap({ layers }: { layers: MapLayer[] }) {
+export function HomeMap({ layers, aside }: { layers: MapLayer[]; aside?: React.ReactNode }) {
   const router = useRouter();
   const [k, setK] = useState(layers[0]!.key);
   const [hover, setHover] = useState<string | null>(null);
@@ -67,10 +67,10 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
   const shown = hover && layer.byState[hover] !== undefined ? hover : null;
 
   return (
-    <section aria-labelledby="map-h" className="space-y-3">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <h2 id="map-h" className="text-base font-semibold text-ink">{layer.title}</h2>
-        <div role="group" aria-label="Map layer" className="flex max-w-full gap-0.5 overflow-x-auto rounded-md border border-edge bg-surface p-1 text-[13px]">
+    <section aria-labelledby="map-h" className="panel space-y-6 p-5 sm:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <h2 id="map-h" className="text-[22px] font-bold text-ink">{layer.title}</h2>
+        <div role="group" aria-label="Map layer" className="flex max-w-full gap-1 overflow-x-auto rounded-xl bg-[#e9eef2] p-1 text-sm dark:bg-surface">
           {layers.map((l) => (
             <button
               key={l.key}
@@ -80,7 +80,7 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
                 setK(l.key);
                 setHover(null);
               }}
-              className={`shrink-0 whitespace-nowrap rounded px-2 py-1.5 font-medium ${l.key === k ? "bg-water-link text-surface" : "text-fg-secondary hover:bg-surface-muted hover:text-ink"}`}
+              className={`h-9 shrink-0 whitespace-nowrap rounded-[9px] px-3.5 ${l.key === k ? "bg-surface font-semibold text-ink shadow-[0_1px_2px_rgba(16,42,67,0.12)] dark:bg-surface-muted" : "font-medium text-fg-secondary hover:text-ink"}`}
             >
               {l.tab}
             </button>
@@ -88,8 +88,9 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
         </div>
       </div>
 
-      <div className="overflow-hidden rounded-md border border-edge bg-surface">
-        <div aria-live="polite" className="flex h-10 items-center gap-3 border-b border-edge px-4 text-sm">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+      <div className="min-w-0 space-y-3">
+        <div aria-live="polite" className="flex h-9 items-center gap-3 text-sm">
           {shown ? (
             <>
               <span className="font-semibold text-ink">{STATE_CODE_TO_NAME[shown]}</span>
@@ -156,18 +157,16 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
           </Geographies>
         </ComposableMap>
 
-      </div>
-
-      <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-fg-muted">
+      <div className="flex flex-wrap items-center justify-between gap-3 text-[13px] text-fg-subtle">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           {cls.legend.map((b, i) => (
             <span key={i} className="flex items-center gap-1">
-              <span className="inline-block h-3 w-4 rounded-sm" style={{ background: cls.color(b.v) }} />
+              <span className="inline-block h-3.5 w-3.5 rounded" style={{ background: cls.color(b.v) }} />
               <span className="num">{b.label ? `${b.label} ` : ""}{f(b.v)}</span>
             </span>
           ))}
           <span className="flex items-center gap-1">
-            <span className="inline-block h-3 w-4 rounded-sm border border-edge" style={{ background: NONE }} /> none yet
+            <span className="inline-block h-3.5 w-3.5 rounded border border-edge-strong" style={{ background: NONE }} /> none yet
           </span>
         </div>
         <span>
@@ -176,6 +175,9 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
             {layer.unit === "count" ? "All jurisdictions" : "Every value"}
           </Link>
         </span>
+      </div>
+      </div>
+      {aside && <div className="min-w-0">{aside}</div>}
       </div>
     </section>
   );

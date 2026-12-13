@@ -37,13 +37,13 @@ export default function AboutPage() {
   const qa = qaTotals();
   const coverage = buildCoverageReport().summary;
   return (
-    <main className="mx-auto max-w-3xl space-y-12">
+    <main className="max-w-3xl space-y-12">
       <SearchMeta type="Resource" />
       <header className="space-y-3">
         <p className="text-sm text-fg-muted">
           <Link href="/resources/" className="text-water-link hover:underline">Resources</Link>
         </p>
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">
           About Stormwater Atlas
         </h1>
         <p className="text-base leading-relaxed text-fg-secondary">
@@ -168,7 +168,7 @@ export default function AboutPage() {
       </Section>
 
       <Section title="Endpoints">
-        <div className="overflow-x-auto rounded-md border border-edge bg-surface">
+        <div className="overflow-x-auto rounded-[10px] border border-edge bg-surface">
           <table className="w-full min-w-[520px] text-left text-sm">
             <thead className="border-b border-edge bg-surface-muted/80 text-xs font-semibold text-fg-muted">
               <tr>
@@ -250,7 +250,7 @@ export default function AboutPage() {
         <p className="mt-3 text-sm text-fg-muted">
           Suggested attribution line (project only):
         </p>
-        <blockquote className="mt-2 rounded-md border border-edge bg-mist/40 px-4 py-3 text-sm italic text-fg-secondary">
+        <blockquote className="mt-2 rounded-[10px] border border-edge bg-mist/40 px-4 py-3 text-sm italic text-fg-secondary">
           Stormwater Atlas — national index of stormwater design manual criteria
           with cited excerpts.{" "}
           <a href={BASE} className="text-water-link not-italic hover:underline">
@@ -260,7 +260,7 @@ export default function AboutPage() {
         <p className="mt-3 text-sm text-fg-muted">
           Suggested blurb for resource pages:
         </p>
-        <blockquote className="mt-2 rounded-md border border-edge bg-mist/40 px-4 py-3 text-sm text-fg-secondary">
+        <blockquote className="mt-2 rounded-[10px] border border-edge bg-mist/40 px-4 py-3 text-sm text-fg-secondary">
           <a href={BASE} className="font-medium text-water-link hover:underline">
             Stormwater Atlas
           </a>{" "}
@@ -500,7 +500,7 @@ function EndpointRow({ path, desc }: { path: string; desc: string }) {
 
 function CodeBlock({ children }: { children: string }) {
   return (
-    <pre className="mt-2 overflow-x-auto rounded-md border border-edge bg-code px-4 py-3 text-xs leading-relaxed text-code-fg sm:text-sm">
+    <pre className="mt-2 overflow-x-auto rounded-[10px] border border-edge bg-code px-4 py-3 text-xs leading-relaxed text-code-fg sm:text-sm">
       <code>{children}</code>
     </pre>
   );

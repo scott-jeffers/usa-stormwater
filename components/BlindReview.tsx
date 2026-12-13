@@ -133,7 +133,7 @@ export function BlindReview({ reviewKey }: { reviewKey: string }) {
         <div className="h-2 overflow-hidden rounded-full bg-surface-muted" role="progressbar" aria-label="Blind check progress" aria-valuemin={0} aria-valuemax={ITEMS.length} aria-valuenow={submitted}>
           <div className="h-full bg-water transition-all" style={{ width: `${(submitted / ITEMS.length) * 100}%` }} />
         </div>
-        <div className="rounded-md bg-surface-muted px-4 py-3 text-sm text-fg-secondary">
+        <div className="rounded-[10px] bg-surface-muted px-4 py-3 text-sm text-fg-secondary">
           <p className="font-medium text-foreground">How this check works</p>
           <p className="mt-1">
             For each item, find the requirement in the manual yourself and record the number before you see what the AI extracted. Your blind answer locks when you submit; then the extracted value is shown and you give a verdict on it, as in the 100-value check. Please do not open the Atlas record or the dataset for these items until you have submitted them, and do not compare notes with the other reviewer until you have both finished. Their answers stay hidden until you both have done all {ITEMS.length}.
@@ -319,7 +319,7 @@ function BlindCard({
     }
   };
 
-  const input = "h-10 w-full rounded-md border border-edge-strong bg-background px-3 text-foreground";
+  const input = "h-10 w-full rounded-[10px] border border-edge-strong bg-background px-3 text-foreground";
   const res = answer && reveal ? outcome(answer, reveal) : null;
 
   return (
@@ -343,12 +343,12 @@ function BlindCard({
           <span className="font-medium">Find: </span>
           {REQUIREMENT[item.param] ?? item.param}
         </p>
-        <a href={item.pdf_url} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center rounded-md border border-edge-strong px-3 text-sm font-medium text-water-link hover:bg-surface-muted">
+        <a href={item.pdf_url} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center rounded-[10px] border border-edge-strong px-3 text-sm font-medium text-water-link hover:bg-surface-muted">
           Open PDF{/^\d+$/.test(item.pdf_page) ? ` at page ${item.pdf_page}` : ""} ↗
         </a>
 
         {!answer ? (
-          <div className="space-y-3 rounded-md border border-edge p-4">
+          <div className="space-y-3 rounded-[10px] border border-edge p-4">
             <div className="flex flex-wrap gap-4 text-sm">
               <label className="inline-flex items-center gap-2">
                 <input type="radio" checked={found} onChange={() => setFound(true)} /> I found it
@@ -383,10 +383,10 @@ function BlindCard({
             ) : null}
             <label className="block space-y-1 text-sm">
               <span className="font-medium text-foreground">Notes</span>
-              <textarea value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={2000} rows={2} className="w-full rounded-md border border-edge-strong bg-background px-3 py-2 text-foreground" />
+              <textarea value={notes} onChange={(e) => setNotes(e.target.value)} maxLength={2000} rows={2} className="w-full rounded-[10px] border border-edge-strong bg-background px-3 py-2 text-foreground" />
             </label>
             <div className="flex flex-wrap items-center gap-3">
-              <button type="button" onClick={() => void submitBlind()} disabled={!canSubmit} className="h-10 rounded-md bg-ink px-5 text-sm font-medium text-background disabled:opacity-40">
+              <button type="button" onClick={() => void submitBlind()} disabled={!canSubmit} className="h-10 rounded-[10px] bg-ink px-5 text-sm font-medium text-background disabled:opacity-40">
                 {busy ? "Submitting…" : "Submit and show the AI value"}
               </button>
               <span className="text-xs text-fg-muted">Your answer locks when you submit.</span>
@@ -394,7 +394,7 @@ function BlindCard({
           </div>
         ) : (
           <div className="space-y-4">
-            <div className="rounded-md bg-surface-muted px-4 py-3 text-sm">
+            <div className="rounded-[10px] bg-surface-muted px-4 py-3 text-sm">
               <p className="font-medium text-foreground">Your blind answer (locked)</p>
               <p className="mt-1 text-foreground">
                 {answer.found ? `${answer.value} ${item.unit}, ${answer.kind ? KIND_LABEL[answer.kind].toLowerCase() : ""}` : "Not stated in the manual"}
@@ -433,7 +433,7 @@ function BlindCard({
                     type="button"
                     aria-pressed={verdict === v}
                     onClick={() => setVerdict(v)}
-                    className={`h-11 rounded-md border text-sm font-medium transition-colors ${verdict === v ? `${DOT[v]} border-transparent` : "border-edge-strong bg-background text-foreground hover:bg-surface-muted"}`}
+                    className={`h-11 rounded-[10px] border text-sm font-medium transition-colors ${verdict === v ? `${DOT[v]} border-transparent` : "border-edge-strong bg-background text-foreground hover:bg-surface-muted"}`}
                   >
                     {VERDICT_LABEL[v]}
                   </button>
@@ -443,19 +443,19 @@ function BlindCard({
             </fieldset>
             <label className="block space-y-1 text-sm">
               <span className="font-medium text-foreground">Verdict notes</span>
-              <textarea value={verdictNotes} onChange={(e) => setVerdictNotes(e.target.value)} maxLength={2000} rows={2} className="w-full rounded-md border border-edge-strong bg-background px-3 py-2 text-foreground" />
+              <textarea value={verdictNotes} onChange={(e) => setVerdictNotes(e.target.value)} maxLength={2000} rows={2} className="w-full rounded-[10px] border border-edge-strong bg-background px-3 py-2 text-foreground" />
             </label>
-            <button type="button" onClick={() => void submitVerdict()} disabled={!verdict || busy} className="h-10 rounded-md bg-ink px-5 text-sm font-medium text-background disabled:opacity-40">
+            <button type="button" onClick={() => void submitVerdict()} disabled={!verdict || busy} className="h-10 rounded-[10px] bg-ink px-5 text-sm font-medium text-background disabled:opacity-40">
               {busy ? "Saving…" : answer.verdict ? "Update verdict and next" : "Save verdict and next"}
             </button>
           </div>
         )}
 
         <div className="flex flex-wrap items-center gap-3">
-          <button type="button" onClick={() => onStep(-1)} disabled={index === 0} className="h-9 rounded-md border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
+          <button type="button" onClick={() => onStep(-1)} disabled={index === 0} className="h-9 rounded-[10px] border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
             ← Previous
           </button>
-          <button type="button" onClick={() => onStep(1)} disabled={index === ITEMS.length - 1} className="h-9 rounded-md border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
+          <button type="button" onClick={() => onStep(1)} disabled={index === ITEMS.length - 1} className="h-9 rounded-[10px] border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
             Next →
           </button>
           {error ? <span className="text-sm font-medium text-rose-600 dark:text-rose-400">{error}</span> : null}

@@ -43,7 +43,7 @@ export function SearchResults() {
           autoFocus
           onChange={(e) => setQ(e.target.value)}
           placeholder="Requirement, place, practice or clause"
-          className="w-full rounded-md border border-edge-strong bg-surface px-4 py-3 text-base focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30"
+          className="w-full rounded-[10px] border border-edge-strong bg-surface px-4 py-3 text-base focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30"
         />
       </form>
       {hits && (
@@ -57,7 +57,7 @@ export function SearchResults() {
                 onClick={() => setType(t)}
                 aria-pressed={type === t}
                 disabled={n === 0}
-                className={`rounded-md border px-3 py-1.5 ${type === t ? "border-water-link bg-surface font-semibold text-foreground" : "border-edge text-fg-secondary"} disabled:opacity-40`}
+                className={`rounded-[10px] border px-3 py-1.5 ${type === t ? "border-water-link bg-surface font-semibold text-foreground" : "border-edge text-fg-secondary"} disabled:opacity-40`}
               >
                 {t} <span className="text-fg-faint">{n}</span>
               </button>

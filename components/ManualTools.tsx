@@ -31,18 +31,18 @@ export function ManualTools({ clauses }: { clauses: ClauseIndex[] }) {
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder="Find a clause: number (6.1) or words (drawdown)"
-            className="h-10 w-full rounded-md border border-edge-strong bg-surface px-3 text-sm focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30"
+            className="h-10 w-full rounded-[10px] border border-edge-strong bg-surface px-3 text-sm focus:border-water-link focus:outline-none focus:ring-2 focus:ring-water-link/30"
           />
         </label>
-        <a href="/downloads/model-manual.pdf" download className="h-10 rounded-md bg-water-link px-4 text-sm font-medium leading-10 text-white hover:opacity-90">
+        <a href="/downloads/model-manual.pdf" download className="h-10 rounded-[10px] bg-water px-4 text-sm font-semibold leading-10 text-surface hover:bg-water-deep">
           Download PDF
         </a>
-        <Link href="/manual/print/" className="h-10 rounded-md border border-edge-strong px-4 text-sm font-medium leading-10 text-foreground hover:bg-surface-muted">
+        <Link href="/manual/print/" className="h-10 rounded-[10px] border border-edge-strong px-4 text-sm font-semibold leading-10 text-ink hover:border-water hover:text-water-link">
           Print edition
         </Link>
       </div>
       {q.trim().length >= 2 && (
-        <ul className="divide-y divide-edge rounded-md border border-edge bg-surface text-sm" aria-live="polite">
+        <ul className="divide-y divide-edge rounded-[10px] border border-edge bg-surface text-sm" aria-live="polite">
           {hits.length === 0 ? (
             <li className="px-3 py-2 text-fg-muted">No clause matches.</li>
           ) : (

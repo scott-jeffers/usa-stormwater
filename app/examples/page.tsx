@@ -24,7 +24,7 @@ export default function ExamplesPage() {
     <main className="w-data mx-auto space-y-8">
       <SearchMeta type="Resource" />
       <header className="max-w-3xl space-y-3">
-        <h1 className="text-3xl font-semibold tracking-tight text-ink">Worked examples and sample plans</h1>
+        <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Worked examples and sample plans</h1>
         <p className="text-base leading-relaxed text-fg-secondary">
           {counts.examples.toLocaleString()} worked design examples and {(counts.plans + plans.length).toLocaleString()} sample plans and plan-review checklists from U.S.
           stormwater manuals, sorted by practice and topic. Each opens the source PDF at its page. Standard details and drawings are in the{" "}
