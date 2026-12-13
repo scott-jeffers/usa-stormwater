@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
-import { STATE_CODE_TO_NAME } from "@/lib/usStates";
-import { TileMap, type Tile } from "@/components/TileMap";
+import { useRouter } from "next/navigation";
+import { useMemo, useRef, useState } from "react";
+import { ComposableMap, Geographies, Geography } from "react-simple-maps";
+import { FIPS_TO_STATE_CODE, STATE_CODE_TO_NAME } from "@/lib/usStates";
 
 export type MapLayer = {
   key: string;
@@ -21,7 +22,8 @@ export type MapLayer = {
   note: string;
 };
 
-const RAMP = ["#bfe3ea", "#86c7d4", "#45a8ba", "#17788b", "#0c5568"];
+const RAMP = ["#bfe3ea", "#86c7d4", "#45a8ba", "#1a8296", "#0c5568"];
+const NONE = "var(--edge)";
 
 function fmt(v: number, unit: string) {
   const n = Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100);
@@ -30,17 +32,6 @@ function fmt(v: number, unit: string) {
   if (unit === "%") return `${n}%`;
   if (unit === "cf/acre") return `${Number(n).toLocaleString("en-US")} cf/acre`;
   return `${n} ${unit}`;
-}
-
-/** Value as printed on a tile: short units, no "manuals". */
-function short(v: number, unit: string) {
-  const n = Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100);
-  if (unit === "count") return n;
-  const u: Record<string, string> = { hours: "h", days: "d", inches: "in", feet: "ft", minutes: "min" };
-  if (unit === "ratio") return `${n}:1`;
-  if (unit === "%") return `${n}%`;
-  if (unit === "cf/acre") return Number(n).toLocaleString("en-US");
-  return `${n} ${u[unit] ?? unit}`;
 }
 
 /** Colour classes: one per distinct value when there are few, otherwise quantiles. */
@@ -64,19 +55,16 @@ function classes(vals: number[]) {
 }
 
 export function HomeMap({ layers }: { layers: MapLayer[] }) {
+  const router = useRouter();
   const [k, setK] = useState(layers[0]!.key);
   const [hover, setHover] = useState<string | null>(null);
+  // On touch screens the first tap previews a state and the second opens it.
+  const touch = useRef<{ code: string; wasShown: boolean } | null>(null);
   const layer = layers.find((l) => l.key === k)!;
   const cls = useMemo(() => classes(Object.values(layer.byState)), [layer]);
   const f = (v: number) => fmt(v, layer.unit);
+  const open = (code: string) => router.push(layer.stateHref.replace("{state}", code));
   const shown = hover && layer.byState[hover] !== undefined ? hover : null;
-  const tiles = useMemo(() => {
-    const out: Record<string, Tile> = {};
-    for (const [code, v] of Object.entries(layer.byState)) {
-      out[code] = { fill: cls.color(v), value: short(v, layer.unit), label: layer.unit === "count" ? fmt(v, "count") : `${fmt(v, layer.unit)}, median of ${layer.nByState[code] ?? 0} manuals` };
-    }
-    return out;
-  }, [layer, cls]);
 
   return (
     <section aria-labelledby="map-h" className="space-y-3">
@@ -114,12 +102,59 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
           ) : hover ? (
             <span className="text-fg-muted">{STATE_CODE_TO_NAME[hover]}: no value read yet</span>
           ) : (
-            <span className="text-fg-muted">Select a state to open it</span>
+            <span className="text-fg-muted">Point at or tap a state</span>
           )}
         </div>
-        <div className="p-3 sm:p-4">
-          <TileMap tiles={tiles} ariaLabel={`${layer.title}. Select a state to open it.`} hrefFor={(code) => layer.stateHref.replace("{state}", code)} onHover={setHover} />
-        </div>
+        <ComposableMap projection="geoAlbersUsa" width={960} height={540} className="h-auto w-full" aria-label={`${layer.title}. Select a state to open it.`}>
+          <Geographies geography="/geo/states-10m.json">
+            {({ geographies }) =>
+              geographies.map((geo) => {
+                const code = FIPS_TO_STATE_CODE[String(geo.id).padStart(2, "0")];
+                const v = code ? layer.byState[code] : undefined;
+                const has = !!code && v !== undefined;
+                const name = code ? STATE_CODE_TO_NAME[code] : geo.properties.name;
+                const fill = has ? cls.color(v!) : NONE;
+                const on = has && hover === code;
+                return (
+                  <Geography
+                    key={geo.rsmKey}
+                    geography={geo}
+                    tabIndex={has ? 0 : -1}
+                    role={has ? "link" : undefined}
+                    aria-label={has ? `${name}: ${f(v!)}` : undefined}
+                    onMouseEnter={() => code && setHover(code)}
+                    onMouseLeave={() => setHover((h) => (h === code ? null : h))}
+                    onFocus={() => code && setHover(code)}
+                    onBlur={() => setHover((h) => (h === code ? null : h))}
+                    onPointerDown={(e) => {
+                      touch.current = e.pointerType === "touch" && code ? { code, wasShown: hover === code } : null;
+                    }}
+                    onClick={() => {
+                      if (!has) return;
+                      const t = touch.current;
+                      if (t && t.code === code && !t.wasShown) {
+                        setHover(code!);
+                        return;
+                      }
+                      open(code!);
+                    }}
+                    onKeyDown={(e) => {
+                      if (has && (e.key === "Enter" || e.key === " ")) {
+                        e.preventDefault();
+                        open(code!);
+                      }
+                    }}
+                    style={{
+                      default: { fill, stroke: on ? "var(--foreground)" : "var(--surface)", strokeWidth: on ? 1.75 : 0.75, outline: "none", cursor: has ? "pointer" : "default", transition: "fill 250ms" },
+                      hover: { fill, stroke: has ? "var(--foreground)" : "var(--surface)", strokeWidth: has ? 1.75 : 0.75, outline: "none" },
+                      pressed: { fill, stroke: "var(--foreground)", strokeWidth: 2, outline: "none" },
+                    }}
+                  />
+                );
+              })
+            }
+          </Geographies>
+        </ComposableMap>
 
       </div>
 
@@ -132,7 +167,7 @@ export function HomeMap({ layers }: { layers: MapLayer[] }) {
             </span>
           ))}
           <span className="flex items-center gap-1">
-            <span className="inline-block h-3 w-4 rounded-sm border border-edge bg-surface-muted" /> none yet
+            <span className="inline-block h-3 w-4 rounded-sm border border-edge" style={{ background: NONE }} /> none yet
           </span>
         </div>
         <span>
