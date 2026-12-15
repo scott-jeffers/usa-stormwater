@@ -535,4 +535,6 @@ export const GENERATED_CITY_CENTERS: Record<string, [number, number]> = {
   "los-angeles-county-ca": [-118.2619, 34.1964],
   "bernalillo-county-nm": [-106.6691, 35.0536],
   "south-broward-drainage-district-fl": [-80.2617, 26.0118],
+  "washtenaw-county-mi": [-83.8434, 42.2522],
+  "kern-county-ca": [-118.7295, 35.3466],
 };
