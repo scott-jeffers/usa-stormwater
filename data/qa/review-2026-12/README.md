@@ -15,3 +15,21 @@ Working files for the December 2026 full review. Not read by the site.
 4. **Usage of the API and MCP server.** If Cloudflare access is available (wrangler login or dashboard), report for the last 30 days: requests to `/mcp` (by day, status, user agent / client), requests to `/data/*` files (which files, how many, user agents), and total site requests for scale. Write `rc-usage.md`. If not available, say so.
 
 Commit outputs to this branch only. Never change data/documents or other data files in this pass.
+## Full pass (started Dec 15 2026): every remaining value against its PDF
+
+Goal: full QA/QC. Every own/issuer value not already checked against its PDF in the passes above.
+
+- `full-pass-todo.json`: 1,316 values in 242 records (dataset 2026.12.43). `priority` 1 = one of the paper's 429 analyzed values (364), 2 = other numeric parameters (209), 3 = lists and text (design storms, methods, practice lists, software; 743). Work in priority order, record by record (open each PDF once and check all of that record's values in that priority).
+- `open-items.json`: 15 `unsure_flags` and 67 `quotes_not_found` from the earlier passes. Try them again after priority 1.
+
+For each value, open the PDF (`data/corpus/<slug>/pages.json` if present, else `pdf_url`; if that is dead, find the current file from `landing_url`) at `page_or_section` and decide:
+
+- `verified`: the manual states this value, unit, kind (`qualifier`) and requirement. Give the verbatim quote and PDF page if the stored quote is missing, wrong or on another page.
+- `wrong`: the manual states a different number or kind, or the number is for another requirement. Give `correct_value`, `correct_qualifier`, verbatim `quote`, `page`.
+- `partly`: the number is real but narrower than the field (one practice, one condition, a range). Say what it applies to.
+- `not_found`: the value is not in the document.
+- `unsure` or `could_not_open` (give the URL and the error).
+
+For list fields (design storms, return periods, methods, BMP categories, software, practice mentions), `verified` means every item is supported; otherwise give `missing` and `extra` items.
+
+Write `rc-full-pass.json` as a list of `{"id","slug","field","verdict","correct_value","correct_qualifier","quote","page","note"}`. Commit and push to this branch after every ~20 records so progress is never lost; keep `rc-full-pass-progress.md` with counts by priority and verdict. Never change data/documents or other data files in this pass.
