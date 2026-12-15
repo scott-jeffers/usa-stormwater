@@ -12,12 +12,7 @@
   "design_criteria": {
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Stay-On Volume (SOV) runoff reduction: entire City uses 1.0 inch of rainfall for SOV (required for ≥1 acre disturbance; may be based on impervious area). Performance standards also address water quality treatment and peak rate control; LID/green infrastructure preferred. Infeasibility pathways documented in RMG/addenda.",
-    "peak_flow_calculation_method": [
-      "Stay-On Volume (SOV) calculation",
-      "Stormwater management performance standards (Chapter 3)",
-      "BMP Excel Workbook / calculation methodologies (Chapter 7)",
-      "Peak rate control standards"
-    ],
+    "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Runoff reduction / Stay-On Volume practices",
@@ -63,11 +58,6 @@
       "page_or_section": "Addendum 1"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Stormwater Management Performance Standards",
-      "page_or_section": "Chapter 3"
-    },
-    {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "the water quality runoff volume must be detained and slowly released between 48 and 72 hours.",
       "page_or_section": "PDF p. 464 (printed 7-12)"
@@ -96,6 +86,11 @@
       "field": "design_parameters.mtd_verification_program",
       "excerpt": "proprietary, man-made devices must have NJCAT verification (www.njcat.org) and use 3.1\" of rainfall for design purposes.",
       "page_or_section": "Addendum Chapter 5 comments, page 8"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "City Code 31-313(4)(F) allows Manufactured Treatment Devices (MTD) as a treatment option for 80% TSS removal where infeasibilities exist and have been documented and approved.",
+      "page_or_section": "PDF p. 15"
     }
   ],
   "extraction_quality": {

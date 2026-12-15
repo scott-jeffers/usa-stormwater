@@ -112,7 +112,7 @@
     {
       "field": "design_parameters.wetland_detention_hours",
       "excerpt": "Detention Time Approximately 48-hours for the water quality volume",
-      "page_or_section": "Figure SW11.25 Constructed Wetlands / page 226"
+      "page_or_section": "PDF p. 246 (printed 226), Figure SW11.25 Constructed Wetlands Design Table"
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
@@ -128,6 +128,11 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Documentation of Water Quality Volume Calculations that include impacts for 2 year event and 100 year event.",
       "page_or_section": "PDF p. 142 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The stormwater quality imperative is met by retaining the stormwater volume of the water quality storm (1-inch rainfall) event on site.",
+      "page_or_section": "PDF p. 213"
     }
   ],
   "extraction_quality": {
@@ -197,7 +202,7 @@
       "permanent_pool_depth_inches": "average",
       "swale_bottom_width_inches": "min",
       "swale_longitudinal_slope_percent": "max",
-      "wetland_detention_hours": "min",
+      "wetland_detention_hours": "design",
       "wqv_depth_inches": "design"
     },
     "design_storms": [

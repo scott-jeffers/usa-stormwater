@@ -12,7 +12,6 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       10,
-      25,
       100,
       500
     ],
@@ -65,8 +64,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "peak detention, infiltration and Total Suspended Solids (TSS)",
-      "page_or_section": "Drafter analysis"
+      "excerpt": "(f) Achieve an eighty percent (80%) reduction in total suspended solids load to waters of the state as compared to no controls for all new development",
+      "page_or_section": "MGO Sec. 37.02(2) (as amended), PDF p. 4"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -127,6 +126,11 @@
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "Green infrastructure includes, but is not limited to, the following practices: rainwater harvesting/reuse, rain gardens, bioretention systems, infiltration basins, underground infiltration fields (note these may be Class V injection",
       "page_or_section": "PDF p. 4 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The required rate and volume reductions shall be completed, using green infrastructure that captures at least the first ½ inch of rainfall over the total site impervious area.",
+      "page_or_section": "PDF p. 17"
     }
   ],
   "extraction_quality": {
@@ -164,13 +168,10 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "extended_detention",
       "green_roof",
       "infiltration_basin",
-      "infiltration_trench",
       "permeable_pavement",
-      "swale",
-      "wet_pond"
+      "swale"
     ],
     "enriched_at": "2026-08-13T09:03:25.384Z",
     "enrich_model": "composer-2.5:run-5a024e3c-1f9f-45da-ab3d-aa0550633235",
@@ -203,14 +204,6 @@
         ],
         "quote": "General storm design shall convey the runoff that would drain from upstream lands during the 10-year storm event. b.",
         "page": 7
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       },
       {
         "years": 100,

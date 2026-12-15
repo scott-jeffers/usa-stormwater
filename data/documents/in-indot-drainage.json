@@ -18,9 +18,8 @@
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)",
-      "HEC-HMS",
-      "HEC-RAS"
+      "NRCS / SCS Curve Number (TR-20 hydrograph)",
+      "HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS",
@@ -40,8 +39,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "logy calculations which can include the Rational Method, Hydrograph Method (TR- 20, HEC-HMS, etc.), curve numbers, Manning’s n v",
-      "page_or_section": null
+      "excerpt": "hydrology calculations which can include the Rational Method, Hydrograph Method (TR- 20, HEC-HMS, etc.), curve numbers, Manning’s n values, time of concentration, etc.",
+      "page_or_section": "PDF p. 43 (Indiana Design Manual Ch. 203 page 43)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -87,6 +86,21 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "The other model will use the 100-year design storm for the main stream and the 5-year design storm for the tributary.",
       "page_or_section": "PDF p. 25 · found by QA search"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Only the bottom area of the basin should be used to calculate the outflow rate. An infiltration basin should be constructed with an emergency overflow structure where feasible. ... 2026] A detention basin is designed to reduce peak discharge and temporarily detain runoff.",
+      "page_or_section": "[Infiltration Basin] PDF p. 88; [Detention Basin] PDF p. 83"
+    },
+    {
+      "field": "design_parameters.practice_mentions.extended_detention",
+      "excerpt": "2026] A detention basin is designed to reduce peak discharge and temporarily detain runoff.",
+      "page_or_section": "PDF p. 83 || [infiltration_basin] PDF p. 83"
+    },
+    {
+      "field": "design_parameters.practice_mentions.infiltration_basin",
+      "excerpt": "The Division of Hydraulics should be contacted prior to incorporating an infiltration basin to ensure that infiltration is the appropriate means of stormwater management for the project area.",
+      "page_or_section": "[extended_detention] PDF p. 83 || [infiltration_basin] PDF p. 83"
     }
   ],
   "extraction_quality": {

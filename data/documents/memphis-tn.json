@@ -3,35 +3,39 @@
     "jurisdiction_name": "City of Memphis and Shelby County",
     "jurisdiction_level": "municipality",
     "state_code": "TN",
-    "document_title": "Storm Water Management Manual Volume 1: Policies and Procedures",
-    "version_or_edition": "Volume 1",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
+    "document_title": "Memphis/Shelby County Stormwater Management Manual, Third Edition (SWMM 3.0)",
+    "version_or_edition": "Third Edition, November 7, 2024 (effective February 1, 2025)",
+    "adoption_or_effective_date": "2025-02-01",
+    "last_revised_date": "2025-02-01",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
+      5,
       10,
+      25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Water quality BMPs are encouraged but not required under Volume 1 policy; stormwater management (detention) is mandatory. Detailed hydrologic methods and BMP design are in Volumes 2–3.",
+    "water_quality_volume_method": "No local water quality treatment beyond TDEC (state MS4/permit) requirements; peak-flow management mandatory",
     "peak_flow_calculation_method": [
-      "Detention required for new development and significant redevelopment",
-      "10-year storm defines active drainage path capacity context",
-      "100-year floodplain / flood management definitions apply"
+      "Rational method",
+      "Unit hydrograph (e.g., USDA-NRCS TR-55)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Detention",
-      "Water quality BMPs (encouraged)",
-      "Erosion and sediment control measures"
+      "Detention ponds",
+      "Retention (wet) ponds",
+      "Underground detention",
+      "LID and TDEC stormwater control measures"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "City of Memphis and Shelby County Storm Water Management Manual",
-      "page_or_section": "Title"
+      "excerpt": "Memphis/Shelby County Stormwater Management Manual Third Edition November 7, 2024 City of Memphis Division of Public Works and Division of Engineering Shelby County Public Works Division",
+      "page_or_section": "PDF p. 1, Cover"
     },
     {
       "field": "document_metadata.jurisdiction_level",
@@ -40,63 +44,48 @@
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Storm Water Management Manual Volume 1",
-      "page_or_section": "Title"
+      "excerpt": "This Third Edition SWMM shall be cited as the Memphis-Shelby County Stormwater Management Manual.",
+      "page_or_section": "PDF p. 37, Section 2.2"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "water with expected flows for the 10-year 24-hour storm event. The active path should be kept in pipes, ditches and streets. 2. Flood, flooded or flooding: A temporary condition of partial or complete inundation of normally dry land from the overflow of a watercourse. 3. Fl",
-      "page_or_section": "p. 40"
+      "excerpt": "1. Peak flows are not greater than those under pre-construction conditions for the 24- hour event for the 2-year, 5-year, 10-year, 25-year, 50-year, and 100-year return periods.",
+      "page_or_section": "PDF p. 48, Section 2.7.8 Downstream of a Project"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "this manual. 2.4 Storm Water Quantity Detention Increased urbanization within Memphis and Shelby County has caused radical changes to the topography, ground cover, and minor storm water management systems within each drainage basin. These changes have adverse effects on the env",
-      "page_or_section": "p. 28"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Detention storage volume necessary to meet the requirements of the two preceeding subsections shall be drained within 72 hours.",
-      "page_or_section": "6.6.4 Drawdown; Page 6-14"
-    },
-    {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Length to width ratio of at least 4:1",
-      "page_or_section": "6.7.2 Dry and Wet Detention Design Criteria; Page 6-18"
+      "excerpt": "Some of the acceptable unit hydrograph methods include: 1. USDA-NRCS TR-55 dimensionless unit hydrograph.",
+      "page_or_section": "PDF p. 75 (printed 49), Section 4.10.4.3"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "Maximum permanent pool depth of no more than 12 feet unless recirculated with an aerator or fountain",
-      "page_or_section": "6.7.2 Dry and Wet Detention Design Criteria; Page 6-18"
+      "excerpt": "2. The maximum depth of the pool at normal pool elevation shall be 12 feet. 3. The average depth of the pool at normal pool elevation shall be less than 6 feet.",
+      "page_or_section": "PDF p. 118 (printed 92), Section 8.10.3 Normal Pool (Retention Pond)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Bleed down or \"live\" storage volume of the first 0.5 to 1.0 inches of runoff",
-      "page_or_section": "6.7.2 Dry and Wet Detention Design Criteria; Page 6-18"
+      "excerpt": "10. Requires no water quality treatment other than that required by TDEC.",
+      "page_or_section": "PDF p. 5 (printed iv), Summary of Significant Technical Changes"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "residence time of 12 to 24 hours for dry ponds and 24 to 60 hours for wet ponds",
-      "page_or_section": "6.7.2 Dry and Wet Detention Design Criteria; Page 6-18"
+      "excerpt": "10. Requires no water quality treatment other than that required by TDEC.",
+      "page_or_section": "PDF p. 5 (printed iv), Summary of Significant Technical Changes"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "grass swales may be utilized; however, they must be approved by the city or county engineer",
-      "page_or_section": "6.1.3.1 Street Drainage Improvements; Page 6-5"
-    },
-    {
-      "field": "design_parameters.practice_mentions.manufactured_treatment",
-      "excerpt": "In-ground pre-manufactured water quality units will be evaluated on a case-by-case basis",
-      "page_or_section": "7.1.2.5 PCRC Plan Review Information; Page 7-4"
+      "excerpt": "Most new channels will be grass swales.",
+      "page_or_section": "PDF p. 79, Chapter 5"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "In the future, water quality detention and retention may be required.",
-      "page_or_section": "PDF p. 3 · found by QA search"
+      "excerpt": "3. Support implementation of low impact development and TDEC stormwater control measures for protecting water quality and habitat, in accordance with the Memphis 3.0 Comprehensive Plan.",
+      "page_or_section": "PDF p. 3 (printed ii), Executive Summary"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "professional engineer to define the expected 100-year flood elevation throughout the site of the proposed development.",
-      "page_or_section": "PDF p. 57 · found by QA search"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "10. Requires no water quality treatment other than that required by TDEC.",
+      "page_or_section": "PDF p. 5 (printed iv), Summary of Significant Technical Changes"
     }
   ],
   "extraction_quality": {
@@ -112,14 +101,14 @@
     ]
   },
   "source": {
-    "document_url": "https://www.shelbycountytn.gov/DocumentCenter/View/34048/Volume-1-Policy-Manual",
-    "landing_page_url": "https://www.shelbycountytn.gov/",
-    "retrieved_at": "2026-08-10T08:10:00.000Z",
+    "document_url": "https://engineering.memphistn.gov/wp-content/uploads/2024/11/SWMM-Final.pdf",
+    "landing_page_url": "https://engineering.memphistn.gov/roadway-drainage-design/memphis-shelby-county-stormwater-management-manual-swmm/",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "memphis-tn.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
-    "max_drawdown_hours": 72,
+    "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -127,7 +116,7 @@
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": 144,
     "ed_drain_time_hours": null,
-    "length_to_width_ratio": 4,
+    "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
@@ -139,9 +128,7 @@
       "constructed_wetland",
       "extended_detention",
       "green_roof",
-      "infiltration_basin",
       "infiltration_trench",
-      "manufactured_treatment",
       "permeable_pavement",
       "sand_filter",
       "swale",
@@ -167,11 +154,25 @@
       "mtd_verification_program"
     ],
     "value_qualifiers": {
-      "length_to_width_ratio": "min",
-      "max_drawdown_hours": "max",
       "permanent_pool_depth_inches": "max"
     },
     "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 10,
         "purposes": [
@@ -181,6 +182,22 @@
         ],
         "quote": "The design of the minor storm water management system shall be based on the 10-year, 24-hour storm.",
         "page": 65
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

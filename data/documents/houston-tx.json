@@ -3,10 +3,10 @@
     "jurisdiction_name": "City of Houston",
     "jurisdiction_level": "municipality",
     "state_code": "TX",
-    "document_title": "Infrastructure Design Manual Chapter 9 Stormwater Design and Water Quality Requirements",
-    "version_or_edition": "07-01-2022",
-    "adoption_or_effective_date": "2022-07-01",
-    "last_revised_date": "2022-07-01",
+    "document_title": "City of Houston Infrastructure Design Manual (2026), Chapter 9 Stormwater Design Requirements",
+    "version_or_edition": "March 2026 (Chapter 9 pages dated 03-02-2026; required for submittals on/after 2026-06-01)",
+    "adoption_or_effective_date": "2026-03-02",
+    "last_revised_date": "2026-03-02",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
@@ -19,7 +19,7 @@
       100,
       500
     ],
-    "water_quality_volume_method": "At a minimum, permanent stormwater quality BMPs for new development and significant redevelopment must treat the first 1/2 inch of runoff (except as noted in the Stormwater Quality Guidance Manual or Minimum Design Criteria); LID features may also store/treat a water quality volume (WQv).",
+    "water_quality_volume_method": "WQV for individual BMPs = Rational Method runoff coefficients x minimum storm depth of 1.00 inch (preferably 1.72 in, 90th percentile, for new development; 1.39 in, 85th percentile, for redevelopment); BMPs preferably remove 80% (minimum 50%) of TSS; flow-based BMPs use a minimum 1.00 in/hr intensity.",
     "peak_flow_calculation_method": [
       "Rational Method (drainage areas up to 200 acres; storm sewer projects up to 640 acres)",
       "HCFCD H&H Manual methodology (areas greater than 640 acres)",
@@ -28,24 +28,31 @@
       "Malcolm's Small Watershed Method (detention volume / static conditions)"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HouStorm"
+      "Applicable software (two-dimensional hydraulic modeling)"
     ],
     "approved_bmp_categories": [
       "Bioretention",
+      "Tree Box",
       "Infiltration Trenches",
-      "Porous Pavement / Porous Paver Systems",
-      "Vegetated Swales (dry and wet)",
+      "Porous Paver Systems and Porous Pavement",
+      "Vegetated Swales",
       "Green Roof",
-      "Hard Roof",
-      "Rain Barrels",
-      "Detention ponds / stormwater detention basins"
+      "Blue Roof",
+      "Rain Barrel",
+      "Cisterns/Above Ground Systems",
+      "Constructed Wetland Basins",
+      "Underground Storage Tanks",
+      "Hydrodynamic Separator",
+      "Inlet Filter Basket",
+      "Dry Detention Pond",
+      "Wet Detention Pond"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "CITY OF HOUSTON Stormwater Design and Water Quality Requirements",
-      "page_or_section": "Header / Title, Page 9-0"
+      "excerpt": "CITY OF HOUSTON Stormwater Design Requirements Houston Public Works",
+      "page_or_section": "PDF p. 260 (printed 9-71), Chapter 9 running header"
     },
     {
       "field": "document_metadata.jurisdiction_level",
@@ -69,8 +76,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 9.1 – Rainfall Intensity Coefficients ... 2-year ... 5-year ... 10-year ... 25-year ... 50-year ... 100-year ... 500-year",
-      "page_or_section": "Section 2A, Table 9.1, Page 9-11"
+      "excerpt": "5-Year 52.32 7.88 0.6900 10-Year 54.68 6.96 0.6623 25-Year 57.79 5.89 0.6294 50-Year 61.00 5.46 0.6096 100-Year 60.66 4.44 0.5797 500-Year 62.17 2.95 0.5196",
+      "page_or_section": "PDF p. 209 (printed 9-20), Table 9.1"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -79,8 +86,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "At a minimum, the system must be designed to treat the first 1/2 inch of runoff, except as noted in the SWQGM or the MDC.",
-      "page_or_section": "Section 9, 9.9.01.C.3, Page 9-46"
+      "excerpt": "For individual BMPs the Water Quality Volume is calculated using the Rational Method runoff coefficients in Section 9.2.01.B.1 and minimum storm depth of 1.00-inches [preferably 1.72−inches (90th percentile) for New Development or 1.39-inches (85th percentile) for Redevelopment].",
+      "page_or_section": "PDF p. 255 (printed 9-66), 9.5.01.C"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -89,8 +96,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Rational Method: The Rational Method will be used to estimate peak flows for individual drainage areas up to 200 acres in size, and for project areas up to 640 acres in size.",
-      "page_or_section": "Section 2A, 9.2.01.B.2.a, Page 9-12"
+      "excerpt": "Rational Method: The Rational Method will be used to estimate peak flows for individual Drainage Areas up to 200 acres in size, and for project areas up to 640 acres in size.",
+      "page_or_section": "PDF p. 210 (printed 9-21), 9.2.01.B.2 (Clark / NRCS DUH / Malcolm on same page)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -104,33 +111,23 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HouStorm shall be used to perform 2-year and inlet design analysis and design of storm drainage systems",
-      "page_or_section": "Section 2A, 9.2.01.A, Page 9-10"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HouStorm - The City of Houston’s version of The Texas Department of Transportation’s (TxDOT) software. The program is available from the City.",
-      "page_or_section": "Section 1, 9.1.03.F, Page 9-5"
+      "excerpt": "Applicable software (two-dimensional hydraulic modeling) shall be used to perform 2-Year and inlet design analysis and design of storm drainage systems as follows:",
+      "page_or_section": "PDF p. 207 (printed 9-18), 9.2.01.A"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Low Impact Development (LID) techniques that are considered acceptable for achieving detention are Bioretention, Infiltration Trenches, Porous Pavement, Vegetative Swales, Green Roof, Hard Roof, and Rain Barrels.",
-      "page_or_section": "Section 2A, 9.2.01.H.3.j, Page 9-31"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "BMP types include ponds, bio retention facilities, infiltration trenches, grass swales, and filter strips",
-      "page_or_section": "Section 8, 9.8.03.C, Page 9-43"
+      "excerpt": "Low Impact Development (LID) techniques that are considered acceptable for achieving Detention are listed in Table 9.11. ... Bioretention (9.6.02.C.1) Yes Filtration, Sorption, Nutrient Uptake",
+      "page_or_section": "PDF p. 243 (printed 9-54), 9.2.01.H; Table 9.11 at PDF p. 260 (printed 9-71)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "At a minimum, the system must be designed to treat the first 1/2 inch of runoff, except as noted in the SWQGM or the MDC.",
-      "page_or_section": "PDF p. 48"
+      "excerpt": "For individual BMPs the Water Quality Volume is calculated using the Rational Method runoff coefficients in Section 9.2.01.B.1 and minimum storm depth of 1.00-inches [preferably 1.72−inches (90th percentile) for New Development or 1.39-inches (85th percentile) for Redevelopment].",
+      "page_or_section": "PDF p. 255 (printed 9-66), 9.5.01.C"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "design the bioretention area to empty within 48 hours",
-      "page_or_section": "9.10.01.B.1.b.(3), page 9-47"
+      "excerpt": "All Detention facilities must completely drain out of property within 48-hours with exception to facilities that are intended to maintain a static water level (e.g. wet bottom detention basins).",
+      "page_or_section": "PDF p. 250 (printed 9-61); infiltration trench 'Design of the trench area to empty within 48-hours.' PDF p. 265 (printed 9-76)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -139,28 +136,23 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Locate bottom of facility at least 4 feet above seasonal high water table elevation",
-      "page_or_section": "9.10.01.B.2.b.(9), page 9-49"
+      "excerpt": "(11) Locate bottom of facility at least 4-feet above seasonal high water table elevation to prevent groundwater contamination.",
+      "page_or_section": "PDF p. 266 (printed 9-77), 9.6.02.C.3"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Depth of ponding limited to a maximum of 6 inches",
-      "page_or_section": "9.10.01.B.1.b.(1), page 9-47"
-    },
-    {
-      "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "6\" MAX PONDED WATER DEPTH",
-      "page_or_section": "Figure 9.7, page 9-66"
+      "excerpt": "Depth of ponding above the Bioretention soil media (BSM) is limited to a maximum of 9-inches in the R.O.W. or where there is public access and 18-inches where access is restricted.",
+      "page_or_section": "PDF p. 261 (printed 9-72), 9.6.02.C.1.b.(2)"
     },
     {
       "field": "design_parameters.permeable_pavement_storage_depth_inches",
-      "excerpt": "The layer must have a minimum depth of nine inches",
-      "page_or_section": "9.10.01.B.3.b.(9), page 9-51"
+      "excerpt": "The layer must have a minimum depth of nine inches. The layer shall be designed to drain completely in 48-hours. The layer shall be designed to store at a minimum the Water Quality Volume (WQV).",
+      "page_or_section": "PDF p. 268 (printed 9-79), 9.6.02.C.4"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "In-situ subsoil shall have a minimum infiltration rate of 0.5 inches per hour",
-      "page_or_section": "9.10.01.B.2.b.(1), page 9-48"
+      "excerpt": "For LID techniques without subsurface drainage system, in-situ subsoil shall have a minimum Infiltration Rate of 0.5-inches per hour.",
+      "page_or_section": "PDF p. 262 (printed 9-73), 9.6.02.C.1.b.(8)"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -169,8 +161,13 @@
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "Bottom width shall be 2 feet wide minimum or 6 feet wide max",
-      "page_or_section": "9.10.01.B.4.b.(3) Dry Swale, page 9-52"
+      "excerpt": "(4) Bottom width shall be 2-feet wide minimum or 6-feet wide max.",
+      "page_or_section": "PDF p. 270 (printed 9-81), Dry Swale"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "(10) Soil media must be a minimum of 24-inches deep.",
+      "page_or_section": "PDF p. 262 (printed 9-73), 9.6.02.C.1.b.(10)"
     }
   ],
   "extraction_quality": {
@@ -184,17 +181,17 @@
     ]
   },
   "source": {
-    "document_url": "https://www.houstonpermittingcenter.org/media/7596/download?inline=",
-    "landing_page_url": "https://www.houstonpermittingcenter.org/",
-    "retrieved_at": "2026-08-08T10:35:41.196Z",
+    "document_url": "https://www.houstonpermittingcenter.org/media/6371/download?inline",
+    "landing_page_url": "https://www.houstonpermittingcenter.org/office-city-engineer/design-and-construction-standards",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "houston-tx.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 0.5,
+    "wqv_depth_inches": 1,
     "max_drawdown_hours": 48,
     "shwt_separation_inches": 48,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": 6,
+    "bioretention_media_depth_min_inches": 24,
+    "bioretention_ponding_depth_inches": 9,
     "permeable_pavement_storage_depth_inches": 9,
     "design_infiltration_rate_in_per_hr": 0.5,
     "permanent_pool_depth_inches": null,
@@ -208,11 +205,13 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "extended_detention",
+      "constructed_wetland",
       "green_roof",
       "infiltration_trench",
       "permeable_pavement",
-      "swale"
+      "swale",
+      "wet_pond",
+      "manufactured_treatment"
     ],
     "enriched_at": "2026-08-13T08:36:14.892Z",
     "enrich_model": "composer-2.5:run-371f4425-06c5-44ae-ac52-8b5b5251c7f4",
@@ -228,8 +227,9 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "wqv_basis": "runoff",
+    "wqv_basis": "rainfall",
     "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
       "bioretention_ponding_depth_inches": "max",
       "design_infiltration_rate_in_per_hr": "min",
       "max_drawdown_hours": "max",

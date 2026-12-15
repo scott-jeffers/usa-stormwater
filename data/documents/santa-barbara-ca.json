@@ -71,7 +71,7 @@
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Drawdown time for extended detention (over permanent pool) hours 48",
-      "page_or_section": "Table 6-49, page 218"
+      "page_or_section": "PDF p. 218 (wet retention basin design criteria table)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -107,6 +107,11 @@
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "The BMP Inspection/Maintenance Checklists are presented in the following order: Bioretention/Planter Box Vegetated Swale Filter Vegetated Filter Strip Sand Filter Infiltration BMPs Permeable Pavement Constructed Treatment Wetland Wet Retention Basin Dry Extended Detention Basin Proprietary Devices",
       "page_or_section": "PDF p. 359 · found by QA search"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Tier 4 projects are required to identify and demonstrate the use of appropriate site design, basic BMPs, and/or storm water runoff BMPs to meet the City’s storm water runoff requirements (i.e., pollutant treatment, runoff volume, and peak discharge rates).",
+      "page_or_section": "PDF p. 13"
     }
   ],
   "extraction_quality": {
@@ -171,7 +176,7 @@
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
       "bioretention_ponding_depth_inches": "max",
-      "ed_drain_time_hours": "range",
+      "ed_drain_time_hours": "design",
       "length_to_width_ratio": "min",
       "max_drawdown_hours": "max",
       "permanent_pool_depth_inches": "min"

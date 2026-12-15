@@ -16,7 +16,7 @@
       10,
       100
     ],
-    "water_quality_volume_method": "Water Quality Volume Computation and BMP Selection Procedure",
+    "water_quality_volume_method": "Treatment Volume (Tv) per VRRM = 1.00-inch Target Rainfall x site area x site Rv (Sec. 11.5.5); for Part V (Article 4) legacy projects: WQV = 1/2 inch x new impervious area, times the BMP treatment factor (Sec. 11.8.2)",
     "peak_flow_calculation_method": [
       "Rational Method",
       "NRCS / SCS Curve Number (TR-55)",
@@ -52,8 +52,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume Computation and BMP Selection Procedure",
-      "page_or_section": null
+      "excerpt": "the product of the “Target Rainfall Event” (1.00 inch), the site area (acres), and the site Rv from the VRRM, with a unit conversion:",
+      "page_or_section": "PDF pp. 79-80 (printed 11-75 to 11-76), Sec. 11.5.5"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -109,6 +109,11 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "11.7.5 Release Rates Control structure release rates are usually designed to approximate pre-developed peak runoff rates for the 2- and 10-yr design storms with an emergency spillway capable of handling the 100-yr peak discharge.",
       "page_or_section": "PDF p. 122 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The first flush, or water quality volume (WQV) is generally defined as the first one-half inch of runoff from impervious surfaces.",
+      "page_or_section": "PDF p. 119"
     }
   ],
   "extraction_quality": {

@@ -3,15 +3,15 @@
     "jurisdiction_name": "Cook County",
     "jurisdiction_level": "county",
     "state_code": "IL",
-    "document_title": "Technical Guidance Manual for the Implementation of the Watershed Management Ordinance",
-    "version_or_edition": "MWRD TGM (compiled articles; Article 5 stormwater)",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
+    "document_title": "MWRD Watershed Management Ordinance Technical Guidance Manual, Article 5: Requirements for Stormwater Management",
+    "version_or_edition": "Rev. 4",
+    "adoption_or_effective_date": "2025-06-13",
+    "last_revised_date": "2025-06-13",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Volume control storage equals one (1) inch of stormwater runoff from newly developed impervious surfaces, treated using retention-based volume control practices first, then flow-through practices for any untreated portion. Site detention release rate must not exceed existing runoff rate (or calculated allowable release rate, whichever is smaller). Volume control storage may credit against required site detention volume.",
+    "water_quality_volume_method": "Volume control storage = first 1 inch of runoff from the impervious area of the development (Vc = Ai/12; green roofs, porous pavement, non-compacted gravel, ballast and synthetic turf excluded); required when development impervious area >= 0.10 acre. Onsite retention-based practices first, then offsite retention-based; with a documented site constraint: reduce Vc 5% per 1% impervious reduction, or provide equivalent detention volume (combined/District-tributary sewers), or flow-through pretreatment of Vc (tributary to a waterway). Retention-based credit may apply toward detention. Detention release limited to existing runoff rate where lower than the gross allowable release rate, which is now watershed-specific (0.20-0.30 cfs/acre, Table 5.8) instead of a uniform 0.30 cfs/acre.",
     "peak_flow_calculation_method": [
       "Existing vs proposed runoff comparison (no increase)",
       "Site detention with allowable release rate",
@@ -20,16 +20,15 @@
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Retention-based volume control practices",
-      "Flow-through practices (vegetated swales, filter strips, oil/grit separators)",
-      "Site detention facilities",
-      "Erosion and sediment control BMPs"
+      "Flow-through practices (vegetated filter strips, bio-swales, constructed wetlands, storm structure inserts, mechanical structures such as oil/grit separators)",
+      "Site detention facilities"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "management of stormwater, floodplains, wetlands, and sewer construction for developments in Cook County",
-      "page_or_section": "TGM Introduction"
+      "excerpt": "Soils with poor infiltration rates (less than 0.50 inches/hour) are common throughout Cook County, but do not prevent the use of retention-based practices.",
+      "page_or_section": "PDF p. 32 (printed 5-29), 5.3 Volume Control Requirements"
     },
     {
       "field": "document_metadata.state_code",
@@ -38,8 +37,8 @@
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "TECHNICAL GUIDANCE MANUAL FOR THE IMPLEMENTATION OF THE WATERSHED MANAGEMENT ORDINANCE",
-      "page_or_section": "Title"
+      "excerpt": "WATERSHED MANAGEMENT ORDINANCE TECHNICAL GUIDANCE MANUAL REV. 4: 6/13/2025 5.0 REQUIREMENTS FOR STORMWATER MANAGEMENT PAGE 5-i ARTICLE 5 REQUIREMENTS FOR STORMWATER MANAGEMENT",
+      "page_or_section": "PDF p. 1 (printed 5-i), Article 5 title page"
     },
     {
       "field": "document_metadata.version_or_edition",
@@ -48,53 +47,53 @@
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Watershed Management Ordinance (WMO) ... Cook County",
-      "page_or_section": "Introduction"
+      "excerpt": "The WMO establishes the following standards for development and stormwater management: • General Development and Stormwater Management Requirements (§501) • Runoff Requirements (§502)",
+      "page_or_section": "PDF p. 4 (printed 5-1), 5.0.1 Article Summary"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "requires that one (1) inch of stormwater runoff from all impervious surfaces of the development be treated using volume control practices",
-      "page_or_section": "Article 5 — Site Volume Control Requirements"
+      "excerpt": "§503.2 of the WMO defines the volume control storage as the first inch of stormwater runoff from the impervious area of the development.",
+      "page_or_section": "PDF p. 26 (printed 5-23)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "allowable release rate from the site shall be either equal to or less than the existing runoff rate",
-      "page_or_section": "Article 5 — Site Stormwater Management"
+      "excerpt": "The composite runoff curve number must be calculated using the runoff curve numbers shown in Table 5.12. This table is a modified version of Table 2-2a from the NRCS TR-55 Manual.",
+      "page_or_section": "PDF p. 129 (printed 5-126)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "For mechanical flow-through practices, such as an oil and grit separator, an effective maintenance plan is based on performing frequent inspections. The rate at which these devices collect pollutants will vary from site to site, and therefore frequent inspections (onc",
-      "page_or_section": "p. 413"
+      "excerpt": "The net allowable release rate is the maximum allowable release rate from the control structure of a detention facility.",
+      "page_or_section": "PDF p. 56 (printed 5-53)"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "For grassed swales that serve as overland flow routes, regular mowing should be performed to keep grass at an optimum height (less than six inches).",
-      "page_or_section": "Article 7 Maintenance, pages 412-412 (c0048)"
+      "excerpt": "5.3.10.7 VEGETATED SWALE Vegetated swales are a flow-through practice.",
+      "page_or_section": "PDF p. 44 (printed 5-41), 5.3.10.7"
     },
     {
       "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "Without proper maintenance, the void spaces in porous pavement and infiltration basins may become clogged with sediment, reducing their effectiveness.",
-      "page_or_section": "Article 7 Maintenance, pages 413-413 (c0049)"
+      "excerpt": "Typical retention-based practices include: • Infiltration trenches and basins • Bioretention facilities • Porous/permeable pavement",
+      "page_or_section": "PDF p. 35 (printed 5-32), 5.3.7 Retention-based practices"
     },
     {
       "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "Without proper maintenance, the void spaces in porous pavement and infiltration basins may become clogged with sediment, reducing their effectiveness.",
-      "page_or_section": "Article 7 Maintenance, pages 413-413 (c0049)"
+      "excerpt": "Typical retention-based practices include: • Infiltration trenches and basins • Bioretention facilities • Porous/permeable pavement",
+      "page_or_section": "PDF p. 35 (printed 5-32), 5.3.7 Retention-based practices"
     },
     {
       "field": "design_parameters.practice_mentions.infiltration_trench",
-      "excerpt": "For infiltration trenches and basins, the use of a mulch layer above the infiltration practice will work like a filter for the sediment transported by stormwater runoff.",
-      "page_or_section": "Article 7 Maintenance, pages 413-413 (c0049)"
+      "excerpt": "Typical retention-based practices include: • Infiltration trenches and basins • Bioretention facilities • Porous/permeable pavement",
+      "page_or_section": "PDF p. 35 (printed 5-32), 5.3.7 Retention-based practices"
     },
     {
       "field": "design_parameters.practice_mentions.manufactured_treatment",
-      "excerpt": "For mechanical flow-through practices, such as an oil and grit separator, an effective maintenance plan is based on performing frequent inspections.",
-      "page_or_section": "Article 7 Maintenance, pages 413-413 (c0049)"
+      "excerpt": "• Mechanical structures (e.g., oil/grit separators, pollutant removal devices)",
+      "page_or_section": "PDF p. 34 (printed 5-31), 5.3.6 Flow-Through Practices"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "The letter will encourage the property owner to correct the condition and will provide information about the Village's cost-sharing programs for lateral rehabilitation, sump repair and installation, rain garden construction, and storm sewer extension.",
-      "page_or_section": "Appendix D Sample PSP, pages 509-509 (c0108)"
+      "excerpt": "5.3.10.3 BIORETENTION FACILITY Bioretention facilities are a retention-based practice.",
+      "page_or_section": "PDF p. 42, 5.3.10.3"
     }
   ],
   "extraction_quality": {
@@ -110,9 +109,9 @@
     ]
   },
   "source": {
-    "document_url": "https://mwrd.org/sites/default/files/documents/TGM.pdf",
+    "document_url": "https://mwrd.org/media/3037",
     "landing_page_url": "https://mwrd.org/doing-business/watershed-management-ordinance-and-infiltrationinflow/watershed-management-ordinance-wmo-and-technical-guidance-manual-tgm/technical-guidance-manual-tgm",
-    "retrieved_at": "2026-08-10T09:19:00.000Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "cook-county-il.pdf"
   },
   "design_parameters": {

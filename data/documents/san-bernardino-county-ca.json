@@ -73,8 +73,8 @@
     },
     {
       "field": "design_parameters.wetland_detention_hours",
-      "excerpt": "Biotreated volume is a function of the HRT for the facility (default is 48 hours for capture of frequent storms in the wet season)",
-      "page_or_section": "Constructed wetland bullet, page 73"
+      "excerpt": "Biotreated volume is a function of the HRT for the facility (default is 48 hours for capture of frequent storms in the wet season), which is used to determine sizing criteria for wetland and outflow facilities.",
+      "page_or_section": "PDF p. 73 (Constructed wetland bullet)"
     },
     {
       "field": "design_parameters.practice_mentions",
@@ -85,6 +85,16 @@
       "field": "design_parameters.practice_mentions",
       "excerpt": "Biotreatment BMPs – Bioretention with underdrain, vegetated swale, vegetated filter strip, dry extended detention basin, wet detention basin, constructed wetland, and proprietary biotreatment.",
       "page_or_section": "5.4 Evaluation of LID BMPs, page 59"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "MS4 Permit Section XI.D.6 prescribes performance criteria for managing the LID water quality control volume and Section X1.E.5 prescribes criteria for projects that have potential to cause a HCOC.",
+      "page_or_section": "PDF p. 31"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Section 4 provides guidelines for computing the project design capture volume (DCV) for LID and pre- and post-development hydrologic factors (runoff volume, time of concentration, and peak runoff velocity) for HCOC performance criteria.",
+      "page_or_section": "PDF p. 15"
     }
   ],
   "extraction_quality": {
@@ -156,7 +166,7 @@
       "bioretention_ponding_depth_inches": "max",
       "ed_drain_time_hours": "design",
       "max_drawdown_hours": "max",
-      "wetland_detention_hours": "min"
+      "wetland_detention_hours": "design"
     }
   }
 }

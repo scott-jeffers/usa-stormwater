@@ -3,86 +3,85 @@
     "jurisdiction_name": "City of Peoria",
     "jurisdiction_level": "municipality",
     "state_code": "IL",
-    "document_title": "Unified Stormwater Ordinance / Manual of Practice Chapter 17",
-    "version_or_edition": "September 2012",
-    "adoption_or_effective_date": null,
-    "last_revised_date": "2012-09",
+    "document_title": "City of Peoria Code of Ordinances, Chapter 9.5 - Erosion, Sediment, and Stormwater Control",
+    "version_or_edition": "Div. 8 (Secs. 9.5-301 to 9.5-303) reenacted by Ord. No. 18245, 3-11-25; Municode Supp. No. 120 Update 2 (codified through Ord. 18414, Oct 27, 2026)",
+    "adoption_or_effective_date": "2025-03-11",
+    "last_revised_date": "2025-03-11",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
+      2,
       10,
+      25,
       100
     ],
-    "water_quality_volume_method": "Water Quality Volume = volume necessary to collect 100% of runoff from a specified event; detain ≥24 hours from 1-year HWL (detention) or 2-year HWL (certain BMPs) until complete drainage. Release-rate design for Class 2 grading/drainage: 1-year (≤0.08 cfs/acre with 24-hr detention), 10-year 0.08 cfs/acre, 100-year 0.30 cfs/acre (Illinois River direct discharges exempt from 10-/100-year limits but still need 24-hr 1-year WQ detention).",
+    "water_quality_volume_method": "Volume control storage = first 1 inch of runoff from the impervious area of the development, captured and infiltrated by volume control practices (replaces 24-h detention of 100% of runoff from the 1-yr / 2-yr event)",
     "peak_flow_calculation_method": [
-      "Release rates (cfs/acre) for 1-/10-/100-year",
-      "Rational Formula (minor systems ≤10–100 acres)",
-      "Hydrograph / reservoir routing for detention",
-      "IDOT Drainage Manual methods (as modified)"
+      "Event hydrograph methods using NRCS runoff (software from NRCS, USACE or SWMM5) per City Hydrologic and Hydraulic Guidelines",
+      "ISWS Bulletin 75 (2020) rainfall"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Wet bottom detention basins",
-      "Wetland basins",
-      "Dry basins",
-      "Infiltration trenches",
-      "Swales / native landscaping",
-      "Porous pavement",
-      "Other BMPs meeting WQv detention"
+      "Volume control practices: porous (permeable) pavement, dry wells, bio-retention, water reuse systems, green roofs, filter strips, vegetated swales",
+      "Detention"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.document_title",
-      "excerpt": "City of Peoria Manual of Practice Chapter 17 September 2012",
-      "page_or_section": "Headers"
+      "excerpt": "Chapter 9.5 - EROSION, SEDIMENT, AND STORMWATER CONTROL",
+      "page_or_section": "Peoria City Code (Municode) corpus page 2, Chapter 9.5 heading"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume means the volume necessary to collect 100 percent of the runoff generated from a specified event. This volume shall be detained for a period not less than 24 hours",
-      "page_or_section": "Definitions §120"
+      "excerpt": "Volume control storage means the first inch of runoff from the impervious area of development on the site.",
+      "page_or_section": "City Code Sec. 9.5-27 Definitions"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "10-year 0.08 100-year 0.30 ... 1-year release rate ... not be greater than 0.08 cfs/acre",
-      "page_or_section": "Section Three, Article II.B Release Rates"
+      "excerpt": "Event hydrograph methods shall utilize Natural Resources Conservation Service (NRCS) runoff. Allowable software to generate event hydrographs must be from NRCS, US Army Corps of Engineers or Storm Water Management Model (SWMM5) engine methods.",
+      "page_or_section": "City Code Sec. 9.5-29(d)(1)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Stormwater shall not be allowed to stand more than seventy-two (72) hours over eighty (80) percent of the dry basin's bottom area for the maximum design event.",
-      "page_or_section": "Section Three, Article III. – Detention System Design Criteria, Infiltration Practices (page 56)"
+      "excerpt": "volume control practices must incorporate an underdrain pipe that will allow the structure to be dewatered within 72 hours or less, if the structure becomes clogged.",
+      "page_or_section": "City Code Sec. 9.5-303-7"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The bottom of infiltration basins or trenches shall be a minimum of three (3) feet above the seasonally high groundwater and bedrock level if practicable.",
-      "page_or_section": "Section Three, Article III. – Detention System Design Criteria, Infiltration Practices (page 56)"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Water Quality Volume means the volume necessary to collect 100 percent of the runoff generated from a specified event.",
-      "page_or_section": "Section One, Article I. Definitions, item 120 (page 17)"
+      "excerpt": "In combined sewer areas, the seasonally-high groundwater table must be at a minimum of 3.5 feet below the bottom of the proposed volume control practice to allow for treatment of collected runoff prior to it entering the groundwater system (2 feet in separate sewer areas).",
+      "page_or_section": "City Code Sec. 9.5-303-3"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Bioretention areas are landscaping features adapted to provide on-site treatment of storm water runoff.",
-      "page_or_section": "Section Three, Article I. D. Infiltrating Runoff On-Site (page 46)"
+      "excerpt": "Practices include, but are not limited to: infiltration trenches, infiltration basins, porous pavement, bio retention systems, dry wells, open channel practices fitted with check dams, retention storage below the outlet of a detention facility and constructed wetlands that have quantifiable storage.",
+      "page_or_section": "Peoria City Code corpus page 2, Sec. 9.5-29 retention-based practices"
     },
     {
       "field": "design_parameters.practice_mentions.constructed_wetland",
-      "excerpt": "Storm water wetlands (a.k.a. constructed wetlands) are structural practices similar to wet detention ponds that incorporate wetland plants into the design.",
-      "page_or_section": "Section Three, Article I. C. (page 45)"
+      "excerpt": "Practices include, but are not limited to: infiltration trenches, infiltration basins, porous pavement, bio retention systems, dry wells, open channel practices fitted with check dams, retention storage below the outlet of a detention facility and constructed wetlands that have quantifiable storage.",
+      "page_or_section": "Peoria City Code corpus page 2, Sec. 9.5-29 retention-based practices"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "These BMPs shall be designed to follow criteria in the Illinois Urban Manual.",
-      "page_or_section": "Section Three, Article II. H. Vegetated Filter Strips and Swales (page 50)"
+      "excerpt": "Where practicable, flow-through practices such as vegetated swales or filter strips should be used to meet the pretreatment requirement.",
+      "page_or_section": "Peoria City Code corpus page 2, Sec. 9.5-303 (Attachment C)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Detention Storage Requirements The design storage to be provided in the detention basin shall be based on the need to restrict the runoff from the 1-year, 10-year and 100-year events to the allowable release rates while providing a minimum of one (1) vertical foot of freeboard for the 100-year event.",
-      "page_or_section": "PDF p. 54 · found by QA search"
+      "excerpt": "All stormwater controls shall be designed so that the peak discharge rate from the permitted area resulting from the 50 percent and four percent frequency storm events for the post-project condition do not exceed the corresponding storm event peak discharges for the pre-project condition",
+      "page_or_section": "City Code Sec. 9.5-29(b)(2)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Volume control practices means permanent practices designed to capture, retain, and infiltrate stormwater runoff from impervious areas of a development after permanent stabilization is achieved.",
+      "page_or_section": "City Code Sec. 9.5-27 Definitions"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Volume control storage means the first inch of runoff from the impervious area of development on the site.",
+      "page_or_section": "Peoria City Code corpus page 2, Sec. 9.5-27 Definitions"
     }
   ],
   "extraction_quality": {
@@ -92,15 +91,15 @@
     "fields_not_found": []
   },
   "source": {
-    "document_url": "https://www.peoriagov.org/DocumentCenter/View/2575",
-    "landing_page_url": "https://www.peoriagov.org/",
-    "retrieved_at": "2026-08-10T10:02:27.846Z",
+    "document_url": "https://library.municode.com/il/peoria/codes/code_of_ordinances?nodeId=CO_CH9.5ERSESTCO",
+    "landing_page_url": "https://library.municode.com/il/peoria/codes/code_of_ordinances?nodeId=CO_CH9.5ERSESTCO",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "peoria-il.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
+    "wqv_depth_inches": 1,
     "max_drawdown_hours": 72,
-    "shwt_separation_inches": 36,
+    "shwt_separation_inches": 42,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
@@ -147,17 +146,18 @@
       "mtd_verification_program"
     ],
     "value_qualifiers": {
+      "design_parameters.wqv_depth_inches": "design",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min"
     },
     "design_storms": [
       {
-        "years": 1,
+        "years": 2,
         "purposes": [
-          "peak_control"
+          "other"
         ],
-        "quote": "2 The 1-year release rate shall be set to provide 24 hour detention time, but shall not be greater than 0.08 cfs/acre..",
-        "page": 49
+        "quote": null,
+        "page": null
       },
       {
         "years": 10,
@@ -166,6 +166,14 @@
         ],
         "quote": "It consists of street gutters, storm sewers, small open channels, and swales and, where manmade, is to be designed to safely convey the 10-year recurrence interval storm discharge.",
         "page": 12
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,
@@ -177,6 +185,7 @@
         "quote": "Major Drainage System components are to be designed to safely convey the 100year recurrence interval storm event.",
         "page": 12
       }
-    ]
+    ],
+    "design_parameters.wqv_depth_inches": 1
   }
 }

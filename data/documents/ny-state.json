@@ -133,6 +133,56 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Safely pass the 100-year design storm.",
       "page_or_section": "PDF p. 43 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "New York has defined the WQv as the volume of stormwater runoff, generated from the 90th percentile rain event (90% of all 24-hr design storms, in a given year), that shall be captured and treated by stormwater management practice(s).",
+      "page_or_section": "PDF p. 44"
+    },
+    {
+      "field": "design_parameters.practice_mentions.bioretention",
+      "excerpt": "Conservation, Bioretention and Wet Pond 2.",
+      "page_or_section": "PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.constructed_wetland",
+      "excerpt": "II. Stormwater Wetlands: Practices that include significant shallow marsh areas and may also incorporate small permanent pools and extended detention",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.green_roof",
+      "excerpt": "drainage area NOAA National Oceanic and Atmospheric Administration Af area of filter NRCC Northeast Regional Climate Center AGR green roof surface area NRCS Natural Resources Conservation Service Aic total area of new impervious cover for project site nSM maximum",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.infiltration_basin",
+      "excerpt": "Filtration Bioretention & Infiltration Basin for Treatment of a Stormwater Hotspot 3.",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.infiltration_trench",
+      "excerpt": "rainfall depth ASTM American Society for Testing and Materials P2 2-yr 24-hr design storm rainfall depth AT Surface area of the infiltration trench P90 calculated rainfall value b channel bottom width Pw wetted perimeter B maximum basin retention Q runoff BMP best management",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.permeable_pavement",
+      "excerpt": "area NYSEFC New York State Environmental Facilities Corporation AN subcatchment area %PT Percent WQv pretreatment required Ap porous pavement surface area P 90% rainfall depth As sedimentation basin surface area P1 1-yr 24-hr design storm rainfall depth ASTM",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.sand_filter",
+      "excerpt": "Filtering Practices Surface Sand Filter (F-1) A filtering practice that treats stormwater by settling out larger particles in a sediment chamber, and then filtering",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.swale",
+      "excerpt": "This management technique prevents costly damage or maintenance for culverts, drainage structures, and swales.",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
+    },
+    {
+      "field": "design_parameters.practice_mentions.wet_pond",
+      "excerpt": "Conservation, Bioretention and Wet Pond 2.",
+      "page_or_section": "[bioretention] PDF p. 12 || [constructed_wetland] PDF p. 33 || [green_roof] PDF p. 14 || [infiltration_basin] PDF p. 12 || [infiltration_trench] PDF p. 14 || [permeable_pavement] PDF p. 14 || [sand_filter] PDF p. 34 || [swale] PDF p. 23 || [wet_pond] PDF p. 12"
     }
   ],
   "extraction_quality": {
@@ -208,8 +258,8 @@
       {
         "years": 1,
         "purposes": [
-          "water_quality",
-          "channel_protection"
+          "channel_protection",
+          "water_quality"
         ],
         "quote": "Section 4.3 Water Quality Volume (WQv) for Enhanced Phosphorus Removal Watersheds For watersheds requiring enhanced phosphorus removal, the WQv shall be sized to capture and treat the 1-yr 24-hr design storm.",
         "page": 46
@@ -225,10 +275,7 @@
       {
         "years": 10,
         "purposes": [
-          "flood",
-          "conveyance",
-          "channel_protection",
-          "water_quality"
+          "peak_control"
         ],
         "quote": "During the 10-year event, the swale shall have a minimum freeboard of 6 inches at a maximum velocity of 5 fps",
         "page": 111
@@ -236,7 +283,8 @@
       {
         "years": 100,
         "purposes": [
-          "flood"
+          "flood",
+          "peak_control"
         ],
         "quote": "Ideally, riparian buffers should be sized to include the 100-year floodplain as well as steep banks and freshwater wetlands.",
         "page": 60

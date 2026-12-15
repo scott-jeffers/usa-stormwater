@@ -31,9 +31,14 @@
       "HEC-HMS"
     ],
     "approved_bmp_categories": [
-      "Bioretention",
-      "Detention Basin",
-      "Retention Basin"
+      "Extended dry detention ponds",
+      "Wet ponds",
+      "Vegetated or biofilter swales",
+      "Constructed wetlands",
+      "Infiltration basins/trenches",
+      "Oil/water separators",
+      "Manufactured water quality treatment devices",
+      "Detention basins"
     ]
   },
   "evidence": [
@@ -49,8 +54,8 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "for the effects of infiltration, detention storage, evapo-transpiration, surface retention, flow routing and interception. The product of C and the average rainfall intensity (I) is the rainfall excess of runoff per acre. The runoff coefficient should be weighted to reflec",
-      "page_or_section": "pp. 17–18"
+      "excerpt": "Examples of water quality measures include, but are not limited to:  Extended dry detention ponds  Wet ponds  Vegetated or biofilter swales  Constructed wetlands  Infiltration basins/trenches  Oil/water separators  Manufactured Water Quality Treatment Devices",
+      "page_or_section": "PDF p. 82 (Section 12.0 Water Quality)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -101,6 +106,11 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "The velocity in the pipe shall be that which occurs during passage of the design storm or of the 25- year storm, whichever is greater.",
       "page_or_section": "PDF p. 70 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "or B. 1 1/4 inch of rainfall falling uniformly in two hours.",
+      "page_or_section": "PDF p. 82"
     }
   ],
   "extraction_quality": {
@@ -142,7 +152,6 @@
       "infiltration_basin",
       "infiltration_trench",
       "manufactured_treatment",
-      "sand_filter",
       "swale",
       "wet_pond"
     ],

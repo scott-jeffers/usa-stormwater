@@ -12,7 +12,8 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2
+      10,
+      25
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
@@ -81,8 +82,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "A 2-year, 24-hour storm event has been used by many as a default event, but recent studies have shown that this may oversize the system",
-      "page_or_section": "Section 7.1.5 NS-5 Clear Water Diversion, Page 7-5"
+      "excerpt": "The system is required to be sized such that the runoff from a 10-year 24-hour rain event would be captured and treated within 72 hours.",
+      "page_or_section": "PDF p. 268 (Active Treatment System sizing)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -190,12 +191,20 @@
     "value_qualifiers": {},
     "design_storms": [
       {
-        "years": 2,
+        "years": 10,
         "purposes": [
-          "flood"
+          "other"
         ],
-        "quote": "Install the first check dam approximately 15 feet from the outfall device and at regular intervals based on slope gradient and soil type. ■ For multiple check dam installation, backwater from the downstream check dam should reach the toe of the upstream dam. ■ High flows (typically a 2-year storm or",
-        "page": 94
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
       }
     ]
   }

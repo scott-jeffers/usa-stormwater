@@ -70,8 +70,8 @@
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "design infiltration rate used for system sizing and drain time analysis should be equal to 50% of the slowest observed field infiltration rate of the underlying soils or 0.5 inches per hour",
-      "page_or_section": "Chapter 13 – Bioretention, page 320"
+      "excerpt": "the design infiltration rate used for system sizing and drain time analysis should be equal to 50% of the slowest observed field infiltration rate of the underlying soils or 0.5 inches per hour (1.0 feet per day) for the bioretention soil media, whichever value is lower.",
+      "page_or_section": "PDF p. 320 (printed 313, Chapter 13 - Bioretention)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -206,9 +206,8 @@
       {
         "years": 10,
         "purposes": [
-          "conveyance",
-          "channel_protection",
-          "water_quality"
+          "peak_control",
+          "conveyance"
         ],
         "quote": "Dry water quality swales should have an outlet sized to convey the 10-year, 24-hour storm event, at a minimum.",
         "page": 408
@@ -216,9 +215,9 @@
       {
         "years": 100,
         "purposes": [
+          "peak_control",
           "flood",
-          "conveyance",
-          "water_quality"
+          "conveyance"
         ],
         "quote": "An emergency spillway is required to convey the 100-year storm event if the outlet structure is not designed to pass the 100-year storm event.",
         "page": 368

@@ -3,10 +3,10 @@
     "jurisdiction_name": "City of Fargo",
     "jurisdiction_level": "municipality",
     "state_code": "ND",
-    "document_title": "Policy on Storm Water Discharge and Treatment Requirements (Storm Sewer Manual)",
-    "version_or_edition": "2019-09-09",
-    "adoption_or_effective_date": "2019-09-09",
-    "last_revised_date": "2019-09-09",
+    "document_title": "City of Fargo Policy on Stormwater Discharge and Treatment Requirements, April 2023 Update",
+    "version_or_edition": "April 2023 Update",
+    "adoption_or_effective_date": "2023-04",
+    "last_revised_date": "2023-04",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
@@ -15,13 +15,15 @@
       10,
       100
     ],
-    "water_quality_volume_method": "Sites >3 acres: max discharge 1 cfs/acre; 1–3 acre sites per table. Post-development 2-, 10-, and 100-year peaks per NOAA Atlas 14 for Fargo. Water quality (Appendix C): wet detention Vwq = 1800 cu-ft per impervious acre; extended detention Vwqed = 1800 cu-ft; infiltration Vwq = 0.5 inches from impervious; manufactured devices treat first 0.5 inches from impervious.",
+    "water_quality_volume_method": "Sites >3 acres: max discharge 1 cfs/acre; 1–3 acre sites per table. Post-development 2-, 10-, and 100-year peaks per NOAA Atlas 14 for Fargo. Water quality (Appendix C): wet detention Vwq = 1800 cu-ft per impervious acre; extended detention Vwqed = 1800 cu-ft per impervious acre; infiltration Vwq = 0.5 inches from impervious; manufactured devices treat first 0.5 inches from impervious.",
     "peak_flow_calculation_method": [
-      "NOAA Atlas 14 (Fargo) for 2-/10-/100-year storms",
-      "Allowable release rate tables (Appendix B)",
-      "Detention/retention pond design (Appendix D)"
+      "NOAA Atlas 14 for 2-/10-/100-year 24-hr storms",
+      "Allowable release rate tables (Appendix C new development; Appendix D re-development)",
+      "Detention/retention pond design (Appendix F)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "HydroCAD (or equal commercially available software with similar reporting)"
+    ],
     "approved_bmp_categories": [
       "Wet detention ponds",
       "Extended detention",
@@ -33,33 +35,33 @@
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "City of Fargo Policy on Storm Water Discharge and Treatment Requirements",
-      "page_or_section": "Cover"
+      "excerpt": "City of Fargo Policy on Stormwater Discharge and Treatment Requirements April 2023 Update",
+      "page_or_section": "PDF p. 1, Cover"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "Storm Water Discharge and Treatment Policy 2019",
-      "page_or_section": "Header"
+      "excerpt": "City of Fargo Policy on Stormwater Discharge and Treatment Requirements April 2023 Update",
+      "page_or_section": "PDF p. 1, Cover"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Wet Detention Ponds Water Quality Volume (Vwq) = 1800 cu-ft per impervious acre ... Infiltration Water Quality Volume (Vwq) = 0.5 inches from impervious area",
-      "page_or_section": "Appendix C"
+      "excerpt": "Dry Detention Ponds (w/Extended Detention) Extended Detention / Water Quality Volume (Vwqed) = 1800 cu-ft per impervious acre draining to pond.",
+      "page_or_section": "PDF p. 9 (printed 9), Appendix C"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "post-development 2, 10, and 100-year storm events as identified under the most current NOAA Atlas 14",
-      "page_or_section": "Policy / Appendix A"
+      "excerpt": "Drainage and pond modeling shall include 2-, 10-, and 100-year, 24-hour rainfall events as part of the analysis.",
+      "page_or_section": "PDF p. 17 (printed 17)"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Storm Water Discharge and Treatment Policy 2019 10 features. Flow-Through Treatment devices such as “Defenders ™” shall provide as a minimum 80 percent removal of sediment with a particle size distribution equivalent to the standard OK- 110 at a feed concentration of 300 mg/L",
-      "page_or_section": "p. 10"
+      "excerpt": "In compliance with this authority, Fargo has developed this Policy on Stormwater Discharge and Treatment Requirements. This policy establishes standards for stormwater discharge rates and stormwater quality treatment for all development within the City of Fargo’s jurisdiction.",
+      "page_or_section": "PDF p. 3, Authority and Purpose"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "Infiltration Water Quality Volume (Vwq) = 0.5 inches from impervious area.",
-      "page_or_section": "Appendix C, page 9"
+      "page_or_section": "PDF p. 15 (printed 15)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -90,6 +92,41 @@
       "field": "design_parameters.practice_mentions.swale",
       "excerpt": "Construction of \"rain gardens\", \"grassy swales\", and other methods of achieving water quality are encouraged and will be evaluated on a case-by-case basis.",
       "page_or_section": "Appendix B, page 8"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Minimum pond design shall be for a 100-year storm event based upon the most recent NOAA Atlas 14 Point Precipitation Frequency Estimates data, and shall include one (1) foot freeboard.",
+      "page_or_section": "PDF p. 17 (printed 17)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "All design modeling shall be done using HydroCAD or equal commercially available modeling software that produces similar model reporting as HydroCAD.",
+      "page_or_section": "PDF p. 17 (printed 17)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Wet Detention Ponds Water Quality Volume (Vwq) = 1800 ft3 per impervious acre draining to the pond. The drawdown time for the Vwq should be a minimum of 12 hours. Dry Detention Ponds (w/Extended Detention) Extended Detention / Water Quality Volume (Vwqed) = 1800 ft3 per impervious acre draining to pond. The drawdown time for the Vwqed should be a minimum of 24 hours and not more than 72 hours. Infiltration Water Quality Volume (Vwq) = 0.5 inches from impervious area. The volume captured in rain gardens, or passed through bio filters with under drains, would be grouped with infiltration for water quality treatment. Flow-Through Treatment Devices Size devices to treat the first 0.5 inches of runoff from impervious area. Redevelopment / Retrofit Incorporate water quality criteria by reducing impervious surface area and implementing controls to treat the first 0.5 inches of runoff from impervious areas.",
+      "page_or_section": "PDF p. 15 (printed 15)"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "Flow-Through Treatment Devices Size devices to treat the first 0.5 inches of runoff from impervious area.",
+      "page_or_section": "PDF p. 15 (printed 15)"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "The volume captured in rain gardens, or passed through bio filters with under drains, would be grouped with infiltration for water quality treatment.",
+      "page_or_section": "PDF p. 15 (printed 15)"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "The drawdown time for the Vwqed should be a minimum of 24 hours and not more than 72 hours.",
+      "page_or_section": "PDF p. 15 (printed 15)"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "The drawdown time for the Vwqed should be a minimum of 24 hours and not more than 72 hours.",
+      "page_or_section": "PDF p. 15 (printed 15)"
     }
   ],
   "extraction_quality": {
@@ -101,21 +138,21 @@
     ]
   },
   "source": {
-    "document_url": "https://download.fargond.gov/0/storm_sewer_manual_city_of_fargo_policy_2019-09-09.pdf",
+    "document_url": "https://download.fargond.gov/0/stormwater_policy_april_2023.pdf",
     "landing_page_url": "https://download.fargond.gov/",
-    "retrieved_at": "2026-08-10T09:45:18.892Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "fargo-nd.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": 0.5,
-    "max_drawdown_hours": null,
+    "max_drawdown_hours": 72,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
+    "ed_drain_time_hours": 24,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
@@ -154,6 +191,8 @@
     ],
     "wqv_basis": "runoff",
     "value_qualifiers": {
+      "ed_drain_time_hours": "min",
+      "max_drawdown_hours": "max",
       "wqv_depth_inches": "design"
     },
     "design_storms": [

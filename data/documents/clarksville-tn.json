@@ -11,7 +11,6 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
       2,
       10,
       25,
@@ -121,13 +120,28 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Channel Flow Total Area in Acres = Weighted CN = Time Of Concentration = Pond Factor = STORM 1 Year 2 Year 5 Year 10 Year 25 Year 50 Year 100 Year 38.00 Ac.",
-      "page_or_section": "PDF p. 117 · found by QA search"
+      "excerpt": "7.6.3 Release Rate The release rate from any detention facility should approximate that of the site prior to the proposed development for the 2-year through 100-year storms.",
+      "page_or_section": "PDF p. 246 (Vol. 2 Chapter 7, page 13 / 7-13)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "Compute WQv WQv = (1.11”) (Rv) (A) = (1.11”) (0.38) (38.0 ac) (1ft/12in) = 1.34 ac-ft Develop Site Hydrologic and Hydrologic Input Parameters Note that any hydrologic models using SCS procedures, such as TR-20, HEC-HMS, or HEC-1, can be used to perform preliminary hydrologic calculations.",
       "page_or_section": "PDF p. 116 · found by QA search"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "To minimize adverse storm water impacts, onsite detention of storm water is mandatory for all developments that are not served by an adequately sized regional storm water management facility, subject to review and approval by the City.",
+      "page_or_section": "PDF p. 167"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Approved BMPs listed in Table 9.2 are based upon meeting an 80 percent total suspended solids reduction from typical urban runoff for the 85th percentile storm event, meaning that they are designed to capture and treat approximately 85 percent of the annual storm water runoff volume.",
+      "page_or_section": "PDF p. 286"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "P = 85% rainfall event, 1.1 inches",
+      "page_or_section": "PDF p. 286"
     }
   ],
   "extraction_quality": {
@@ -196,14 +210,6 @@
       "wqv_depth_inches": "design"
     },
     "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
       {
         "years": 2,
         "purposes": [

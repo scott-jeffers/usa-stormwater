@@ -3,32 +3,29 @@
     "jurisdiction_name": "City of Lacey",
     "jurisdiction_level": "municipality",
     "state_code": "WA",
-    "document_title": "City of Lacey 2010 Stormwater Design Manual",
-    "version_or_edition": "2010 (Chapters 1–5 excerpt)",
-    "adoption_or_effective_date": "2010",
-    "last_revised_date": null,
+    "document_title": "City of Lacey 2022 Stormwater Design Manual",
+    "version_or_edition": "2022 (June 2022)",
+    "adoption_or_effective_date": "2022-06",
+    "last_revised_date": "2022-06",
     "relationship_to_state_manual": "deemed_equivalent_to_state_manual"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
-      5,
       10,
       25,
       50,
       100
     ],
-    "water_quality_volume_method": "Water Quality Design Storm Volume is the 91st percentile, 24-hour runoff volume calculated using WWHM with Thurston County enhancements (most current version). Water Quality Design Flow Rate is the flow rate at or below which 91% of the runoff volume (WWHM/Thurston) will be treated when preceding detention or when detention is not required; downstream of detention, use the full 2-year release rate from the detention facility. Treatment facility design criteria are assigned to achieve the applicable performance goal at that rate (e.g., 80% TSS removal).",
+    "water_quality_volume_method": "WQ design volume = simulated daily volume that is the upper limit of daily volumes accounting for 91 percent of the entire runoff volume over a multi-decade record (approved continuous model, e.g., WWHM); WQ design flow = rate at or below which 91% of runoff volume is treated (preceding detention) or full 2-year release rate (downstream of detention)",
     "peak_flow_calculation_method": [
-      "Western Washington Hydrology Model (WWHM) continuous simulation (default; Thurston County enhancements)",
-      "Calibrated continuous simulation based on EPA HSPF (prior City approval; large/complicated sites)",
-      "Santa Barbara Urban Hydrograph (SBUH)",
-      "NRCS TR-55",
-      "Rational Method (when no hydrologic analysis is otherwise required)"
+      "Continuous simulation: HSPF-based (WWHM or approved equivalent) for flow control and treatment BMPs",
+      "SBUH (preferred) or SCSUH single-event for conveyance only",
+      "Rational Method for conveyance on sites <=25 acres with tc <100 min",
+      "Basin-specific HSPF calibration may be required for >320 acres"
     ],
     "required_hydrologic_hydraulic_software": [
-      "Western Washington Hydrology Model (WWHM) with Thurston County enhancements / WWHM3",
-      "EPA HSPF (calibrated continuous model; prior approval)"
+      "WWHM (2012 or newest version) or other HSPF-based approved continuous model; other models need prior City concurrence"
     ],
     "approved_bmp_categories": [
       "Construction ESC BMPs (preserving vegetation, buffer zones, seeding/mulching, silt fence, sediment trap/pond, inlet protection, chemical treatment/filtration)",
@@ -49,13 +46,13 @@
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "City of Lacey 2010 Stormwater Design Manual",
-      "page_or_section": "Title Page"
+      "excerpt": "This City of Lacey 2022 Stormwater Design Manual (SDM or “this manual”) is a revised and updated replacement for the 2016 SDM.",
+      "page_or_section": "PDF p. 11 (printed 1-1), 1.1 Background and Authority"
     },
     {
       "field": "document_metadata.jurisdiction_level",
-      "excerpt": "minimum \"Core Requirements\" for development, redevelopment and road projects of all sizes within the City of Lacey",
-      "page_or_section": "Introduction, Page xv"
+      "excerpt": "The SDM applies to virtually all land-disturbing activity, construction, new development, or redevelopment projects in the City. This manual has been adopted by local ordinance (Chapter 14.27 Lacey Municipal Code [LMC]) and has force of law.",
+      "page_or_section": "PDF p. 11 (printed 1-1), 1.1 Background and Authority"
     },
     {
       "field": "document_metadata.state_code",
@@ -64,13 +61,13 @@
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "City of Lacey 2010 Stormwater Design Manual",
-      "page_or_section": "Title Page"
+      "excerpt": "City of Lacey 2022 Stormwater Design Manual Effective June 30, 2022",
+      "page_or_section": "PDF p. 3, Title Page"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "The City of Lacey 2010 Stormwater Design Manual (SDM) is a completely revised and updated replacement for the 1994 Drainage Design and Erosion Control Manual for Lacey.",
-      "page_or_section": "Introduction, Page xv"
+      "excerpt": "City of Lacey 2022 Stormwater Design Manual Effective June 30, 2022",
+      "page_or_section": "PDF p. 3, Title Page"
     },
     {
       "field": "document_metadata.adoption_or_effective_date",
@@ -79,93 +76,73 @@
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "The 2010 SDM is based on the 2005 edition of the Washington State Department of Ecology Stormwater Management Manual for Western Washington (SMMWW). In creating the 2010 SDM, the City of Lacey Department of Public Works has edited and reorganized Ecology's 2005 SMMWW for ease of use and local application.",
-      "page_or_section": "Introduction, Page xv"
+      "excerpt": "This 2022 SDM is based on the Washington State Department of Ecology 2019 Stormwater Management Manual for Western Washington (2019 Ecology Manual).",
+      "page_or_section": "PDF p. 11 (printed 1-1), 1.1 Background and Authority"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "--- page 13 --- List of Tables Table 1.1 Project Review Core Requirements ......................................................... 1-5 Table 1.2 Treatment Requirements by Threshold Discharge Area........................ 1-18 Table 1.3 Flow Control Requirements by",
-      "page_or_section": "p. 13"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The WWHM computes the predevelopment 2- through 100-year flow frequency values and computes the post-development runoff 2- through 100-year flow frequency values from the outlet of the proposed stormwater facility.",
-      "page_or_section": "Chapter 5, Section 5.1.1, Page 5-3"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Conveyance systems shall be designed, at a minimum, for the 10-year 24-hour event. Drains and culverts passing under public roads and arterial streets shall be designed for the 25-year event. Culverts for and bridges over natural channels shall be designed to convey the 100-year event.",
-      "page_or_section": "Chapter 5, Section 5.2.1, Page 5-10"
+      "excerpt": "Conveyance systems shall be designed, at a minimum, to convey the 25-year storm event under fully developed conditions. ... Culverts for and bridges over natural channels shall be designed to convey the 100-year storm event under fully developed conditions.",
+      "page_or_section": "PDF p. 400 (printed 6-6) and PDF p. 401 (printed 6-7), 6.3.1 Design Storm Frequency"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Design Storm Volume: the 91st percentile, 24-hour runoff volume calculated using WWHM with Thurston County enhancements, most current version.",
-      "page_or_section": "Chapter 1, Core Requirement #6, Page 1-18"
-    },
-    {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "The flow rate at or below which 91% of the runoff volume, as estimated by WWHM with Thurston County enhancements, most current version will be treated. Design criteria for treatment facilities are assigned to achieve the applicable performance goal at the water quality design flow rate (e.g., 80% TSS removal).",
-      "page_or_section": "Chapter 1, Core Requirement #6, Page 1-18"
+      "excerpt": "Water Quality Design Volume Using an approved continuous simulation model (e.g., the Western Washington Hydrology Model [WWHM]), the water quality design volume shall be the simulated daily volume that represents the upper limit of the range of daily volumes that accounts for 91 percent of the entire runoff volume over a multi-decade period of record.",
+      "page_or_section": "PDF p. 724 (printed 8-24)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "For the purpose of designing runoff treatment and flow control BMPs, the most current version of the Western Washington Hydrology Model (WWHM) with Thurston County enhancements is the standard requirement.... Alternatively, for very large or complicated sites, a calibrated continuous simulation hydrologic model based on the EPA's HSPF... may be used subject to prior approval of the City of Lacey.",
-      "page_or_section": "Chapter 5, Section 5.1, Pages 5-1 to 5-2"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Approved single-event methods include Santa Barbara Urban Hydrograph (SBUH) and NRCS TR-55 methods.",
-      "page_or_section": "Chapter 5, Section 5.1, Page 5-2"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "If no hydrologic analysis is required for the site, the Rational Method may be used.",
-      "page_or_section": "Chapter 4, BMP C250 Sizing Criteria, Page 4-109"
+      "excerpt": "If the engineer decides to use a single event runoff model for conveyance design, the preferred method is the SBUH method, or the SCSUH method as a second choice.",
+      "page_or_section": "PDF p. 397 (printed 6-3)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Runoff and volume calculations shall be provided by the Western Washington Hydrology Model (WWHM) with Thurston County enhancements, most current version. The Thurston County version of the Western Washington Hydrology Model (WWHM3), has been modified to track and compute recharge",
-      "page_or_section": "Chapter 1, Core Requirement #7, Page 1-21"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "WWHM is the default analysis method. The project engineer must obtain pre-approval to use alternative methods.",
-      "page_or_section": "Chapter 5, Page 5-1"
+      "excerpt": "For the purpose of designing flow control BMPs, a calibrated continuous simulation model based on the HSPF or an approved equivalent model (e.g., Western Washington Hydrology Model [WWHM]) must be used. ... Use of other continuous simulation models must receive prior concurrence from the City before being used for BMP design.",
+      "page_or_section": "PDF p. 395 (printed 6-1) and PDF p. 396 (printed 6-2)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Chapter 6 - Flow Control Design... LID Site Design BMPs... Detention Facilities... Infiltration Facilities... Chapter 7 - Water Quality Treatment... Pre-Treatment BMPs... Biofiltration Facilities... Wetpool Facilities... Media Filtration Treatment BMPs... Oil Control Facilities",
-      "page_or_section": "Table of Contents, Pages v–vii"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "4.3 Standards and Specifications for ESC BMPs... 4.4 Runoff Conveyance and Treatment BMPs... BMP C233: Silt Fence... BMP C240: Sediment Trap... BMP C241: Temporary Sediment Pond",
-      "page_or_section": "Table of Contents, Chapter 4"
+      "excerpt": "Wet pool BMPs include wet ponds, wet vaults, and constructed stormwater wetlands.",
+      "page_or_section": "PDF p. 702 (printed 8-2)"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "Permanent pool depth of 3 feet is maintained the constructed wetland or wet pond",
-      "page_or_section": "2B-24 Stormwater Treatment checklist (lacey-wa-c0138)"
+      "excerpt": "Calculate the surface area of the stormwater treatment wetland by using the volume from Step 1 and dividing by the average water depth (use 3 feet).",
+      "page_or_section": "PDF p. 823 (printed 8-123)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "3 to 1 length to width treatment ratio included",
-      "page_or_section": "2B-24 Stormwater Treatment checklist (lacey-wa-c0138)"
+      "excerpt": "The ratio of flow path length to width from the inlet to the outlet shall be at least 3:1.",
+      "page_or_section": "PDF p. 807 (printed 8-107)"
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "Minimum swale width is 2 feet, maximum swale width is 10 feet",
-      "page_or_section": "2B-24 Stormwater Treatment checklist (lacey-wa-c0138)"
+      "excerpt": "Bed width (bottom) (2–10 feet)",
+      "page_or_section": "PDF p. 775 (printed 8-75)"
     },
     {
       "field": "design_parameters.green_roof_media_depth_inches",
-      "excerpt": "Green Roof — 3-8 inches soil medium; > 8 inches soil medium",
-      "page_or_section": "Table 5.3 LID Techniques Represented in WWHM3, Section 5.1.1 (lacey-wa-c0252)"
+      "excerpt": "The growth media must be a minimum of 4 inches deep.",
+      "page_or_section": "PDF p. 588 (printed 7-136)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "If the post-development flow duration values exceed any of the pre-development flow levels between 100% of the 2-year and 100% of the 50-year pre-development peak flow values more than 10 percent of the time (110 Percent Threshold) then the flow duration requirement has not been met.",
       "page_or_section": "PDF p. 271 · found by QA search"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "rain gardens, permeable pavements, roof downspout controls, dispersion, post-construction soil quality and depth, minimal excavation foundations, vegetated roofs, and rainwater harvesting.",
+      "page_or_section": "PDF p. 49 (printed Glossary-21)"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Minimum depth of treatment soil must be 18 inches",
+      "page_or_section": "PDF p. 518 (printed 7-66)"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "The base of all infiltration basins, trenches, or galleries shall be a minimum of 5 feet above seasonal high groundwater levels",
+      "page_or_section": "PDF p. 458 (printed 7-6)"
     }
   ],
   "extraction_quality": {
@@ -177,16 +154,16 @@
     ]
   },
   "source": {
-    "document_url": "https://cityoflacey.org/wp-content/uploads/sites/3/2022/04/2010_lacey_stormwater_design_manual_chapters_1-5.pdf",
-    "landing_page_url": "https://cityoflacey.org/",
-    "retrieved_at": "2026-08-08T10:35:23.259Z",
+    "document_url": "https://cityoflacey.org/wp-content/uploads/sites/3/2022/09/Lacey_2022_SDM_Complete-with-TOC.pdf",
+    "landing_page_url": "https://cityoflacey.org/resource_library/2022-stormwater-design-manual/",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "lacey-wa.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
     "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
+    "shwt_separation_inches": 60,
+    "bioretention_media_depth_min_inches": 18,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
@@ -196,7 +173,7 @@
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": 24,
     "swale_longitudinal_slope_percent": null,
-    "green_roof_media_depth_inches": 3,
+    "green_roof_media_depth_inches": 4,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
@@ -231,9 +208,11 @@
       "mtd_verification_program"
     ],
     "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
       "green_roof_media_depth_inches": "min",
       "length_to_width_ratio": "min",
       "permanent_pool_depth_inches": "design",
+      "shwt_separation_inches": "min",
       "swale_bottom_width_inches": "min"
     },
     "design_storms": [
@@ -244,14 +223,6 @@
         ],
         "quote": "The terrace should have enough capacity to handle the peak runoff expected from a 2-year, 24-hour design storm without overtopping.",
         "page": 177
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       },
       {
         "years": 10,

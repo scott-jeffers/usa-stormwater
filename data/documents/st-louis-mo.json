@@ -3,10 +3,10 @@
     "jurisdiction_name": "City of St. Louis / Metropolitan St. Louis Sewer District",
     "jurisdiction_level": "municipality",
     "state_code": "MO",
-    "document_title": "Site Design Guidance (MSD post-construction BMP requirements / Maryland SWM Manual)",
-    "version_or_edition": null,
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
+    "document_title": "MSD 2027 Final Rules and Regulations and Engineering Design Requirements for Sanitary Sewage and Stormwater Drainage Facilities",
+    "version_or_edition": "2027 (effective for plans submitted on/after January 1, 2027)",
+    "adoption_or_effective_date": "2027-01-01",
+    "last_revised_date": "2027-01-01",
     "relationship_to_state_manual": "unknown"
   },
   "design_criteria": {
@@ -14,7 +14,7 @@
       2,
       100
     ],
-    "water_quality_volume_method": "MSD Rules & Regulations require BMPs to treat a water quality volume based on runoff from 1.14 inches of rainfall. Structural BMP design methodology adopts Chapters 3 and 5 of the Maryland Stormwater Design Manual (2000). Flood detention: release rates not to exceed allowable 2-year and 100-year 24-hour events (NRCS TR-55).",
+    "water_quality_volume_method": "WQv = (P)(Rv)(A)/12 with P = 1.25 in (90th percentile), Rv = 0.05 + 0.009(I); minimum 0.2 in per acre",
     "peak_flow_calculation_method": [
       "NRCS TR-55 Urban Hydrology for Small Watersheds",
       "2-year and 100-year 24-hour flood detention release rates",
@@ -34,8 +34,8 @@
   "evidence": [
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "MSD rules and regulations require use of BMPs to treat a water quality volume of runoff from 1.14 inches",
-      "page_or_section": "Site Design Guidance / MSD Phase II"
+      "excerpt": "WQv = [(P)(Rv)(A)]/12 P = 1.25 inches of rainfall",
+      "page_or_section": "Laserfiche viewer p. 74 of 136 (printed 73), Section 2 'Water Quality Volume (WQv)'"
     },
     {
       "field": "document_metadata.document_title",
@@ -44,8 +44,8 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "MSD rules and regulations require the use of BMPs to treat a water quality volume of runoff from 1.14 inches of rainfall.",
-      "page_or_section": "page 14, Table 3 / Post-Construction Structural BMPs"
+      "excerpt": "In numerical terms, it is equivalent to 1.25 inches of rainfall multiplied by the volumetric runoff coefficient (Rv) and BMP tributary area.",
+      "page_or_section": "Laserfiche viewer p. 74 of 136 (printed 73), Section 2 'Water Quality Volume (WQv)'"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
@@ -79,8 +79,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Locate outside limits of 100-year floodplain.",
-      "page_or_section": "PDF p. 11 · found by QA search"
+      "excerpt": "The post-developed routed peak flow from the site may not exceed the existing routed peak flow for the 2-year and 100-year, 24-hour events",
+      "page_or_section": "Laserfiche viewer p. 74 (printed 73), sizing table, Flood Protection Volume"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -95,13 +95,13 @@
     "fields_not_found": []
   },
   "source": {
-    "document_url": null,
-    "landing_page_url": "https://msdprojectclear.org/what-we-do/stormwater-management/bmp-toolbox/technology-matrix/",
-    "retrieved_at": "2026-08-10T10:44:44.192Z",
+    "document_url": "https://msdprojectclear.org/doing-business/development-review/rules-regulations-design-requirements/",
+    "landing_page_url": "https://msdprojectclear.org/doing-business/development-review/rules-regulations-design-requirements/",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "st-louis-mo.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.14,
+    "wqv_depth_inches": 1.25,
     "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,

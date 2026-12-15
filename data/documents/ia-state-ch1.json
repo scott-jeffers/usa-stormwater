@@ -3,10 +3,10 @@
     "jurisdiction_name": "Iowa",
     "jurisdiction_level": "state",
     "state_code": "IA",
-    "document_title": "Iowa Storm Water Management Manual",
-    "version_or_edition": null,
-    "adoption_or_effective_date": "2009-10-28",
-    "last_revised_date": null,
+    "document_title": "Iowa Stormwater Management Manual, Section 1.04 Stormwater Management Criteria (with Section 1.05 Stormwater Management Plan)",
+    "version_or_edition": "1.04 issued 9.24.2024; 1.05 issued 6.24.2020",
+    "adoption_or_effective_date": "2024-09-24",
+    "last_revised_date": "2024-09-24",
     "relationship_to_state_manual": "independent",
     "issuing_agency_category": "dep_deq"
   },
@@ -21,31 +21,9 @@
       100
     ],
     "water_quality_volume_method": "Equivalent to the rainfall depth in inches (using the recommended 90% cumulative frequency depth of 1.25 inches) multiplied by the volumetric runoff coefficient (Rv) for the site and the site drainage area.",
-    "peak_flow_calculation_method": [
-      "Rational Method",
-      "WinTR-55 Method",
-      "TR-20 Model",
-      "HEC-1",
-      "HEC-HMS",
-      "Regression equations"
-    ],
-    "required_hydrologic_hydraulic_software": [
-      "HEC-RAS",
-      "HEC-2",
-      "SWMM",
-      "WSPRO",
-      "HY-8",
-      "WinTR-55",
-      "HEC-1",
-      "HEC-HMS",
-      "TR-20"
-    ],
-    "approved_bmp_categories": [
-      "Non-structural BMPs",
-      "Stormwater Detention BMPs",
-      "Infiltration BMPs",
-      "Vegetative BMPs"
-    ]
+    "peak_flow_calculation_method": [],
+    "required_hydrologic_hydraulic_software": [],
+    "approved_bmp_categories": []
   },
   "evidence": [
     {
@@ -60,8 +38,8 @@
     },
     {
       "field": "document_metadata.state_code",
-      "excerpt": "The Nationwide Permit Program Fact Sheet No. 7 (IA)",
-      "page_or_section": "Chapter 1- Section 3, Page 5 of 10"
+      "excerpt": "In 2024, the Iowa Legislature passed new regulations that limited how cities and counties could enforce stormwater post- construction requirements.",
+      "page_or_section": "Sec. 1.04 PDF p. 4 (printed 2), State or Federal Limitations"
     },
     {
       "field": "document_metadata.document_title",
@@ -70,8 +48,8 @@
     },
     {
       "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "October 28, 2009",
-      "page_or_section": "Chapter 1- Section 1, Page 1 of 8"
+      "excerpt": "ISSUED 9.24.2024",
+      "page_or_section": "Sec. 1.04 PDF p. 2 (printed ii), Table of Contents"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
@@ -80,28 +58,13 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "a. Extended detention of the 1-year, 24-hour storm for a period of 24 hours using structural stormwater controls. It is known that the increase in runoff due to development can dramatically increase stream channel erosion. This standard is intended to reduce the freque",
-      "page_or_section": "p. 38"
+      "excerpt": "WQv 1.25 CPv 1-year Qp 2-year 5-year 10-year Qf 25-year 50-year 100-year",
+      "page_or_section": "Sec. 1.05 PDF p. 10 (printed 8), Table 1.05-3.6"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "In numerical terms, it is equivalent to the rainfall depth in inches (the 90% cumulative frequency rainfall depth) multiplied by the volumetric runoff coefficient (Rv) for the site, and the site drainage area.",
-      "page_or_section": "Chapter 1- Section 4, Page 2 of 7"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Use the Rational Method for drainage areas up to 160 acres... Use the WinTR-55 Method for drainage areas up to 2000 acres... TR-20 Model... Routines contained in HEC-1 or HEC-HMS computer models... Regression equations",
-      "page_or_section": "Chapter 1- Section 5, Page 2 of 8"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HEC-RAS - river analysis systems... HEC-2 - water surface profiles... SWMM - stormwater management model... WSPRO - water surface profiles... HY-8 - hydraulic design of highway culverts",
-      "page_or_section": "Chapter 1- Section 5, Page 4 of 8"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "8 of 10 October 28, 2009 manual. a. Non-structural BMPs. 1) Planning Procedures. Runoff problems can be addressed efficiently with sound planning procedures. Local master plans, comprehensive plans, and zoning ordinances can promote improved water quality in many ways, such a",
-      "page_or_section": "p. 33"
+      "excerpt": "The water quality volume is equal to the runoff generated on a site from the water quality design rainfall event. Approximately 90% of all runoff producing rainfall events across Iowa are less than 1.25 inches.",
+      "page_or_section": "Sec. 1.04 PDF p. 10 (printed 8)"
     },
     {
       "field": "extraction_quality.fields_not_found",
@@ -110,23 +73,13 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The design rainfall event that is recommended for computing the WQv is 1.25 inches and is equal to the 90% cumulative frequency rainfall depth for the area.",
-      "page_or_section": "C1-S4 Stormwater Management Criteria, page 2 of 7 (ia-state-ch1-c0039)"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "A statewide WQv of 1.25 inches is recommended for use or jurisdictions can use a similar value derived from an analysis of local historical rainfall",
-      "page_or_section": "C1-S4 Stormwater Management Criteria, page 2-3 of 7 (ia-state-ch1-c0039)"
+      "excerpt": "Water Quality Volume (WQv) One of ISWMM’s USC, defined as the runoff generated by a 1.25 inch rainfall event.",
+      "page_or_section": "Sec. 1.04 PDF p. 19 (printed 17), Glossary"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Extended detention of the 1-year, 24-hour storm for a period of 24 hours using structural stormwater controls.",
-      "page_or_section": "C1-S4 Stream channel protection guideline #3a, page 3 of 7 (ia-state-ch1-c0040)"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "(critical points) Design Flows Critical Point 1 Critical Point 2 Critical Point 3 Critical Point 4 1 yr 2 yr 5 yr 10 yr 25 yr 50 yr 100 yr Page 7 of 8 October 28, 2009",
-      "page_or_section": "PDF p. 49 · found by QA search"
+      "page_or_section": "Sec. 1.04 PDF p. 13 (printed 11), #4 Stream Channel Protection"
     }
   ],
   "extraction_quality": {
@@ -139,9 +92,9 @@
     ]
   },
   "source": {
-    "document_url": "https://www.iowadnr.gov/media/7380/download?inline=",
+    "document_url": "https://www.iowadnr.gov/media/7655/download?inline",
     "landing_page_url": "https://www.iowadnr.gov/environmental-protection/water-quality/stormwater-program/iswmm-manual",
-    "retrieved_at": "2026-08-07T11:37:16.121Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "ia-state-ch1.pdf"
   },
   "design_parameters": {

@@ -129,8 +129,8 @@
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "0.5 inches per hour (1.0 feet per day) for the bioretention soil media, whichever value is lower",
-      "page_or_section": "Chapter 13 – Bioretention, page 320"
+      "excerpt": "the design infiltration rate used for system sizing and drain time analysis should be equal to 50% of the slowest observed field infiltration rate of the underlying soils or 0.5 inches per hour (1.0 feet per day) for the bioretention soil media, whichever value is lower.",
+      "page_or_section": "PDF p. 320 (printed 313, Chapter 13 - Bioretention)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -151,6 +151,11 @@
       "field": "design_parameters.green_roof_slope_percent",
       "excerpt": "Green Roof Ground Slope Not Applicable (max 20% roof slope)",
       "page_or_section": "Table 8-3, page 140"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "This version of the Manual replaces the previous 1-inch water quality storm with an updated 90th percentile rainfall depth of 1.3 inches.",
+      "page_or_section": "PDF p. 53"
     }
   ],
   "extraction_quality": {
@@ -235,9 +240,8 @@
       {
         "years": 10,
         "purposes": [
-          "conveyance",
-          "channel_protection",
-          "water_quality"
+          "peak_control",
+          "conveyance"
         ],
         "quote": "Dry water quality swales should have an outlet sized to convey the 10-year, 24-hour storm event, at a minimum.",
         "page": 408
@@ -245,9 +249,9 @@
       {
         "years": 100,
         "purposes": [
+          "peak_control",
           "flood",
-          "conveyance",
-          "water_quality"
+          "conveyance"
         ],
         "quote": "An emergency spillway is required to convey the 100-year storm event if the outlet structure is not designed to pass the 100-year storm event.",
         "page": 368

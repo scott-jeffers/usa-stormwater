@@ -11,6 +11,8 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      10,
+      25,
       100
     ],
     "water_quality_volume_method": "Local detention basins chapter includes water quality & hydromodification considerations (7.2.10). Manual focuses on local drainage (tributary ≤640 acres); larger facilities per OCFCD Design Manual. Does not supersede Orange County DAMP.",
@@ -54,8 +56,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100-year Floodplain",
-      "page_or_section": "Section 11.3.1"
+      "excerpt": "Storm drains with tributary areas of less than 640 acres are to be designed for a minimum of 10- year frequency below top of curb using a combination of street and storm drain flow. In sump conditions, catch basins and the connecting storm drains should be designed to a 25-year frequency with secondary overflow or provide 100-year protection.",
+      "page_or_section": "PDF p. 87 (printed 4-1), Section 4.2.1.2"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -86,6 +88,11 @@
       "field": "design_parameters.practice_mentions.wet_pond",
       "excerpt": "the water quality retention volume (e.g., volume for infiltration and wet pond volume) shall be provided in addition to the volume designated for flood storage",
       "page_or_section": "Chapter 7, 7.2.8 Conjunctive Use of Detention Facilities (page 7-9)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "This chapter discusses the design criteria, standard features, maintenance criteria, water quality considerations, and design procedures for local detention basins within the County of Orange.",
+      "page_or_section": "PDF p. 156"
     }
   ],
   "extraction_quality": {
@@ -152,6 +159,22 @@
       "swale_longitudinal_slope_percent": "max"
     },
     "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 100,
         "purposes": [

@@ -22,10 +22,10 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)",
-      "TR-20",
-      "HEC-RAS"
+      "Statistical analysis of stream gauge data",
+      "Omega EM regression equations",
+      "Rational Method (urban and rural watersheds under 200 acres)",
+      "Hydrograph method (design hyetograph to runoff hydrograph)"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-RAS"
@@ -38,8 +38,8 @@
   "evidence": [
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": ". . . . . . . . . . . 4-45 Section 12: Rational Method . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
-      "page_or_section": null
+      "excerpt": "Rational Method. This simple conceptual method estimates peak runoff rate for a selected frequency. It is appropriate for urban and rural watersheds less than 200 acres (80 hectares) in which natural or man-made storage is minor.",
+      "page_or_section": "Chapter 4 Section 7, PDF p. 82 (printed 4-17)"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",

@@ -17,8 +17,11 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "HEC-RAS"
+      "FEMA FIS discharges (NFIP compliance)",
+      "USGS methods (regression equations / StreamStats)",
+      "Rational Method (up to 100 ac)",
+      "NRCS Method",
+      "NCDOT Highway Hydrologic Charts"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-RAS"
@@ -45,8 +48,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "ations for future urbanization values o Rational Method ‘c’ values o design frequencies for different facility types • Pipes o a",
-      "page_or_section": null
+      "excerpt": "Table 2. Peak Discharge Method Selection Hydrologic Methods FIS (for NFIP compliance) USGS Methods Rational Method (up to 100 ac) NRCS Method NCDOT Hwy. Hydrologic Charts*",
+      "page_or_section": "PDF p. 109 (printed 7-5), Sec. 7.4 Table 2"
     },
     {
       "field": "design_criteria.approved_bmp_categories",

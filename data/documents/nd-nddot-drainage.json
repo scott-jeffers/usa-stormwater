@@ -11,14 +11,7 @@
     "issuing_agency_category": "dot"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [
-      2,
-      10,
-      25,
-      50,
-      100,
-      500
-    ],
+    "design_storm_return_periods_years": [],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
@@ -40,11 +33,6 @@
       "page_or_section": "Title / header"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "). 10. Type of precipitation. V–01.03.2 100-Year Frequency Discharges for 100 year frequencies and associated water surface elev",
-      "page_or_section": null
-    },
-    {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "Drainage Systems Section 3: Appendix A: Rational Method Runoff Coefficients Section 3: Appendix B: Time of Concentration of Smal",
       "page_or_section": null
@@ -58,26 +46,6 @@
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "HY- 8 FHWA Hydraulic Design of Highway Culverts HEC-HMS USACE Hydrologic Modeling System HEC-RAS USACE Hydrologic Engineering Center River Analysis System FHWA Hydraulic Toolbox Aquaveo Surface-water Modeling System (SMS/SRH-2D) PeakFQ Annual Flood Frequency Analysis Using Bulletin 17C and Bulletin 17B Guidelines",
       "page_or_section": "PDF p. 12 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Abrasion velocities based on a 2 year design frequency.",
-      "page_or_section": "PDF p. 78 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "alternatives all maintained flow velocities at the structure below 5 feet per second during a 50-year flood event.",
-      "page_or_section": "PDF p. 19 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For sites with upstream buildings which may be affected by high-flow events, the 500-year discharge shall also be determined.",
-      "page_or_section": "PDF p. 5 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "V–02.02 Structure Hydraulic Reports Generally, a hydraulic report shall be prepared for all locations where the design discharge for culverts (which is the 25-year discharge for state highways) is greater than 500 cfs, and a structure will be considered rather than the installation of pipe culverts.",
-      "page_or_section": "PDF p. 7 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -137,56 +105,6 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "conveyance"
-        ],
-        "quote": "The culverts for field drives and private drives shall be sized using a 10-year discharge, the same as is prescribed for township roads.",
-        "page": 51
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "conveyance"
-        ],
-        "quote": "V–02.02 Structure Hydraulic Reports Generally, a hydraulic report shall be prepared for all locations where the design discharge for culverts (which is the 25-year discharge for state highways) is greater than 500 cfs, and a structure will be considered rather than the installation of pipe culverts.",
-        "page": 7
-      },
-      {
-        "years": 50,
-        "purposes": [
-          "conveyance"
-        ],
-        "quote": "APPENDIX V-02A _______________________________ Example Bridge Hydraulic Report Page 18 3 As per the Stream Crossing Standards and the NDDOT Design Manual, the new structure alternatives were designed to pass the 50-year flow.",
-        "page": 19
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "conveyance",
-          "flood"
-        ],
-        "quote": "It is required that 100-year flood data be provided in the hydraulic data in Section 50 of the plans for centerline culvert crossings.",
-        "page": 50
-      },
-      {
-        "years": 500,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
-    ]
+    "design_storms": []
   }
 }

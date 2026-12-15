@@ -135,6 +135,11 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "It continuously releases or infiltrates as quickly as practicable, but in all cases releases or infiltrates at least 99% of the runoff within 120 hours after the end of events greater than a 5-year storm.",
       "page_or_section": "PDF p. 220 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "Water Quality Event (WQE) – MHFD defines the WQE as a design storm representing a rainfall depth equal to the 80th percentile runoff‐producing storm event for the Denver metropolitan region (Mile High Flood District, latest edition).",
+      "page_or_section": "PDF p. 89"
     }
   ],
   "extraction_quality": {
@@ -227,7 +232,6 @@
       {
         "years": 10,
         "purposes": [
-          "water_quality",
           "conveyance",
           "flood",
           "peak_control"
@@ -248,8 +252,7 @@
         "purposes": [
           "conveyance",
           "flood",
-          "peak_control",
-          "water_quality"
+          "peak_control"
         ],
         "quote": "These inlets shall capture a minimum 80% of the 100-year flow.",
         "page": 158

@@ -26,10 +26,7 @@
       "HY-8"
     ],
     "approved_bmp_categories": [
-      "Infiltration Basin",
-      "Infiltration Trench",
-      "Detention Basin",
-      "Retention Basin"
+      "Detention Basin"
     ]
   },
   "evidence": [
@@ -45,8 +42,8 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "storage volume. • Do not include infiltration or evapotranspiration losses when sizing the detention basin. 8.2.6 Hydraulic Analysis • Route inflow hydrographs with stage-storage and stage-discharge curves to determine detention basin volumes and discharge rates as follows",
-      "page_or_section": "pp. 54–56"
+      "excerpt": "Detention basins primarily serve as flood control features but can also provide water quality treatment. This chapter focuses on flood control detention basins",
+      "page_or_section": "PDF p. 51 (printed 8-1), Chapter 8 Detention Basins"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -57,11 +54,6 @@
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "Provide at least 4 ft from the bottom of basins to the seasonal high groundwater elevation.",
       "page_or_section": "Chapter 8, Section 8.2.2.1 Grading"
-    },
-    {
-      "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "Provide a minimum longitudinal slope of 0.5 percent.",
-      "page_or_section": "Chapter 6, Section 6.2.4 Constructed Channels (roadside and median ditches; chapter 6.1 also lists swales)"
     },
     {
       "field": "design_parameters.practice_mentions.infiltration_basin",
@@ -117,7 +109,7 @@
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": 0.5,
+    "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
@@ -147,8 +139,7 @@
     ],
     "value_qualifiers": {
       "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min",
-      "swale_longitudinal_slope_percent": "min"
+      "shwt_separation_inches": "min"
     },
     "design_storms": [
       {

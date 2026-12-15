@@ -14,7 +14,7 @@
       25,
       100
     ],
-    "water_quality_volume_method": "Streets/curbs/inlets/storm sewers designed for 25-year; convey >25-year through 100-year in ROW/easements. Detention: pre-developed 25-year peaks shall not be increased; 100-year passed via emergency spillway without overtopping. Rational / Variable Rainfall Intensity ≤200 ac; SCS for larger.",
+    "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
       "Variable Rainfall Intensity Method (≤200 acres)",
@@ -41,11 +41,6 @@
       "page_or_section": "§1.2 Drainage Policy"
     },
     {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Pre-developed peak flows generated from the 25-year frequency storm shall not be increased ... 100-year storm event shall be passed from the detention facility through an emergency spillway",
-      "page_or_section": "§1.2.8 Stormwater Detention"
-    },
-    {
       "field": "design_parameters.practice_mentions.extended_detention",
       "excerpt": "SWM facilities such as detention, retention, extended detention, infiltration, and sedimentation ponds",
       "page_or_section": "8.1 GENERAL, page 8-1"
@@ -64,6 +59,11 @@
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "Table 2-1 Storm Runoff Calculation Methods Contributing Area Runoff Methods Less than 200 acres Rational or VRIM1 SCS Tabular/Graphical2 200–400 acres SCS Tabular/Graphical3 HEC-HMS or FEMA-approved models Greater than 400 acres SCS HEC-HMS or FEMA-approved models 1Variable Rainfall Intensity Method (VRIM) in Section 2.4.5.",
       "page_or_section": "PDF p. 22 · found by QA search"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "All drainage facilities (including but not limited to headwalls, open channels, storm sewers, area inlets, and detention, retention, and water quality controls and their appurtenances) shall comply with the following requirements, unless otherwise noted in this section. ... C. Detention Pond Storage Determination: A flow routing analysis using detailed hydrographs shall be applied for all detention pond designs.",
+      "page_or_section": "[all four] PDF p. 10; [detention ponds] PDF p. 13"
     }
   ],
   "extraction_quality": {
@@ -100,7 +100,6 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "extended_detention",
-      "infiltration_basin",
       "swale",
       "wet_pond"
     ],
