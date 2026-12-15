@@ -882,6 +882,141 @@
    }
   ]
  },
+ "knoxville-tn": {
+  "slug": "knoxville-tn",
+  "new_title": "City of Knoxville BMP Manual (revisions through March 2024)",
+  "new_edition": "March 2024 revision (Chapter 7 only); July 2020 revision of Chapter 9, IC-03, ST-10",
+  "new_date": "2024-03",
+  "pdf_url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_109478/File/Engineering/BMPManual/KnoxvilleBMP.pdf",
+  "landing_url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_109478/File/Engineering/BMPManual/BMPREV.pdf",
+  "note": "rc-currency's 'newer' URL (BMPREV.pdf, 2 pp, WORK/pdfs-extra/batch2/knoxville-tn__new.json) is only the revisions log, not a manual. It lists 'July 2020 Revised Chapter 9 (Glossary of Terms), IC-03 (Outdoor Container Storage of Liquid Materials) & ST-10 (Detention Computations)' and 'March 2024 Revised Chapter 7 (Special Pollution Abatement Permit)'. I re-downloaded the cited KnoxvilleBMP.pdf (543 pp, WORK/pdfs-extra/batch2/knoxville-tn__cited.json). It already carries the July 2020 revisions: its revisions pages and the Chapter 9 and ST-10 headers read 'July 2020', while the title page still says 'January 2018'. So every value from Ch. 9 and ST-10 is already from the newest text. The only later change, March 2024, is to Chapter 7 (SPAP permits), which has no design values, and this compiled file still holds the January 2018 Chapter 7. I found no separate March 2024 Chapter 7 file and did not search for one. All values are unchanged. Quotes and pages below are from the July 2020 compiled file. The PDF has no page labels, so printed pages come from the section footers.",
+  "values": [
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "First flush volume = 0.5 inch of direct runoff over the entire contributing drainage area (min 4,500 cf), released over a minimum of 24 hours (Knoxville Stormwater and Street Ordinance Ch. 22.5). Structural ST BMPs include dry/wet detention, infiltration, wetlands, filter strips/swales, water quality inlets, oil/water separators.",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The first flush volume is defined as one-half inch of direct runoff over the entire contributing drainage area (22.5-4) with a minimum value of 4500 cubic feet (22.5-36). First flush volume is released over a minimum time period of 24 hours (22.5-36).",
+    "page": "PDF p. 38 (printed 4-5)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "Detention computations (ST-10)",
+     "HEC-1 / HEC-HMS examples (ST-12)",
+     "Ordinance-defined detention storms (Ch. 22.5)"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "ST-10 Detention Computations ST-11 Detention Example for Spreadsheet ST-12 Detention Example for HEC-1 and HEC-HMS ST-13 Other Hydrologic Computations",
+    "page": "PDF p. 12 (Table of Contents)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Dry detention basin",
+     "Wet detention basin",
+     "Infiltration systems",
+     "Constructed wetlands",
+     "Filter strips and swales",
+     "Water quality / media filtration inlets",
+     "Oil / water separator",
+     "Underground detention (special permission)",
+     "Erosion and sediment control BMPs"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "ST-01 Dry Detention Basin ST-02 Wet Detention Basin ST-03 Infiltration System ST-04 Constructed Wetlands ST-05 Filter Strips and Swales ST-06 Water Quality Inlets and Media Filtration Inlets ST-07 Oil / Water Separator ST-08 Underground Detention",
+    "page": "PDF p. 12 (Table of Contents)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_depth_inches",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "min; runoff depth (July 2020 glossary)",
+    "quote": "The first flush is defined as a volume equaling the first one-half inch of direct runoff from the entire contributing on-site drainage basin.",
+    "page": "PDF p. 77 (printed 9-2, Chapter 9, July 2020)",
+    "paper_field": true,
+    "in_paper": false
+   },
+   {
+    "field": "max_drawdown_hours",
+    "old_value": 72,
+    "new_value": "unchanged",
+    "qualifier": "max; infiltration systems (also first-flush release max 72 h, ST-10 July 2020)",
+    "quote": "Drawdown should occur within 72 hours using a safety factor of 2.0 to account for wet- weather water table conditions.",
+    "page": "PDF p. 417 (printed ST-03 - 2)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "shwt_separation_inches",
+    "old_value": 36,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "An infiltration basin or trench must have at least 3 feet separation from seasonal high groundwater and at least 4 feet separation from bedrock.",
+    "page": "PDF p. 417 (printed ST-03 - 2)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_infiltration_rate_in_per_hr",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "min (1 in/hr highly recommended)",
+    "quote": "The recommended minimum infiltration rate is at least 0.5 inches per hour, but may depend on type of infiltration system and the desired water quality treatment involved.",
+    "page": "PDF p. 417 (printed ST-03 - 2); also PDF p. 418 (printed ST-03 - 3) 'The allowable infiltration rate is 0.5 inches per hour'",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "ed_drain_time_hours",
+    "old_value": 72,
+    "new_value": "unchanged",
+    "qualifier": "max (min 24 h)",
+    "quote": "The first flush volume shall be released slowly over a minimum period of 24 hours, with a maximum drain time of 72 hours to allow the detention volume to be recovered prior to the next rainfall.",
+    "page": "PDF p. 479 (printed ST-10 - 9, July 2020); glossary 'Extended detention' at PDF p. 77 (printed 9-2)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "wqv_basis",
+    "old_value": "runoff",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The first flush is defined as a volume equaling the first one-half inch of direct runoff from the entire contributing on-site drainage basin.",
+    "page": "PDF p. 77 (printed 9-2)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "constructed_wetland",
+     "extended_detention",
+     "infiltration_basin",
+     "infiltration_trench",
+     "manufactured_treatment",
+     "permeable_pavement",
+     "sand_filter",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "same compiled file",
+    "quote": "ST-04 Constructed Wetlands ST-05 Filter Strips and Swales ST-06 Water Quality Inlets and Media Filtration Inlets",
+    "page": "PDF p. 12",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
  "memphis-tn": {
   "slug": "memphis-tn",
   "new_title": "Memphis/Shelby County Stormwater Management Manual, Third Edition (SWMM 3.0)",

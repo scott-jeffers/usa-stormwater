@@ -132,13 +132,34 @@
  },
  "austin-tx-ecm": {
   "slug": "austin-tx-ecm",
-  "new_title": "City of Austin Environmental Criteria Manual, current Municode codification",
-  "new_edition": "current codification (post-2018 amendments incl. Oct. 27, 2022 GSI ordinance and Mar. 27, 2025 ordinance); exact version date not verified",
-  "new_date": null,
+  "new_title": "City of Austin Environmental Criteria Manual (Municode online codification)",
+  "new_edition": "Version Apr 15, 2026 (current)",
+  "new_date": "2026-04-15",
   "pdf_url": null,
   "landing_url": "https://library.municode.com/tx/austin/codes/environmental_criteria_manual",
-  "note": "blocked: the newer edition exists only as the Municode online codification (no PDF). rc-currency already records Municode as bot-checked, and a scripted fetch here was refused, so it was not retried. Main session should read ECM 1.3/1.5.3/1.6.7/1.6.9 and 1.7.1 in a browser. Record values to re-check: design_storm_return_periods_years [100] (ECM 1.7.1 floodplain modification intro); approved_bmp_categories (vegetative filter strips, rain gardens, biofiltration ponds, irrigation, infiltration, sedimentation/filtration ponds, SOS ponds; ECM 1.5.3 H); design_storms 100-yr flood; practice_mentions bioretention, infiltration_basin, permeable_pavement, sand_filter, wet_pond. Also note the record's source PDF is a 29-page 2018 amending rule (R161-18.05), not the full ECM, so after re-reading, page cites should become ECM section numbers.",
-  "values": []
+  "note": "Read 2026-12-15 in the Claude app's browser on Municode (scripted fetches are blocked). Only the table of contents and section headings were readable; Municode's section body text did not come through the page reader, so the values below rest on section titles, which are quoted verbatim. Section 1.7.1 Introduction is marked 'modified in this version of the code'. The record's source PDF is a 2018 amending rule (R161-18.05), so citations should move to ECM section numbers.",
+  "values": [
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "vegetative filter strips; rain gardens; biofiltration ponds; irrigation; infiltration; sedimentation/filtration ponds; SOS ponds",
+    "new_value": "sedimentation/filtration systems; wet ponds; green stormwater quality infrastructure: retention/irrigation, vegetative filter strips, biofiltration, rainwater harvesting, porous pavement, non-required vegetation, rain garden",
+    "qualifier": null,
+    "paper_field": false,
+    "quote": "1.6.5 - Design Guidelines for Sedimentation/Filtration Systems; 1.6.6 - Design Guidelines for Wet Ponds; 1.6.7 - Green Storm Water Quality Infrastructure: A. - Retention/Irrigation Systems. B. - Vegetative Filter Strips C. - Biofiltration D. - Rainwater Harvesting E. - Porous Pavement G. - Non-Required Vegetation. H. - Rain Garden.",
+    "page": "ECM Section 1.6 (table of contents), version Apr 15, 2026",
+    "note": "Adds wet ponds, rainwater harvesting and porous pavement to the record's list; 'SOS ponds' is not a section title in 1.6."
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "100",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "paper_field": false,
+    "quote": "1.7.0 - FLOODPLAIN MODIFICATION CRITERIA 1.7.1 - Introduction",
+    "page": "ECM Section 1.7 (table of contents), version Apr 15, 2026",
+    "note": "Section still exists and was modified in this version; its body text (which the record quotes for the 100-year floodplain) could not be read through the page reader, so the 100-year wording is not re-verified."
+   }
+  ]
  },
  "charlotte-nc": {
   "slug": "charlotte-nc",
