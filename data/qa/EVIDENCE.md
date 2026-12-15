@@ -1,25 +1,25 @@
 # Evidence QA report
 
-Generated: 2026-12-15T12:36:37.689Z by `npm run qa:evidence`
+Generated: 2026-12-15T20:43:21.534Z by `npm run qa:evidence`
 
 Strict check: each excerpt must appear in the source manual (exact, or a close
 in-order match with **every number identical**), and each extracted number must
 be stated in its own excerpt.
 
-## Records (357)
+## Records (412)
 
 | Status | Count |
 |--------|------:|
-| Passed | 236 |
-| Warnings only | 121 |
+| Passed | 283 |
+| Warnings only | 129 |
 | Failed (excerpt not in source) | 0 |
 
-## Excerpts (5687)
+## Excerpts (6963)
 
 | Result | Count | Share |
 |--------|------:|------:|
-| Exact | 5372 | 94.5% |
-| Close match, numbers identical | 304 | 5.3% |
+| Exact | 6580 | 94.5% |
+| Close match, numbers identical | 372 | 5.3% |
 | Can't check: PDF text lost the numbers | 11 | 0.2% |
 | … of which checked by eye on the page image (`data/qa/visual-checks.json`) | 5 | 0.1% |
 | Not found in source / different number | 0 | 0.0% |
@@ -28,8 +28,8 @@ be stated in its own excerpt.
 
 | Kind | Count |
 |------|------:|
-| no_evidence | 131 |
-| value_not_in_excerpt | 59 |
+| no_evidence | 123 |
+| value_not_in_excerpt | 75 |
 
 ## National drafts and practice pages
 
@@ -162,7 +162,7 @@ Not found in source:
 | `asheville-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
 | `bellingham-wa` | 0 | 2 | design_criteria.water_quality_volume_method, design_parameters.max_drawdown_hours |
 | `bend-or` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
-| `boca-raton-fl` | 0 | 2 | design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
+| `berkeley-ca` | 0 | 2 | design_parameters.max_drawdown_hours, design_parameters.shwt_separation_inches |
 | `cedar-rapids-ia` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
 | `concord-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
 | `davenport-ia` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
@@ -174,7 +174,7 @@ Not found in source:
 | `fremont-ca` | 0 | 2 | design_parameters.max_drawdown_hours, design_parameters.shwt_separation_inches |
 | `gastonia-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
 | `greensboro-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
-| `hialeah-fl` | 0 | 2 | design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
+| `hayward-ca` | 0 | 2 | design_parameters.max_drawdown_hours, design_parameters.shwt_separation_inches |
 | `huntsville-al` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
 | `las-cruces-nm` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
 | `missoula-mt` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
@@ -183,16 +183,17 @@ Not found in source:
 | `olympia-wa` | 0 | 2 | design_criteria.water_quality_volume_method, design_parameters.max_drawdown_hours |
 | `oregon-manual` | 0 | 2 | design_parameters.bioretention_media_depth_min_inches, design_parameters.green_roof_slope_percent |
 | `paterson-nj` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
-| `port-st-lucie-fl` | 0 | 2 | design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
+| `pierce-county-wa` | 0 | 2 | design_criteria.design_storm_return_periods_years, design_parameters.max_drawdown_hours |
 | `santa-fe-nm` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
+| `snohomish-county-wa` | 0 | 2 | design_criteria.design_storm_return_periods_years, design_parameters.max_drawdown_hours |
 | `springfield-il` | 0 | 2 | design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `tacoma-wa` | 0 | 2 | design_criteria.design_storm_return_periods_years, design_parameters.shwt_separation_inches |
 | `vt-state` | 0 | 2 | design_criteria.design_storm_return_periods_years, design_parameters.length_to_width_ratio |
 | `wa-state-western` | 0 | 2 | design_criteria.design_storm_return_periods_years, design_parameters.max_drawdown_hours |
-| `west-palm-beach-fl` | 0 | 2 | design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `yuma-az` | 0 | 2 | design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `albany-ny` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `anaheim-ca` | 0 | 1 | design_criteria.design_storm_return_periods_years |
+| `boca-raton-fl` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `boulder-co` | 0 | 1 | design_criteria.water_quality_volume_method |
 | `burlington-vt` | 0 | 1 | design_criteria.approved_bmp_categories |
 | `ca-caltrans-construction` | 0 | 1 | design_criteria.design_storm_return_periods_years |
@@ -202,4 +203,3 @@ Not found in source:
 | `chicago-il` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `chula-vista-ca` | 0 | 1 | design_criteria.water_quality_volume_method |
 | `clarksville-tn` | 0 | 1 | design_criteria.design_storm_return_periods_years |
-| `college-station-tx` | 0 | 1 | design_criteria.water_quality_volume_method |

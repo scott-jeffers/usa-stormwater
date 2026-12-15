@@ -94,12 +94,6 @@
    "value": 1,
    "basis": "runoff"
   },
-  "boca-raton-fl|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 1,
-   "basis": "runoff"
-  },
   "boston-ma|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
@@ -421,12 +415,6 @@
    "basis": "rainfall",
    "note": "Dec 2026 full review, read against the PDF: P is the 85th-percentile 24-h storm depth multiplied by a runoff coefficient"
   },
-  "hialeah-fl|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 1,
-   "basis": "runoff"
-  },
   "high-point-nc|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
@@ -734,12 +722,6 @@
    "basis": "runoff",
    "note": "Dec 2026 full review, read against the PDF: F0525: 2 in applies only to the Simplified Method (not applicable to activities >1 acre of disturbance or projects needing storage facilities). Under the Design Storm Method the volume control basis is the 95th percentile event, 1.66 in rainfall (PDF p. 27, 2.2.a.i). Basis is runoff from impervious surfaces."
   },
-  "port-st-lucie-fl|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 1,
-   "basis": "runoff"
-  },
   "portland-me|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "weak",
@@ -928,12 +910,6 @@
    "verdict": "ok",
    "value": 1,
    "basis": "rainfall"
-  },
-  "west-palm-beach-fl|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 1,
-   "basis": "runoff"
   },
   "west-virginia-manual|wqv_depth_inches": {
    "qualifier": "design",
@@ -1635,12 +1611,6 @@
    "qualifier": "max",
    "verdict": "ok",
    "value": 72
-  },
-  "port-st-lucie-fl|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "removed",
-   "value": 288,
-   "note": "Computed from a percolation rate, not a stated time"
   },
   "portland-me|max_drawdown_hours": {
    "qualifier": "max",
@@ -6164,6 +6134,1296 @@
    "corrected_value": 1.0,
    "basis": "runoff",
    "note": "Dec 2026 full review, read against the PDF: the new code (Sec. 9.5-27) defines volume control storage as the first inch of runoff from the impervious area."
+  },
+  "los-angeles-county-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96
+  },
+  "los-angeles-county-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "los-angeles-county-ca|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 18
+  },
+  "los-angeles-county-ca|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: F0465: Applies to the sediment forebay of the RET-2 infiltration basin only."
+  },
+  "los-angeles-county-ca|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "bernalillo-county-nm|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96
+  },
+  "bernalillo-county-nm|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36
+  },
+  "bernalillo-county-nm|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 0.1,
+   "note": "Dec 2026 full review, read against the PDF: F0005: Pervious pavement detail only: 0.1 in/hr is the threshold below which supplemental drainage (underdrain) may be required, not a general minimum design infiltration rate for infiltration practices."
+  },
+  "south-broward-drainage-district-fl|swale_longitudinal_slope_percent": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.3,
+   "note": "Roadway swales"
+  },
+  "mt-postconstruction-bmp|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "mt-postconstruction-bmp|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36
+  },
+  "mt-postconstruction-bmp|bioretention_media_depth_min_inches": {
+   "qualifier": "typical",
+   "verdict": "ok",
+   "value": 18
+  },
+  "mt-postconstruction-bmp|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 6
+  },
+  "mt-postconstruction-bmp|ed_drain_time_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "kansas-city-mo|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.37,
+   "basis": "rainfall"
+  },
+  "kansas-city-mo|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "corrected",
+   "value": 40,
+   "corrected_value": 72,
+   "note": "Dec 2026 full review, read against the PDF: F0160: 40-hr is the bioretention underdrain target drawdown (p. 124), not a maximum; the manual's maximum drain time is 72 hours for infiltration practices (PDF p. 113-117)"
+  },
+  "kansas-city-mo|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 36,
+   "note": "Dec 2026 full review, read against the PDF: F0161: 3 ft applies to permeable pavement sub-grade only (Sec. 8.5.5.1). Other practices differ: bioretention unsuitable where wet-season water table is within 1 to 2 feet of the ground surface (p. 122); EDDB bottom 1 to 2 feet above wet-season groundwater (p. 213)."
+  },
+  "kansas-city-mo|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12
+  },
+  "kansas-city-mo|design_infiltration_rate_in_per_hr": {
+   "qualifier": "design",
+   "verdict": "removed",
+   "value": 0.0208,
+   "note": "Dec 2026 full review, read against the PDF: 0.0208 in/hr is a pervious concrete design-example floor"
+  },
+  "kansas-city-mo|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "corrected",
+   "value": 18,
+   "note": "Dec 2026 full review, read against the PDF: EWDB permanent pool no greater than 12 ft; 18 in was the EDW wetland pool",
+   "corrected_value": 144
+  },
+  "kansas-city-mo|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 40
+  },
+  "kansas-city-mo|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 40
+  },
+  "indianapolis-in|wqv_depth_inches": {
+   "qualifier": "min",
+   "verdict": "corrected",
+   "value": 1,
+   "basis": "runoff",
+   "corrected_value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: treat at least one-half inch of runoff from impervious surfaces"
+  },
+  "indianapolis-in|max_drawdown_hours": {
+   "qualifier": "typical",
+   "verdict": "ok",
+   "value": 24
+  },
+  "indianapolis-in|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36
+  },
+  "indianapolis-in|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "indianapolis-in|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "removed",
+   "value": 2,
+   "note": "Construction sediment trap"
+  },
+  "riverside-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "riverside-ca|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 120
+  },
+  "riverside-ca|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "corrected",
+   "value": 0.83,
+   "corrected_value": 1.6,
+   "note": "Quote: infiltration BMPs not used below 1.6 in/hr"
+  },
+  "st-petersburg-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2"
+  },
+  "st-petersburg-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.e.3"
+  },
+  "st-petersburg-fl|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "st-petersburg-fl|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "tempe-az|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 0.5,
+   "basis": "runoff"
+  },
+  "tempe-az|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 36
+  },
+  "glendale-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96
+  },
+  "glendale-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "glendale-ca|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 18
+  },
+  "glendale-ca|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: F0465: Applies to the sediment forebay of the RET-2 infiltration basin only."
+  },
+  "glendale-ca|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "moreno-valley-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "moreno-valley-ca|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 120
+  },
+  "moreno-valley-ca|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "corrected",
+   "value": 0.83,
+   "corrected_value": 1.6,
+   "note": "Quote: infiltration BMPs not used below 1.6 in/hr"
+  },
+  "waterbury-ct|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.3,
+   "basis": "rainfall"
+  },
+  "waterbury-ct|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48
+  },
+  "waterbury-ct|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36
+  },
+  "waterbury-ct|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "waterbury-ct|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12
+  },
+  "waterbury-ct|design_infiltration_rate_in_per_hr": {
+   "qualifier": "max",
+   "verdict": "weak",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: 0.5 in/hr is the bioretention sizing cap (lower of 50% of the slowest field rate or 0.5 in/hr for the media), not a native-soil minimum; general suitability threshold is 0.3 in/hr (PDF p. 188)"
+  },
+  "waterbury-ct|ed_drain_time_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48
+  },
+  "waterbury-ct|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "waterbury-ct|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "corrected",
+   "value": 5,
+   "corrected_value": 2,
+   "note": "Dec 2026 full review, read against the PDF: F0407: dry and wet WQ swales max longitudinal slope 2% without check dams (PDF p. 407, printed 400); the 5% figure is a Chapter 8 site-slope feasibility statement."
+  },
+  "waterbury-ct|green_roof_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 20
+  },
+  "columbus-ga|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.2,
+   "basis": "rainfall"
+  },
+  "columbus-ga|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "sterling-heights-mi|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1,
+   "basis": "runoff",
+   "note": "Dec 2026 full review, read against the PDF: 1.0 in of runoff is the conservative alternative; primary criterion is the 10% exceedance event (0.77-1.00 in)"
+  },
+  "newport-news-va|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)), PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition"
+  },
+  "newport-news-va|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: not stated in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)). max"
+  },
+  "newport-news-va|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "corrected",
+   "value": 24,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
+  },
+  "newport-news-va|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
+  },
+  "anne-arundel-county-md|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 24,
+   "note": "Extended-detention release time, not a maximum drawdown"
+  },
+  "anne-arundel-county-md|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "anne-arundel-county-md|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 30
+  },
+  "anne-arundel-county-md|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12
+  },
+  "anne-arundel-county-md|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "anne-arundel-county-md|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 1.5
+  },
+  "jefferson-county-al|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 40,
+   "note": "Extended-detention release time, not a maximum drawdown"
+  },
+  "jefferson-county-al|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (2026, Volume 1 (pages footed 'July 2026'; file dated 2026-08-26)), PDF p. 311 (printed 298), Bioretention Area Design Criteria"
+  },
+  "jefferson-county-al|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (2026, Volume 1 (pages footed 'July 2026'; file dated 2026-08-26)), PDF p. 312 (printed 299), Bioretention Area Facility Specifications"
+  },
+  "jefferson-county-al|bioretention_ponding_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 6,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (2026, Volume 1 (pages footed 'July 2026'; file dated 2026-08-26)), PDF p. 312 (printed 299), Bioretention Area Facility Specifications"
+  },
+  "jefferson-county-al|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 1,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (2026, Volume 1 (pages footed 'July 2026'; file dated 2026-08-26)), PDF p. 311 (printed 298), Bioretention Area Design Criteria"
+  },
+  "jefferson-county-al|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (2026, Volume 1 (pages footed 'July 2026'; file dated 2026-08-26)), PDF p. 312 (printed 299)"
+  },
+  "hillsborough-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2"
+  },
+  "hillsborough-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.e.3"
+  },
+  "hillsborough-county-fl|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "hillsborough-county-fl|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "orange-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "orange-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "polk-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2"
+  },
+  "polk-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.e.3"
+  },
+  "polk-county-fl|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "polk-county-fl|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "clayton-county-ga|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.2,
+   "basis": "rainfall"
+  },
+  "clayton-county-ga|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "cumberland-county-nc|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "weak",
+   "value": 1,
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: F0223: This document gives 1 inch only as an example for non-coastal HQW/ORW management zones and says the required depth varies by program rule; it does not state a single statewide WQ depth."
+  },
+  "chesterfield-county-va|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)), PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition"
+  },
+  "chesterfield-county-va|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: not stated in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)). max"
+  },
+  "chesterfield-county-va|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "corrected",
+   "value": 24,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
+  },
+  "chesterfield-county-va|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
+  },
+  "pierce-county-wa|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: ponded depth must infiltrate within 48 h"
+  },
+  "pierce-county-wa|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 60
+  },
+  "pierce-county-wa|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 18,
+   "note": "Quote gives the media's conductivity, not its depth"
+  },
+  "virginia-beach-va|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)), PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition"
+  },
+  "virginia-beach-va|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: not stated in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)). max"
+  },
+  "virginia-beach-va|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "corrected",
+   "value": 24,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
+  },
+  "virginia-beach-va|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
+  },
+  "north-las-vegas-nv|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "removed",
+   "value": 0.37,
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: 0.37 in is the WEF event-average input P6, not the capture depth"
+  },
+  "north-las-vegas-nv|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "north-las-vegas-nv|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "north-las-vegas-nv|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: 24-hr drain time is the design value for sizing (preferred standard drain time; basins drain in not more than 3 days)"
+  },
+  "north-las-vegas-nv|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: F0454: 2:1 applies only to depressed landscape areas longer than 20 ft (recommendation). The manual's detention basin flow-path ratio is 1.5:1: 'The ratio of flow path length to width from the inlet to the outlet should be at least 1.5:1 (L:W).' (PDF p. 574, printed 1542)."
+  },
+  "north-las-vegas-nv|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 1
+  },
+  "glendale-az|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 0.5,
+   "basis": "runoff"
+  },
+  "glendale-az|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 36
+  },
+  "berkeley-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: treatment measures drain completely within 72 h, as the stored quote says"
+  },
+  "berkeley-ca|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 60,
+   "note": "Dec 2026 full review, read against the PDF: 5 ft separation for bioretention and most facilities; 10 ft is infiltration trenches only"
+  },
+  "berkeley-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 18
+  },
+  "berkeley-ca|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "removed",
+   "value": 5,
+   "note": "Dec 2026 full review, read against the PDF: 5 in/hr is the bioretention soil media rate, not native soil"
+  },
+  "berkeley-ca|ed_drain_time_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "hayward-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: treatment measures drain completely within 72 h, as the stored quote says"
+  },
+  "hayward-ca|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 60,
+   "note": "Dec 2026 full review, read against the PDF: 5 ft separation for bioretention and most facilities; 10 ft is infiltration trenches only"
+  },
+  "hayward-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 18
+  },
+  "hayward-ca|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "removed",
+   "value": 5,
+   "note": "Dec 2026 full review, read against the PDF: 5 in/hr is the bioretention soil media rate, not native soil"
+  },
+  "hayward-ca|ed_drain_time_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "ontario-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48
+  },
+  "ontario-ca|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 18
+  },
+  "ontario-ca|design_infiltration_rate_in_per_hr": {
+   "qualifier": "design",
+   "verdict": "removed",
+   "value": 2.5,
+   "note": "Dec 2026 full review, read against the PDF: 2.5 in/hr is the amended-soil percolation default, not native soil"
+  },
+  "ontario-ca|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 48
+  },
+  "ontario-ca|wetland_detention_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: 48 h is the default hydraulic residence time for sizing"
+  },
+  "gary-in|wqv_depth_inches": {
+   "qualifier": "min",
+   "verdict": "corrected",
+   "value": 1,
+   "basis": "runoff",
+   "corrected_value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: treat at least one-half inch of runoff from impervious surfaces"
+  },
+  "gary-in|max_drawdown_hours": {
+   "qualifier": "typical",
+   "verdict": "ok",
+   "value": 24
+  },
+  "gary-in|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36
+  },
+  "gary-in|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "gary-in|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "removed",
+   "value": 2,
+   "note": "Construction sediment trap"
+  },
+  "warren-mi|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1,
+   "basis": "runoff",
+   "note": "Dec 2026 full review, read against the PDF: 1.0 in of runoff is the conservative alternative; primary criterion is the 10% exceedance event (0.77-1.00 in)"
+  },
+  "portsmouth-va|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)), PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition"
+  },
+  "portsmouth-va|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: not stated in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)). max"
+  },
+  "portsmouth-va|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "corrected",
+   "value": 24,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
+  },
+  "portsmouth-va|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
+  },
+  "baltimore-county-md|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 24,
+   "note": "Extended-detention release time, not a maximum drawdown"
+  },
+  "baltimore-county-md|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "baltimore-county-md|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 30
+  },
+  "baltimore-county-md|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12
+  },
+  "baltimore-county-md|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "baltimore-county-md|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 1.5
+  },
+  "arapahoe-county-co|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 0.6,
+   "basis": "rainfall"
+  },
+  "sarasota-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2"
+  },
+  "sarasota-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.e.3"
+  },
+  "sarasota-county-fl|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "sarasota-county-fl|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "cobb-county-ga|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.2,
+   "basis": "rainfall"
+  },
+  "cobb-county-ga|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "greenville-county-sc|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "greenville-county-sc|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.3
+  },
+  "greenville-county-sc|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "henrico-county-va|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)), PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition"
+  },
+  "henrico-county-va|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: not stated in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)). max"
+  },
+  "henrico-county-va|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "corrected",
+   "value": 24,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
+  },
+  "henrico-county-va|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
+  },
+  "snohomish-county-wa|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: ponded depth must infiltrate within 48 h"
+  },
+  "snohomish-county-wa|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 60
+  },
+  "snohomish-county-wa|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 18,
+   "note": "Quote gives the media's conductivity, not its depth"
+  },
+  "henderson-nv|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "removed",
+   "value": 0.37,
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: 0.37 in is the WEF event-average input P6, not the capture depth"
+  },
+  "henderson-nv|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "henderson-nv|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "henderson-nv|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: 24-hr drain time is the design value for sizing (preferred standard drain time; basins drain in not more than 3 days)"
+  },
+  "henderson-nv|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: F0454: 2:1 applies only to depressed landscape areas longer than 20 ft (recommendation). The manual's detention basin flow-path ratio is 1.5:1: 'The ratio of flow path length to width from the inlet to the outlet should be at least 1.5:1 (L:W).' (PDF p. 574, printed 1542)."
+  },
+  "henderson-nv|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 1
+  },
+  "gilbert-az|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 0.5,
+   "basis": "runoff"
+  },
+  "gilbert-az|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 36
+  },
+  "irving-tx|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.5,
+   "basis": "rainfall"
+  },
+  "irving-tx|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5
+  },
+  "irving-tx|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: removed: low-relief physiographic note in the Fort Worth manual, not a design pool depth"
+  },
+  "el-monte-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96
+  },
+  "el-monte-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "el-monte-ca|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 18
+  },
+  "el-monte-ca|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: F0465: Applies to the sediment forebay of the RET-2 infiltration basin only."
+  },
+  "el-monte-ca|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "inglewood-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96
+  },
+  "inglewood-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "inglewood-ca|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 18
+  },
+  "inglewood-ca|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: F0465: Applies to the sediment forebay of the RET-2 infiltration basin only."
+  },
+  "inglewood-ca|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "lakewood-co|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 0.6,
+   "basis": "rainfall"
+  },
+  "livonia-mi|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1,
+   "basis": "rainfall"
+  },
+  "livonia-mi|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "livonia-mi|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12
+  },
+  "livonia-mi|permanent_pool_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "livonia-mi|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: 48 h stated discharge duration (channel protection)"
+  },
+  "hampton-va|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)), PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition"
+  },
+  "hampton-va|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: not stated in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)). max"
+  },
+  "hampton-va|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "corrected",
+   "value": 24,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
+  },
+  "hampton-va|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
+  },
+  "new-castle-county-de|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "removed",
+   "value": 24,
+   "note": "Wet-pond siting test (use another BMP where soils drain), not a separation requirement"
+  },
+  "new-castle-county-de|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "removed",
+   "value": 0.01,
+   "note": "Water-budget assumption, not a requirement"
+  },
+  "new-castle-county-de|permanent_pool_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "new-castle-county-de|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 48
+  },
+  "new-castle-county-de|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 2
+  },
+  "montgomery-county-md|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 24,
+   "note": "Extended-detention release time, not a maximum drawdown"
+  },
+  "montgomery-county-md|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "montgomery-county-md|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 30
+  },
+  "montgomery-county-md|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12
+  },
+  "montgomery-county-md|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "montgomery-county-md|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 1.5
+  },
+  "escambia-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "escambia-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "escambia-county-fl|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 2
+  },
+  "manatee-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2"
+  },
+  "manatee-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.e.3"
+  },
+  "manatee-county-fl|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "manatee-county-fl|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "pasco-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2"
+  },
+  "pasco-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.e.3"
+  },
+  "pasco-county-fl|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "pasco-county-fl|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
+  },
+  "seminole-county-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "seminole-county-fl|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24
+  },
+  "howard-county-md|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 24,
+   "note": "Extended-detention release time, not a maximum drawdown"
+  },
+  "howard-county-md|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "howard-county-md|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 30
+  },
+  "howard-county-md|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12
+  },
+  "howard-county-md|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "howard-county-md|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 1.5
+  },
+  "richland-county-sc|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72
+  },
+  "richland-county-sc|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.3
+  },
+  "richland-county-sc|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24
+  },
+  "prince-william-county-va|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)), PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition"
+  },
+  "prince-william-county-va|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: not stated in the new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)). max"
+  },
+  "prince-william-county-va|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "corrected",
+   "value": 24,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
+  },
+  "prince-william-county-va|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
+  },
+  "kansas-city-ks|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.37,
+   "basis": "rainfall"
+  },
+  "kansas-city-ks|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "corrected",
+   "value": 40,
+   "corrected_value": 72,
+   "note": "Dec 2026 full review, read against the PDF: F0160: 40-hr is the bioretention underdrain target drawdown (p. 124), not a maximum; the manual's maximum drain time is 72 hours for infiltration practices (PDF p. 113-117)"
+  },
+  "kansas-city-ks|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 36,
+   "note": "Dec 2026 full review, read against the PDF: F0161: 3 ft applies to permeable pavement sub-grade only (Sec. 8.5.5.1). Other practices differ: bioretention unsuitable where wet-season water table is within 1 to 2 feet of the ground surface (p. 122); EDDB bottom 1 to 2 feet above wet-season groundwater (p. 213)."
+  },
+  "kansas-city-ks|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12
+  },
+  "kansas-city-ks|design_infiltration_rate_in_per_hr": {
+   "qualifier": "design",
+   "verdict": "removed",
+   "value": 0.0208,
+   "note": "Dec 2026 full review, read against the PDF: 0.0208 in/hr is a pervious concrete design-example floor"
+  },
+  "kansas-city-ks|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "corrected",
+   "value": 18,
+   "note": "Dec 2026 full review, read against the PDF: EWDB permanent pool no greater than 12 ft; 18 in was the EDW wetland pool",
+   "corrected_value": 144
+  },
+  "kansas-city-ks|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 40
+  },
+  "kansas-city-ks|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 40
   }
  }
 }
