@@ -1,25 +1,25 @@
 # Evidence QA report
 
-Generated: 2026-12-15T21:53:41.911Z by `npm run qa:evidence`
+Generated: 2026-12-15T22:27:00.333Z by `npm run qa:evidence`
 
 Strict check: each excerpt must appear in the source manual (exact, or a close
 in-order match with **every number identical**), and each extracted number must
 be stated in its own excerpt.
 
-## Records (440)
+## Records (441)
 
 | Status | Count |
 |--------|------:|
-| Passed | 316 |
-| Warnings only | 124 |
+| Passed | 318 |
+| Warnings only | 123 |
 | Failed (excerpt not in source) | 0 |
 
-## Excerpts (7746)
+## Excerpts (7800)
 
 | Result | Count | Share |
 |--------|------:|------:|
-| Exact | 7362 | 95.0% |
-| Close match, numbers identical | 366 | 4.7% |
+| Exact | 7417 | 95.1% |
+| Close match, numbers identical | 365 | 4.7% |
 | Can't check: PDF text lost the numbers | 18 | 0.2% |
 | … of which checked by eye on the page image (`data/qa/visual-checks.json`) | 5 | 0.1% |
 | Not found in source / different number | 0 | 0.0% |
@@ -28,8 +28,8 @@ be stated in its own excerpt.
 
 | Kind | Count |
 |------|------:|
-| no_evidence | 97 |
-| value_not_in_excerpt | 75 |
+| no_evidence | 93 |
+| value_not_in_excerpt | 76 |
 
 ## National drafts and practice pages
 
@@ -165,7 +165,6 @@ Not found in source:
 | `gulfport-ms` | 0 | 4 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories, design_parameters.max_drawdown_hours, design_parameters.design_infiltration_rate_in_per_hr |
 | `allentown-pa` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `brownsville-tx` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories, design_criteria.design_storm_return_periods_years |
-| `cincinnati-oh` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `erie-pa` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `harrisburg-pa` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `independence-mo` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.design_storm_return_periods_years |
@@ -202,7 +201,6 @@ Not found in source:
 | `burlington-vt` | 0 | 1 | design_criteria.approved_bmp_categories |
 | `ca-caltrans-construction` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `ca-caltrans-project-planning` | 0 | 1 | design_criteria.design_storm_return_periods_years |
-| `casper-wy` | 0 | 1 | design_criteria.approved_bmp_categories |
 | `cheyenne-wy` | 0 | 1 | design_criteria.approved_bmp_categories |
 | `chicago-il` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `clarksville-tn` | 0 | 1 | design_criteria.design_storm_return_periods_years |
@@ -219,3 +217,5 @@ Not found in source:
 | `flagstaff-az` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `fort-lauderdale-fl` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `fort-wayne-in` | 0 | 1 | design_parameters.bioretention_media_depth_min_inches |
+| `gainesville-fl` | 0 | 1 | design_criteria.design_storm_return_periods_years |
+| `gilbert-az` | 0 | 1 | design_criteria.design_storm_return_periods_years |

@@ -3,58 +3,140 @@
     "jurisdiction_name": "City of Casper",
     "jurisdiction_level": "municipality",
     "state_code": "WY",
-    "document_title": "WYDOT Pollution Controls and BMPs for Storm Water During Construction — Field Guide (partial)",
+    "document_title": "City of Casper Stormwater Management Design Manual (Sections 1-12; published as Section 1 and Section 2 PDFs)",
     "version_or_edition": null,
     "adoption_or_effective_date": null,
     "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
+    "design_storm_return_periods_years": [
+      10,
+      100
+    ],
     "water_quality_volume_method": null,
-    "peak_flow_calculation_method": [],
+    "peak_flow_calculation_method": [
+      "Rational Method (basins under 200 acres)",
+      "Colorado Urban Hydrograph Procedure (CUHP) (drainage areas over 200 acres; storage analysis over 20 acres)",
+      "Statistical analysis of measured flood occurrences",
+      "Modified Rational Method (detention sizing, tributary areas under 20 acres)",
+      "Modified Puls reservoir routing (detention storage)"
+    ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Grading / perimeter sediment controls",
-      "Vehicle tracking control",
-      "Reclamation / mulching",
-      "Spill prevention / waste management"
+      "Detention storage areas / on-site detention ponds (Section 9.20 design criteria)",
+      "Rooftop ponding storage",
+      "Parking lot detention storage"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "disturb an acre or more to obtain coverage under the general construction storm water permit and to develop a plan to ensure that storm water runoff from the project is clean enough to discharge to surface waters without causing or contributing to water quality concerns. In",
-      "page_or_section": "p. 2"
+      "excerpt": "Good-quality reproducibles of the original drawings shall be presented to the City of Casper Engineering Department prior to the receipt of final approval",
+      "page_or_section": "PDF p. 31 (printed 1-14), Section 1.50 Plat Submittal Standards"
+    },
+    {
+      "field": "document_metadata.state_code",
+      "excerpt": "THE DESIGN OF ALL IMPOUNDMENTS, WHETHER TEMPORARY OR PERMANENT, MUST BE APPROVED BY THE STATE ENGINEER OF WYOMING.",
+      "page_or_section": "PDF p. 30 (printed 1-13), Section 1.40 Storage Areas"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "STORM DRAINAGE PLANNING AND DESIGN SHALL ADHERE TO THE CRITERIA DEVELOPED AND PRESENTED IN THE CITY DRAINAGE MANUAL.",
+      "page_or_section": "PDF p. 25 (printed 1-8), Section 1.40 Design Criteria; cover title 'Stormwater Management Design Manual, Casper, Wyoming' read from the page image of PDF p. 1 (OCR of the cover is unreadable)"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The procedures and techniques presented herein are consistent with available data and present understanding of the hydrologic cycle, and have been either developed specifically for the Casper area, or taken from commonly used references where applicable.",
+      "page_or_section": "PDF p. 2, Preface"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "DETENTION AND RETENTION STORAGE AREAS SHALL HAVE A RELEASE RATE FOR THE 10-YEAR, 2-HOUR STORM WHICH DOES NOT EXCEED THE NATURAL RUNOFF RATE.",
+      "page_or_section": "PDF p. 30 (printed 1-13), Section 1.40 Storage Areas"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Storm Sewers. 10 years , Major Drainage System 100 years",
+      "page_or_section": "PDF p. 137 (printed 5-3), Section 5.10, Table 5-1 Storm Sewer Design Storm Frequency"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "provisions shall be taken to prevent major property damage and loss of life for the storm runoff expected to occur once each 100 years.",
+      "page_or_section": "PDF p. 26 (printed 1-9), Section 1.40 Major Storm Provisions"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Culverts shall be designed to pass the 10-year runoff with a_ two-foot freeboard and no flow over the roadway.",
+      "page_or_section": "PDF p. 161 (printed 6-2), Section 6.10 Design Frequency"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "THE DETERMINATION OF RUNOFF MAGNITUDE SHALL BE BY EITHER THE RATIONAL FORMULA, THE COLORADO URBAN HYDROGRAPH PROCEDURE, OR STATISTICAL - ANALYSES BASED ON ACTUAL MEASURED FLOOD OCCURRENCES.",
+      "page_or_section": "PDF p. 27 (printed 1-10), Section 1.40 Storm Runoff"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The two methods suggested for predicting the volume of runoff over time and the peak flow are the Modified Ratianal Method and the Colorado Urban Hydrograph Procedure.",
+      "page_or_section": "PDF p. 280 (printed 9-7), Section 9.30 Hydraulic Design Methods"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "This method is referred to as the Modified Puls routing procedure",
+      "page_or_section": "PDF p. 284 (printed 9-11), Section 9.30"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The 10-year, 2-hour storm hydrograph. (or in the case of the Modified Rational Method, the 10-year storm of the critical duration) shall be routed through the storage area with a maximum release rate which does not exceed",
+      "page_or_section": "PDF p. 277 (printed 9-4), Section 9.20 Design Criteria, Design Storms"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "All flat roofs shal] be designed to store up to three inches of rainfall for retention purposes.",
+      "page_or_section": "PDF p. 24 (printed 1-7), Section 1.30 Upstream Storage"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Minimum slopes of 1,0 percent are recommended in parking lot detention areas. Maximum slopes. should not exceed 4 percent to avoid gasoline , spillage",
+      "page_or_section": "PDF p. 276 (printed 9-3), Section 9.10 Parking Lots"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Retention storage is prohibited by the Wyoming State Engineer. All storage rote areas shall be drained within 72 hours of the end of the storm by gravity flow through the principal outlet.",
+      "page_or_section": "PDF p. 279 (printed 9-6), Section 9.20 Retention of Stormwater"
+    },
+    {
+      "field": "design_parameters.practice_mentions.permeable_pavement",
+      "excerpt": "porous pavement used in parking and other areas can reduce flood peaks by allowing water to infiltrate.",
+      "page_or_section": "PDF p. 277 (printed 9-4), Section 9.10 Porous Pavements"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Ditch Checks are designed to provide erosion control within man-made storm water conveyances such as ditches, channels, and swales.",
-      "page_or_section": "DITCH CHECKS, page 17"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Erosion Control Blankets Installed Running Along the Direction Of the Flow In This Swale.",
-      "page_or_section": "EROSION CONTROL BLANKETS (continued), page 43"
+      "excerpt": "The layout often calls for a swale to be located along the back property line, which then drains longitudinally through the block.",
+      "page_or_section": "PDF p. 276 (printed 9-3), Section 9.10 Property-Line Swales"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Construction ESC field guide — not a full municipal post-construction design manual.",
+    "review_notes": "Replaces the earlier stand-in record (WYDOT construction field guide). Source: City of Casper Stormwater Management Design Manual, two scanned PDFs from casperwy.gov: 'Stormwater Design Manual Section 1.pdf' = corpus/PDF pages 1-157 (cover, preface, contents, Sections 1-5) and 'Stormwater Design Manual Section 2.pdf' = corpus pages 158-352 (Sections 6-12). No edition or adoption date is printed; the latest bibliography reference is 1982, so the manual likely dates from the mid-1980s. It is a drainage/flood-control criteria manual (Rational Method, CUHP, detention storage) with no water quality volume, no LID/BMP design standards and no named required software; Section 11 defers erosion and sediment control to a separate City of Casper Erosion and Sedimentation Control Manual. Text from OCR (Tesseract 5.4) of a scanned PDF; every value checked against the page image. Excerpts keep OCR errors verbatim (e.g. 'shal]', 'Ratianal', 'storage rote areas'). Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.water_quality_volume_method"
+      "document_metadata.version_or_edition",
+      "document_metadata.adoption_or_effective_date",
+      "document_metadata.last_revised_date",
+      "design_criteria.water_quality_volume_method",
+      "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.dot.state.wy.us/files/live/sites/wydot/files/shared/Construction/WYDOT%20Storm%20Water%20Field%20Guide%204-6-11.pdf",
-    "landing_page_url": "https://www.dot.state.wy.us/",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://www.casperwy.gov/Documents/Services/Engineering/Stormwater%20Design%20Manual%20Section%201.pdf",
+    "landing_page_url": "https://www.casperwy.gov/",
+    "retrieved_at": "2026-12-15T17:19:00.000Z",
     "original_filename": "casper-wy.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
+    "max_drawdown_hours": 72,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -69,16 +151,38 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "max_drawdown_hours": "max"
+    },
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "DETENTION AND RETENTION STORAGE AREAS SHALL HAVE A RELEASE RATE FOR THE 10-YEAR, 2-HOUR STORM WHICH DOES NOT EXCEED THE NATURAL RUNOFF RATE.",
+        "page": 30
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood",
+          "conveyance"
+        ],
+        "quote": "provisions shall be taken to prevent major property damage and loss of life for the storm runoff expected to occur once each 100 years.",
+        "page": 26
+      }
+    ],
     "practice_mentions": [
+      "permeable_pavement",
       "swale"
     ],
-    "enriched_at": "2026-08-13T07:47:06.420Z",
-    "enrich_model": "composer-2.5:run-776882dd-33af-442f-b591-6d1d6f0783b3",
-    "enrich_notes": "Source is WYDOT Pollution Controls and BMPs for Storm Water During Construction (field guide), focused on temporary erosion/sediment control, vehicle tracking, reclamation, and spill/waste handling—not post-construction SCM sizing. Swales appear only as conveyances for ditch checks and erosion blankets; no design depths, drawdown times, WQV, infiltration rates, or other numeric stormwater facility parameters are stated.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "Detention storage areas must drain within 72 hours of the end of the storm (Sec. 9.20; retention prohibited by the Wyoming State Engineer). Detention release for the 10-year, 2-hour storm limited to the natural (pre-development) rate; 100-year, 2-hour storm routed through riser/spillway with 1.5 ft freeboard. Storm sewers, inlets, streets and culverts designed for 10-year; major drainage system for 100-year. The CUHP 0.5 in/hr infiltration rate is a hydrologic loss parameter, not a BMP design infiltration rate, so it is not recorded. No water quality volume or LID practice design standards.",
     "enrich_schema_version": 2,
     "fields_not_found": [
       "wqv_depth_inches",
-      "max_drawdown_hours",
       "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
