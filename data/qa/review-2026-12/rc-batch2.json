@@ -387,6 +387,132 @@
    }
   ]
  },
+ "fairfax-county-va": {
+  "slug": "fairfax-county-va",
+  "new_title": "Fairfax County Public Facilities Manual (online, enCodePlus), Chapter 6 Storm Drainage",
+  "new_edition": "online PFM as amended (read 2026-12-15)",
+  "new_date": "latest listed PFM amendments effective 2026-04-15, 2026-07-01, 2026-08-26 (per amendments page)",
+  "pdf_url": "https://online.encodeplus.com/regs/fairfaxcounty-va-pfm/doc-view.aspx?pid=99&secid=152",
+  "landing_url": "https://online.encodeplus.com/regs/fairfaxcounty-va-pfm/index.aspx",
+  "note": "No new consolidated PDF exists. The enCodePlus whole-document export (export2doc.aspx?pdf=1&tocid=001) returns a file byte-identical to the cited export, so I read the live online Chapter 6 instead: doc-view.aspx?pid=99&secid=152 (plain GET, ~1 MB HTML; saved as WORK/pdfs-extra/batch2/fairfax-county-va__new-ch6.html/.txt). A word-level diff of the live Chapter 6 against Chapter 6 of the cited export gives 99.1% similarity, and every difference is extraction formatting (sub/superscripts, table-caption placement); I found no wording changes. The cited export already references County Code Ch. 124.1 and the 'P-FIL-xx (formerly No. x)' Virginia Stormwater Management Handbook specs, so its 'Oct 20, 2020' label is the Foreword adoption date of the restated PFM, not the content date. Conclusion: the Chapter 6 values are current; only the edition label/citation needs updating. All record values are unchanged. The one exception is 'Low impact development practices': that phrase appears in neither the old nor the new Chapter 6 text, so it was a paraphrase and new_value is null for the term itself. The PFM lists the practices individually (§ 6-1303 to 6-1320). The 10-yr design_storms quote comes from vegetated roofs; § 6-0101.2A or 6-0902.2B are better general sources. Paper fields stay null in the record. The enrich_notes values are still in the live text: 48-hr drain time (§ 6-1303/6-1307); 4 ft infiltration / 2 ft other groundwater/bedrock separation (§ 6-1304); ED pond 24/36 hr.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     10,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The minor drainage system (normally designed for the 10-year storm) consists of storm sewer appurtenances and conduits such as inlets, manholes, street gutters, roadside ditches, swales, small underground pipe and small channels which collect stormwater runoff and transport it to the major system.",
+    "page": "online PFM § 6-0101.2A (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=10] (conveyance, peak_control, flood)",
+    "old_value": 10,
+    "new_value": "unchanged",
+    "qualifier": "record quote is from vegetated roofs (§ 6-1309.3C); a more general source is § 6-0902.2B 'Pipes must be designed for flows intercepted by the inlets, with a minimum design for the 10-year storm.'",
+    "quote": "Roof areas draining to an individual roof drain may not exceed 4,300 square feet unless internal drainage conduits are provided. Internal drainage conduits must be designed to convey the 10-year storm.",
+    "page": "online PFM § 6-1309.3C (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=100] (flood)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The 100-year frequency storm must be used to compute the runoff for the major drainage system.",
+    "page": "online PFM § 6-1501.2C (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Chapter 6 Storm Drainage includes Policy on Detention of Stormwaters (6-0300), Stormwater Runoff Quality Control Criteria (6-0400), and Retention/Detention/BMP facilities (6-1300) including bioretention/rain gardens, pervious pavement, and trenches.",
+    "new_value": "unchanged",
+    "qualifier": "WQ requirements set by County Code Ch. 124.1 and Virginia Stormwater Management Handbook specs",
+    "quote": "Chapter 124.1 ( Erosion and Stormwater Management Ordinance ) of the Code establishes requirements for managing stormwater and procedures to administer and enforce those requirements. ... Requirements for water quality controls are included in the Erosion and Stormwater Management Ordinance .",
+    "page": "online PFM § 6-0401.1 (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[0]",
+    "old_value": "Chapter 6 Storm Drainage – adequate drainage policy",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "In order to protect and conserve the land and water resources of this County for the use and benefit of the public, measures for adequate drainage of surface waters must be taken and facilities provided in connection with all land development activities.",
+    "page": "online PFM § 6-0201.1 (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[1]",
+    "old_value": "Detention of stormwaters policy",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The use of various methods for the on-site retention and detention of stormwater is required under Chapter 124.1 of the Code to minimize the adverse effects of increased stormwater runoff (resulting from the development of land within the County) on all downstream drainageways.",
+    "page": "online PFM § 6-0301.1 (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[2]",
+    "old_value": "Storm sewer / culvert / channel design",
+    "new_value": "unchanged",
+    "qualifier": "§ 6-0900 Closed Conduit System, 6-1000 Open Channels, 6-1200 Culverts",
+    "quote": "Pipes must be designed for flows intercepted by the inlets, with a minimum design for the 10-year storm.",
+    "page": "online PFM § 6-0902.2B (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[3]",
+    "old_value": "VDOT Drainage Manual references where applicable",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Unless waived by the Director , the HGL must be calculated for all proposed storm sewer systems using the method set forth in the latest edition of the VDOT Drainage Manual .",
+    "page": "online PFM § 6-0900 (HGL computations) (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[0-2] (detention ponds, extended detention, retention facilities)",
+    "old_value": [
+     "Detention ponds",
+     "Extended detention",
+     "Retention facilities"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "§ 6-1305 Retention and Detention Ponds; § 6-1319 Extended Detention Pond",
+    "quote": "An extended detention pond relies on extended detention of stormwater runoff after each rain event. Extended detention ponds are designed for 24 hour (Level 1) or 36 hour (Level 2) detention of the treatment volume.",
+    "page": "online PFM § 6-1319.1A (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[3]",
+    "old_value": "Bioretention / rain gardens",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Bioretention filters and basins (a.k.a. rain gardens) are landscaped areas in shallow depressions that are subject to temporary ponding of stormwater runoff.",
+    "page": "online PFM § 6-1307.1A (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[4]",
+    "old_value": "Pervious pavement",
+    "new_value": "unchanged",
+    "qualifier": "PFM section title is 'Permeable Pavement' (§ 6-1304)",
+    "quote": "Permeable pavement systems use a special asphaltic paving material (porous pavement), concrete (pervious concrete), or open-jointed concrete blocks (permeable pavement blocks) that allow stormwater to flow through the pavement or the open joints at a high rate",
+    "page": "online PFM § 6-1304.1A (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[5]",
+    "old_value": "Low impact development practices",
+    "new_value": null,
+    "qualifier": "term not used",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   }
+  ]
+ },
  "fargo-nd": {
   "slug": "fargo-nd",
   "new_title": "City of Fargo Policy on Stormwater Discharge and Treatment Requirements, April 2023 Update",
