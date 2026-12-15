@@ -41,10 +41,11 @@
    "state": "IL",
    "slug": "peoria-il",
    "level": "municipality",
-   "value": 10,
+   "value": 25,
    "verdict": "ok",
-   "page": 12,
-   "quote": "It consists of street gutters, storm sewers, small open channels, and swales and, where manmade, is to be designed to safely convey the 10-year recurrence interval storm discharge."
+   "page": 50,
+   "quote": "Detention 100 year Emergency Overflow Routing 100 year Bridges 100 year Roadway Underpasses* 50 year Swales, Ditches, and Culverts* 25 year Storm Sewers 10 year",
+   "note": "Corrected in the December 2026 second review (was 10): Cited text_file is the municode ordinance; checked against the Peoria Manual of Practice text (review-work/pages/peoria-il.json). The 10-year is from the definition of 'minor drainage system' (p12); the design recurrence interval table (shall be set, p50) gives 25-year for swales and ditches."
   },
   {
    "n": 5,
@@ -97,7 +98,7 @@
    "slug": "louisville-ky",
    "level": "special_district",
    "value": 10,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 167,
    "quote": "Channels and ditches should be capable of conveying the 10-year storm flow within their banks."
   },
@@ -142,7 +143,7 @@
    "level": "municipality",
    "value": 10,
    "verdict": "ok",
-   "page": 100,
+   "page": 101,
    "quote": "8.0.5 Open Channels Open channel conveyance systems shall be sized for the 10-year storm event (drainage basin < 100 acres) or 25-year event (drainage basin ≥ 100 acres)."
   },
   {
@@ -175,8 +176,8 @@
    "level": "state",
    "value": 10,
    "verdict": "ok",
-   "page": 147,
-   "quote": "Open channels shall be designed to safely convey the 10-year storm."
+   "page": 17,
+   "quote": "Standard 4: Designers must provide adequate stormwater conveyance systems for at least the 10-year, 24-hour Type III design storm event."
   },
   {
    "n": 17,
@@ -184,10 +185,11 @@
    "state": "SC",
    "slug": "charleston-sc",
    "level": "municipality",
-   "value": 10,
+   "value": 25,
    "verdict": "ok",
-   "page": 188,
-   "quote": "All channels and diversion ditches shall be able to accommodate the 10-year storm event with non- erosive velocities during construction and post-construction."
+   "page": 72,
+   "quote": "Note that the design storm for all public infrastructure is the 4 percent 24-hour storm event probability unless stated otherwise.",
+   "note": "Corrected in the December 2026 second review (was 10): The 10-year line is from the EPSC plan review checklist (non-erosive velocities during and after construction), not the open channel capacity criterion. Section 3.4.6.8 Open Channels uses the 'appropriate design storm', which defaults to the 4 percent AEP (25-year) for public infrastructure."
   },
   {
    "n": 18,
@@ -196,9 +198,10 @@
    "slug": "tn-state",
    "level": "state",
    "value": 10,
-   "verdict": "typical",
+   "verdict": "excluded",
    "page": 112,
-   "quote": "A channel should be sized to convey the 10-yr 24-hr storm (or 10-yr peak runoff if using the rational method) for channel sizing unless an alternate path for high flows is av not exceed 1 fps unless supporting calculations are provided not occur through the use of turf reinforcement matts (TRM 5.4.3"
+   "quote": "A channel should be sized to convey the 10-yr 24-hr storm (or 10-yr peak runoff if using the rational method) for channel sizing unless an alternate path for high flows is av not exceed 1 fps unless supporting calculations are provided not occur through the use of turf reinforcement matts (TRM 5.4.3",
+   "reason": "Second review (December 2026): The 10-yr sizing guidance is for a vegetated swale water-quality BMP (Section 5.4.3), not a constructed open conveyance channel; the TN permanent stormwater manual gives no general open-channel design storm here."
   },
   {
    "n": 19,
@@ -263,7 +266,7 @@
    "level": "municipality",
    "value": 10,
    "verdict": "ok",
-   "page": 47,
+   "page": 48,
    "quote": "Man-made drainage channels other than roadside ditches shall convey a minimum 10- year design storm."
   },
   {
@@ -428,8 +431,8 @@
    "level": "municipality",
    "value": 0.5,
    "verdict": "ok",
-   "page": 280,
-   "quote": "Channels shall be designed with a minimum freeboard of 0.5 feet when the design flow is 10 cubic feet per second or less and 1 foot when the design flow is greater than 10 cubic feet per second."
+   "page": 404,
+   "quote": "Channels shall be designed with a minimum freeboard of one-half foot when the design flow is 10 cubic feet per second or less and 1 foot when the design discharge is greater than 10 cubic feet per second."
   },
   {
    "n": 40,
@@ -439,8 +442,8 @@
    "level": "state",
    "value": 0.3,
    "verdict": "ok",
-   "page": 238,
-   "quote": "ith Table GS-5 below (see Section GS-4.9 Grass Swale Landscaping Criteria), or subject to a site-specific analysis of the channel lining material and vegetation; and the 10-year peak flow rate must be contained within the channel banks (with a minimum of 0.3 feet of freeboard)."
+   "page": 243,
+   "quote": "The final swale design shall have a minimum of 0.3 ft. freeboard above the design 10-year water surface profile of the channel."
   },
   {
    "n": 41,
@@ -461,8 +464,8 @@
    "level": "county",
    "value": 1,
    "verdict": "ok",
-   "page": 156,
-   "quote": "appropriate clogging factors applied for inlets, in conformance with the jurisdiction's requirements? 12 Is the maximum hydraulic grade line ≥ 1 ft. below the grate elevation of all catch basins and inlets? 13 Is the maximum energy grade line at or below the adjacent gutter flow line elevation? 14 O"
+   "page": 102,
+   "quote": "Storm drain systems shall be designed for Qdesign so that the hydraulic grade line is at least 12 inches below the inlet gutter flowline elevation, and the energy grade line shall not exceed the elevation of the gutter flowline."
   },
   {
    "n": 43,
@@ -560,8 +563,8 @@
    "level": "state",
    "value": 1,
    "verdict": "ok",
-   "page": 90,
-   "quote": "The HGL should not exceed the ground elevation, and should be at least 1 foot below the gutter pan in depressed roadways."
+   "page": 13,
+   "quote": "For non-depressed interstates, freeways limit the HGL elevation to a minimum of 1 foot below the gutter grade for the 2% AEP (50-year) storm."
   },
   {
    "n": 52,
@@ -582,7 +585,7 @@
    "level": "municipality",
    "value": 1,
    "verdict": "ok",
-   "page": 61,
+   "page": 64,
    "quote": "If minor losses are not considered, then the HGL must be at least 1.0 foot below the inlet grate elevation during the design storm."
   },
   {
@@ -691,9 +694,9 @@
    "slug": "ct-ctdot-drainage",
    "level": "state",
    "value": 10,
-   "verdict": "typical",
+   "verdict": "ok",
    "page": 217,
-   "quote": "The procedure is to design the drainage inlets and storm system for a 10 year frequency and then to impose the higher frequency storm on the inlets and storm system."
+   "quote": "Design frequencies for hydraulic facilities related to transportation projects shall be as follows: ITEM DESIGN FREQUENCY • Curb inlet/storm drainage system 10 year (Note 1)"
   },
   {
    "n": 64,
@@ -747,7 +750,7 @@
    "level": "municipality",
    "value": 2,
    "verdict": "ok",
-   "page": 101,
+   "page": 102,
    "quote": "Adequate drainage controls shall be provided so that the gutter spread does not exceed half the travel lane width for the 2-year storm event."
   },
   {
@@ -768,9 +771,9 @@
    "slug": "nh-nhdot-drainage",
    "level": "state",
    "value": 10,
-   "verdict": "typical",
-   "page": 102,
-   "quote": "Pavement drainage is designed for allowable spread for the 10 yr."
+   "verdict": "ok",
+   "page": 19,
+   "quote": "Curbed Roadway & Roadside Ditches 10 yr. 10 yr. 10 yr."
   },
   {
    "n": 71,
@@ -857,7 +860,7 @@
    "level": "municipality",
    "value": 300,
    "verdict": "ok",
-   "page": 87,
+   "page": 91,
    "quote": "Maximum manhole spacing is 300 feet because of MOA Maintenance and Operations Department pipe cleaning equipment limitations."
   },
   {
@@ -1131,9 +1134,10 @@
    "slug": "garland-tx",
    "level": "municipality",
    "value": 500,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 260,
-   "quote": " Manholes spacing ≤ 500 ft, locate at pipe size and direction changes, junctions."
+   "quote": " Manholes spacing ≤ 500 ft, locate at pipe size and direction changes, junctions.",
+   "reason": "Second review (December 2026): The 500 ft manhole spacing is in the plan review checklist section 1.1.8 Sanitary Sewer (and Sec. 5.3.7 wastewater); Garland storm sewer manholes should not be used except in special cases, with no spacing stated."
   },
   {
    "n": 104,
@@ -1154,8 +1158,8 @@
    "level": "state",
    "value": 0.012,
    "verdict": "ok",
-   "page": 52,
-   "quote": ".66) Or, 2 ⎟ ⎠ ⎞ ⎜ ⎝ ⎛ = K Q S f (6.67) where K is defined as 3/249.1 AR n K = (6.68) Or, 67.2463.0 D n K = (6.69) For concrete pipes (n = 0.012) flowing flow: ( )23/8 2 1490 D Q S f = (6.70) The head loss due to friction Hf is determined by the equation: LSH ff = (6.71) where L = Length of pipe How"
+   "page": 53,
+   "quote": "Figure 6-27 Manning’s Roughness Coefficients (n) for Pipe Type of Pipe Recommended n Concrete - Round and elliptical 0.012"
   },
   {
    "n": 106,
@@ -1177,7 +1181,7 @@
    "value": 0.012,
    "verdict": "ok",
    "page": 137,
-   "quote": "Type of Conduit Wall Description Manning's n Concrete Pipe Smooth Interior 0.012 Concrete Box Smooth Walls 0.012 - 0.015 Corrugated Metal Pipe or Arch, Annular or Helical Pipe 2 2/3 in."
+   "quote": "The minimum Manning’s roughness value allowed for pipe is 0.012 (smooth interior pipe)."
   },
   {
    "n": 108,
@@ -1242,7 +1246,7 @@
    "level": "municipality",
    "value": 13,
    "verdict": "ok",
-   "page": 84,
+   "page": 88,
    "quote": "For all pipe types other than HDPE, the maximum pipe flow velocity is 13 fps."
   },
   {
@@ -1253,7 +1257,7 @@
    "level": "state",
    "value": 10,
    "verdict": "typical",
-   "page": 163,
+   "page": 166,
    "quote": "The maximum velocity should not exceed 10 ft/s to prevent excessive head losses."
   },
   {
@@ -1274,9 +1278,10 @@
    "slug": "mesa-az",
    "level": "municipality",
    "value": 9,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 115,
-   "quote": "Conversely, to prevent pipe abrasion and erosion, maximum velocities are limited to 9 ft/sec while flowing full."
+   "quote": "Conversely, to prevent pipe abrasion and erosion, maximum velocities are limited to 9 ft/sec while flowing full.",
+   "reason": "Second review (December 2026): 9 ft/s is the sanitary sewer maximum (Section 419, p113). Public storm drains are limited to 10 fps (Section 807.24.4, p159)."
   },
   {
    "n": 117,
@@ -1296,9 +1301,10 @@
    "slug": "scottsdale-az",
    "level": "municipality",
    "value": 10,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 515,
-   "quote": "To prevent abrasion and erosion of the pipe material, the maximum velocity will be limited to 10 fps at estimated peak flow."
+   "quote": "To prevent abrasion and erosion of the pipe material, the maximum velocity will be limited to 10 fps at estimated peak flow.",
+   "reason": "Second review (December 2026): The 10 fps limit (15 fps absolute) is for sanitary sewer (SS) lines in the water resources chapter, not storm drains; no storm drain maximum velocity found in the drainage chapter."
   },
   {
    "n": 119,
@@ -1440,8 +1446,8 @@
    "level": "municipality",
    "value": 20,
    "verdict": "ok",
-   "page": 49,
-   "quote": "The maximum pipe velocity for concrete pipes is 20 ft/s • The maximum velocity at pipe outlets is 10 ft/s within the City and ETJ • The maximum velocity at pipe outlets is 5 ft/s in the unincorporated portions of the County and the 6 towns Pipe slope • Minimum pipe slope is either 0.5% or the slope"
+   "page": 52,
+   "quote": "The maximum pipe velocity for concrete pipes is 20 feet/second"
   },
   {
    "n": 132,
@@ -1594,7 +1600,7 @@
    "level": "municipality",
    "value": 12,
    "verdict": "typical",
-   "page": 17,
+   "page": 226,
    "quote": "Maximum velocities within storm sewers should not exceed 12 feet per second."
   },
   {
@@ -1692,9 +1698,9 @@
    "slug": "ga-gdot-drainage",
    "level": "state",
    "value": 1,
-   "verdict": "typical",
-   "page": 110,
-   "quote": "7.3.7 Minimum Required Cover and Clearances The following criteria should be used for designing culverts in proximity to other structures: All pipe and box culverts should have a minimum cover of 1 ft or as shown in Standard 1030D for materials other than concrete."
+   "verdict": "ok",
+   "page": 73,
+   "quote": "The minimum depth of cover for all storm drains shall be 12 inches for concrete or based on Table No. 1 of GA Standard 1030D for other types of material."
   },
   {
    "n": 155,
@@ -1814,8 +1820,8 @@
    "level": "municipality",
    "value": 2,
    "verdict": "ok",
-   "page": 331,
-   "quote": "5-yr Storm Designed for 100-yr Storm Analyzed for 25-yr Storm Analyzed for 100-yr Storm 100-yr Extreme Event Conveyance Minimum/maximum velocity Minimum Cover = 2 Feet Outfall Details/Calculations Energy Dissipator Calculations Evaluation of Downstream System Catch Basin Designed for 5-yr Storm Drai"
+   "page": 60,
+   "quote": "viii. Minimum Cover 1. 2’ for Class III RCP as defined by ASTM C-76 2. 1’ for Class IV RCP as defined by ASTM C-76"
   },
   {
    "n": 166,
@@ -1880,7 +1886,7 @@
    "level": "municipality",
    "value": 2,
    "verdict": "ok",
-   "page": 279,
+   "page": 275,
    "quote": "25) Minimum cover over storm drainage pipe shall be 2 feet, unless otherwise shown."
   },
   {
@@ -1891,7 +1897,7 @@
    "level": "municipality",
    "value": 12,
    "verdict": "ok",
-   "page": 84,
+   "page": 88,
    "quote": "The minimum diameter of storm drain pipe is 12 inches."
   },
   {
@@ -2078,8 +2084,8 @@
    "level": "state",
    "value": 12,
    "verdict": "ok",
-   "page": 67,
-   "quote": "Road Storm Drainage Systems 7-67 MDOT Drainage Manual 7.4.8.3 Minimum Sizes Storm sewers, including cross leads, shall have a minimum diameter of 12 inches."
+   "page": 15,
+   "quote": "Use a minimum diameter of 12 inches for storm sewers, including laterals."
   },
   {
    "n": 190,
@@ -2156,7 +2162,7 @@
    "value": 12,
    "verdict": "ok",
    "page": 77,
-   "quote": "Storm sewers located within the City Right-of-Way that connect a private storm sewer system to a storm sewer owned by the City shall have a minimum inside diameter of 12 inches."
+   "quote": "Storm sewers that are to be publicly owned and maintained shall have a minimum inside diameter of 12 inches."
   },
   {
    "n": 197,
@@ -2177,8 +2183,8 @@
    "level": "state",
    "value": 18,
    "verdict": "ok",
-   "page": 130,
-   "quote": "The minimum pipe size will be 18 inches, as specified."
+   "page": 59,
+   "quote": "The pipe should not be smaller than any of the upstream pipes connected to the catch basin or less than the minimum size of 18 inches."
   },
   {
    "n": 199,
@@ -2232,7 +2238,7 @@
    "level": "municipality",
    "value": 24,
    "verdict": "ok",
-   "page": 17,
+   "page": 214,
    "quote": "Use storm sewer and inlet leads with at least 24 inches inside diameter or equivalent cross section."
   },
   {
@@ -2309,7 +2315,7 @@
    "level": "state",
    "value": 3,
    "verdict": "typical",
-   "page": 163,
+   "page": 166,
    "quote": "Generally, storm drains should be designed to provide a velocity of at least 3 ft/s to prevent silting (7-1) at a 2-year design frequency if possible."
   },
   {
@@ -2331,7 +2337,7 @@
    "level": "municipality",
    "value": 5,
    "verdict": "ok",
-   "page": 84,
+   "page": 88,
    "quote": "nd Standards Standards 6.4 STORM DRAINS Table 6.4.1 Minimum Hydraulic Design Standards Storm Drain Standard Requirement Minimum Velocity 5 fps for 2-Year Q design 3 fps for 0.5 x Q design Minimum Pipe Size Main Line Catch Basin Connector Pipe 18 inches 15 inches Maximum surface flow distance within"
   },
   {
@@ -2374,9 +2380,9 @@
    "slug": "de-deldot-drainage",
    "level": "state",
    "value": 3,
-   "verdict": "typical",
-   "page": 48,
-   "quote": "The minimum velocity should be 3 ft/s flowing full to prevent the deposition of sediments and debris inside the storm drain system."
+   "verdict": "ok",
+   "page": 5,
+   "quote": "Minimum size - storm drain 18 in 15 in Minimum full flow velocity 3.0 ft/s"
   },
   {
    "n": 217,
@@ -2550,9 +2556,9 @@
    "slug": "detroit-mi",
    "level": "municipality",
    "value": 3,
-   "verdict": "typical",
-   "page": 136,
-   "quote": "Stormwater Management Design Manual 5-24 CHAPTER 5 – Drainage Conveyance 5.7.3 Slopes All storm drainage systems should be designed such that velocities of flow will not be less than 3 ft/s at design flow."
+   "verdict": "ok",
+   "page": 157,
+   "quote": "Minimum design flow velocity 3 feet per second ft/sec Maximum design flow velocity 10 feet per second ft/sec"
   },
   {
    "n": 233,
@@ -2572,9 +2578,9 @@
    "slug": "mi-mdot-drainage",
    "level": "state",
    "value": 3,
-   "verdict": "typical",
-   "page": 67,
-   "quote": "7.4.8.4 Minimum Grades All storm sewers should be designed such that velocities of flow will not be less than 3.0 fps at design flow."
+   "verdict": "ok",
+   "page": 65,
+   "quote": "Storm sewers are required to have velocities greater than or equal to 3.0 fps at design flow."
   },
   {
    "n": 235,
@@ -2706,7 +2712,7 @@
    "value": 3.5,
    "verdict": "ok",
    "page": 93,
-   "quote": "te infrastructure, consistent with NYC Plumbing Code  Have a minimum slope of 0.5% and a maximum slope of 10%  Have a minimum full-flow velocity of 3.5 feet per second Internal Pipes Typically, internal pipes have no slope and rely on conveyance pipes and outlet pipes to convey water into and out"
+   "quote": "Have a minimum full-ﬂ ow velocity of 3.5 feet per second"
   },
   {
    "n": 247,
@@ -2760,8 +2766,8 @@
    "level": "municipality",
    "value": 2.5,
    "verdict": "ok",
-   "page": 161,
-   "quote": "Flow Velocity The size and slope of the storm sewer is selected to provide a minimum flow velocity of 2.5 feet per second to minimize the deposition of silt and sediment."
+   "page": 127,
+   "quote": "To avoid excessive accumulations of sediment, the minimum velocity in a pipe based on half-full flow shall be 2.5 fps."
   },
   {
    "n": 252,
@@ -2782,8 +2788,8 @@
    "level": "municipality",
    "value": 2,
    "verdict": "ok",
-   "page": 248,
-   "quote": "The minimum flow velocity shall be 2 fps for pipes flowing full or half full."
+   "page": 72,
+   "quote": "The minimum pipe flow velocity shall be 2 fps;"
   },
   {
    "n": 254,
@@ -2870,7 +2876,7 @@
    "level": "municipality",
    "value": 3,
    "verdict": "typical",
-   "page": 16,
+   "page": 226,
    "quote": "Minimum velocities should not be less than 3 feet per second with the pipe flowing full, under the design conditions."
   },
   {
@@ -2915,7 +2921,7 @@
    "value": 2.5,
    "verdict": "ok",
    "page": 50,
-   "quote": "Table 9 is a tabulation of minimum pipe grades that will produce a velocity of not less than 2.5 feet per second when flowing full."
+   "quote": "A minimum velocity of 2.5 feet per second and a maximum velocity of 15 feet per second shall be observed."
   },
   {
    "n": 266,
@@ -2991,7 +2997,7 @@
    "level": "state",
    "value": 10,
    "verdict": "ok",
-   "page": 161,
+   "page": 164,
    "quote": "In general, the storm drainage components listed below should consider the following design storm frequencies: Lateral longitudinal pipes for storm drains shall be designed to accommodate the 10-year frequency storm."
   },
   {
@@ -3057,8 +3063,8 @@
    "level": "municipality",
    "value": 10,
    "verdict": "ok",
-   "page": 12,
-   "quote": "It consists of street gutters, storm sewers, small open channels, and swales and, where manmade, is to be designed to safely convey the 10-year recurrence interval storm discharge."
+   "page": 50,
+   "quote": "Detention 100 year Emergency Overflow Routing 100 year Bridges 100 year Roadway Underpasses* 50 year Swales, Ditches, and Culverts* 25 year Storm Sewers 10 year"
   },
   {
    "n": 279,
@@ -3187,10 +3193,11 @@
    "state": "NC",
    "slug": "charlotte-nc",
    "level": "municipality",
-   "value": 25,
+   "value": 10,
    "verdict": "ok",
-   "page": 47,
-   "quote": "f roadways from overland flow When flow exceeds 50 cfs in the 100-year event, all flow must be conveyed within a closed pipe system designed for: • Local streets: 25-yr storm • Arterials and primary access streets: 50-yr storm • Note: Refer to Table 1-1 for roadway classifications and if using the N"
+   "page": 13,
+   "quote": "Pipe Systems (Chapter 4) Along roadways 10-year At sags on local streets 25-year At sags on arterials and singular access streets 50-year",
+   "note": "Corrected in the December 2026 second review (was 25): Table 2-1 sets pipe systems along roadways at the 10-year storm; 25-year applies only at sags on local streets or when 100-year flow exceeds 50 cfs."
   },
   {
    "n": 291,
@@ -3221,9 +3228,9 @@
    "slug": "nh-nhdot-drainage",
    "level": "state",
    "value": 10,
-   "verdict": "typical",
-   "page": 116,
-   "quote": "Typically closed systems have limited capacity and are designed for the 10 yr."
+   "verdict": "ok",
+   "page": 19,
+   "quote": "Storm Sewers 2 10 yr. 10 yr. 10 yr."
   },
   {
    "n": 294,
@@ -3232,9 +3239,10 @@
    "slug": "carson-city-nv",
    "level": "municipality",
    "value": 100,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 24,
-   "quote": "Storm drain systems shall be designed for not less than a 100- year peak storm for the following situations: Locations where the street flow is collected in a sump with no allowable overflow capacity."
+   "quote": "Storm drain systems shall be designed for not less than a 100- year peak storm for the following situations: Locations where the street flow is collected in a sump with no allowable overflow capacity.",
+   "reason": "Second review (December 2026): The 100-year requirement applies only to sumps with no overflow or flow-split locations; general storm drain (minor system) design storm is the 10-year 24-hour event."
   },
   {
    "n": 295,
@@ -3287,9 +3295,9 @@
    "slug": "corpus-christi-tx",
    "level": "municipality",
    "value": 5,
-   "verdict": "typical",
-   "page": 61,
-   "quote": "For example, a Minor storm sewer system designed to convey the five-year peak runoff rates from a drainage area will not have adequate capacity to convey the 100-year peak runoff rates from that area."
+   "verdict": "ok",
+   "page": 18,
+   "quote": "Storm Water conveyance facilities both above ground and underground (UG) shall be designed using the level of protection as shown below: a. Minor Underground Storm Conveyance (<200 acres contributing area) i. 5-year design storm HGL at or below top of curb and MH rims"
   },
   {
    "n": 300,
@@ -3343,7 +3351,7 @@
    "level": "municipality",
    "value": 10,
    "verdict": "ok",
-   "page": 40,
+   "page": 41,
    "quote": "The storm drain system shall be designed for the 10-year frequency storm and it shall be checked to meet the following requirement: The post-development peak runoff discharge rate from the 10-year frequency storm shall not exceed the respective predevelopment discharge rates for the 10-year frequenc"
   },
   {
@@ -3365,8 +3373,8 @@
    "level": "municipality",
    "value": 25,
    "verdict": "ok",
-   "page": 539,
-   "quote": "All public pipe systems shall be designed to convey the 25-year, 24-hour peak flow rates assuming a Type 1A rainfall distribution (3.5-inches) at 90% full."
+   "page": 796,
+   "quote": "For the 25-year, 24-hour design storm, assuming a Type 1A rainfall distribution (3.5- inches) using a 10-minute timestep, there shall be a minimum of 0.5 feet of freeboard between the water surface and the top of any manhole or catch basin."
   },
   {
    "n": 307,
@@ -3396,10 +3404,11 @@
    "state": "AZ",
    "slug": "flagstaff-az",
    "level": "municipality",
-   "value": 100,
+   "value": 25,
    "verdict": "typical",
-   "page": 63,
-   "quote": "Public roadway culvert or bridge crossings of riverine areas with a contributing watershed greater than 1/4 square miles should be designed to convey the 100-year peak discharge with no roadway overtopping."
+   "page": 62,
+   "quote": "Local 1. Must convey the 25-year storm without roadway overtopping.",
+   "note": "Corrected in the December 2026 second review (was 100): Cited quote is for riverine crossings with watershed >1/4 sq mi ('should', 100-yr). Table 5-4 requires local-street roadway culverts to convey the 25-year storm (collector/arterial 50-year)."
   },
   {
    "n": 310,
@@ -3409,8 +3418,8 @@
    "level": "municipality",
    "value": 100,
    "verdict": "ok",
-   "page": 94,
-   "quote": "Culverts for minor collector and local streets shall be designed to convey the 100-year peak discharge with a maximum 0."
+   "page": 96,
+   "quote": "Culverts for minor collector and local streets shall be designed to convey the 100-year peak discharge (per Table 6.2.1) with a maximum 0.5 foot flow depth over the roadway."
   },
   {
    "n": 311,
@@ -3507,9 +3516,9 @@
    "slug": "springfield-mo",
    "level": "municipality",
    "value": 25,
-   "verdict": "typical",
+   "verdict": "ok",
    "page": 108,
-   "quote": "(2) For safety purposes, roadway culverts sized for the 25-year event should also be checked for the 100-year flow."
+   "quote": "Design Storm Recurrence Interval Drainage area above culvert Less than 1 square mile 25-year 1 square mile or greater 100-year Roadway Classification Smaller than secondary arterial 25-year"
   },
   {
    "n": 320,
@@ -3518,9 +3527,10 @@
    "slug": "mt-deq8",
    "level": "state",
    "value": 10,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 57,
-   "quote": "The 12-inch culvert proposed for the 10-year storm will be sufficient to pass the 100-year storm without inundating any homesites or drainfields."
+   "quote": "The 12-inch culvert proposed for the 10-year storm will be sufficient to pass the 100-year storm without inundating any homesites or drainfields.",
+   "reason": "Second review (December 2026): Cited quote is a worked example; the requirement (Section 4.1, p26) is that culvert crossings not overtop roadways in the 10-year storm, so 10 is right from that source."
   },
   {
    "n": 321,
@@ -3530,7 +3540,7 @@
    "level": "municipality",
    "value": 25,
    "verdict": "ok",
-   "page": 98,
+   "page": 99,
    "quote": "Through-drainage Systems Conveyance systems, such as culverts and through-drainage storm systems, shall be designed to pass the 25-year storm for residential streets and 50-year storm for collectors without encroaching upon the City's roadway pavement."
   },
   {
@@ -3563,8 +3573,8 @@
    "level": "municipality",
    "value": 25,
    "verdict": "typical",
-   "page": 452,
-   "quote": "Culverts should be sized as follows: • Convey 25-year design storm flow for full build-out conditions in the upstream drainage basin without surcharging the inlet (i.e., water depth shall not exceed the inside height of the culvert crown)."
+   "page": 514,
+   "quote": "Culverts should be sized as follows: â€¢ Convey 25-year design storm flow for full build-out conditions in the upstream drainage basin without surcharging the inlet"
   },
   {
    "n": 325,
@@ -3673,8 +3683,8 @@
    "level": "municipality",
    "value": 25,
    "verdict": "ok",
-   "page": 278,
-   "quote": "Drains and culverts passing under public roads and arterial streets shall be designed for the 25-year event."
+   "page": 401,
+   "quote": "Drains and culverts passing under public roads and arterial streets shall be designed to convey the 25-year storm event under fully developed conditions."
   },
   {
    "n": 335,
@@ -3695,8 +3705,8 @@
    "level": "municipality",
    "value": 25,
    "verdict": "ok",
-   "page": 532,
-   "quote": "Culverts shall convey the 25-year, 24-hour peak flow rate, assuming a Type 1A rainfall distribution (3.5-inches), without submerging the culvert inlet."
+   "page": 796,
+   "quote": "Culverts shall convey the peak volumetric flowrate calculated using a 10-minute timestep from a Type 1A, 25-year, 24-hour frequency storm (3.5 inches) using a single event model, without submerging the culvert inlet."
   },
   {
    "n": 337,
@@ -3727,9 +3737,9 @@
    "slug": "id-itd-drainage",
    "level": "state",
    "value": 1.25,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 11,
-   "quote": "The justification for exceeding the HW/D ratio of 1.25 must be discussed with the Hydraulics Engineer."
+   "quote": "should be designed so that the ratio of the headwater (HW) to diameter (D) during the 25-year flow event is less than or equal to 1.25 (HW/D < 1.25). HW/D ratios larger than 1.25 are permitted, provided that the existing site conditions dictate or warrant a larger ratio."
   },
   {
    "n": 340,
@@ -3772,8 +3782,8 @@
    "level": "municipality",
    "value": 1.2,
    "verdict": "ok",
-   "page": 68,
-   "quote": "HW/D may not exceed 1.2 for the design storm • HW elevation must be checked to ensure it does not damage upstream properties • HW must be checked for the 100-yr flood to ensure compliance with the floodway UDO and 100 + 1 criteria Tailwater (TW) • Culverts discharging to a channel: TW depth may be e"
+   "page": 71,
+   "quote": "HW/D may not exceed 1.2 for the design storm"
   },
   {
    "n": 344,
@@ -3783,7 +3793,7 @@
    "level": "municipality",
    "value": 1,
    "verdict": "ok",
-   "page": 100,
+   "page": 101,
    "quote": "These calculations must demonstrate that the headwater depth ratio (HW/D) is ≤ 1."
   },
   {
@@ -3882,7 +3892,7 @@
    "level": "municipality",
    "value": 1.5,
    "verdict": "ok",
-   "page": 129,
+   "page": 127,
    "quote": "For culverts larger than 18-inch diameter, the maximum allowable design flow headwater elevation (measured from the inlet invert) shall not exceed 1.5 times the pipe diameter or arch- culvert-rise at design flow."
   },
   {
@@ -3904,7 +3914,7 @@
    "level": "state",
    "value": 24,
    "verdict": "ok",
-   "page": 204,
+   "page": 208,
    "quote": "Pipe Culverts New pipe culverts that cross under a roadway (cross drain) shall have a minimum diameter of 24 inches provided that the required amount of cover is achieved."
   },
   {
@@ -3915,7 +3925,7 @@
    "level": "municipality",
    "value": 24,
    "verdict": "ok",
-   "page": 157,
+   "page": 156,
    "quote": "The minimum pipe culvert diameter shall be 24 inches."
   },
   {
@@ -3926,8 +3936,8 @@
    "level": "municipality",
    "value": 18,
    "verdict": "ok",
-   "page": 95,
-   "quote": "The minimum diameter for a culvert is 18 inches19."
+   "page": 97,
+   "quote": "The minimum diameter for a culvert is 18 inches."
   },
   {
    "n": 358,
@@ -4012,10 +4022,11 @@
    "state": "LA",
    "slug": "shreveport-la",
    "level": "municipality",
-   "value": 24,
+   "value": 18,
    "verdict": "ok",
-   "page": 140,
-   "quote": "6.2 General Culvert Requirements 6.2.1 Minimum Size and Material All culverts shall have a minimum size of a 24-inch circular pipe or equivalent for alternate shapes for collector and arterial streets."
+   "page": 66,
+   "quote": "All culverts shall have a minimum diameter of 18-inches for circular pipe or equivalent for alternate shapes.",
+   "note": "Corrected in the December 2026 second review (was 24): 24 in applies only to collector and arterial streets; the general minimum (and local public streets, p140) is 18 inches."
   },
   {
    "n": 366,
@@ -4112,9 +4123,10 @@
    "slug": "tulsa-ok",
    "level": "municipality",
    "value": 18,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 91,
-   "quote": "The minimum size culvert shall be an 18” RCP (or equivalent)."
+   "quote": "The minimum size culvert shall be an 18” RCP (or equivalent).",
+   "reason": "Second review (December 2026): The 18 in. minimum is stated under 'Driveway Culverts' (also p95 'Driveway Crossings'), not for culverts under a public road; no road culvert minimum found in the text."
   },
   {
    "n": 375,
@@ -4146,7 +4158,7 @@
    "level": "municipality",
    "value": 24,
    "verdict": "ok",
-   "page": 27,
+   "page": 231,
    "quote": "The minimum culvert size shall be 24 inches inside diameter or equivalent ‘cross section'."
   },
   {
@@ -4168,7 +4180,7 @@
    "level": "municipality",
    "value": 12,
    "verdict": "ok",
-   "page": 44,
+   "page": 45,
    "quote": "The minimum culvert diameter shall be 12 inches for a length of 50 feet or less."
   }
  ]

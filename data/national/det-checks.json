@@ -9,9 +9,9 @@
    "slug": "alabama-handbook",
    "level": "state",
    "value": 0.6,
-   "verdict": "ok",
-   "page": 296,
-   "quote": "The flow through an orifice can be computed as where C is the orifice coefficient (usually taken to be 0.6), A is the orifice cross- sectional area in ft2, g is the acceleration of gravity (32.2 ft./sec2), and H is the driving head on the orifice"
+   "verdict": "typical",
+   "page": 298,
+   "quote": "The flow through an orifice can be computed as where C is the orifice coefficient (usually taken to be 0.6)"
   },
   {
    "n": 2,
@@ -43,8 +43,8 @@
    "level": "county",
    "value": 0.61,
    "verdict": "ok",
-   "page": 202,
-   "quote": "@ ELEV N/A WEIR #1: N/A FEET WIDE @ ELEV N/A WEIR #2: N/A FEET WIDE @ ELEV N/A HYDRAULIC DIMENSIONS # 1 #2 ORIFICE AREA (ft2) 0.1288 ORIFICE DIAMETER (in) 4.9 ORIFICE DISCHARGE COEFFICIENT 0.61 ORIFICE ELEV."
+   "page": 143,
+   "quote": "The discharge coefficient, Cd, depends on whether there is a projection of the orifice and the length of projection. Table 5.26 provides a summary of orifice discharge coefficients."
   },
   {
    "n": 5,
@@ -53,7 +53,7 @@
    "slug": "ct-ctdot-drainage",
    "level": "state",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 522,
    "quote": "For square-edged, uniform orifice entrance conditions, a discharge coefficient of 0.6 should be used."
   },
@@ -97,7 +97,7 @@
    "slug": "fairfax-county-va",
    "level": "county",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 228,
    "quote": "Orifice flow: Q = CA(2gHo)1/2 Where: Q = discharge, cfs C = orifice coefficient, typically set at 0.6 for sharp edged orifices but may vary depending on orifice geometry A = flow area (ft2) g = acceleration of gravity (32.2 ft./sec2) Ho = en"
   },
@@ -130,9 +130,10 @@
    "slug": "il-idot-drainage",
    "level": "state",
    "value": 0.61,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 689,
-   "quote": "⎠ ⎞ ⎜ ⎜ ⎝ ⎛ += g v HgAdCQ When velocity ≤ 3.0 fps, neglect velocity head, ⎟ ⎠ ⎞⎜ ⎝ ⎛ gv 22 ( ) 2120 gHAdCQ = Where: Q0 = existing 10-year event discharge rate (4.82 cuft/sec) Cd = orifice coefficient (Cd = 0.61) A = area of the orifice (for 12 inch diameter, A = 0.785 sqft) g = gravitational acceleration (g = 32.2 ft/sec) H = created head, ft"
+   "quote": "⎠ ⎞ ⎜ ⎜ ⎝ ⎛ += g v HgAdCQ When velocity ≤ 3.0 fps, neglect velocity head, ⎟ ⎠ ⎞⎜ ⎝ ⎛ gv 22 ( ) 2120 gHAdCQ = Where: Q0 = existing 10-year event discharge rate (4.82 cuft/sec) Cd = orifice coefficient (Cd = 0.61) A = area of the orifice (for 12 inch diameter, A = 0.785 sqft) g = gravitational acceleration (g = 32.2 ft/sec) H = created head, ft",
+   "reason": "Second review (December 2026): Cd = 0.61 is an input in a worked detention design example (Step 2); the manual's Cd values are in Figure 12-2055 (p660), not readable in the text."
   },
   {
    "n": 13,
@@ -174,7 +175,7 @@
    "slug": "knoxville-tn",
    "level": "municipality",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 476,
    "quote": "nces) A = cross-sectional area of orifice (equal to πr2 for circular shape) g = 32.2 feet per second (gravitational constant) H = Δ elevation from water surface to centroid of the orifice shape An orifice coefficient of 0.6 is recommended in most instances."
   },
@@ -185,7 +186,7 @@
    "slug": "las-vegas-nv",
    "level": "special_district",
    "value": 0.66,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 576,
    "quote": "ection 1500 – Structural Best Management Practices H = Maximum water surface elevation (ft) H0= Orifice elevation (ft) Recommended values for C are 0.66 for thin materials and 0.80 when the material is thicker than the orifice diameter."
   },
@@ -207,9 +208,9 @@
    "slug": "mn-state-2008",
    "level": "state",
    "value": 0.6,
-   "verdict": "ok",
-   "page": 485,
-   "quote": "The required orifice cross sectional area can then be indirectly computed using the orifice equation: avgwqWQavgWQ ghCAQ __ 2= (cfs) Where C is the orifice coefficient (0.6 is typically used, but may not apply in all cases), AWQ is the orifice area, and g is gravitational acceleration."
+   "verdict": "typical",
+   "page": 486,
+   "quote": "The required orifice cross sectional area can then be indirectly computed using the orifice equation: avg wq WQ avg WQ gh CA Q _ _ 2 = Where: C = the orifice coefficient (0.6 is typically used, but may not apply in all cases) Awq = the orifice area, and g is gravitational acceleration."
   },
   {
    "n": 20,
@@ -218,7 +219,7 @@
    "slug": "mt-deq8",
    "level": "state",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 59,
    "quote": "An orifice outlet coefficient, C, of 0.6 will also be used."
   },
@@ -229,9 +230,10 @@
    "slug": "ny-bluebook",
    "level": "state",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 211,
-   "quote": "Riser-pipe orifice sizes may be approximated by the following formula: - Where: A0 = Areas of the dewatering orifice (ft2) As = Surface area of the basin/trap (ft2) h = head of water above the orifice (ft) Cd = 0.6 (contraction coefficient of an orifice) T = Detention time needed to dewater basin (48 hours minimum) November 2016 Page 5.10 New York Stat"
+   "quote": "Riser-pipe orifice sizes may be approximated by the following formula: - Where: A0 = Areas of the dewatering orifice (ft2) As = Surface area of the basin/trap (ft2) h = head of water above the orifice (ft) Cd = 0.6 (contraction coefficient of an orifice) T = Detention time needed to dewater basin (48 hours minimum) November 2016 Page 5.10 New York Stat",
+   "reason": "Second review (December 2026): Cd = 0.6 is for the dewatering orifice of a construction sediment basin/trap in the E&SC bluebook, not a detention outlet."
   },
   {
    "n": 22,
@@ -241,8 +243,8 @@
    "level": "municipality",
    "value": 0.61,
    "verdict": "ok",
-   "page": 95,
-   "quote": "of a detention facility with a Flush orifice tube outlet, SDF, with a CD of 0.61, by the equation: EQ 4.17 where: SDF = the maximum storage depth in ft."
+   "page": 94,
+   "quote": "CD = coefﬁ cient of discharge; 0.61 (ﬂ ush), 0.52 (re-entrant)"
   },
   {
    "n": 23,
@@ -262,9 +264,10 @@
    "slug": "ohio-rainwater",
    "level": "state",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 184,
-   "quote": "Orifice Flow Equation: Q=CA(2gH)0.5 Where: Q = discharge in cubic feet per second (cfs) C = orifice coefficient, typically a value of 0.6 is used for C A = cross-sectional area of the orifice plate in square feet g = acceleration due to gravity, 32.2 ft/sec2 H = head above ori"
+   "quote": "Orifice Flow Equation: Q=CA(2gH)0.5 Where: Q = discharge in cubic feet per second (cfs) C = orifice coefficient, typically a value of 0.6 is used for C A = cross-sectional area of the orifice plate in square feet g = acceleration due to gravity, 32.2 ft/sec2 H = head above ori",
+   "reason": "Second review (December 2026): Cited text_file is a 64-page excerpt that lacks this page; checked in full Rainwater manual text (review-work/pages/ohio-rainwater.json). The 0.6 is for the Delaware DOT skimmer on a construction sediment basin and is 'typically' used; the manual gives no post-construction outlet orifice coefficient."
   },
   {
    "n": 25,
@@ -285,7 +288,7 @@
    "level": "special_district",
    "value": 0.62,
    "verdict": "ok",
-   "page": 51,
+   "page": 49,
    "quote": "The outlet orifice size is determined by the following equation: D = 24 * [ (Q/ (C[2gH]0.5 ) / pi ] 0.5 Where: D (in) = diameter of orifice Q(cfs) = WQV(cf) /(48*60*60) C = 0.62 H(ft) = 2/3 x temporary detention height to centerline of orifice."
   },
   {
@@ -306,9 +309,10 @@
    "slug": "peoria-il",
    "level": "municipality",
    "value": 0.62,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 95,
-   "quote": "year high water level: h1yr = 642652.44 – 640650.00 = 2.44 feet Average head = 2.44 * 0.67 = 1.64 feet Using the orifice equation, solve for area (a): a = Q / c(64.4 * h)½ (assume orifice coefficient = 0.62) a = 2.84 / 0.62(64.4*1.64)½ a = 0.45 square feet 1-year orifice: 9-inch diameter Recalculate orifice area by adjusting average head."
+   "quote": "year high water level: h1yr = 642652.44 – 640650.00 = 2.44 feet Average head = 2.44 * 0.67 = 1.64 feet Using the orifice equation, solve for area (a): a = Q / c(64.4 * h)½ (assume orifice coefficient = 0.62) a = 2.84 / 0.62(64.4*1.64)½ a = 0.45 square feet 1-year orifice: 9-inch diameter Recalculate orifice area by adjusting average head.",
+   "reason": "Second review (December 2026): Checked in Peoria Manual of Practice text (cited text_file is the municode ordinance). 0.62 is an assumed input in a worked detention design example, not a stated design criterion; no orifice coefficient is set elsewhere."
   },
   {
    "n": 29,
@@ -318,8 +322,8 @@
    "level": "municipality",
    "value": 0.6,
    "verdict": "ok",
-   "page": 443,
-   "quote": "Is there an Orifice y/n yes, no If there is no Orifice, Why? N/A Water quality only facility; facility meets flow control without an orifice; catchment area too small Diameter of Orifice in Blank (if no orifice), 3/8, ½, 5/8, ¾, 7/8, 1, 1 1/8, 1 ¼, 1 3/8, 1 ½, 1 5/8, 1 ¾, 1 7/8, 2, 2 1/8, 2 ¼, 2 3/8, 2 ½, 2 5/8, 2 ¾, 2 7/8, 3, 3 1/8, 3 ¼, 3 3/8, 3 ½, 3 5/8, 3 ¾ Coefficient of Orifice N/A 0.6 (constant) Bottom of Surface Area ft2 1-99,999 Bottom Width ft 1.00-999.00 Overflow Height in 1.0-9.0 for public right-of-way 1.0-18.0 for"
+   "page": 500,
+   "quote": "The orifice coefficient is 0.6"
   },
   {
    "n": 30,
@@ -339,7 +343,7 @@
    "slug": "san-diego-ca",
    "level": "municipality",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 498,
    "quote": "The coefficient can be determined by the following equation: where, cg is the orifice discharge coefficient, typically 0.60-0.65 for thin walled plates and higher for thicker walls; ALID is the cumulative footprint area (ft2) of all LID controls; D is the underdr"
   },
@@ -350,9 +354,10 @@
    "slug": "santa-barbara-ca",
    "level": "municipality",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 343,
-   "quote": "TABLE E-1: Constants Used in Example Computations Constant Values Units Orifice coefficient (Cp) 0.6 - Perforation diameter (d) 0.0468 ft Combined area of holes (Ap) 0.0399 ft2 Acceleration due to gravity (g) 32.2 ft/s2 Basin bottom length"
+   "quote": "TABLE E-1: Constants Used in Example Computations Constant Values Units Orifice coefficient (Cp) 0.6 - Perforation diameter (d) 0.0468 ft Combined area of holes (Ap) 0.0399 ft2 Acceleration due to gravity (g) 32.2 ft/s2 Basin bottom length",
+   "reason": "Second review (December 2026): The 0.6 is from Table E-1 'Constants Used in Example Computations' (a worked example). The design equation for perforated riser outlets says use Cp = 0.61 (p245, also Appendix E p341)."
   },
   {
    "n": 33,
@@ -374,7 +379,7 @@
    "value": 0.62,
    "verdict": "ok",
    "page": 864,
-   "quote": "Orifices Flow-through orifice plates in the standard tee section or down-turned elbow may be approximated by the general equation: Q = C A 2gh where Q = flow (cfs) C = coefficient of discharge (0.62 for plate orifice) A = area of orifice (ft2) h = hydraulic head (ft) g = gravity (32.2 ft/sec2) Figure E.4 illustrates this simplified appl"
+   "quote": "Orifices Flow-through orifice plates in the standard tee section or down-turned elbow may be approximated by the general equation: A mathematical equation showing Q equals C A multiplied by the square root of 2 g h. where Q = flow (cfs) C = coefficient of discharge (0.62 for plate orifice) A = area "
   },
   {
    "n": 35,
@@ -417,8 +422,8 @@
    "level": "municipality",
    "value": 0.62,
    "verdict": "ok",
-   "page": 517,
-   "quote": "7.5.2.1 Orifices Flow-through orifice plates in the standard tee section or turn-down elbow may be approximated by the general equation: gh2ACQ  (equation 4) where Q = flow (cfs)  C = coefficient of discharge (0.62 for plate orifice) A = area of orifice (ft2) h = hydraulic head (ft) g = gravity (32.2 ft/sec2) Figure 3 - 12 illustrates this simplifie"
+   "page": 593,
+   "quote": "C = coefficient of discharge (0.62 for plate orifice)"
   },
   {
    "n": 39,
@@ -427,7 +432,7 @@
    "slug": "va-vdot-drainage",
    "level": "state",
    "value": 0.6,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 130,
    "quote": "hapter 11-126 of 158 Where: Q = Discharge, cfs C = Orifice entrance coefficient (generally 0.6) A = Cross-sectional area of orifice, ft2 g = Acceleration due to gravity, 32.2 ft/s2 h = Head on orifice, ft."
   },
@@ -471,9 +476,10 @@
    "slug": "el-paso-tx",
    "level": "municipality",
    "value": 4.0,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 71,
-   "quote": " Maximum basin depth of four feet from ground surface or top of berm to surface of park area."
+   "quote": " Maximum basin depth of four feet from ground surface or top of berm to surface of park area.",
+   "reason": "Second review (December 2026): The 4 ft limit applies only to multi-use \"park ponds\" (public access); the general detention/retention basin depth limit in Sec. 9.5.3 is 20 ft."
   },
   {
    "n": 44,
@@ -505,7 +511,7 @@
    "level": "municipality",
    "value": 3.0,
    "verdict": "ok",
-   "page": 148,
+   "page": 146,
    "quote": "806.13.7 Maximum depth of the required retention within a surface retention basin shall be three feet (3'), as measured from the bottom elevation of the basin to the high water elevation."
   },
   {
@@ -516,7 +522,7 @@
    "level": "municipality",
    "value": 3.0,
    "verdict": "ok",
-   "page": 113,
+   "page": 115,
    "quote": "6.8.7 Basin Requirements Stormwater storage basins shall meet the following requirements: 6.8.7.1 Maximum Water Depth Storm water storage basins shall have a maximum water depth of three feet for the 100-year, 2-hour storm event."
   },
   {
@@ -582,8 +588,8 @@
    "level": "municipality",
    "value": 0.5,
    "verdict": "ok",
-   "page": 527,
-   "quote": "tention Private parking lots may be used to provide additional detention volume for runoff events greater than the 2-year runoff event provided all of the following are met: • The depth of water detained does not exceed 0.5 feet (6 inches) at any location in the parking lot for runoff events up to and including the 100-year event."
+   "page": 566,
+   "quote": "tention Private parking lots may be used to provide additional detention volume for runoff events greater than the 2-year runoff event provided all of the following are met: • The depth of water detained does not exceed 0.5 feet (6 inches) at any location in the parking lot for runoff events up to a"
   },
   {
    "n": 54,
@@ -615,7 +621,7 @@
    "level": "county",
    "value": 1.0,
    "verdict": "typical",
-   "page": 12,
+   "page": 13,
    "quote": "Downstream analysis should be taken to the 1% rule based on drainage area or peak flow for discharge from the entire drainage area for the storm event."
   },
   {
@@ -725,8 +731,8 @@
    "level": "state",
    "value": 10.0,
    "verdict": "typical",
-   "page": 39,
-   "quote": "A downstream peak flow analysis may be needed to the point in the watershed downstream of the site or the stormwater management system where the area of the site comprises 10% of the total drainage area."
+   "page": 36,
+   "quote": "A downstream peak flow analysis would be performed to the point in the watershed downstream of the site or the stormwater management system where the area of the site comprises 10% of the total drainage area."
   },
   {
    "n": 67,
@@ -779,7 +785,7 @@
    "slug": "murfreesboro-tn",
    "level": "municipality",
    "value": 10.0,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 29,
    "quote": "of sites, a general rule of thumb is that the zone of influence can be considered to be the point where the drainage area controlled by the detention or storage facility comprises 10% of the total drainage area."
   },
@@ -868,8 +874,8 @@
    "level": "municipality",
    "value": 10.0,
    "verdict": "typical",
-   "page": 112,
-   "quote": "hour hydraulic performance analyses for off-site impacts for the following items:  Analyze to a suitable downstream point – typically the 10% point which is defined as the point downstream where the proposed site development or redevelopment represents less than 10% of the total watershed area draining to that point."
+   "page": 111,
+   "quote": "hour hydraulic performance analyses for off-site impacts for the following items:  Analyze to a suitable downstream point – typically the 10% point which is defined as the point downstream where the proposed site development or redevelopment represents less than 10% of the total watershed area drai"
   },
   {
    "n": 80,
@@ -923,8 +929,8 @@
    "level": "state",
    "value": 1.0,
    "verdict": "ok",
-   "page": 137,
-   "quote": "ion Device is being used to capture traction sand, is the total volume of the device at least equal to the WQV designed to be treated plus the anticipated volume of traction sand, while maintaining a minimum 12-inch freeboard (1 ft)? Yes No If No, then Detention Devices are not feasible."
+   "page": 136,
+   "quote": "Provide freeboard ≥ 12 inches (distance between the elevation of water in the basin when passing the design storm and the elevation at the top of the confinement)."
   },
   {
    "n": 85,
@@ -955,7 +961,7 @@
    "slug": "chattanooga-tn",
    "level": "municipality",
    "value": 1.0,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 353,
    "quote": "Freeboard: – 1 foot • Basin Bottom Slope: – Not greater than 0.5 percent • Length to Width Ratio: – 3:1 or greater as measured from inflow to outflow"
   },
@@ -1001,7 +1007,7 @@
    "value": 1.0,
    "verdict": "ok",
    "page": 113,
-   "quote": "Note: * Requirements for a 1-foot freeboard will be waived if the detention basin is to outlet directly to a stream."
+   "quote": "must be 1 foot below the basin embankment elevation and the first floor elevations of building structures near the basin"
   },
   {
    "n": 92,
@@ -1022,8 +1028,8 @@
    "level": "state",
    "value": 1.0,
    "verdict": "ok",
-   "page": 108,
-   "quote": "procedure for sizing a pond is (1) assume a trapezoidal shape with a length (in the direction of flow) to width ratio of 2:1 or greater, (2) side slopes not to exceed 3:1, preferably greater, and (3) provide at least 1-ft of freeboard above the highest design water elevation."
+   "page": 65,
+   "quote": "Regulations require one foot (or more) of freeboard (height remaining) at peak stage."
   },
   {
    "n": 94,
@@ -1220,8 +1226,8 @@
    "level": "municipality",
    "value": 1.0,
    "verdict": "ok",
-   "page": 241,
-   "quote": "An emergency overflow weir should be provided at an elevation of at least 1.5 feet below the top of embankment, with a minimum freeboard of 1 foot."
+   "page": 404,
+   "quote": "Provide minimum freeboard of 12 inches between top of berm and the largest routed storm hydrograph."
   },
   {
    "n": 112,
@@ -1242,8 +1248,8 @@
    "level": "municipality",
    "value": 1.0,
    "verdict": "ok",
-   "page": 14,
-   "quote": "surface NA None Flood Control Up to and including the 100- year 24-hour Sites (parcels) NA Less than or equal to condition prior to development Provide detention as necessary to meet peak flow limit Provide 1-ft of freeboard between the design flood storage elevation and any nearby structures or other facilities Provide overflow pathway to prevent flooding of structures Not required for site within 500-ft of the Grand or Re"
+   "page": 20,
+   "quote": "Freeboard 1 foot 1 foot N/A N/A"
   },
   {
    "n": 114,
@@ -1286,8 +1292,8 @@
    "level": "special_district",
    "value": 1.0,
    "verdict": "ok",
-   "page": 264,
-   "quote": "Minimum Freeboard for both basin phases is 1 ft."
+   "page": 178,
+   "quote": "The dam elevation shall not be less than one foot above the 100-year storm storage and overflow elevation."
   },
   {
    "n": 118,
@@ -1307,7 +1313,7 @@
    "slug": "ma-massdot-drainage",
    "level": "state",
    "value": 1.0,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 142,
    "quote": "Volume to provide adequate freeboard (minimum one foot of freeboard between auxiliary spillway flowing at full capacity and the embankment crest) • Provisions for energy dissipation measures at outlets (e.g., aprons, plunge pools) In cases where applicable regulations do not spe"
   },
@@ -1341,8 +1347,8 @@
    "level": "state",
    "value": 1.0,
    "verdict": "ok",
-   "page": 558,
-   "quote": "storm, provide 2 ft of freeboard to the top of the embankment Peak water surface elevation - must remain at or below the emergency spillway Check Flood – 100-yr 24-hr storm, provide 1 ft of freeboard to the top of the embankment Peak water surface elevation - may flow through the emergency spillway Dead Storage – Urban Condition, must provide 10% of the hydrograph inflow volume as dead"
+   "page": 38,
+   "quote": "Freeboard Rural and Urban - 2 ft of freeboard to top of embankment Rural and Urban - 1 ft of freeboard to top of embankment"
   },
   {
    "n": 123,
@@ -1374,7 +1380,7 @@
    "level": "special_district",
    "value": 1.0,
    "verdict": "ok",
-   "page": 51,
+   "page": 49,
    "quote": "The maximum side slopes of the basin treatment area are 3H: 1V (33.33%); the minimum freeboard is 1 foot above the 25-year design water surface elevation."
   },
   {
@@ -1451,7 +1457,7 @@
    "level": "municipality",
    "value": 1.0,
    "verdict": "ok",
-   "page": 197,
+   "page": 294,
    "quote": "The pond must have at least 1 ft of freeboard above the emergency overflow structure or spillway elevation."
   },
   {
@@ -1506,7 +1512,7 @@
    "level": "municipality",
    "value": 1.0,
    "verdict": "ok",
-   "page": 224,
+   "page": 207,
    "quote": "The minimum freeboard shall be 1 foot above the maximum water surface elevation over the emergency spillway."
   },
   {
@@ -1516,9 +1522,10 @@
    "slug": "seattle-wa-2026",
    "level": "municipality",
    "value": 1.0,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 592,
-   "quote": "● Provide 1-foot minimum freeboard (above the design water surface elevation)."
+   "quote": "● Provide 1-foot minimum freeboard (above the design water surface elevation).",
+   "reason": "Second review (December 2026): The 1-ft freeboard is for presettling basins ahead of wet ponds, not for detention pond embankments; no Seattle-specific detention embankment freeboard found in this text."
   },
   {
    "n": 139,
@@ -1539,8 +1546,8 @@
    "level": "special_district",
    "value": 1.0,
    "verdict": "ok",
-   "page": 154,
-   "quote": "The detention portion is designed per the criteria specified in Section 7.3 and shall have a 1 foot freeboard above the maximum water surface elevation."
+   "page": 220,
+   "quote": "A 1-foot freeboard above the maximum surface elevation of the detention or infiltration cell is required."
   },
   {
    "n": 141,
@@ -1670,7 +1677,7 @@
    "slug": "pa-state",
    "level": "state",
    "value": 1.0,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 639,
    "quote": "A minimum of one foot of freeboard between the maximum water surface elevation of the 100-year/24-hour and the top of embankment should be provided."
   },
@@ -1682,8 +1689,8 @@
    "level": "municipality",
    "value": 0.5,
    "verdict": "ok",
-   "page": 214,
-   "quote": "URFACE WATER ENGINEERING STANDARDS JANUARY 2023 D5-37 The pond bottom shall be sloped at 0.5% towards the outlet for drainage to help facilitate maintenance."
+   "page": 209,
+   "quote": "The pond bottom shall be sloped at 0.5% towards the outlet for drainage to help facilitate maintenance."
   },
   {
    "n": 154,
@@ -1858,7 +1865,7 @@
    "level": "municipality",
    "value": 2.0,
    "verdict": "ok",
-   "page": 188,
+   "page": 190,
    "quote": "If an orifice is used in the design of the pond outlet, the minimum allowable orifice diameter is 2-inches, unless approval is granted by the relevant maintenance entity."
   },
   {
@@ -1880,7 +1887,7 @@
    "level": "municipality",
    "value": 1.0,
    "verdict": "ok",
-   "page": 212,
+   "page": 207,
    "quote": "Orifices Minimum orifice is one (1) inch in diameter without screening."
   },
   {
@@ -2022,9 +2029,10 @@
    "slug": "fairfax-county-va",
    "level": "county",
    "value": 0.5,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 152,
-   "quote": "The minimum diameter of any orifice is 0.5 inch."
+   "quote": "The minimum diameter of any orifice is 0.5 inch.",
+   "reason": "Second review (December 2026): The 0.5 inch minimum orifice is for the end-cap restriction on the underdrain of permeable pavement (p152) and a similar LID practice (p164), not a detention or pond outlet; no pond-outlet minimum orifice found in the PFM text."
   },
   {
    "n": 185,
@@ -2032,10 +2040,11 @@
    "state": "ND",
    "slug": "fargo-nd",
    "level": "municipality",
-   "value": 3.0,
+   "value": 4,
    "verdict": "ok",
-   "page": 12,
-   "quote": "However, the minimum outlet orifice size shall be 3 inches and shall have a screen ahead of the orifice to prevent plugging."
+   "page": 17,
+   "quote": "However, the minimum outlet orifice size shall be 4 inches and shall have a screen ahead of the orifice to prevent plugging.",
+   "note": "Corrected in the December 2026 second review (was 3.0): The policy text says the minimum outlet orifice is 4 inches, not 3; the cited '3 inches' quote does not appear anywhere in the text (auto check failed)."
   },
   {
    "n": 186,
@@ -2165,9 +2174,9 @@
    "slug": "nyc-ny",
    "level": "municipality",
    "value": 1.0,
-   "verdict": "ok",
+   "verdict": "typical",
    "page": 94,
-   "quote": "fl ush), 0.52 (re-entrant) AO = area of orifi ce (ft2) g = acceleration due to gravity, 32.2 (ft/s2) H = maximum hydraulic head above the centerline of the orifice (ft) Controlled-fl ow orifi ce size should never be smaller than 1-inch diameter for practices."
+   "quote": "Controlled-ﬂ ow oriﬁ ce size should never be smaller than 1-inch diameter for practices."
   },
   {
    "n": 198,
@@ -2221,8 +2230,8 @@
    "level": "municipality",
    "value": 2.0,
    "verdict": "ok",
-   "page": 324,
-   "quote": "The minimum allowable diameter for an orifice in a public facility taking unfiltered flow is 2 inches in diameter."
+   "page": 152,
+   "quote": "Orifices Taking Any Unfiltered Flow o 2-inch minimum diameter, with protection, for public facilities. o 1-inch minimum diameter, with protection, for private facilities."
   },
   {
    "n": 203,
@@ -2276,8 +2285,8 @@
    "level": "municipality",
    "value": 0.5,
    "verdict": "ok",
-   "page": 795,
-   "quote": "Also, underground weirs or orifices shall not be reduced to less than 0.5-inch length or diameter in an attempt to meet the performance standards."
+   "page": 794,
+   "quote": "The minimum allowable orifice diameter is 0.5 inch for underground tanks or vaults and 0.25 inch for aboveground cisterns."
   },
   {
    "n": 208,
@@ -2298,7 +2307,7 @@
    "level": "municipality",
    "value": 0.5,
    "verdict": "ok",
-   "page": 515,
+   "page": 592,
    "quote": "Minimum orifice diameter is 0.5 inches."
   },
   {
@@ -2377,7 +2386,7 @@
    "value": null,
    "category": "forest",
    "verdict": "ok",
-   "page": 35,
+   "page": 34,
    "quote": "The pre-developed condition to be matched shall be a forested land cover unless reasonable, historic information is provided that indicates the site was prairie prior to settlement (modeled as “pasture"
   },
   {
@@ -2437,8 +2446,8 @@
    "value": null,
    "category": "meadow",
    "verdict": "ok",
-   "page": 48,
-   "quote": "When the existing project site contains impervious area, twenty percent (20%) of existing impervious area to be disturbed shall be considered meadow in good condition in the model for existing conditions, except for repair, reconstruction or restoration of public roadways, or repair, reconstruction or restoration of rail lines, or"
+   "page": 18,
+   "quote": "Existing (pre-development) non-forested pervious areas must be considered meadow in good condition in the Hydrologic Soils Group B soils."
   },
   {
    "n": 222,
@@ -2449,8 +2458,8 @@
    "value": null,
    "category": "forest",
    "verdict": "ok",
-   "page": 170,
-   "quote": "Determine Pre-Developed Conditions: The goal for implementing ESD on all new development projects is to mimic forested runoff characteristics."
+   "page": 164,
+   "quote": "To best maintain predevelopment runoff characteristics, the target for ESD implementation should be “woods in good condition”."
   },
   {
    "n": 223,
@@ -2534,7 +2543,7 @@
    "category": "meadow",
    "verdict": "ok",
    "page": 26,
-   "quote": "g (pre-development) non-forested pervious areas shall be calculated using permeability coefficients for meadow in good condition, in an effort to be as conservative as possible in existing conditions modeling\b In addition, twenty (20) percent of pre-development impervious area, when present, shall be calculated using permeability coefficients for meadow in good condition in the model for pre-development conditions."
+   "quote": "existing (pre-development) non-forested pervious areas shall be calculated using permeability coefficients for meadow in good condition"
   },
   {
    "n": 230,
@@ -2545,8 +2554,8 @@
    "value": null,
    "category": "natural",
    "verdict": "ok",
-   "page": 27,
-   "quote": "Pre-development conditions are based on an undeveloped site (i.e., Lewis and Clark era) rather than current conditions at the site."
+   "page": 152,
+   "quote": "Flow control requires reducing peak post-development stormwater runoff flows to no greater than peak pre-development stormwater runoff flows (pre-development is the undeveloped site)."
   },
   {
    "n": 231,
@@ -2581,8 +2590,8 @@
    "value": null,
    "category": "forest",
    "verdict": "ok",
-   "page": 73,
-   "quote": "The predeveloped condition to be matched shall be a forested land cover."
+   "page": 57,
+   "quote": "The predeveloped condition to be matched shall be a forested land cover "
   },
   {
    "n": 234,
@@ -2740,8 +2749,8 @@
    "level": "state",
    "value": 50.0,
    "verdict": "ok",
-   "page": 30,
-   "quote": "Washington Design Criteria Using a single-event model, flow control design requirements for projects must limit the peak release rate of the postdeveloped 2-year runoff volume to 50% of the predeveloped 2-year peak and maintain the predeveloped 25-year peak runoff rate."
+   "page": 70,
+   "quote": "Eastern Washington Design Criteria Using a single-event model, flow control design requirements for projects must limit the peak release rate of the postdeveloped 2-year peak flow to 50% of the predeveloped 2-year peak flow and maintain the predeveloped 25-year peak runoff rate."
   },
   {
    "n": 248,
@@ -3003,9 +3012,10 @@
    "slug": "kansas-city-marc-bmp",
    "level": "special_district",
    "value": 25.0,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 114,
-   "quote": "All basins must have an emergency spillway capable of passing runoff from the 25-year, 24-hour storm without damage to the impounding structure."
+   "quote": "All basins must have an emergency spillway capable of passing runoff from the 25-year, 24-hour storm without damage to the impounding structure.",
+   "reason": "Second review (December 2026): The 25-year spillway requirement is for infiltration basins (Section 8.2); detention basins (EWDB/ponds) must pass the 1 percent (100-year) event safely with an emergency spillway."
   },
   {
    "n": 272,
@@ -3047,9 +3057,10 @@
    "slug": "lawrence-ks",
    "level": "municipality",
    "value": 100.0,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 36,
-   "quote": "Return Period for Operation: Emergency spillways shall operate only for storms less frequent (higher inflow and discharge) than the 100- year storm."
+   "quote": "Return Period for Operation: Emergency spillways shall operate only for storms less frequent (higher inflow and discharge) than the 100- year storm.",
+   "reason": "Second review (December 2026): The 100-year figure is the threshold below which the emergency spillway must not operate (principal outlet passes the 100-year); the spillway design capacity is the 6-hour PMP hydrograph per Division of Water Resources criteria, not a return period."
   },
   {
    "n": 276,
@@ -3192,7 +3203,7 @@
    "value": 100.0,
    "verdict": "ok",
    "page": 357,
-   "quote": "The minimum allowable freeboard between the peak storage elevation during the 100-year, 24-hour storm event and the emergency spillway invert elevation is one foot."
+   "quote": "Positive overflow must be provided for large storm events, up to and including the 100‑year, 24‑hour storm event"
   },
   {
    "n": 289,
@@ -3202,7 +3213,7 @@
    "level": "municipality",
    "value": 100.0,
    "verdict": "ok",
-   "page": 115,
+   "page": 117,
    "quote": "Emergency spillways for non-jurisdictional dams that are less then six feet in height shall have the capacity to discharge the 100-year inflow flood with no attenuation due to storage routing."
   },
   {
@@ -3235,7 +3246,7 @@
    "level": "municipality",
    "value": 100.0,
    "verdict": "ok",
-   "page": 197,
+   "page": 295,
    "quote": "Outlet/Overflow: All ponds must have an emergency overflow spillway or structure designed to safely convey the 100-year design storm to the overflow spillway or structure crest with 1 ft of freeboard."
   },
   {
@@ -3256,9 +3267,10 @@
    "slug": "raleigh-nc",
    "level": "municipality",
    "value": 100.0,
-   "verdict": "ok",
+   "verdict": "excluded",
    "page": 75,
-   "quote": "Flow from the 100-year storm event shall not flow through the emergency spillway and must be safely conveyed through the primary outlet control structure."
+   "quote": "Flow from the 100-year storm event shall not flow through the emergency spillway and must be safely conveyed through the primary outlet control structure.",
+   "reason": "Second review (December 2026): The quote requires the 100-year to pass through the primary outlet, not the emergency spillway; Section 6.3.13 requires an emergency spillway but states no spillway design storm."
   },
   {
    "n": 295,
@@ -3279,7 +3291,7 @@
    "level": "state",
    "value": 100.0,
    "verdict": "ok",
-   "page": 62,
+   "page": 102,
    "quote": "• An emergency spillway is required to convey the 100-year storm event (assuming the primary outlet is not designed to pass the 100-year storm event)."
   },
   {
@@ -3345,8 +3357,8 @@
    "level": "municipality",
    "value": 100.0,
    "verdict": "ok",
-   "page": 503,
-   "quote": "For impoundments less than 10 acre-feet, ponds must have an emergency overflow spillway that is sized to pass the 100-year, 24-hour developed peak flowrate or 100-year return period flowrate as estimated by WWHM."
+   "page": 604,
+   "quote": "Design the overflow spillway as a broad crested weir designed to pass the 100-year storm event for the developed condition and to allow a minimum of 1 foot of freeboard above the maximum design storm water surface level."
   },
   {
    "n": 303,
@@ -3389,8 +3401,8 @@
    "level": "state",
    "value": 100.0,
    "verdict": "ok",
-   "page": 122,
-   "quote": "11.7.5 Release Rates Control structure release rates are usually designed to approximate pre-developed peak runoff rates for the 2- and 10-yr design storms with an emergency spillway capable of handling the 100-yr peak discharge."
+   "page": 130,
+   "quote": "If site restrictions prevent the use of an emergency spillway, then the principal spillway shall be sized to safely pass the 100-yr design storm without overtopping the facility."
   },
   {
    "n": 307,

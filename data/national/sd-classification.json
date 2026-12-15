@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T00:31:32.550Z",
+ "generated_at": "2026-12-15T12:26:55.743Z",
  "part": "Site design and volume credits (state and local manuals)",
  "method": "One value per state (median of hand-checked state-level records). Agreement = share of states within ±10% of the most common value. Climate = eta² across NOAA U.S. climate regions with a 10,000-shuffle permutation p-value. Classes: insufficient (<8 states), consensus (agreement ≥ 50%), climate-linked (p < 0.10, suggestive), divergent (otherwise).",
  "criteria": [
@@ -8,29 +8,23 @@
    "label": "Roof area per disconnected downspout",
    "unit": "sq ft",
    "reads_as": "largest roof area that may drain to one disconnected downspout",
-   "states": 15,
-   "records": 19,
-   "excluded": 0,
+   "states": 14,
+   "records": 17,
+   "excluded": 2,
    "min": 300,
    "median": 1000,
    "max": 1000,
    "distinct_values": 4,
    "most_common": 1000,
-   "agreement": 0.6,
-   "climate_eta2": 0.41,
-   "climate_p": 0.5001,
+   "agreement": 0.64,
+   "climate_eta2": 0.4,
+   "climate_p": 0.5638,
    "class": "consensus",
    "by_state": [
     {
      "state": "CT",
      "region": "Northeast",
      "value": 1000,
-     "records": 1
-    },
-    {
-     "state": "ID",
-     "region": "Northwest",
-     "value": 700,
      "records": 1
     },
     {
@@ -67,7 +61,7 @@
      "state": "PA",
      "region": "Northeast",
      "value": 500,
-     "records": 4
+     "records": 3
     },
     {
      "state": "RI",
@@ -150,8 +144,8 @@
     },
     {
      "region": "Northwest",
-     "states": 3,
-     "median": 700,
+     "states": 2,
+     "median": 600,
      "min": 500,
      "max": 700
     },
@@ -179,7 +173,7 @@
    "most_common": 50,
    "agreement": 0.25,
    "climate_eta2": 0.54,
-   "climate_p": 0.3283,
+   "climate_p": 0.3358,
    "class": "divergent",
    "by_state": [
     {
@@ -315,7 +309,7 @@
    "most_common": 5,
    "agreement": 0.38,
    "climate_eta2": 0.19,
-   "climate_p": 0.7972,
+   "climate_p": 0.801,
    "class": "divergent",
    "by_state": [
     {
@@ -413,7 +407,7 @@
    "most_common": 100,
    "agreement": 0.4,
    "climate_eta2": 0.76,
-   "climate_p": 0.2029,
+   "climate_p": 0.1992,
    "class": "insufficient",
    "by_state": [
     {
@@ -479,14 +473,14 @@
    "states": 13,
    "records": 18,
    "excluded": 0,
-   "min": 5,
+   "min": 6,
    "median": 8,
    "max": 18,
-   "distinct_values": 5,
+   "distinct_values": 4,
    "most_common": 6,
    "agreement": 0.31,
-   "climate_eta2": 0.66,
-   "climate_p": 0.2939,
+   "climate_eta2": 0.63,
+   "climate_p": 0.3633,
    "class": "divergent",
    "by_state": [
     {
@@ -510,7 +504,7 @@
     {
      "state": "MN",
      "region": "Upper Midwest",
-     "value": 5,
+     "value": 8,
      "records": 1
     },
     {
@@ -579,9 +573,9 @@
     {
      "region": "Upper Midwest",
      "states": 1,
-     "median": 5,
-     "min": 5,
-     "max": 5
+     "median": 8,
+     "min": 8,
+     "max": 8
     },
     {
      "region": "Ohio Valley",
@@ -769,7 +763,7 @@
    "most_common": 45,
    "agreement": 0.5,
    "climate_eta2": 1,
-   "climate_p": 0.1637,
+   "climate_p": 0.1648,
    "class": "insufficient",
    "by_state": [
     {

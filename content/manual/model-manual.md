@@ -89,7 +89,7 @@ Ten standards apply together. A site meets them in order of preference: design t
 
 **3.1 Retention first.** [Default, E3] Retain as much of the WQv as site conditions allow (Section 5). Treat any part of the WQv that cannot be retained under 3.3. Retention-hierarchy language appears in most green-infrastructure manuals in the atlas.
 
-**3.2 Water-quality volume.** [Default, E1] The WQv is the runoff from **1.0 in of rainfall** (7 of 15 states that set a rainfall depth; 3 more use 1.2 in), computed by Section 4.2. Four further states set 1.0 in of *runoff* from impervious area instead (Hawaii DOT, Maine, Massachusetts, Rhode Island), which is a slightly larger volume.
+**3.2 Water-quality volume.** [Default, E1] The WQv is the runoff from **1.0 in of rainfall** (7 of 15 states that set a rainfall depth; 2 more use 1.2 in), computed by Section 4.2. Four further states set 1.0 in of *runoff* from impervious area instead (Hawaii DOT, Maine, Massachusetts, Rhode Island), which is a slightly larger volume.
 
 > Why: 1.0 in is the most common single value and sits near the 90th-percentile daily rainfall across much of the humid East. States that use another value mostly sit between 0.8 and 1.25 in. Stating the depth as rainfall, not runoff, lets the volume scale with how much of the site is paved (4.2).
 
@@ -244,7 +244,7 @@ Infiltration is required wherever the tests below allow it, and prohibited where
 
 > Why: infiltration rates fall as fines collect and as tests overstate long-term rates; a factor of 2 is the value most manuals settle on.
 
-**5.4 Separation from the seasonal high water table.** [Open, E1] The bottom of an infiltrating practice shall be at least **24 in** above the SHWT and bedrock (9 of 24 states; the most common single value).
+**5.4 Separation from the seasonal high water table.** [Open, E1] The bottom of an infiltrating practice shall be at least **24 in** above the SHWT and bedrock (8 of 23 states; the most common single value).
 
 - *Open question:* 15 states require 30–60 in, mostly for infiltration basins and trenches. The committee should decide whether basins and trenches need 36 in.
 
@@ -270,7 +270,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 
 **6.0 Rules for every practice.**
 
-- **6.0.1 Maximum drawdown.** [Open, Regional, E1] Practices that hold water after a storm shall drain within **72 hours** (12 of 27 states reviewed). *Open question:* 10 states use 48 hours, most of them in the Northeast (median 48 h), while the arid Southwest and West allow 72–96 h. That regional pattern is suggestive only (p = 0.09) and has moved with each round of corrections (p = 0.05, 0.36, 0.09), so this draft keeps one national value and lets a state in the arid West adopt up to 96 h (11.4).
+- **6.0.1 Maximum drawdown.** [Open, Regional, E1] Practices that hold water after a storm shall drain within **72 hours** (11 of 25 states reviewed). *Open question:* 9 states use 48 hours, four of them in the Northeast (Northeast median 54 h), while the arid Southwest and West allow 72–96 h. With the December 2026 corrections that regional pattern is no longer even suggestive (p = 0.26; earlier rounds gave p = 0.05, 0.36 and 0.09), so this draft keeps one national value and still lets a state in the arid West adopt up to 96 h (11.4).
 - **6.0.2 Pretreatment.** [Default] Every practice shall have pretreatment as set out in Section 7.
 - **6.0.3 Overflow.** [Default] Every practice shall have an overflow that passes the 10-year storm without damage, and a safe path for the 100-year storm (3.6).
 
@@ -278,7 +278,7 @@ Each practice below may count toward 3.1–3.3 when designed to these minimums. 
 
 **6.1 Bioretention.**
 
-- **6.1.1** [Open, E1] Engineered media at least **18 in** deep, and 24 in where trees are planted. *Open question:* states split evenly: 8 of 20 use 18 in and 8 use 24 in; 4 more require 30–48 in.
+- **6.1.1** [Open, E1] Engineered media at least **18 in** deep, and 24 in where trees are planted. *Open question:* states split evenly: 8 of 20 use 18 in and 8 use 24 in; 4 more require 27–48 in.
 - **6.1.2** [Default, E2] Ponding depth **12 in** maximum (19 of 45 manuals use 12 in; range 6–24 in; 3 of 7 states reviewed). 6 in is recommended next to sidewalks and play areas.
 - **6.1.3** [Default, E1 (thin)] The media's saturated hydraulic conductivity, tested after mixing by ASTM D2434 or an equivalent method, shall be at least **1 in/hr** and not more than 12 in/hr. Size with half the tested value (5.3). *Evidence:* six states set a minimum from 0.5 in/hr (Indiana's Fort Wayne, Pennsylvania, Tennessee) to 5 in/hr (California and Idaho manuals that use high-compost or sandy mixes), with West Virginia at 2 in/hr.
 - **6.1.4** [Default] An underdrain is required where 5.2 is not met.
@@ -599,7 +599,7 @@ A stormwater management plan shall show how each standard in Section 3 is met, i
 
 ## 11 Regional adjustments
 
-Of the eleven AI-reviewed criteria, only maximum drawdown varies with NOAA climate region more than chance would readily explain, and only suggestively (p = 0.09; Appendix A). Regional values are therefore limited to the cases below.
+None of the eleven AI-reviewed criteria now varies with NOAA climate region more than chance would readily explain. Maximum drawdown came closest in earlier rounds (p = 0.09) but gives p = 0.26 with the December 2026 corrections (Appendix A). Regional values are therefore limited to the cases below.
 
 **11.1 Adopting a regional value.** [Default] A state may replace a [Regional] value only with a documented local analysis, such as a 90th-percentile rainfall depth computed from at least 30 years of daily records, published with the state's adoption.
 
@@ -749,8 +749,8 @@ In 3.8–3.10, 6.1, Sections 4, 7 and 8 and Part B, E1 means values reviewed by 
 | 4.6.1 Impervious CN | 98 | E1 | 26 of 26 states |
 | 5.2 Min soil infiltration rate | 0.5 in/hr | E1 | 12 of 24 states within 10%; range 0.09–2 in/hr |
 | 5.3 Infiltration safety factor | 2 | E1 | 7 of 8 states |
-| 5.4 Water-table separation | 24 in | E1 | 9 of 24 states; range 18–60 in |
-| 6.0.1 Max drawdown | 72 h | E1 | 12 of 27 states; 10 use 48 h; suggestive climate pattern (p = 0.09) |
+| 5.4 Water-table separation | 24 in | E1 | 8 of 23 states; range 12–60 in |
+| 6.0.1 Max drawdown | 72 h | E1 | 11 of 25 states; 9 use 48 h; no climate pattern (p = 0.26) |
 | 6.1.1 Bioretention media | 18 in | E1 | 8 of 20 states; 8 more use 24 in |
 | 6.5.2 Pool depth | 4–8 ft | E1 (thin) | 7 states state a minimum; 36–72 in |
 | 6.5.3 Pond length:width | 2:1 min | E1 | 11 of 21 states; range 1.5–3 |
@@ -811,7 +811,7 @@ These decisions set the size and cost of most practices. Each is marked [Open] i
 1. **Channel-protection storm (3.4):** 24-hour extended detention of the 1-year storm (13 state manuals), 2-year peak matching (20), or both (6)?
 2. **Redevelopment (3.7):** is 50% of replaced impervious area the right target, and should an impervious-reduction alternative remain?
 3. **Water-table separation (5.4):** keep 24 in for all practices, or require 36 in for infiltration basins and trenches?
-4. **Maximum drawdown (6.0.1):** 72 hours or 48 hours nationally? States split 12 to 10, and the Northeast leans to 48 h; confirm whether a regional value (11.4) is warranted.
+4. **Maximum drawdown (6.0.1):** 72 hours or 48 hours nationally? States split 11 to 9, and the Northeast leans to 48 h; confirm whether a regional value (11.4) is warranted.
 5. **Bioretention media (6.1.1):** 18 in or 24 in as the default minimum? States split 8 to 8.
 6. **Wet-pond depth (6.5.2):** confirm 4–8 ft once more states are read.
 7. **Rational-method limit (4.3):** 200 acres nationally for conveyance peaks (13 of 34 states), with lower regional limits where states use them (10 acres in the Pacific Northwest), or one lower national limit?

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-18",
+  "checked_at": "2026-12-15",
   "method": "Each state-level value whose quote passed the strict citation check was read by hand against its quote (and page text where needed) and judged: is it this requirement, for this kind of practice, stated as a requirement?",
   "criteria_notes": {
     "design_infiltration_rate_in_per_hr": "Read as the minimum native-soil infiltration rate for infiltration practices; media rates, caps and assumptions excluded.",
@@ -60,7 +60,7 @@
       "param": "wqv_depth_inches",
       "state": "IN",
       "slug": "indiana-manual",
-      "value": 1.0,
+      "value": 0.5,
       "verdict": "ok"
     },
     {
@@ -136,7 +136,7 @@
       "param": "wqv_depth_inches",
       "state": "NY",
       "slug": "ny-state",
-      "value": 1.2,
+      "value": 1,
       "verdict": "ok"
     },
     {
@@ -144,7 +144,7 @@
       "param": "wqv_depth_inches",
       "state": "OH",
       "slug": "ohio-rainwater",
-      "value": 0.75,
+      "value": 0.9,
       "verdict": "ok"
     },
     {
@@ -231,7 +231,8 @@
       "state": "CA",
       "slug": "ca-caltrans-construction",
       "value": 96.0,
-      "verdict": "ok"
+      "verdict": "excluded",
+      "reason": "Removed in the December 2026 full review (value-review.json)."
     },
     {
       "n": 28,
@@ -615,7 +616,7 @@
       "param": "shwt_separation_inches",
       "state": "ME",
       "slug": "maine-manual",
-      "value": 18.0,
+      "value": 36,
       "verdict": "corrected",
       "note": "Quote: a minimum of 18 inches"
     },
@@ -658,7 +659,7 @@
       "param": "shwt_separation_inches",
       "state": "NJ",
       "slug": "nj-state",
-      "value": 24.0,
+      "value": 12,
       "verdict": "corrected",
       "note": "Quote: the 2 ft minimum separation requirement"
     },
@@ -733,7 +734,8 @@
       "state": "TX",
       "slug": "tx-edwards-rg348",
       "value": 48.0,
-      "verdict": "ok"
+      "verdict": "excluded",
+      "reason": "Removed in the December 2026 full review (value-review.json)."
     },
     {
       "n": 89,
@@ -877,7 +879,7 @@
       "param": "bioretention_media_depth_min_inches",
       "state": "OH",
       "slug": "ohio-rainwater",
-      "value": 30.0,
+      "value": 24,
       "verdict": "ok"
     },
     {
@@ -1228,10 +1230,11 @@
       "state": "AL",
       "slug": "alabama-handbook",
       "value": 72.0,
-      "verdict": "ok",
+      "verdict": "excluded",
       "source": "corpus",
       "page": 318,
-      "quote": "The stone reservoir should be designed so that it can be drained within 72 hours"
+      "quote": "The stone reservoir should be designed so that it can be drained within 72 hours",
+      "reason": "Removed in the December 2026 full review (value-review.json)."
     },
     {
       "n": 149,
@@ -1250,10 +1253,11 @@
       "state": "MD",
       "slug": "md-state",
       "value": 48.0,
-      "verdict": "ok",
+      "verdict": "excluded",
       "source": "corpus",
       "page": 230,
-      "quote": "Landscape infiltration facilities shall be designed to fully dewater the entire ESDv within 48 hours"
+      "quote": "Landscape infiltration facilities shall be designed to fully dewater the entire ESDv within 48 hours",
+      "reason": "Removed in the December 2026 full review (value-review.json)."
     },
     {
       "n": 151,
@@ -1308,7 +1312,7 @@
       "verdict": "ok",
       "source": "corpus",
       "page": 456,
-      "quote": "a water quality volume of \u00bd inch of runoff from the new impervious surfaces"
+      "quote": "a water quality volume of ½ inch of runoff from the new impervious surfaces"
     },
     {
       "n": 156,
@@ -1341,7 +1345,7 @@
       "verdict": "ok",
       "source": "corpus",
       "page": 125,
-      "quote": "Soil having an infiltration rate \u2265 0.5 in/hr"
+      "quote": "Soil having an infiltration rate ≥ 0.5 in/hr"
     },
     {
       "n": 159,

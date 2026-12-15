@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:57:34.596Z",
+ "generated_at": "2026-12-15T12:29:05.318Z",
  "part": "A: permanent stormwater (state-level manuals)",
  "method": "One value per state (median of hand-checked state-level records). Agreement = share of states within ±10% of the most common value. Climate = eta² across NOAA U.S. climate regions with a 10,000-shuffle permutation p-value. Classes: insufficient (<8 states), consensus (agreement ≥ 50%), climate-linked (p < 0.10, suggestive), divergent (otherwise).",
  "criteria": [
@@ -16,10 +16,10 @@
    "max": 1.25,
    "distinct_values": 6,
    "most_common": 1,
-   "agreement": 0.47,
-   "climate_eta2": 0.23,
-   "climate_p": 0.3826,
-   "class": "divergent",
+   "agreement": 0.53,
+   "climate_eta2": 0.29,
+   "climate_p": 0.2327,
+   "class": "consensus",
    "by_state": [
     {
      "state": "CT",
@@ -48,7 +48,7 @@
     {
      "state": "IN",
      "region": "Ohio Valley",
-     "value": 1,
+     "value": 0.5,
      "records": 1
     },
     {
@@ -90,13 +90,13 @@
     {
      "state": "NY",
      "region": "Northeast",
-     "value": 1.2,
+     "value": 1,
      "records": 1
     },
     {
      "state": "OH",
      "region": "Ohio Valley",
-     "value": 0.825,
+     "value": 0.9,
      "records": 2
     },
     {
@@ -116,7 +116,7 @@
     {
      "region": "Northeast",
      "states": 7,
-     "median": 1.15,
+     "median": 1,
      "min": 1,
      "max": 1.25
     },
@@ -130,8 +130,8 @@
     {
      "region": "Ohio Valley",
      "states": 3,
-     "median": 1,
-     "min": 0.825,
+     "median": 0.9,
+     "min": 0.5,
      "max": 1
     },
     {
@@ -148,30 +148,24 @@
    "label": "Maximum drawdown time",
    "unit": "hours",
    "reads_as": "longest time a practice may hold water after a storm",
-   "states": 27,
-   "records": 36,
-   "excluded": 5,
+   "states": 25,
+   "records": 33,
+   "excluded": 8,
    "min": 24,
    "median": 72,
    "max": 96,
-   "distinct_values": 5,
+   "distinct_values": 6,
    "most_common": 72,
    "agreement": 0.44,
-   "climate_eta2": 0.52,
-   "climate_p": 0.0929,
-   "class": "climate-linked",
+   "climate_eta2": 0.46,
+   "climate_p": 0.2647,
+   "class": "divergent",
    "by_state": [
-    {
-     "state": "AL",
-     "region": "Southeast",
-     "value": 72,
-     "records": 1
-    },
     {
      "state": "CA",
      "region": "West",
-     "value": 96,
-     "records": 3
+     "value": 84,
+     "records": 2
     },
     {
      "state": "CT",
@@ -208,12 +202,6 @@
      "region": "Northeast",
      "value": 72,
      "records": 2
-    },
-    {
-     "state": "MD",
-     "region": "Northeast",
-     "value": 48,
-     "records": 1
     },
     {
      "state": "ME",
@@ -327,8 +315,8 @@
    "by_region": [
     {
      "region": "Northeast",
-     "states": 9,
-     "median": 48,
+     "states": 8,
+     "median": 54,
      "min": 48,
      "max": 72
     },
@@ -348,7 +336,7 @@
     },
     {
      "region": "Southeast",
-     "states": 2,
+     "states": 1,
      "median": 72,
      "min": 72,
      "max": 72
@@ -384,9 +372,9 @@
     {
      "region": "West",
      "states": 1,
-     "median": 96,
-     "min": 96,
-     "max": 96
+     "median": 84,
+     "min": 84,
+     "max": 84
     },
     {
      "region": "Hawaii",
@@ -402,17 +390,17 @@
    "label": "Separation from seasonal high water table",
    "unit": "in",
    "reads_as": "minimum depth from an infiltrating practice's bottom to the seasonal high water table",
-   "states": 24,
-   "records": 31,
-   "excluded": 2,
-   "min": 18,
+   "states": 23,
+   "records": 30,
+   "excluded": 3,
+   "min": 12,
    "median": 30,
    "max": 60,
    "distinct_values": 6,
    "most_common": 24,
-   "agreement": 0.38,
-   "climate_eta2": 0.51,
-   "climate_p": 0.1898,
+   "agreement": 0.35,
+   "climate_eta2": 0.53,
+   "climate_p": 0.1966,
    "class": "divergent",
    "by_state": [
     {
@@ -472,7 +460,7 @@
     {
      "state": "ME",
      "region": "Northeast",
-     "value": 18,
+     "value": 36,
      "records": 1
     },
     {
@@ -496,7 +484,7 @@
     {
      "state": "NJ",
      "region": "Northeast",
-     "value": 24,
+     "value": 12,
      "records": 1
     },
     {
@@ -530,12 +518,6 @@
      "records": 1
     },
     {
-     "state": "TX",
-     "region": "South",
-     "value": 48,
-     "records": 1
-    },
-    {
      "state": "UT",
      "region": "Southwest",
      "value": 48,
@@ -564,8 +546,8 @@
     {
      "region": "Northeast",
      "states": 10,
-     "median": 24,
-     "min": 18,
+     "median": 30,
+     "min": 12,
      "max": 48
     },
     {
@@ -598,10 +580,10 @@
     },
     {
      "region": "South",
-     "states": 2,
-     "median": 36,
+     "states": 1,
+     "median": 24,
      "min": 24,
-     "max": 48
+     "max": 24
     },
     {
      "region": "Southwest",
@@ -644,11 +626,11 @@
    "min": 18,
    "median": 24,
    "max": 48,
-   "distinct_values": 4,
+   "distinct_values": 5,
    "most_common": 18,
    "agreement": 0.4,
-   "climate_eta2": 0.33,
-   "climate_p": 0.419,
+   "climate_eta2": 0.3,
+   "climate_p": 0.4374,
    "class": "divergent",
    "by_state": [
     {
@@ -732,7 +714,7 @@
     {
      "state": "OH",
      "region": "Ohio Valley",
-     "value": 30,
+     "value": 27,
      "records": 2
     },
     {
@@ -790,7 +772,7 @@
     {
      "region": "Ohio Valley",
      "states": 4,
-     "median": 27,
+     "median": 25.5,
      "min": 18,
      "max": 48
     },
@@ -853,7 +835,7 @@
    "most_common": 0.5,
    "agreement": 0.5,
    "climate_eta2": 0.3,
-   "climate_p": 0.5646,
+   "climate_p": 0.5743,
    "class": "consensus",
    "by_state": [
     {
@@ -1089,7 +1071,7 @@
    "most_common": 36,
    "agreement": 0.29,
    "climate_eta2": 0.62,
-   "climate_p": 0.1404,
+   "climate_p": 0.1427,
    "class": "insufficient",
    "by_state": [
     {
@@ -1259,7 +1241,7 @@
    "most_common": 24,
    "agreement": 0.63,
    "climate_eta2": 0.46,
-   "climate_p": 0.1202,
+   "climate_p": 0.1199,
    "class": "consensus",
    "by_state": [
     {
@@ -1437,7 +1419,7 @@
    "most_common": 2,
    "agreement": 0.52,
    "climate_eta2": 0.47,
-   "climate_p": 0.1827,
+   "climate_p": 0.1831,
    "class": "consensus",
    "by_state": [
     {
@@ -1641,7 +1623,7 @@
    "most_common": 80,
    "agreement": 0.95,
    "climate_eta2": 0.33,
-   "climate_p": 0.4621,
+   "climate_p": 0.4626,
    "class": "consensus",
    "by_state": [
     {
