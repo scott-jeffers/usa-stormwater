@@ -1,5 +1,65 @@
 [
  {
+  "id": "minnesota-pond-phosphorus-release:what_they_did",
+  "kind": "unsure_flag",
+  "slug": "minnesota-pond-phosphorus-release",
+  "field": "what_they_did",
+  "verdict": "rejected",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "A list of over 500 stormwater ponds in the upper Midwest was compiled ... This list includes approximately 400 ponds in Minnesota and 98 that are located in Ontario, Canada.",
+  "page": "MPCA Minnesota Stormwater Manual page 'Occurrence and mechanisms of constructed stormwater ponds that do not effectively retain phosphorus' (web page, no page numbers)",
+  "note": "Read via WebFetch (curl is CAPTCHA-blocked). The source itself says 'over 500' and 'approximately 400' MN + 98 Ontario, so the Atlas wording matches the source; the 400 is approximate. Optional: the page adds 'The dataset was narrowed to 240 ponds that had at least one surface TP measurement.'"
+ },
+ {
+  "id": "minnesota-sweeping-costs:summary",
+  "kind": "unsure_flag",
+  "slug": "minnesota-sweeping-costs",
+  "field": "summary",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "https://stormwater.pca.state.mn.us/Summary_of_annual_street_sweeping_costs_for_Minnesota_case_studies : curl gets a Radware CAPTCHA page; WebFetch is redirected (302) to validate.perfdrive.com bot check. Not retried. $46,000 still unverified; on the record's own cost.figures the lowest is $80,000, so the flag stands pending a browser read."
+ },
+ {
+  "id": "fema-loss-avoidance-buyouts-drainage:cost",
+  "kind": "unsure_flag",
+  "slug": "fema-loss-avoidance-buyouts-drainage",
+  "field": "cost.summary",
+  "verdict": "confirmed",
+  "correct_value": "About $43-48 million each: Eastern Missouri $44.2 million (2008 $), Birmingham $43.3 million (2000 $), Northern California $48.0 million (2008 $)",
+  "correct_qualifier": null,
+  "quote": "Total Aggregate Project Cost – $48,028,996 (six projects)",
+  "page": "FEMA case study 'Loss Avoidance Study: Northern California Flood Control Mitigation' (web page)",
+  "note": "Read via WebFetch. Birmingham page: 'Total Project Cost – $43.3 million (735 projects; 2000 dollars)'. Eastern Missouri page: 'Total Project Cost – $44,153,436 (2008 dollars)'. 'About $44 million each' understates California by ~$4 million; also the dollar years differ (2000 vs 2008)."
+ },
+ {
+  "id": "york-county-stormwater-consortium:summary",
+  "kind": "unsure_flag",
+  "slug": "york-county-stormwater-consortium",
+  "field": "summary",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Cited 2017 PDF https://yorktownshippa.gov/wp-content/uploads/York-County-Regional-Chesapeake-Bay-Pollutant-Reduction-Plan-2018-to-2023-PDF-for-website.pdf returns 404 (earlier pass); Wayback copy not reachable (WebFetch: 'unable to fetch from web.archive.org'; curl earlier got 429). MOST Center page (second source) gives only 'the Consortium completed 11 BMP projects and is reducing nearly 200,000 pounds of sediment from streams annually' (through 2017), not the 45-project figures. On the record's own cited values (required 2,443,984 lb/yr Table 5; projected 2,753,718 lb/yr Table 6) the flag's reasoning holds: ~2.4 million is the requirement, not the projected cut."
+ },
+ {
+  "id": "south-burlington-salt-reduction:metric",
+  "kind": "unsure_flag",
+  "slug": "south-burlington-salt-reduction",
+  "field": "metrics[0]",
+  "verdict": "rejected",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "Over time, Adam has incorporated the use of new technologies that have allowed his team to cut salt use by about 40%.",
+  "page": "Lake Champlain Sea Grant article, 2026-02-20 (web page)",
+  "note": "Read via WebFetch. 40% is the article's overall salt-use cut, so the value 40 is right. The labeling point in the flag is fair: the article separately says about 500 lbs per lane mile at the start and 'just under 200 lbs/lane mile' in winter 2024-25 (~60%), and a per-storm goal of 150 lbs/lane mile; the article does not say how the 40% was computed. Label the metric 'overall salt use reduction (city-reported)'."
+ },
+ {
   "id": "V0156",
   "kind": "quote_not_found",
   "slug": "arlington-tx",
