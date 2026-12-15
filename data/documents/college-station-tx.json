@@ -3,112 +3,143 @@
     "jurisdiction_name": "City of College Station",
     "jurisdiction_level": "municipality",
     "state_code": "TX",
-    "document_title": "iSWM Criteria Manual for Site Development and Construction",
-    "version_or_edition": "Revised January 2015 (December 2009 base)",
-    "adoption_or_effective_date": "2015-01",
-    "last_revised_date": "2015-01",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "Bryan/College Station Unified Stormwater Design Guidelines",
+    "version_or_edition": "2020 (effective February 2007, revised March 2021)",
+    "adoption_or_effective_date": "2007-02",
+    "last_revised_date": "2021-03",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
+      2,
+      10,
       25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Water Quality Protection Volume (WQv) based on 1.5 inches of rainfall (85th percentile storm), not a return-period storm. Option 2: treat WQv by reducing TSS from the development site for runoff from rainfalls up to 1.5 inches. Primary structural controls sized for WQv are expected to remove about 70–80% of annual average TSS load when designed per specifications. Methods to compute WQv referenced to Water Quality Technical Manual Section 1.2.",
+    "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "SCS Unit Hydrograph Method",
-      "Streambank Protection: control 1-year, 24-hour storm (Streambank Protection Volume / SPV), including 24-hour extended detention option",
-      "Conveyance: 25-year, 24-hour storm",
-      "Flood Mitigation: 100-year, 24-hour storm",
-      "Downstream assessment required for streambank protection, conveyance, and flood mitigation"
+      "Rational Method (contributing area 50 acres or less)",
+      "NRCS TR-55 Chart Method",
+      "NRCS TR-55 Tabular Hydrograph Method",
+      "NRCS Dimensionless Unit Hydrograph (HEC-HMS)",
+      "Storage routing (continuity equation) for detention"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS",
+      "HEC-1 (at City Engineer discretion)",
+      "HEC-RAS",
+      "WinStorm (acceptable for inlets and storm drains)"
+    ],
     "approved_bmp_categories": [
-      "Bioretention",
-      "Enhanced swales (dry, wet, wetland)",
-      "Detention",
-      "Filter strips",
-      "Sand filters / filter boxes",
-      "Infiltration wells and trenches",
-      "Ponds",
-      "Porous surfaces",
-      "Green roofs",
-      "Rainwater harvesting",
-      "Wetlands",
-      "Submerged gravel wetlands",
-      "Alum treatment",
-      "Proprietary systems"
+      "Detention facilities (dry-type)",
+      "Retention (permanent storage) facilities"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The Water Quality Protection Volume (WQv) is the runoff from the first 1.5 inches of rainfall.",
-      "page_or_section": "page 29, Section 3.2.3"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Unified Stormwater Design Guidelines City of Bryan City of College Station",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Treat the Water Quality Protection Volume by reducing total suspended solids from the development site for runoff resulting from rainfall of 1.5 inches (85th percentile storm).",
-      "page_or_section": "page 28, Section 3.2.3"
+      "field": "document_metadata.document_title",
+      "excerpt": "Unified Stormwater Design Guidelines",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Infiltration Trenches Infiltration rate > 0.5 inch/hr",
-      "page_or_section": "Table 3.20 Soils, page 62"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Sentences and/or paragraphs that are double underlined indicate revisions that were made from the 2012 manual. 2020",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Modular Porous Paver Systems Infiltration rate > 0.5 inch/hr",
-      "page_or_section": "Table 3.20 Soils, page 62"
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "TABLE OF CONTENTS Effective February 2007 Revised March 2021",
+      "page_or_section": "PDF p. 3, Table of Contents header"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event Throughout the manual the storms will be referred to by their storm event names.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "Where detention facilities are required, peak stormflow rates from a project area resulting from the two (2), ten (10), twenty-five (25), and one hundred (100) year storm frequency events shall not be increased at any point of discharge.",
+      "page_or_section": "PDF p. 20 (printed II-10), Section II.C.3.a Detention Requirements"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The following sequence of design storms shall be used until the maximum design storm is reached: 2-year, 10- year, 25-year, 50-year, and 100-year.",
+      "page_or_section": "PDF p. 79 (printed VI-20), Section VI.E.2.a Design Storm"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Channel capacity shall be determined to accommodate the discharge from a 25-year storm assuming buildout conditions for all of the Project Area",
+      "page_or_section": "PDF p. 73 (printed VI-14), Section VI.D.3 Design of Open Channels"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "SCS Unit Hydrograph Method",
-      "page_or_section": "PDF p. 20 · found by QA search"
+      "excerpt": "Of the various methods available, the following two are adopted for use: (1) Chart Method – used to determine the peak stormwater discharges and the effect of development on those peak discharges at a designated design location. (2) Tabular Method – used to determine a hydrograph of stormwater discharges",
+      "page_or_section": "PDF p. 55 (printed V-5), Section V.B.2 NRCS Methods"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Modified Rational2 0 – 200 acres Method can be used for estimating runoff volumes for storage design.",
-      "page_or_section": "PDF p. 22 · found by QA search"
+      "excerpt": "The contributing area “A” of runoff shall not exceed 50 acres.",
+      "page_or_section": "PDF p. 55 (printed V-5), Section V.B.1 Rational Formula"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The method shall be applied using the Generalized Computer Program, HEC-HMS, Flood Hydrograph Package developed by the Hydrologic Engineering Center of the U.S. Army Corps of Engineers.",
+      "page_or_section": "PDF p. 57 (printed V-7), Section V.B.3 NRCS Dimensionless Unit Hydrograph Method"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The method shall be applied using the Generalized Computer Program, HEC-HMS, Flood Hydrograph Package developed by the Hydrologic Engineering Center of the U.S. Army Corps of Engineers. At the discretion of the City Engineer the HEC-1 Program may be used.",
+      "page_or_section": "PDF p. 57 (printed V-7), Section V.B.3"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The method shall be applied using the HEC-RAS software endorsed by the Hydraulic Engineering Center of the U.S. Army Corps of Engineers, or other computer analysis programs employing the same methodology.",
+      "page_or_section": "PDF p. 71 (printed VI-12), Section VI.D.2 Determination of Water Surface Profiles"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Use of the WinStorm computer program is acceptable for calculating the capacity of inlets and storm drain systems.",
+      "page_or_section": "PDF p. 69 (printed VI-10), Section VI.C.4 Use of WINSTORM Program"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Ponds Porous surfaces Proprietary systems Green roofs Rainwater harvesting Wetlands Submerged gravel wetlands Local Provisions: Using Other or New Structural Stormwater Controls Innovative technologies will be allowed and encouraged.",
-      "page_or_section": "PDF p. 29 · found by QA search"
+      "excerpt": "3. Physical Characteristics for Dry-Type Facilities a. Side and Bottom Slopes (1) Side slopes shall not exceed 4:1 for vegetative cover and 2:1 for non- vegetative cover.",
+      "page_or_section": "PDF p. 81 (printed VI-22), Section VI.E.3"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Enhanced swales (dry, wet, wetland) Alum treatment Detention Filter strips Sand filters, filter boxes, etc Infiltration wells and trenches",
-      "page_or_section": "PDF p. 29 · found by QA search"
+      "excerpt": "d. Retention (Permanent Storage) Facilities All facilities located astride natural streams or water courses that are designed with a permanent storage component shall meet all design and construction criteria for dams and reservoirs",
+      "page_or_section": "PDF p. 82 (printed VI-23), Section VI.E.3.d"
+    },
+    {
+      "field": "extraction_quality.fields_not_found",
+      "excerpt": "Specific details for such designs are not stipulated. Rather, applications are left to the creativity of qualified engineers and environmental specialists who serve the development community.",
+      "page_or_section": "PDF p. 174 (printed E-1), Appendix E Best Practices"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Replace when bcsunited.net publishes a durable Drainage Design Manual PDF. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": []
+    "review_notes": "Bryan/College Station Unified Stormwater Design Guidelines, 2020 edition (cover; pages headed Effective February 2007, Revised March 2021), file drainage_2020.pdf, 192 PDF pages, single file, from bcsunited.net/design-guidelines. This is a drainage/flood-control manual: it sets detention (2-, 10-, 25-, 100-yr peak matching), conveyance and floodplain criteria but no post-construction water quality volume or SCM sizing standards; Section VIII and Appendix F cover construction-phase BMPs and Appendix E describes EPA menu practices as non-binding examples. So design_parameters are all null. Replaces the earlier stand-in record that pointed at the NCTCOG iSWM manual. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_criteria.water_quality_volume_method"
+    ]
   },
   "source": {
-    "document_url": "https://iswm.nctcog.org/Documents/iSWM_Criteria_Manual_01142015.pdf",
-    "landing_page_url": "https://bcsunited.net/",
-    "retrieved_at": "2026-08-10T10:44:44.192Z",
+    "document_url": "https://bcsunited.net/design-guidelines",
+    "landing_page_url": "https://bcsunited.net/design-guidelines",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "college-station-tx.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.5,
+    "wqv_depth_inches": null,
     "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.5,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
@@ -118,28 +149,72 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "infiltration_trench",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
+    "value_qualifiers": {},
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "peak stormflow rates from a project area resulting from the two (2), ten (10), twenty-five (25), and one hundred (100) year storm frequency events shall not be increased at any point of discharge.",
+        "page": 20
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "For the 10 year design storm the theoretical hydraulic grade line shall be verified as being at least one half foot (0.5 feet) below the inlet opening elevation, the gutter elevation, or the ground surface, whichever is lowest.",
+        "page": 69
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Ditches must completely contain the flow from the design 25-year storm with a water surface elevation six (6) inches below the top of the ditch.",
+        "page": 75
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "The following sequence of design storms shall be used until the maximum design storm is reached: 2-year, 10- year, 25-year, 50-year, and 100-year.",
+        "page": 79
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "An emergency overflow outlet shall be provided with a capacity to carry the peak discharge from a 100-year frequency storm for buildout conditions over the entire Design Drainage Area.",
+        "page": 81
+      }
     ],
-    "enriched_at": "2026-08-13T07:56:01.564Z",
-    "enrich_model": "composer-2.5:run-7a45b70b-1805-49e6-9a1f-31542d43a7f8",
-    "enrich_notes": "Criteria Manual references Site Development Controls Technical Manual for detailed design criteria. WQv is first 1.5 in rainfall (85th percentile). Primary controls target 70–80% annual TSS removal. Table 3.17/3.4 list practice-specific depth-to-water-table (e.g., bioretention 2 ft, infiltration trenches 4 ft) and infiltration minimum >0.5 in/hr. Proprietary systems require manufacturer data and independent third-party verification (TARP, TAPE, or others cited in TriSWM appendix).",
+    "practice_mentions": [
+      "extended_detention",
+      "swale",
+      "sand_filter",
+      "wet_pond",
+      "constructed_wetland"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "No water quality design parameters: the guidelines leave water quality special designs to the engineer (Appendix E lists EPA practices as non-binding examples, e.g. extended detention ~24 h, grassy swale slope 1-5%, which are descriptive and not recorded). Detention: dry-type side slopes <=4:1 vegetated, bottom slope >=3% vegetated, parking-lot storage depth <=6 in, 0.5 ft freeboard over 100-yr WSE.",
     "fields_not_found": [
+      "wqv_depth_inches",
       "max_drawdown_hours",
       "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
       "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
@@ -148,37 +223,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "wqv_basis": "rainfall",
-    "value_qualifiers": {
-      "design_infiltration_rate_in_per_hr": "min",
-      "wqv_depth_inches": "design"
-    },
-    "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "channel_protection"
-        ],
-        "quote": "Local Provisions: Option 3: Control the Release of the 1-yr, 24-hour Storm Event Twenty-four hours of extended detention shall be provided for on-site, post-developed runoff generated by the 1-year, 24-hour rainfall event to protect downstream channels.",
-        "page": 34
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "conveyance"
-        ],
-        "quote": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event T",
-        "page": 10
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "iSWMTM Criteria Manual TriSWM Appendix Ideally, riparian buffers should be sized to include the 100-year floodplain as well as steep banks and wetlands.",
-        "page": 103
-      }
     ]
   }
 }

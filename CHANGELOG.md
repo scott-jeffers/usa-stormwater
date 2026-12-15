@@ -2,6 +2,14 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.48 — 2026-12-15: Coverage gaps, batch C (manuals that block scripted downloads)
+
+11 manuals that the agencies' sites block from scripts were downloaded by hand from the official sites and added the same way as batch B: verbatim quote and PDF page for every value, checked against the page text and re-read against the PDF (47 values, all in `data/qa/value-review.json`; every record has `needs_human_review`).
+
+- **New records:** Central Oregon Stormwater Manual (2010 revision; Bend adopts it through its 2026 Design Standards, so `bend-or` now shows it as a regional manual) and the City of Oceanside BMP Design Manual (January 2022).
+- **Places that now show their own manual:** Fort Collins (Stormwater Criteria Manual, November 2026), Greensboro (April 2025), Stamford (2020), Waco (January 2025), Port St. Lucie (Engineering Standards, 2nd edition 2026), Gainesville (EDCM 2022), Bryan/College Station (Unified Stormwater Design Guidelines 2020) and Laredo (UDC Article 4 Section 24.4.6, Draft 6; marked as a draft).
+- Not added: Gilbert (the downloaded 2026 supplement is a construction specification with no design criteria), and three scanned manuals with no text layer (ARDOT drainage manual, Cincinnati, Casper), which need OCR.
+
 ## 2026.12.47 — 2026-12-15: Coverage gaps, batch B (missing manuals added)
 
 42 manuals that were missing from the Atlas are added from their official PDFs. Every value has a verbatim quote and PDF page, was checked against the page text, and was re-read against the PDF before it went in (229 values, all marked for review in `data/qa/value-review.json`; every record has `needs_human_review`).

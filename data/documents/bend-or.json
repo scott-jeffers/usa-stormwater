@@ -3,140 +3,289 @@
     "jurisdiction_name": "City of Bend",
     "jurisdiction_level": "municipality",
     "state_code": "OR",
-    "document_title": "Eugene Stormwater Management Manual (Oregon municipal reference)",
-    "version_or_edition": "2025",
-    "adoption_or_effective_date": "2025-07-01",
-    "last_revised_date": "2025-01-01",
-    "relationship_to_state_manual": "unknown"
+    "document_title": "Central Oregon Stormwater Manual",
+    "version_or_edition": "Updated August 2010",
+    "adoption_or_effective_date": "2010-08",
+    "last_revised_date": "2010-08",
+    "relationship_to_state_manual": "adopts_state_manual_directly"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Bend city design-standards portal returns 403. Using Eugene SWMM as Oregon municipal stormwater quality / flow-control reference: pollution reduction facilities sized to Water Quality Design Storm; flood and flow control per municipal code pattern.",
+    "design_storm_return_periods_years": [
+      2,
+      25,
+      50,
+      100
+    ],
+    "water_quality_volume_method": "Treatment facilities are sized for the 6-month, 24-hour NRCS Type I storm; the 6-month depth is taken as 2/3 of the 2-year, 24-hour depth, but not less than 0.5 inch. The water quality design volume is the runoff from pollutant-generating surfaces (plus co-mingled non-PGS runoff) for that storm; flow-based BMPs use the 6-month peak (or the full 2-year release rate when downstream of detention).",
     "peak_flow_calculation_method": [
-      "Flood control design methodologies",
-      "Flow control methodologies",
-      "Water quality facility selection and design"
+      "NRCS (SCS) Curve Number Method",
+      "Santa Barbara Urban Hydrograph (SBUH) Method",
+      "Level Pool Routing Method",
+      "Rational Method",
+      "Modified Rational Method (Bowstring Method)",
+      "Water Budget Method (evaporation facilities)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Stormwater quality / pollution reduction facilities",
-      "Flow control facilities",
-      "Flood control facilities",
-      "Infiltration / UIC facilities"
+      "Infiltration swales",
+      "Vegetated filter strips",
+      "Oil/water separators",
+      "Wetponds",
+      "Extended detention dry ponds",
+      "Grassy swales (biofiltration channels)",
+      "Sedimentation manholes",
+      "Emerging technologies (proprietary devices)",
+      "Detention ponds",
+      "Infiltration ponds",
+      "Infiltration trenches",
+      "Drywells",
+      "Drill holes",
+      "Evaporation ponds",
+      "Natural dispersion"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "When sized for flood control, infiltration facilities must infiltrate the Flood Control Design Storm Event within 30 hours.",
-      "page_or_section": "PDF p. 34"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "The development of the Central Oregon Stormwater Manual (COSM) has been organized by the Central Oregon Intergovernmental Council and sponsored by the Cities of Bend, Madras, Prineville, Redmond and Sisters, and Crook and Deschutes Counties.",
+      "page_or_section": "PDF p. 13 (printed ix), Foreword"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "CENTRAL OREGON STORMWATER MANUAL August 2010",
+      "page_or_section": "PDF p. 5 (printed i), Table of Contents header"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Updated August 2010",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Within jurisdictions adopting this Manual, any entity applying for the approval of a land development application",
+      "page_or_section": "PDF p. 20 (printed 1-1), Section 1.1 Applicability"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "2-year ≤ 2-year pre-developed 25-year ≤ 25-year pre-developed 100-year2 (Emergency Overflow) Safe overflow route only",
+      "page_or_section": "PDF p. 181 (printed 7-2), Section 7.2.2, Table 7-1 Allowable Discharge Rates"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Constructed channels shall be designed with sufficient capacity to convey and contain, at a minimum, the depth of the 50-year peak flow plus an additional 30 percent",
+      "page_or_section": "PDF p. 238 (printed 8-1), Section 8.1.1 Design Flow"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "New enclosed systems and inlets shall be designed with sufficient capacity to convey peak flow rate for the 25-year design storm event with at least six-inches of freeboard",
+      "page_or_section": "PDF p. 239 (printed 8-2), Section 8.1.1 Design Flow"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Water quality treatment facilities shall be sized to treat the 6 month NRCS Type I, 24-hour design storm. The 6-month design storm rainfall depth can be estimated as 2/3 of the 2-year, 24-hour storm depth. When 2/3 of the 2-year, 24-hour rainfall depth is less than 0.5 inches, the rainfall depth shall be set at 0.5 inches.",
+      "page_or_section": "PDF p. 141 (printed 6-8), Section 6.4.1 Water Quality Design Volume and Flow"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The water quality design volume is defined as the volume of runoff predicted for the proposed conditions PGS areas from the SCS Type I, 24-hour storm with a 6-month return frequency.",
+      "page_or_section": "PDF p. 141 (printed 6-8), Section 6.4.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The National Resource Conservation Service (NRCS) Curve Number Method1 or the Santa Barbara Urban Hydrograph (SBUH) Method can be used to estimate peak flow rates and volumes;",
+      "page_or_section": "PDF p. 76 (printed 5-1), Section 5.2 Hydrologic Analysis Methods"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational Method can be used to estimate peak runoff rates; The Modified Rational Method (Bowstring Method) can be used to estimate peak flow rates and detention volumes; The Water Budget Method can be used to size evaporation facilities",
+      "page_or_section": "PDF p. 76 (printed 5-1), Section 5.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The treatment BMPs outlined in this chapter include: Infiltration Swales; Vegetated Filter Strips; Oil/Water Separators; Wetponds; Extended Detention Dry Ponds; Grassy Swales; Sedimentation Manholes; and Emerging Technologies (i.e. proprietary devices).",
+      "page_or_section": "PDF p. 144 (printed 6-11), Section 6.5 Design Criteria for Treatment BMPs"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Standard flow control facilities are: Detention/retention ponds, Infiltration ponds and trenches, Drywells and drill holes, Evaporation ponds, and Natural dispersion systems.",
+      "page_or_section": "PDF p. 180 (printed 7-1), Section 7.1"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "When 2/3 of the 2-year, 24-hour rainfall depth is less than 0.5 inches, the rainfall depth shall be set at 0.5 inches.",
+      "page_or_section": "PDF p. 141 (printed 6-8), Section 6.4.1"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The 6-month design storm rainfall depth can be estimated as 2/3 of the 2-year, 24-hour storm depth.",
+      "page_or_section": "PDF p. 141 (printed 6-8), Section 6.4.1"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The required drawdown time for Drywells is 30 hours.",
-      "page_or_section": "2.3.16 Drywell, page 72"
+      "excerpt": "To prevent the onset of anaerobic conditions and mosquito breeding, the infiltration facility must be designed to drain completely within 72 hours after the design storm event.",
+      "page_or_section": "PDF p. 199 (printed 7-20), Section 7.3.2 Minimum Requirements, Sizing Criteria"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The required drawdown time for Soakage Trenches is 30 hours.",
-      "page_or_section": "2.3.17 Soakage Trench, page 74"
+      "excerpt": "At least 0.15 in/hr (higher is preferred) and facility must completely drain within 72 Hours",
+      "page_or_section": "PDF p. 147 (printed 6-14), Section 6.5.1.2, Table 6-2 Infiltration Swale Design Criteria"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The bottom of the Drywell shall be at least 5 feet above the seasonal high groundwater table unless DEQ-approved pretreatment is provided.",
-      "page_or_section": "PDF p. 73 (printed 2-42)"
+      "excerpt": "For non-UIC infiltration facilities (i.e. infiltration swales/ponds), the minimum separation distance between the bottom of the swale and the seasonally high groundwater is 3 feet.",
+      "page_or_section": "PDF p. 199 (printed 7-20), Section 7.3.2 Separation Distance"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The bottom of the Soakage Trench drain rock layer shall be no less than 5 feet above seasonally high groundwater unless DEQ-approved pretreatment is provided.",
-      "page_or_section": "2.3.17 Soakage Trench, page 75"
+      "excerpt": "In no case should the pond bottom be less than 3 feet from the seasonal high groundwater level or impermeable soil layer.",
+      "page_or_section": "PDF p. 204 (printed 7-25), Section 7.3.4 Separation Distance"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Subgrade Infiltration Rate2,3 At least 0.15 in/hr (higher is preferred)",
+      "page_or_section": "PDF p. 147 (printed 6-14), Section 6.5.1.2, Table 6-2 Infiltration Swale Design Criteria"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "The maximum depth of the pond shall not exceed 4 feet.",
-      "page_or_section": "PDF p. 51 (printed 2-20)"
+      "excerpt": "The second cell shall have a minimum water depth of 2.5 feet. The maximum depth of either cell should not exceed 8 feet.",
+      "page_or_section": "PDF p. 157 (printed 6-24), Section 6.5.4.2 Wetpond Minimum Requirements"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "The minimum length-to-width ratio is 3:1, at the maximum water surface elevation.",
-      "page_or_section": "PDF p. 51 (printed 2-20)"
+      "excerpt": "The flow path length-to-width ratio, measured at mid-depth between the inlet and outlet, should be at least 3:1.",
+      "page_or_section": "PDF p. 157 (printed 6-24), Section 6.5.4.2 Wetpond Geometry"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "1.6.2 Flood Control Design Methodologies The Rational Method and U.S.",
-      "page_or_section": "PDF p. 18 · found by QA search"
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "The outlet orifice shall be designed to drain the water quality storm from the dry pond in approximately 48 hours.",
+      "page_or_section": "PDF p. 162 (printed 6-29), Section 6.5.5.1 Extended Detention Dry Pond Design"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Does not create or increase flooding problems 1.9.2 Flow Control Methodologies Flow controls are required for development sites in the Headwaters Area of Eugene that drain to a headwater stream (see the Headwater Streams Map in Appendix J) and development proposed within the Special Stormwater Flood Control Area (Map EC 9.6791(3)(c), Appendix A).",
-      "page_or_section": "PDF p. 23 · found by QA search"
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "The water quality treatment storm should drain within 48 hours.",
+      "page_or_section": "PDF p. 163 (printed 6-30), Section 6.5.5.2"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "The minimum bottom width is 2 feet for private facilities and 4 feet for public.",
+      "page_or_section": "PDF p. 165 (printed 6-32), Section 6.5.6 Grassy Swales, Geometry"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "The channel slope shall be at least 1 percent and no greater than 5 percent.",
+      "page_or_section": "PDF p. 165 (printed 6-32), Section 6.5.6 Grassy Swales, Geometry"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "The Technology Assessment Protocol (TAPE) is intended for ultra-urban treatment technologies",
+      "page_or_section": "PDF p. 167 (printed 6-34), Section 6.5.8 Emerging Technologies"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "In general, only those technologies that have received a General Use Level or Conditional Use Level designation should be considered.",
+      "page_or_section": "PDF p. 167 (printed 6-34), Section 6.5.8"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Placeholder — replace when Bend publishes a durable public design-standards PDF. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
+    "review_notes": "City of Bend coverage via Central Oregon Stormwater Manual; values copied from central-oregon-cosm. Basis: regional_manual. Adoption confirmed in the December 2026 gap fill: \"The City recognizes the current Central Oregon Stormwater Manual (COSM) as a standard design manual for stormwater and incorporates it into these Design Standards except as modified or otherwise prescribed herein.\" (https://bendoregon.gov/wp-content/uploads/2026/06/PART-II_Design-Standards-2026.pdf).",
     "fields_not_found": [
-      "design_criteria.design_storm_return_periods_years"
+      "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.eugene-or.gov/DocumentCenter/View/79289/2025-Stormwater-Management-Manual-with-Appendices",
-    "landing_page_url": "https://www.bendoregon.gov/",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://www.coic.org/stormwater/",
+    "landing_page_url": "https://www.coic.org/stormwater/",
+    "retrieved_at": "2026-12-15T21:53:10.000Z",
     "original_filename": "bend-or.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": 30,
-    "shwt_separation_inches": 60,
+    "wqv_depth_inches": 0.5,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 36,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": 48,
-    "ed_drain_time_hours": null,
+    "design_infiltration_rate_in_per_hr": 0.15,
+    "permanent_pool_depth_inches": 30,
+    "ed_drain_time_hours": 48,
     "length_to_width_ratio": 3,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 5,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": null,
+    "mtd_verification_program": "Washington Ecology TAPE (General or Conditional Use Level designation)",
+    "value_qualifiers": {
+      "design_infiltration_rate_in_per_hr": "min",
+      "ed_drain_time_hours": "design",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "min",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
+      "wqv_depth_inches": "min"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "2-year ≤ 2-year pre-developed",
+        "page": 181
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "25-year ≤ 25-year pre-developed",
+        "page": 181
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "New culverts shall be designed with sufficient capacity to convey the 50-year design storm assuming developed conditions for the onsite basin",
+        "page": 239
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "The design water surface for all facilities shall be the 100-year water surface elevation, assuming full function of the outlet structure.",
+        "page": 182
+      }
+    ],
     "practice_mentions": [
-      "bioretention",
+      "swale",
       "extended_detention",
-      "green_roof",
+      "wet_pond",
       "infiltration_basin",
       "infiltration_trench",
       "manufactured_treatment",
+      "bioretention",
       "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
+      "green_roof",
+      "sand_filter"
     ],
-    "enriched_at": "2026-08-13T07:35:58.748Z",
-    "enrich_model": "composer-2.5:run-49999a63-735f-41e8-9cb1-968b9029e118",
-    "enrich_notes": "Corpus is Eugene SWMM 2025 used as Bend proxy. WQ sizing references Water Quality Design Storm volume (e.g., permanent pool = 2× WQDS runoff) but no WQ rainfall depth in inches in excerpts. Infiltration unsuitability cites groundwater <6 ft below surface (site constraint, not a universal SHWT separation for all BMPs). Drywell/soakage require 5 ft clearance above seasonal high groundwater (60 in). Drawdown 30 hr stated for infiltration (flood control), drywells, and soakage trenches. Presumptive extended filtration caps assumed infiltration through growing medium at 2.5 in/hr. Pond max depth 4 ft; min L:W 3:1 at max water surface.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "WQ storm = 6-month 24-h NRCS Type I (2/3 of 2-yr depth, floor 0.5 in). SHWT: 3 ft minimum for non-UIC infiltration swales/ponds (5 ft generally for ponds; UICs 5 ft or 10 ft depending on depth). Infiltration facilities drain within 72 h; ED dry ponds drain WQ storm in ~48 h. Wetpond second cell >=2.5 ft deep (first cell >=4 ft), flow path L:W >=3:1 (single-cell >=4:1). Grassy swale bottom width >=2 ft private / 4 ft public, slope 1-5%. Infiltration swale subgrade >=0.15 in/hr; 18-in compost-amended treatment zone (not entered as bioretention media).",
     "fields_not_found": [
-      "wqv_depth_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "ed_drain_time_hours",
       "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "length_to_width_ratio": "min",
-      "max_drawdown_hours": "max",
-      "permanent_pool_depth_inches": "max",
-      "shwt_separation_inches": "min"
-    }
+      "green_roof_slope_percent"
+    ]
   }
 }

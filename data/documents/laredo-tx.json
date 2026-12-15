@@ -3,85 +3,133 @@
     "jurisdiction_name": "City of Laredo",
     "jurisdiction_level": "municipality",
     "state_code": "TX",
-    "document_title": "Storm Water Design Criteria Manual",
-    "version_or_edition": "April 2019",
-    "adoption_or_effective_date": "2019-04",
-    "last_revised_date": "2019-04",
-    "relationship_to_state_manual": "unknown"
+    "document_title": "City of Laredo Unified Development Code, Article 4 Subdivision Standards, Section 24.4.6 Stormwater Management (DRAFT 6)",
+    "version_or_edition": "Draft 6 (Version 2, clean), June 2025 - DRAFT, not the adopted code",
+    "adoption_or_effective_date": null,
+    "last_revised_date": "2025-06",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
-      2,
-      5,
       10,
       25,
-      50,
-      100,
-      500
+      100
     ],
-    "water_quality_volume_method": "null Laredo — city stormwater guidance portal 403; San Antonio drainage criteria as South TX pattern",
+    "water_quality_volume_method": "Sites of 1 acre or more provide at least one treatment method (draft UDC 24.4.6(f)(4)): wet detention treating at minimum the first 1 inch of runoff, with no more than half the volume discharged in the first 24 hours; off-line retention of 1/2 inch of runoff, recovered within 24-72 hours; or on-line retention/detention with underdrained filtration treating 1 inch of runoff, recovered within 24 hours. Runoff amounts are 50% greater for sites discharging directly to the Rio Grande (off-line retention only). Detailed design criteria are deferred to the city's Storm Water Management Guidance Manual.",
     "peak_flow_calculation_method": [
-      "Rational Method (Q = CIA) for drainage areas less than 200 acres",
-      "Modified Rational Method for detention ponds with drainage areas of 20 acres or less",
-      "Unit hydrograph method (preferably SCS Dimensionless Unit Hydrograph in HEC-HMS) for drainage areas 200 acres or greater and for detention ponds greater than 20 acres",
-      "Snyder Unit Hydrograph",
-      "Clark Unit Hydrograph",
-      "NOAA Atlas 14 Volume 11 rainfall intensities / depths for San Antonio and ETJ"
+      "Rational formula",
+      "Unit hydrograph methodology (areas greater than 130 acres)",
+      "Modified Rational Method (detention storage, 130 acres or less)"
     ],
-    "required_hydrologic_hydraulic_software": [
-      "HEC-HMS (preferred for SCS Dimensionless Unit Hydrograph / unit hydrograph modeling)"
-    ],
+    "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Onsite detention facilities (Regional Storm Water Management Program option)",
-      "Fee in-lieu-of (FILO) detention participation",
-      "Low Impact Development (LID) planning referenced in manual TOC"
+      "Wet detention",
+      "Off-line retention",
+      "On-line retention or detention with underdrained filtration",
+      "Retention/detention facilities",
+      "Regional storm water management facilities"
     ]
   },
   "evidence": [
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Include acreage, runoff coefficients, Tc values, and rainfall intensities for the 5, 25, & 100-yr storm events, as applicable 3 5.",
-      "page_or_section": "PDF p. 17 · found by QA search"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "This section applies the minimum storm water management requirements for development and/or redevelopment of a site within the City of Laredo and its extraterritorial jurisdiction.",
+      "page_or_section": "PDF p. 28 (printed 197), Sec. 24.4.6(a)(1)"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "Article 4 Subdivision Standards| 24.4.6 Stormwater Management",
+      "page_or_section": "PDF p. 28 (printed 197), running header"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "A Storm Water Management Guidance Manual is adopted and incorporated by reference as a supplement to this section.",
+      "page_or_section": "PDF p. 29 (printed 198), Sec. 24.4.6(a)(5)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "(Equation 5.4.1) Tt = travel time (hr.) n = Manning’s roughness coefficient L = flow length (ft.) P2 = 2-year, 24-hour rainfall* s = slope of hydraulic grade line (land slope, ft/ft) *in San Antonio and its ETJ please use 4.44 inches for the two (2) -year, twentyfour (24)-hour rainfall value",
-      "page_or_section": "PDF p. 30 · found by QA search"
+      "excerpt": "a. Streets and alleys shall be designed on the basis of a ten (10)-year frequency storm event.",
+      "page_or_section": "PDF p. 33 (printed 202), Sec. 24.4.6(c)(1)a.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Open channels shall be designed to convey at least the 25-year frequency design storm event.",
+      "page_or_section": "PDF p. 34 (printed 203), Sec. 24.4.6(c)(2)a"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "1. The ultimate 100-year design storm event is used to determine the required retention/detention volume for the development site.",
+      "page_or_section": "PDF p. 35 (printed 204), Sec. 24.4.6(c)(5)a"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Wet Detention: Wet detention treatment volume shall be, at a minimum, the first 1 inch of runoff. No more than ½ of the volume may be discharged in the first 24 hours.",
+      "page_or_section": "PDF p. 46 (printed 215), Sec. 24.4.6(f)(4)a.2"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The treatment volume for off-line retention shall be ½ inch of runoff.",
+      "page_or_section": "PDF p. 46 (printed 215), Sec. 24.4.6(f)(4)a.2.b"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "For drainage areas less than 200 hundred (200) acres, the basis for computing runoff shall be the rational formula (as defined in Section 5.3) or some other method provided it is acceptable to the Director of TCI. For drainage areas 200 hundred (200) acres or greater, the basis for computing runoff shall be a unit hydrograph method (as defined in Section 5.6), preferably the Soil Conservation Service (SCS) Dimensionless Unit Hydrograph method",
-      "page_or_section": "PDF p. 28 (printed 5.2), Sec. 5.2.2-5.2.3; Snyder/Clark PDF pp. 49-50 (printed 5.23-5.24); Atlas 14 Vol. 11 PDF pp. 37-44"
+      "excerpt": "a. The basis of computing runoff is either the rational formula, or another method deemed acceptable by the City Engineer.",
+      "page_or_section": "PDF p. 30 (printed 199), Sec. 24.4.6(b)(1)"
     },
     {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "preferably the Soil Conservation Service (SCS) Dimensionless Unit Hydrograph method as contained in the U.S. Army Corps of Engineers Hydrologic Engineering Center HEC-HMS \"Hydrologic Modeling Systems\".",
-      "page_or_section": "PDF p. 28 (printed 5.2), Sec. 5.2.2"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "b. Runoff rates for areas greater than 130 acres shall use either a unit hydrograph methodology, or another method deemed acceptable by the City Engineer.",
+      "page_or_section": "PDF p. 30 (printed 199), Sec. 24.4.6(b)(1)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "2. Basins without upstream detention areas and with drainage areas of 130 acres or less may calculate storage using the Modified Rational Method as described in the Storm Water Management Guidance Manual.",
+      "page_or_section": "PDF p. 36 (printed 205), Sec. 24.4.6(c)(5)b"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Therefore, the owner requests to participate in the Regional Storm Water Management Program by paying a fee- in-lieu-of onsite detention.",
-      "page_or_section": "PDF p. 16 (TOC of appendices); TOC PDF p. 3-4: 4.3 Regional Storm Water Management Program (RSWMP), 4.3.1D Fee In Lieu Of, 4.3.9 Low Impact Development, 4.10 Planning For LID"
+      "excerpt": "Online Retention or Detention: For online retention or detention with under drained filtration, treatment volume shall be provided equal to 1 inch of runoff.",
+      "page_or_section": "PDF p. 46 (printed 215), Sec. 24.4.6(f)(4)a.2.c"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "b. Off-line Retention: Off-line retention diverts the first flush of storm water runoff to a facility separated from the main line storm water conveyance system.",
+      "page_or_section": "PDF p. 46 (printed 215), Sec. 24.4.6(f)(4)a.2.b"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Wet Detention: Wet detention treatment volume shall be, at a minimum, the first 1 inch of runoff.",
+      "page_or_section": "PDF p. 46 (printed 215), Sec. 24.4.6(f)(4)a.2.a"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "For online retention or detention with under drained filtration, treatment volume shall be provided equal to 1 inch of runoff.",
+      "page_or_section": "PDF p. 46 (printed 215), Sec. 24.4.6(f)(4)a.2.c"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "The treatment volume shall again be available within a minimum of 24 hours and a maximum of 72 hours following a storm event, with appropriate on-site soils tests submitted to verify the infiltration rate.",
+      "page_or_section": "PDF p. 46 (printed 215), Sec. 24.4.6(f)(4)a.2.b (off-line retention)"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "South Texas municipal placeholder using San Antonio criteria — replace with city manual when available. Pipeline excerpt repair removed 1 unlocated citation(s).",
+    "review_notes": "Source: City of Laredo UDC Article 4 Subdivision Standards, Draft 6 (file 'V6Version 2 Laredo UDC_4 Subdivision Standards_Draft 6_clean.pdf', 89 PDF pages, every page stamped DRAFT; PDF created 2025-06-04, posted 2025-06-30). Section 24.4.6 Stormwater Management is PDF pp. 28-47 (printed 197-216). This is a DRAFT rewrite of the Unified Development Code, not the adopted code; whether the currently adopted Laredo code differs was not checked (no network lookup in this pass). BMP design specifications are delegated to the separate Storm Water Management Guidance Manual adopted by reference (not ingested). max_drawdown_hours 72 is the off-line retention recovery limit (24-72 h); on-line filtration must recover in 24 h. Replaces the earlier San Antonio stand-in. Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "document_metadata.jurisdiction_name"
+      "design_criteria.required_hydrologic_hydraulic_software",
+      "document_metadata.adoption_or_effective_date"
     ]
   },
   "source": {
-    "document_url": "https://www.sa.gov/files/assets/main/v/1/pwd/documents/stormwater/udc-amendment-drainage-manual.pdf",
-    "landing_page_url": "https://www.sa.gov/Directory/Departments/PWD/Storm-Water/Plan-Review",
-    "retrieved_at": "2026-12-15T00:00:00.000Z",
+    "document_url": "https://www.cityoflaredo.com/home/showpublisheddocument/20703/638868796635430000",
+    "landing_page_url": null,
+    "retrieved_at": "2026-12-15T17:00:00.000Z",
     "original_filename": "laredo-tx.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
+    "wqv_depth_inches": 1,
+    "max_drawdown_hours": 72,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -96,14 +144,47 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [],
-    "enriched_at": "2026-08-13T10:46:31.952Z",
-    "enrich_model": "composer-2.5:run-53bb2acb-2759-4456-a672-5a55f4138599",
-    "enrich_notes": "Corpus for slug laredo-tx is largely San Antonio Storm Water Design Criteria Manual (April 2019) TOC and intro chapters; preface targets San Antonio/Bexar County drainage, not Laredo-specific BMP sizing. Chapter 13 (Detention Basins, Retention Basins) and spillway table 13.3.2.8 are referenced but numeric SCM/water-quality parameters are not in the supplied excerpts. Checklist cites 5-, 25-, and 100-year storage requirements—not a WQv rainfall depth.",
+    "value_qualifiers": {
+      "max_drawdown_hours": "max",
+      "wqv_depth_inches": "min"
+    },
+    "wqv_basis": "runoff",
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Storm sewer inlets shall be built along paved streets at such intervals that the depth of flow, based upon the 10-year storm, does not exceed the top of curb.",
+        "page": 33
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "a. All roadway culvert crossings shall be designed for a 25-year frequency storm event.",
+        "page": 34
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "1. The ultimate 100-year design storm event is used to determine the required retention/detention volume for the development site.",
+        "page": 35
+      }
+    ],
+    "practice_mentions": [
+      "swale",
+      "wet_pond"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gapfill-2026-12",
+    "enrich_notes": "WQ treatment volume: wet detention at minimum first 1 in of runoff (max half released in first 24 h); off-line retention 1/2 in of runoff recovered in 24-72 h; on-line retention/detention with underdrained filtration 1 in of runoff recovered in 24 h; +50% for direct Rio Grande discharges. Detention sized on the ultimate 100-yr storm; streets/inlets 10-yr; channels and culverts 25-yr. Detention side slopes 4:1 max, min bottom grade 0.3%, 1 ft freeboard over 100-yr. BMP-specific design specs are in the separate Storm Water Management Guidance Manual (not this document).",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
-      "max_drawdown_hours",
       "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
@@ -118,72 +199,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 50,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 500,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
     ]
   }
 }
