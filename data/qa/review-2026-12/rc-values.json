@@ -1249,13 +1249,13 @@
  },
  {
   "id": "V0682",
-  "verdict": "unsure",
+  "verdict": "confirmed",
   "correct_value": null,
   "correct_qualifier": null,
-  "correct_field": null,
-  "quote": null,
-  "page": null,
-  "note": "CT 2024 manual PDF download truncates repeatedly; not yet verified.",
+  "correct_field": "relabel as bioretention design infiltration rate cap (max 0.5 in/hr, lower of 50% of slowest field rate or media rate); not the general native-soil infiltration rate",
+  "quote": "the design infiltration rate used for system sizing and drain time analysis should be equal to 50% of the slowest observed field infiltration rate of the underlying soils or 0.5 inches per hour (1.0 feet per day) for the bioretention soil media, whichever value is lower.",
+  "page": "PDF p. 320 (printed 313, Chapter 13 - Bioretention)",
+  "note": "Value 0.5 max is verbatim but it is a bioretention sizing cap. The general Chapter 10 infiltration guidance is a suitability threshold, not a cap: 'Stormwater infiltration systems are most suitable in soils with infiltration rates of 0.3 inch per hour or greater' (PDF p. 188, printed 181); loam surface layers use 0.5 in/hr (p. 189). PDF download repeatedly truncated; completed via resumed curl.",
   "paper": false,
   "severity": "medium",
   "slug": "ct-state"
@@ -2392,6 +2392,45 @@
   "slug": "boston-ma"
  },
  {
+  "id": "V0661",
+  "verdict": "confirmed",
+  "correct_value": "Dry Detention Basin; Wet Detention Basin; Infiltration Trench; Infiltration Basin; Land-Locked Retention",
+  "correct_qualifier": null,
+  "correct_field": null,
+  "quote": "A wet detention basin is very similar to a dry detention basin in that it detains stormwater, but it is different in that it retains a permanent pool during dry weather.",
+  "page": "PDF p. 557 (printed 10.12-1)",
+  "note": "Cited quote is the revision log. Chapter 10 (Storage Facilities) covers: 10.11 Dry Detention Basin, 10.12 Wet Detention Basin (with sediment forebay), 10.13 Infiltration Controls ('These include infiltration trenches and basins', p. 562), 10.14 Land-Locked Retention, plus 10.10 temporary sediment basins/traps (construction). 'Wet Pond; Dry Pond; Detention Basin' is a loose paraphrase that omits infiltration practices.",
+  "paper": false,
+  "severity": "low",
+  "slug": "ct-ctdot-drainage"
+ },
+ {
+  "id": "V0659",
+  "verdict": "confirmed",
+  "correct_value": "2; 10; 25; 50; 100",
+  "correct_qualifier": null,
+  "correct_field": null,
+  "quote": "Design frequencies for hydraulic facilities related to transportation projects shall be as follows: ITEM DESIGN FREQUENCY • Curb inlet/storm drainage system 10 year (Note 1)",
+  "page": "PDF p. 217 (printed 6.A-1, Chapter 6 Appendix A - Design Frequencies)",
+  "note": "Appendix A table: curb inlet/storm drainage 10-yr; channels/ditches 10-yr; watercourse channels 50-yr min (analyze 2, 25, 50, 100); culverts <1 sq mi 50-yr, >1 sq mi 100-yr (500-yr check); bridges 100-yr; pumping stations 50-yr expressways / 25-yr other; depressed roads 50/25-yr. Detention basins (PDF p. 557): reduce peak flow from the 2, 10 and 25 year storms and pass the 100-year safely. 25/50/100 are supported but 10 (and 2 for detention) are missing.",
+  "paper": false,
+  "severity": "low",
+  "slug": "ct-ctdot-drainage"
+ },
+ {
+  "id": "V0660",
+  "verdict": "rejected",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "correct_field": null,
+  "quote": "TR-55 presents simplified procedures to calculate storm runoff volume, peak rate of discharge, hydrographs, and storage volumes required for flood water reservoirs.",
+  "page": "PDF p. 212 (printed 6.14-2, Section 6.14 Computer Programs for Hydrologic Modeling)",
+  "note": "Both methods are named: Rational Method (PDF p. 79: 'Rational Method - This method shall be used only for drainage areas less than 81 hectare (200 acres).'; Section 6.9) and NRCS TR-55/TR-20 (p. 212). Value supported; replace the fragment quote. (Manual also lists USGS regression equations, stream gage data, HEC-1/HEC-HMS.)",
+  "paper": false,
+  "severity": "low",
+  "slug": "ct-ctdot-drainage"
+ },
+ {
   "id": "V0725",
   "verdict": "confirmed",
   "correct_value": "DDOE/DOEE Stormwater Guidebook Appendix H.6 method",
@@ -2585,6 +2624,19 @@
   "paper": false,
   "severity": "low",
   "slug": "vt-state"
+ },
+ {
+  "id": "V0666",
+  "verdict": "confirmed",
+  "correct_value": "60-120",
+  "correct_qualifier": "range",
+  "correct_field": null,
+  "quote": "permanent pool depth from 1.5 - 3.0 m (5 - 10 ft)",
+  "page": "PDF p. 559 (printed 10.12-3, Table 10-6 Summary of Considerations for a Wet Basin)",
+  "note": "CTDOT manual downloaded (pdfs-extra/northeast/ct-ctdot-drainage.json). The wet basin summary gives a permanent pool depth range of 5-10 ft, so 60 in is the lower bound of a range, not a minimum; the cited 'Basin depth should be between ...' wording was not found verbatim (similar text PDF p. 502: 'A depth of 1.5m (5 ft) to 3m (10 ft) is generally reasonable'). Field (permanent pool depth) is right.",
+  "paper": false,
+  "severity": "low",
+  "slug": "ct-ctdot-drainage"
  },
  {
   "id": "V0003",
