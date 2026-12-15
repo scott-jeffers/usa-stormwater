@@ -11,11 +11,7 @@
     "issuing_agency_category": "dep_deq"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [
-      1,
-      2,
-      10
-    ],
+    "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Runoff Reduction Method: manage on-site runoff from a one-inch rainfall event (90th percentile; Treatment Volume Tv). Tv uses volumetric runoff coefficients (Rv) for impervious cover, managed turf/disturbed soils, and forest/open space land covers.",
     "peak_flow_calculation_method": [
       "Runoff Reduction Method with adjusted NRCS curve numbers (TR-55 Equations 2-1 through 2-4)",
@@ -77,16 +73,6 @@
       "field": "document_metadata.relationship_to_state_manual",
       "excerpt": "manual will be used to implement stormwater management practices that will help to protect and restore water bodies",
       "page_or_section": "Foreword"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "keep and manage on site the first one inch of rainfall from a 24-hour storm",
-      "page_or_section": "2.5"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "locally-required 2-year or 10-year or larger frequency storm event detention or peak flow standards",
-      "page_or_section": "3.4.4"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -179,11 +165,6 @@
       "page_or_section": "Figure BR-2, BR.4 (range only; no single value assigned)"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Both examples illustrate the very common occurrence in areas of karst terrain where the pre-developed runoff for small storms (up to the 1- or 2-year storm event) is minimal.",
-      "page_or_section": "PDF p. 458 · found by QA search"
-    },
-    {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "Unfortunately, there are no IDF curves available at this time for the 1” rainfall depth.",
       "page_or_section": "PDF p. 467 · found by QA search"
@@ -255,37 +236,6 @@
       "swale_longitudinal_slope_percent": "max",
       "wqv_depth_inches": "design"
     },
-    "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 2,
-        "purposes": [
-          "conveyance",
-          "water_quality",
-          "flood",
-          "channel_protection",
-          "peak_control"
-        ],
-        "quote": "Conveyance and overflow Permeable Pavement designs should include methods to convey larger storms (e.g., 2-yr, 10-yr) to the storm drain system or receiving water body.",
-        "page": 216
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "flood",
-          "peak_control",
-          "conveyance"
-        ],
-        "quote": "and the 10-year peak flow rate must be contained within the channel banks (with a minimum of 0.3 feet of freeboard).",
-        "page": 238
-      }
-    ]
+    "design_storms": []
   }
 }

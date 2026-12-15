@@ -19,7 +19,9 @@
     ],
     "water_quality_volume_method": "Sized to treat the runoff from 85% of the storms that occur in an average year, which equates to 1.2 inches of rainfall (Water Quality Volume, WQv), or the first 1.0 inch of rainfall using runoff reduction practices to the maximum extent practicable. If the entire 1.0 inch is reduced, the water quality volume may be waived. Otherwise, the remaining runoff from the 1.2-inch event must be treated to remove at least 80% of average annual TSS.",
     "peak_flow_calculation_method": [
-      "SCS Curve Number Method"
+      "Rational Method",
+      "NRCS TR-55 Unit Hydrograph Method",
+      "USGS Regression Equations"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -97,8 +99,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "What is the SCS curve number for this sub-watershed",
-      "page_or_section": "154"
+      "excerpt": "the following methods presented in this section have been selected to support hydrologic site analysis for the design methods and proce- dures included in the Manual: Rational Method NRCS TR-55 Unit Hydrograph Method U.S. Geological Survey (USGS) Regression Equations",
+      "page_or_section": "GSMM 2016 Vol. 2 PDF p. 75 (printed Vol 2 p. 57), Sec. 3.1.1"
     },
     {
       "field": "design_criteria.approved_bmp_categories",

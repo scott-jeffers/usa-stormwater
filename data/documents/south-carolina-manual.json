@@ -11,12 +11,7 @@
     "issuing_agency_category": "dep_deq"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [
-      1,
-      2,
-      10,
-      100
-    ],
+    "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Wet detention ponds: permanent pool volume equals 1 inch of runoff per impervious acre (0.5 inch for wet extended ponds with aquatic bench; 0.1 inch for micropool extended ponds). Dry detention lower stage detains the water quality volume for at least 24 hours.",
     "peak_flow_calculation_method": [
       "Hydrologic analysis for outlet structure sizing (water quality and quantity control)"
@@ -75,11 +70,6 @@
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "released over a period of 24-hours",
       "page_or_section": "south-carolina-manual-c0059, page 139 (Extended Detention Shallow Wetland)"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "5 to 10 year cycle, after 25% of the permanent pool volume is filled Stormwater BMP Field Manual 02/2025",
-      "page_or_section": "PDF p. 131 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -149,39 +139,6 @@
       "ed_drain_time_hours": "design",
       "max_drawdown_hours": "max"
     },
-    "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
-    ]
+    "design_storms": []
   }
 }
