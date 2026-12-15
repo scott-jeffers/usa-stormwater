@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## Data, 2026-12-15: Vermont construction permit updated to 2025
+
+- Vermont's credential entry (/data/training/requirements.json) now cites Construction General Permit 3-9020 effective June 20, 2025, which replaced the 2020 permit. The On-Site Plan Coordinator rule moved from Subpart 4.2.A to 3.3.1.A and still names no credential, so Vermont stays "No credential named". A note records the 2025 permit's new line that a moderate-risk EPSC Plan is to be prepared by a certified engineer.
+
 ## Site, 2026-12-10: Blind inter-rater check on the review page
 
 - The private /review/ page has a second tab, "Blind check (20)" (or open the review link with `?blind`). Each reviewer reads the manual and records the value for 20 sampled requirements before seeing what the AI extracted; the answer locks on submit, then the extracted value and quote are shown and the reviewer gives the usual verdict. Each reviewer's answers stay hidden from the other until both have done all 20; then the tab shows percent agreement and Cohen's kappa (blind outcome against the AI value, and verdicts) and a CSV download.
