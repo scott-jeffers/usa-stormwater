@@ -1,4 +1,343 @@
 {
+ "alabama-handbook": {
+  "slug": "alabama-handbook",
+  "new_title": "Alabama Handbook for Erosion Control, Sediment Control and Stormwater Management on Construction Sites and Urban Areas (The Blue Book), 2026 Volume I: Developing Plans and Designing Best Management Practices",
+  "new_edition": "2026, Volume 1 (pages footed 'July 2026'; file dated 2026-08-26)",
+  "new_date": "2026-07",
+  "pdf_url": "https://alabamasoilandwater.gov/wp-content/uploads/2026/08/20260826_2026_BlueBookVolume1.pdf",
+  "landing_url": "https://alabamasoilandwater.gov/alesc-bluebook/",
+  "note": "Text at WORK/pdfs-extra/batch2/alabama-handbook__new.json (411 pp; the 2022 file has 409). Every value is unchanged, and every old quote is found nearly word for word. Printed page numbers rose by 1 in the BMP chapters and PDF indexes by 2 (e.g., bioretention criteria: printed 296 -> 298, PDF 311; facility specifications: printed 297 -> 299, PDF 312). Printed numbers come from page headers; the PDF has no labels. Minor wording change: the 25-year diversion/sediment spillway sentence now says 'should be', not 'shall be'. All five paper values (bioretention SHWT 2 ft, planting soil 2 ft, ponding 6 in, in-situ infiltration > 1 in/hr) are unchanged.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     2,
+     5,
+     10,
+     25,
+     50,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Table DV-1 Design Frequency Diversion Type Typical Area of Protection 24-Hour Design Storm Frequency Temporary Construction Areas 2-year Building Sites 5-year Permanent Agricultural Land 10-year Mined Reclamation Area 10-year Recreation Areas 10-year Isolated Buildings 25-year Urban areas, Residential, School, Industrial Areas, etc. 50-year",
+    "page": "PDF p. 194 (printed 181), Table DV-1; 100-year: PDF p. 26 (printed 13) 'The emergency spillway should be designed to pass at least the l00-year storm.'",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "First-flush capture: the first 1 inch of runoff carries 90% of the pollution load from a storm (USGS, 1984); detention storage volume can be tied to a first flush capture of the initial 0.1 to 1 inch of runoff, with basin drawdown times of 30–40 hours for pollutant removal.",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "It is believed that basin drawdown times between 30-40 hours will result in significant pollutant removal. The required storage volume of detention facilities can be tied to a first flush capture (i.e., the initial 0.1” to 1” of runoff).",
+    "page": "PDF p. 25 (printed 12); first-1-inch sentence at PDF p. 22 (printed 9)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "NRCS runoff curve number (RCN) method",
+     "Rational method",
+     "TR-55, Urban Hydrology for Small Watersheds"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The peak rate of runoff should be determined using the Natural Resources Conservation Service runoff curve number (RCN) method or other equivalent methods.",
+    "page": "PDF p. 194 (printed 181), Diversion",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "required_hydrologic_hydraulic_software",
+    "old_value": [
+     "USDA-NRCS Engineering Field Tools (EFT)"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Software for the design of a diversion can be found in the USDA-NRCS Engineering Field Tools (EFT).",
+    "page": "PDF p. 197 (printed 184)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Site Preparation",
+     "Surface Stabilization",
+     "Runoff Conveyance",
+     "Sediment Control",
+     "Stormwater Management",
+     "Stream Protection",
+     "Bioretention Area",
+     "Porous Pavement",
+     "Stormwater Detention Basin"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Stormwater Management Bioretention Area (BA ... .295 Porous Pavement (PP) ... 305 Stormwater Detention Basin (SDB) ... 309 Stream Protection",
+    "page": "PDF p. 9 (printed viii), Table of Contents",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "shwt_separation_inches",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "min (recommended)",
+    "quote": "A distance of 2 feet between the bottom of the bioretention basin and the seasonal high-water table is recommended.",
+    "page": "PDF p. 311 (printed 298), Bioretention Area Design Criteria",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_media_depth_min_inches",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "The planting soil layer should have a minimum depth of 2 feet.",
+    "page": "PDF p. 312 (printed 299), Bioretention Area Facility Specifications",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_ponding_depth_inches",
+    "old_value": 6,
+    "new_value": "unchanged",
+    "qualifier": "max (stated as planned ponding depth)",
+    "quote": "The planned ponding depth above the facility bottom should be 6 inches.",
+    "page": "PDF p. 312 (printed 299), Bioretention Area Facility Specifications",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_infiltration_rate_in_per_hr",
+    "old_value": 1,
+    "new_value": "unchanged",
+    "qualifier": "min (greater than; no-underdrain design)",
+    "quote": "In-situ soils should have an infiltration rate greater than 1” per hour for a no- underdrain bioretention area design.",
+    "page": "PDF p. 311 (printed 298), Bioretention Area Design Criteria",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "length_to_width_ratio",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "Wherever possible, sites should have a minimum length to width ratio of 2:1.",
+    "page": "PDF p. 312 (printed 299)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=2] (peak_control, conveyance)",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "the allowable release rate should be tied to the actual carrying capacity of the receiving stream or the 2-year pre-development peak runoff rate.",
+    "page": "PDF p. 26 (printed 13)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=5] (other)",
+    "old_value": 5,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Building Sites 5-year",
+    "page": "PDF p. 194 (printed 181), Table DV-1",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=10] (peak_control, flood, channel_protection)",
+    "old_value": 10,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The auxiliary spillway should carry the peak runoff from a 10-year storm.",
+    "page": "PDF p. 298 (printed 285)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=25] (peak_control)",
+    "old_value": 25,
+    "new_value": "unchanged",
+    "qualifier": "wording now 'should be' (was 'shall be')",
+    "quote": "of the principal and emergency spillways should be that required to handle the 25-year 24-hour duration storm, or the peak rate of flow from the contributing structure, whichever is greater",
+    "page": "PDF p. 199 (printed 186)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=50] (peak_control)",
+    "old_value": 50,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Urban areas, Residential, School, Industrial Areas, etc. 50-year Diversions designed to protect homes, schools, industrial buildings, roads,",
+    "page": "PDF p. 194 (printed 181)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=100] (other)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The emergency spillway should be designed to pass at least the l00-year storm.",
+    "page": "PDF p. 26 (printed 13)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "bioretention",
+     "constructed_wetland",
+     "extended_detention",
+     "permeable_pavement",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "term counts for wetland, detention, swale, porous pavement and permanent pool match the 2022 text",
+    "quote": "A stormwater detention basin can have a permanent pool of water or be designed to have a dry basin (typical).",
+    "page": "PDF p. 322 (printed 309)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "arlington-county-va": {
+  "slug": "arlington-county-va",
+  "new_title": "Stormwater Manual: A Guide to Stormwater Requirements for Land Disturbing Activities in Arlington County",
+  "new_edition": "September 2026",
+  "new_date": "2026-09",
+  "pdf_url": "https://www.arlingtonva.us/files/sharedassets/public/v/5/building/documents/guidance-manual-lda2.0-updated-2026.pdf",
+  "landing_url": "https://www.arlingtonva.us/Government/Programs/Building/Permits/Land-Disturbing-Activity-Stormwater/Land-Disturbing-ActivityStormwater-Permit-Details",
+  "note": "curl got 403. The PDF was obtained once through WebFetch, which saved the raw file, and extracted to WORK/pdfs-extra/batch2/arlington-county-va__new.json (76 pp; printed page = PDF page - 2). The cover reads 'September 2026'. The highlights page compares this edition with the 'October 2024 version' (not the cited July 2025 one) and lists 2.2.4 Water Quality Technical Criteria as 'Updated for consistency with new VADEQ Stormwater Management Handbook'. All values are unchanged, with identical wording in 2.9 and the planter box section. Caution on the record, not an edition change: design_infiltration_rate_in_per_hr = 0.5 'min' comes from a sentence about soils that do NOT percolate faster than 0.5 in/hr (a no-infiltration-test permeable pavement option), so it is a ceiling or applicability condition, not a minimum design infiltration rate. Likewise the 24-hour drawdown is specific to that single-family permeable pavement option.",
+  "values": [
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Water quality technical criteria aligned with VADEQ Stormwater Management Handbook / Virginia Runoff Reduction Method (VRRM) and Virginia BMP Clearinghouse. County clarifications for BMPs, underdrains, setbacks, waterproofing, and soil/infiltration testing. Energy-balance detention used for water quantity / flood control where applicable.",
+    "new_value": "unchanged",
+    "qualifier": "2.2.4 updated for consistency with the new VADEQ Stormwater Management Handbook",
+    "quote": "2.2.4 Water Quality Technical Criteria • Updated for consistency with new VADEQ Stormwater Management Handbook",
+    "page": "PDF p. 2 (highlights page, unnumbered)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "Virginia Runoff Reduction Method (VRRM)",
+     "Energy balance detention / water quantity worksheet",
+     "Virginia Stormwater BMP Clearinghouse design specs"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "If this cannot be demonstrated, energy balance detention design may be used to achieve compliance. A Water Quantity Energy Balance Worksheet is provided on the County's webpage to assist with this",
+    "page": "PDF p. 12 (printed 10)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "required_hydrologic_hydraulic_software",
+    "old_value": [
+     "VRRM spreadsheet"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "2.9.5.4 Modified VRRM spreadsheet",
+    "page": "PDF p. 3 (Table of Contents)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Virginia BMP Clearinghouse SCMs",
+     "Sheetflow to vegetated filter strip / conserved open space",
+     "Detention tanks / energy-balance facilities",
+     "Stormwater planters / urban BMPs"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Stormwater management facilities must comply with the minimum setback requirements established by the Virginia Stormwater BMP Clearinghouse.",
+    "page": "PDF p. 20 (printed 18)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "max_drawdown_hours",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "max; single-family Level I permeable pavement option only",
+    "quote": "Obtain Level I permeable pavement credit for pavement designs with the twelve (12) inches of stone storage and no underdrain in soils that do not percolate at a rate >0.5 inch hour, provided they are designed to drawdown within 24 hours.",
+    "page": "PDF p. 38 (printed 36), Section 2.9",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_media_depth_min_inches",
+    "old_value": 18,
+    "new_value": "unchanged",
+    "qualifier": "min; single-family Level 1 urban bioretention (planter box)",
+    "quote": "Obtain Level 1 urban bioretention (planter box) credit for designs utilizing only 18” of soil media.",
+    "page": "PDF p. 38 (printed 36), Section 2.9",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_ponding_depth_inches",
+    "old_value": 15,
+    "new_value": "unchanged",
+    "qualifier": "max; mulch to top of planter box wall",
+    "quote": "The maximum height from the top of mulch elevation to the top of the planter box wall shall not exceed 15 inches.",
+    "page": "PDF p. 32 (printed 30), Urban Bioretention (Planter Box)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "permeable_pavement_storage_depth_inches",
+    "old_value": 12,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "Obtain Level I permeable pavement credit for pavement designs with the twelve (12) inches of stone storage and no underdrain",
+    "page": "PDF p. 38 (printed 36), Section 2.9",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_infiltration_rate_in_per_hr",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "record says min; text is an upper bound (soils that do not percolate > 0.5 in/hr) for the no-test permeable pavement option",
+    "quote": "in soils that do not percolate at a rate >0.5 inch hour, provided they are designed to drawdown within 24 hours.",
+    "page": "PDF p. 38 (printed 36), Section 2.9",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "bioretention",
+     "extended_detention",
+     "green_roof",
+     "infiltration_trench",
+     "permeable_pavement"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "all terms still present (green roof x9, infiltration trench x13, extended detention x1)",
+    "quote": "Obtain Level 1 urban bioretention (planter box) credit for designs utilizing only 18” of soil media.",
+    "page": "PDF p. 38 (printed 36)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
  "bellevue-wa": {
   "slug": "bellevue-wa",
   "new_title": "Storm and Surface Water Engineering Standards",
@@ -45,6 +384,262 @@
     "qualifier": null,
     "quote": "D7-06 FLOW CONTROL - DETENTION FACILITIES D7-07 INFILTRATION SYSTEMS",
     "page": "PDF p. 3 (table of contents)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "houston-tx": {
+  "slug": "houston-tx",
+  "new_title": "City of Houston Infrastructure Design Manual (2026), Chapter 9 Stormwater Design Requirements",
+  "new_edition": "March 2026 (Chapter 9 pages dated 03-02-2026; required for submittals on/after 2026-06-01)",
+  "new_date": "2026-03-02",
+  "pdf_url": "https://www.houstonpermittingcenter.org/media/6371/download?inline",
+  "landing_url": "https://www.houstonpermittingcenter.org/office-city-engineer/design-and-construction-standards",
+  "note": "The PDF is the full 2026 IDM ('Current Infrastructure Design Manual (IDM)' link on the Design and Construction Standards page), 747 pp, at WORK/pdfs-extra/batch2/houston-tx__new.json. Chapter 9 is restructured: SWQ is now Section 5 and LID is Section 6, so the old 9.9/9.10 numbering is gone. The executive summary says SWQ was revised to 'facilitate use of Low Impact Development (LID) techniques' and 'Defined the term Water Quality Volume'. PAPER-FIELD CHANGES: (1) wqv_depth_inches: the 'first 1/2 inch of runoff' rule is replaced by a WQV from Rational C x a minimum 1.00-inch storm depth (preferably 1.72 in for new development, 1.39 in for redevelopment), so 0.5 -> 1.00 and the basis becomes rainfall; (2) bioretention_ponding_depth_inches 6 -> 9 (ROW/public access; 18 where access is restricted); (3) bioretention must now empty within 24 hours (was 48). 48 hours is still the rule for detention facilities, infiltration trenches and the porous pavement reservoir, so max_drawdown_hours = 48 still has support, but not from bioretention. Also new: bioretention soil media 'minimum of 24-inches deep' (record has null), and a 2 in/hr maximum infiltration rate for bioretention media. required_hydrologic_hydraulic_software: HouStorm is no longer named anywhere; 9.2.01.A now says 'Applicable software (two-dimensional hydraulic modeling)'. The cited 07-01-2022 edition is two editions old (2023 IDM in between); I did not compare against the 2023 IDM.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     2,
+     5,
+     10,
+     25,
+     50,
+     100,
+     500
+    ],
+    "new_value": "unchanged",
+    "qualifier": "Table 9.1 Rainfall Intensity Coefficients",
+    "quote": "5-Year 52.32 7.88 0.6900 10-Year 54.68 6.96 0.6623 25-Year 57.79 5.89 0.6294 50-Year 61.00 5.46 0.6096 100-Year 60.66 4.44 0.5797 500-Year 62.17 2.95 0.5196",
+    "page": "PDF p. 209 (printed 9-20), Table 9.1",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "At a minimum, permanent stormwater quality BMPs for new development and significant redevelopment must treat the first 1/2 inch of runoff (except as noted in the Stormwater Quality Guidance Manual or Minimum Design Criteria); LID features may also store/treat a water quality volume (WQv).",
+    "new_value": "WQV for individual BMPs = Rational Method runoff coefficients x minimum storm depth of 1.00 inch (preferably 1.72 in, 90th percentile, for new development; 1.39 in, 85th percentile, for redevelopment); BMPs preferably remove 80% (minimum 50%) of TSS; flow-based BMPs use a minimum 1.00 in/hr intensity.",
+    "qualifier": "changed",
+    "quote": "For individual BMPs the Water Quality Volume is calculated using the Rational Method runoff coefficients in Section 9.2.01.B.1 and minimum storm depth of 1.00-inches [preferably 1.72−inches (90th percentile) for New Development or 1.39-inches (85th percentile) for Redevelopment].",
+    "page": "PDF p. 255 (printed 9-66), 9.5.01.C",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "Rational Method (drainage areas up to 200 acres; storm sewer projects up to 640 acres)",
+     "HCFCD H&H Manual methodology (areas greater than 640 acres)",
+     "Clark Unit Hydrograph Method (dynamic hydrograph modeling)",
+     "NRCS Dimensionless Unit Hydrograph (detention volume / static conditions)",
+     "Malcolm's Small Watershed Method (detention volume / static conditions)"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Rational Method: The Rational Method will be used to estimate peak flows for individual Drainage Areas up to 200 acres in size, and for project areas up to 640 acres in size.",
+    "page": "PDF p. 210 (printed 9-21), 9.2.01.B.2 (Clark / NRCS DUH / Malcolm on same page)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "required_hydrologic_hydraulic_software",
+    "old_value": [
+     "HouStorm"
+    ],
+    "new_value": [
+     "Applicable software (two-dimensional hydraulic modeling)"
+    ],
+    "qualifier": "HouStorm no longer named anywhere in the 2026 IDM",
+    "quote": "Applicable software (two-dimensional hydraulic modeling) shall be used to perform 2-Year and inlet design analysis and design of storm drainage systems as follows:",
+    "page": "PDF p. 207 (printed 9-18), 9.2.01.A",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Bioretention",
+     "Infiltration Trenches",
+     "Porous Pavement / Porous Paver Systems",
+     "Vegetated Swales (dry and wet)",
+     "Green Roof",
+     "Hard Roof",
+     "Rain Barrels",
+     "Detention ponds / stormwater detention basins"
+    ],
+    "new_value": [
+     "Bioretention",
+     "Tree Box",
+     "Infiltration Trenches",
+     "Porous Paver Systems and Porous Pavement",
+     "Vegetated Swales",
+     "Green Roof",
+     "Blue Roof",
+     "Rain Barrel",
+     "Cisterns/Above Ground Systems",
+     "Constructed Wetland Basins",
+     "Underground Storage Tanks",
+     "Hydrodynamic Separator",
+     "Inlet Filter Basket",
+     "Dry Detention Pond",
+     "Wet Detention Pond"
+    ],
+    "qualifier": "Table 9.11 LID techniques plus Table 9.10 conventional SWQ technologies; 'Hard Roof' no longer listed (Blue Roof instead)",
+    "quote": "Low Impact Development (LID) techniques that are considered acceptable for achieving Detention are listed in Table 9.11.",
+    "page": "PDF p. 243 (printed 9-54), 9.2.01.H; Table 9.11 at PDF p. 260 (printed 9-71); Table 9.10 at PDF p. 257 (printed 9-68)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_depth_inches",
+    "old_value": 0.5,
+    "new_value": 1.0,
+    "qualifier": "min; now a rainfall storm depth multiplied by Rational C (preferably 1.72 in new development / 1.39 in redevelopment), not 'first 1/2 inch of runoff'",
+    "quote": "For individual BMPs the Water Quality Volume is calculated using the Rational Method runoff coefficients in Section 9.2.01.B.1 and minimum storm depth of 1.00-inches [preferably 1.72−inches (90th percentile) for New Development or 1.39-inches (85th percentile) for Redevelopment].",
+    "page": "PDF p. 255 (printed 9-66), 9.5.01.C",
+    "paper_field": true,
+    "in_paper": false
+   },
+   {
+    "field": "max_drawdown_hours",
+    "old_value": 48,
+    "new_value": "unchanged",
+    "qualifier": "max; still 48 h for detention facilities, infiltration trenches and porous pavement reservoir, BUT bioretention (the record's first evidence) is now 24 h: 'design the Bioretention area to empty within 24-hours' (PDF p. 262, printed 9-73)",
+    "quote": "All Detention facilities must completely drain out of property within 48-hours with exception to facilities that are intended to maintain a static water level (e.g. wet bottom detention basins).",
+    "page": "PDF p. 250 (printed 9-61); infiltration trench 'Design of the trench area to empty within 48-hours.' PDF p. 265 (printed 9-76)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "shwt_separation_inches",
+    "old_value": 48,
+    "new_value": "unchanged",
+    "qualifier": "min; infiltration trenches",
+    "quote": "(11) Locate bottom of facility at least 4-feet above seasonal high water table elevation to prevent groundwater contamination.",
+    "page": "PDF p. 266 (printed 9-77), 9.6.02.C.3",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_ponding_depth_inches",
+    "old_value": 6,
+    "new_value": 9,
+    "qualifier": "max; 9 in in the R.O.W. or with public access, 18 in where access is restricted",
+    "quote": "Depth of ponding above the Bioretention soil media (BSM) is limited to a maximum of 9-inches in the R.O.W. or where there is public access and 18-inches where access is restricted.",
+    "page": "PDF p. 261 (printed 9-72), 9.6.02.C.1.b.(2)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_media_depth_min_inches",
+    "old_value": null,
+    "new_value": 24,
+    "qualifier": "min; new statement (record has null)",
+    "quote": "(10) Soil media must be a minimum of 24-inches deep.",
+    "page": "PDF p. 262 (printed 9-73), 9.6.02.C.1.b.(10)",
+    "paper_field": true,
+    "in_paper": false
+   },
+   {
+    "field": "permeable_pavement_storage_depth_inches",
+    "old_value": 9,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "The layer must have a minimum depth of nine inches. The layer shall be designed to drain completely in 48-hours. The layer shall be designed to store at a minimum the Water Quality Volume (WQV).",
+    "page": "PDF p. 268 (printed 9-79), 9.6.02.C.4",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_infiltration_rate_in_per_hr",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "min; LID without subsurface drainage",
+    "quote": "For LID techniques without subsurface drainage system, in-situ subsoil shall have a minimum Infiltration Rate of 0.5-inches per hour.",
+    "page": "PDF p. 262 (printed 9-73), 9.6.02.C.1.b.(8)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "swale_bottom_width_inches",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "min; dry swale (max 6 ft)",
+    "quote": "(4) Bottom width shall be 2-feet wide minimum or 6-feet wide max.",
+    "page": "PDF p. 270 (printed 9-81), Dry Swale",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_basis",
+    "old_value": "runoff",
+    "new_value": "rainfall",
+    "qualifier": "WQV = Rational C x rainfall storm depth (1.00 in min)",
+    "quote": "the Water Quality Volume is calculated using the Rational Method runoff coefficients in Section 9.2.01.B.1 and minimum storm depth of 1.00-inches",
+    "page": "PDF p. 255 (printed 9-66)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=2] (conveyance, channel_protection)",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The design rainfall event for sizing storm sewers in newly developed areas will be at minimum a 2-Year rainfall event.",
+    "page": "PDF p. 212 (printed 9-23)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=5,10,25,50,500] (other)",
+    "old_value": [
+     5,
+     10,
+     25,
+     50,
+     500
+    ],
+    "new_value": "unchanged",
+    "qualifier": "Table 9.1 rows",
+    "quote": "5-Year 52.32 7.88 0.6900 10-Year 54.68 6.96 0.6623 25-Year 57.79 5.89 0.6294 50-Year 61.00 5.46 0.6096 100-Year 60.66 4.44 0.5797 500-Year 62.17 2.95 0.5196",
+    "page": "PDF p. 209 (printed 9-20)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=100] (flood)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Drainage criteria administered by the City of Houston and complemented by Harris County and the Harris County Flood Control District (HCFCD) for newly designed areas provide protection from Structural Flooding from a 100-Year storm event.",
+    "page": "PDF p. 191 (printed 9-2)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "bioretention",
+     "extended_detention",
+     "green_roof",
+     "infiltration_trench",
+     "permeable_pavement",
+     "swale"
+    ],
+    "new_value": [
+     "bioretention",
+     "constructed_wetland",
+     "green_roof",
+     "infiltration_trench",
+     "permeable_pavement",
+     "swale",
+     "wet_pond",
+     "manufactured_treatment"
+    ],
+    "qualifier": "'extended detention' not found in 2026 text (dry/wet detention ponds instead); constructed wetland basins, wet detention pond, hydrodynamic separator now listed",
+    "quote": "Constructed Wetland Basins (9.6.02.C.10) Yes Filtration, Settling, Nutrient Uptake",
+    "page": "PDF p. 260 (printed 9-71), Table 9.11",
     "paper_field": false,
     "in_paper": false
    }
@@ -132,6 +727,393 @@
     "quote": "3. Support implementation of low impact development and TDEC stormwater control measures for protecting water quality and habitat, in accordance with the Memphis 3.0 Comprehensive Plan.",
     "page": "PDF p. 3 (printed ii), Executive Summary",
     "note": "Chapter 8 sections: 8.9 Detention Pond, 8.10 Retention Pond, 8.11 Underground Detention (PDF pp. 117-119).",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "norfolk-va": {
+  "slug": "norfolk-va",
+  "new_title": "Norfolk Stormwater Design and Construction Manual (Final)",
+  "new_edition": "Rev 4, July 1, 2026",
+  "new_date": "2026-07-01",
+  "pdf_url": "https://www.norfolk.gov/DocumentCenter/View/113176/Stormwater-Design-and-Construction-Manual-July2026",
+  "landing_url": "https://www.norfolk.gov/1499/Site-Plan-Review",
+  "values": [
+   {
+    "field": "design_parameters.wqv_depth_inches",
+    "old_value": 1,
+    "new_value": "unchanged",
+    "qualifier": "design",
+    "quote": "the following elevations for each BMP shall be provided: (i) water quality (1-inch) storm event; (ii) 1-, 2-, and 10-year 24-hour storm events (NOAA Atlas 14); and (iii) the seasonal high groundwater table (GWT).",
+    "page": "PDF p. 28 (printed 2-23), Section 2.4.1",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_parameters.wqv_basis",
+    "old_value": "rainfall",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "(i) water quality (1-inch) storm event",
+    "page": "PDF p. 28 (printed 2-23)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Virginia Runoff Reduction Method (VRRM) per Part II B / 9VAC25-875-590: new development total phosphorus load shall not exceed 0.41 pounds per acre pe...",
+    "new_value": "VRRM per Part II B / 9VAC25-875-590 and -580: new development total phosphorus load shall not exceed 0.26 lb/acre/yr; redevelopment 10% (2,500 sf to <1 ac) or 20% (>=1 ac) below predevelopment",
+    "qualifier": null,
+    "quote": "The total phosphorus load of new development projects shall not exceed 0.26 pounds per acre per year, as calculated pursuant to 9VAC25-875-590 and 9VAC25-875-580.",
+    "page": "PDF p. 37 (printed 5-32), Section 5.2.1 New Development",
+    "note": "CHANGED: new-development TP load limit 0.41 -> 0.26 lb/ac/yr. Redevelopment 10%/20% reductions unchanged (PDF p. 38, printed 5-33); new sentence: redevelopment never required below the new-development standard.",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "1; 2; 10; 100",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The prescribed design storms are the one-year, two-year, and 10-year 24-hour storms using the site-specific rainfall precipitation frequency data recommended by the U.S. National Oceanic and Atmospheric Administration (NOAA) Atlas 14.",
+    "page": "PDF p. 38 (printed 5-33), Section 5.2.4",
+    "note": "100-year: 'A regional storm water facility shall allow a 100-year design storm to pass without flooding surrounding structures.' (PDF p. 43, printed 5-38).",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": "Rational Method (≤20 acres); Modified Rational Method (peak discharge only; ≤20 acres); SCS Graphical Peak Discharge Method (peak discharge only; >20 ...",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Table 5.1: Runoff Calculation Methods Approved Procedure Total Drainage Area Rational Method Modified Rational Method (peak discharge only) ≤ 20 Acres SCS Graphical Peak Discharge Method (peak discharge only) SCS Tabular Method (runoff hydrograph) > 20 Acres",
+    "page": "PDF p. 42 (printed 5-37)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.required_hydrologic_hydraulic_software",
+    "old_value": "Virginia Runoff Reduction Method (VRRM) Compliance Spreadsheet / worksheets",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "1D – Virginia Runoff Reduction Method (VRRM) Worksheets All VRRM calculations shall be performed using the 2011 Virginia bmp Clearinghouse Standards.",
+    "page": "PDF p. 76 (Appendix 1D)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "Manufactured Treatment Devices (Virginia DEQ BMP Clearinghouse MTDs); Underground storage/detention; Extended Detention Pond; Wet Pond; Grass Channel; ...",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "2. Underground storage/detention 3. Extended Detention Pond 4. Wet Pond 5. Grass Channel 6. Rooftop (Impervious Surface) Disconnection 7. Sheet Flow to Vegetated Filter Strip/Conserved Open Space 8. Vegetated Roof 9. Rainwater Harvesting 10. Dry Swales",
+    "page": "PDF p. 36 (printed 5-31), Section 5.1",
+    "note": "List continues on PDF p. 37 (printed 5-32): Wet Swales, Constructed Wetlands, Filtering Practices; case-by-case: Soil Compost Amendment, Permeable Pavement, Infiltration Practices, Bioretention.",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "oh-odot-drainage": {
+  "slug": "oh-odot-drainage",
+  "new_title": "Location & Design Manual, Volume 2 - Drainage Design (LD2)",
+  "new_edition": "July 2026",
+  "new_date": "2026-07-17 (revision memo date)",
+  "pdf_url": "https://dam.assets.ohio.gov/image/upload/transportation.ohio.gov/hydraulic/ld2/archive/2026-07-LD2.pdf",
+  "landing_url": "https://www.transportation.ohio.gov/business/engineering/hydraulic",
+  "note": "rc-currency.json 'newer' has no date and its URL (location-design-vol-2-jump) returns 404, so I compared against the newest edition I could find. ODOT's landing pages are script-rendered, so I tried the dated file names in the dam.assets /ld2/archive/ folder: 2023-01, 2023-07, 2025-01, 2025-07, 2026-01 and 2026-07 all exist; 2026-04 and 2026-10 return 404. The July 2026 file is the newest found. It also sits in the 'archive' folder, so it is not confirmed as the edition ODOT currently lists. Its cover memo (July 17, 2026) lists revisions to 1000-series sections, 1102-1104 and Appendix A, and none to 1111 or 1113 (post-construction BMPs). Every value in the record is unchanged. Page numbers moved about +2 (e.g., 1111.4 WQV from p. 112 to PDF p. 114). Text at WORK/pdfs-extra/batch2/oh-odot-drainage__new.json (266 pp).",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     2,
+     5,
+     10,
+     25,
+     50,
+     100,
+     500
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "AEP Recurrence Interval 50% 20% 10% 4% 2% 1% 0.2% 2 year 5 year 10 year 25 year 50 year 100 year 500 year",
+    "page": "PDF p. 33 (printed 1000-11)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Size post-construction BMPs for the water quality volume (WQV) from a 0.90 in precipitation depth, the depth Ohio EPA set to achieve an estimated 80% average annual TSS reduction.",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Ohio EPA determined that the WQV precipitation depth of 0.90 inches is the appropriate depth for sizing BMPs in order to achieve an estimated 80 percent reduction in total suspended solids (TSS) on an average annual basis",
+    "page": "PDF p. 114 (printed 1100-52), 1111.4",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "Rational Method",
+     "HEC-RAS",
+     "USGS regression equations"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The rational method and the USGS regression equations require the determination of drainage basin characteristics such as the contributing",
+    "page": "PDF p. 63 (printed 1100-1), C1101.1",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "required_hydrologic_hydraulic_software",
+    "old_value": [
+     "HEC-RAS"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "For bridge replacements, the acceptable method of hydraulic analysis is HEC- RAS.",
+    "page": "PDF p. 94 (printed 1100-32)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Infiltration Basin",
+     "Extended Detention",
+     "Filter Strip",
+     "Detention Basin",
+     "Retention Basin"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "1113-1 Manufactured System Detail 1113-2 Vegetated Biofilter Detail 1113-3 Extended Detention Basin Example 1113-4 Retention Basin Example 1113-5 Bioretention Cell 1113-6 Infiltration Basin Example 1113-7 Anti-Seep Collars 1113-8 Amended Vegetated Filter Strip",
+    "page": "PDF p. 146 (Appendix figure list)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_depth_inches",
+    "old_value": 0.9,
+    "new_value": "unchanged",
+    "qualifier": "design",
+    "quote": "Ohio EPA determined that the WQV precipitation depth of 0.90 inches is the appropriate depth for sizing BMPs in order to achieve an estimated 80 percent reduction in total suspended solids (TSS) on an average annual basis",
+    "page": "PDF p. 114 (printed 1100-52), 1111.4",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "shwt_separation_inches",
+    "old_value": 48,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "4. The invert of the structure must be at least 4 feet above the seasonal high-water table and any impervious layer.",
+    "page": "PDF p. 141 (printed 1100-79), 1113.6",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_media_depth_min_inches",
+    "old_value": 30,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "A. Bioretention Planting Soil Layer: Provide 30 inches of bioretention planting soil.",
+    "page": "PDF p. 138 (printed 1100-76), 1113.5.3",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_ponding_depth_inches",
+    "old_value": 12,
+    "new_value": "unchanged",
+    "qualifier": "max",
+    "quote": "4. Limit the maximum depth to 12 inches measured from the final grade of the bioretention cell to the outlet riser pipe, raised catch basin, weir, or check dam.",
+    "page": "PDF p. 137 (printed 1100-75), 1113.5",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "ed_drain_time_hours",
+    "old_value": 48,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "Provide an outlet structure that fully drains the WQV in 48 hours or more.",
+    "page": "PDF p. 130 (printed 1100-68), 1113.3.1.1 (also PDF p. 133, printed 1100-71)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "length_to_width_ratio",
+    "old_value": 3,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "3. Use a length to width ratio of at least 3:1 to prevent short-circuiting.",
+    "page": "PDF p. 134 (printed 1100-72), 1113.4 Retention Basin",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wetland_detention_hours",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "Size the wetland to provide storage for the WQV for a time frame of at least 24 hours, above the permanent pool, while providing a bypass or overflow for larger design check discharge.",
+    "page": "PDF p. 143 (printed 1100-81), 1113.7",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_basis",
+    "old_value": "rainfall",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "P = Precipitation (0.90 inches)",
+    "page": "PDF p. 114 (printed 1100-52)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms (2, 5, 10, 25, 50, 100, 500 yr)",
+    "old_value": [
+     2,
+     5,
+     10,
+     25,
+     50,
+     100,
+     500
+    ],
+    "new_value": "unchanged",
+    "qualifier": "same AEP table",
+    "quote": "AEP Recurrence Interval 50% 20% 10% 4% 2% 1% 0.2% 2 year 5 year 10 year 25 year 50 year 100 year 500 year",
+    "page": "PDF p. 33 (printed 1000-11)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "bioretention",
+     "constructed_wetland",
+     "extended_detention",
+     "infiltration_basin",
+     "infiltration_trench",
+     "manufactured_treatment",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "1113 sections unchanged",
+    "quote": "1113.7 Constructed Wetlands",
+    "page": "PDF p. 143 (printed 1100-81)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "phoenix-az": {
+  "slug": "phoenix-az",
+  "new_title": "City of Phoenix Storm Water Policies and Standards, 3rd Edition (with revision memos 2019-2025)",
+  "new_edition": "3rd Edition, December 2013; revision memos 11-21-2019 (basin access), 05-14-2021 (6.8.3 First Flush), 04-04-2022 (headwalls), 07-03-2023 (4.5.6 Post-Construction Program), 08-07-2025 (3.5.3.4 Lot Grading)",
+  "new_date": "2013-12",
+  "pdf_url": "https://www.phoenix.gov/content/dam/phoenix/streetssite/documents/107171.pdf",
+  "landing_url": "https://www.phoenix.gov/administration/departments/city-engineer/floodplain-management.html",
+  "note": "Atlas pdf_url (swpolicy.pdf) serves the 2nd Edition (April 2011). Values reread against the 3rd Edition and the revision memos linked on the Floodplain Management page. The 2019, 2021 and 2023 memos are scanned images (no text layer); quotes from the 05-14-2021 First Flush memo were transcribed from the page image (WORK/pdfs-extra/batch2/phoenix-az__rev-ff.pdf), so check before publishing. Revision memo URLs: https://www.phoenix.gov/content/dam/phoenix/cityengineersite/documents/Revision%20(first%20flush)%20to%20SW%20Policies%20and%20Standards_051421.pdf (and siblings on the landing page).",
+  "values": [
+   {
+    "field": "design_parameters.wqv_depth_inches",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "design",
+    "quote": "This minimum standard is “First Flush”, and consists of retaining or treating the first 0.5 inch of direct runoff from a storm event.",
+    "page": "PDF p. 113 (printed 87), Section 6.8.3 First Flush",
+    "note": "Re-stated unchanged in the 05-14-2021 revision memo (6.8.3 First Flush, PDF p. 1, image): 'P = first 0.5 inch of direct runoff'. The memo only changes the first flush treatment discharge rate: QFF = CIA with C = 1.00 and I = 0.25 inches/hour (3rd Edition text used I = 0.5 inches/hour divided by time of concentration, PDF p. 114).",
+    "paper_field": true,
+    "in_paper": false
+   },
+   {
+    "field": "design_parameters.wqv_basis",
+    "old_value": "runoff",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "P = first 0.5 inch of direct runoff",
+    "page": "PDF p. 113 (printed 87)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_parameters.max_drawdown_hours",
+    "old_value": 36,
+    "new_value": "unchanged",
+    "qualifier": "max",
+    "quote": "The design of all storm water storage facilities shall be such that the stored runoff shall be emptied completely from the facility within 36 hours after the runoff event has ended by infiltration, controlled bleed-off, dry well or discharge pump to an approved facility.",
+    "page": "PDF p. 116 (printed 90), Section 6.8.10 Basin Drain Time",
+    "note": "Bleed-off pipes: drain the 100-year storage volume 'within 36 hours, but not less than 24 hours' (same page). No revision memo touches 6.8.10.",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_parameters.swale_bottom_width_inches",
+    "old_value": 48,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "For maintenance purposes, ditches shall be trapezoidal and minimum bottom widths shall be four feet for ditches adjacent and parallel to streets or access roads.",
+    "page": "PDF p. 111 (printed 85), Section 6.6.19 Ditches and Swales",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "2; 10; 100",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Post-development peak discharges shall not exceed pre-development peak discharges for the 2-, 10-, and 100-year storm events.",
+    "page": "PDF p. 113 (printed 87), Section 6.8.3",
+    "note": "Table 6.2.1 Rainfall Criteria (PDF p. 82, printed 56): street storm drains 2-year, 6-hour; storage facilities 100-year, 2-hour. Same sentence in the 2021 memo.",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Retain the 100-year, 2-hour storm on site; when retention is waived, meet First Flush by retaining or treating the first 0.5 inch of direct runoff (VF...",
+    "new_value": "unchanged (first flush treatment discharge rate revised 2021 to QFF = CIA, I = 0.25 in/hr)",
+    "qualifier": null,
+    "quote": "Normally, this minimum level of control is met by following the City retention requirement to capture the 100-year, 2-hour storm.",
+    "page": "PDF p. 113 (printed 87), Section 6.8.3; 2021 memo PDF p. 1",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": "Rational Method; HEC-1; NRCS Type II distribution; Maricopa County Drainage Design Manual procedures",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "For contributing drainage areas greater than 160 acres, and for channel routing and detention storm water storage facilities design, the HEC-1 methodology described in the FCDMC Drainage Design Manual (Hydrology) shall be used.",
+    "page": "PDF p. 83 (printed 57), Section 6.2.2",
+    "note": "References now read 'FCDMC Drainage Design Manual'. Hydrology policy: PDF p. 43 (printed 17), Section 3.3.1.",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.required_hydrologic_hydraulic_software",
+    "old_value": "Phoenix-DDMSW (Drainage Design Management System for Windows)",
+    "new_value": "FCDMC Drainage Design Management System for Windows (DDMSW), with Phoenix criteria being incorporated (no separate Phoenix-DDMSW)",
+    "qualifier": null,
+    "quote": "The City is working with FCDMC to incorporate Phoenix design criteria such as runoff coefficients and minimum time of concentration into the FCDMC Drainage Design Management System software for Windows (DDMSW) to facilitate drainage analysis, submittals, review and archival purposes.",
+    "page": "PDF p. 143 (printed 117), Chapter 8 Software",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "On-Lot Retention Basins; Detention Facilities; Sediment Basins; Dry Wells; Open Channels; Storm Drains; Erosion Control Measures",
+    "new_value": "unchanged (3rd Edition adds GI/LID as landscape techniques; 2023 memo lists post-construction controls incl. green stormwater infrastructure and permeable pavement)",
+    "qualifier": null,
+    "quote": "Sedimentation basins as required per Section 6.10 shall be located at the upstream (inlet) end of storm water storage facilities.",
+    "page": "PDF p. 115 (printed 89), Section 6.8.6",
+    "note": "07-03-2023 memo 4.5.6 (image): controls 'include features such as retention/detention basins, drywells, green stormwater infrastructure, permeable pavement, catch basins with inserts, and stormwater pretreatment devices.'",
     "paper_field": false,
     "in_paper": false
    }
@@ -405,6 +1387,69 @@
    }
   ]
  },
+ "sacramento-ca": {
+  "slug": "sacramento-ca",
+  "new_title": "Onsite Design Manual for Onsite Drainage, Sewer, Water, Stormwater Quality and Erosion and Sediment Control",
+  "new_edition": "September 1, 2026 (Rev. 09/01/2026)",
+  "new_date": "2026-09-01",
+  "pdf_url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/development-standards/OnsiteDesignManual.pdf",
+  "landing_url": "https://www.cityofsacramento.gov/utilities/development-standards",
+  "values": [
+   {
+    "field": "design_parameters.max_drawdown_hours",
+    "old_value": 48,
+    "new_value": "unchanged",
+    "qualifier": "max",
+    "quote": "They shall only be allowed where a soil study (by a licensed geotechnical engineer in the state of California) has been provided and the soil is shown to allow a maximum draw down time of 48 hours.",
+    "page": "PDF p. 17 (printed 14), Section 3.10 Detention & Retention",
+    "note": "Applies to onsite retention ponds (sized for 1.5 times average yearly rainfall from impervious area).",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "10; 100",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "10 and 100-year event tailwater elevations and sources.",
+    "page": "PDF p. 7 (printed 4), drainage study requirements",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Stormwater quality post-construction requirements and LID design per Section 7. Detention volume for increased imperviousness sized using City basin-s...",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "4. Multiply the additional impervious area by the 100-year event storage required per acre.",
+    "page": "PDF p. 8 (printed 5), Section 3.1.1",
+    "note": "Section 7 (PDF p. 32, printed 29) still defers stormwater quality sizing to the latest Stormwater Quality Design Manual for the Sacramento Region (SQDM).",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": "Rational Method (static analysis); Dynamic analysis option for drainage studies; Mitigate increased imperviousness with 100-year storage volume; ...",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Projects required to provide calculations sizing the onsite drainage system pipes (see Section 3.6), not performing a dynamic analysis, shall use the rational method as specified below; only a 10-year event storm analysis is required.",
+    "page": "PDF p. 8 (printed 5), Section 3.1.2",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "Detention; Retention; Low Impact Development (LID) design features; Surface stormwater quality features",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "3.10 Detention & Retention",
+    "page": "PDF p. 2 (table of contents); LID list at PDF p. 33 (printed 30), Section 7.2",
+    "note": "Section 7.2: 'required to implement LID features, such as: Compost-Amended Soil, Bioretention planters, Disconnected roof drains, ...'",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
  "seattle-wa": {
   "slug": "seattle-wa",
   "new_title": "Stormwater Manual, Directors' Rule 03-2026/DWW-200 (2026 Seattle Stormwater Manual)",
@@ -464,6 +1509,103 @@
     "qualifier": null,
     "quote": "Soil amendment can also be used to help achieve on-site stormwater management, flow control, and water quality treatment standards.",
     "page": "PDF p. 353 (printed 5-2, Vol. 3 Ch. 5)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "st-louis-mo": {
+  "slug": "st-louis-mo",
+  "new_title": "MSD 2027 Final Rules and Regulations and Engineering Design Requirements for Sanitary Sewage and Stormwater Drainage Facilities",
+  "new_edition": "2027 (effective for plans submitted on/after January 1, 2027)",
+  "new_date": "2027-01-01",
+  "pdf_url": null,
+  "landing_url": "https://msdprojectclear.org/doing-business/development-review/rules-regulations-design-requirements/",
+  "note": "blocked: the 2027 Final Rules (COMPLETE DOCUMENT) is only linked as a Laserfiche WebLink viewer (https://portal.laserfiche.com/Portal/DocView.aspx?id=9683628&repo=r-a96260ce). Plain curl hit a 50-redirect loop; the viewer page is a JavaScript app and ElectronicFile.aspx?docid=9683628 returned HTTP 403. Needs a browser (export to PDF from the viewer). Also the Atlas record cites a different document (Site Design Guidance / Maryland SWM Manual, no pdf_url), not the 2018 Rules, so rc-currency newer is a re-pointing rather than a later edition of the same document. Values to recheck once obtained: design_parameters.wqv_depth_inches 1.14 in (paper field, in_paper True), water_quality_volume_method (1.14 in rainfall; Maryland manual Ch. 3/5), design storms 2-yr and 100-yr 24-hour detention (TR-55), BMP categories. Related: MSD 2027 DRAFT redline (id=9591989) and Responses to Comments 10/15/2026 (id=9676505), same viewer.",
+  "values": []
+ },
+ "va-state": {
+  "slug": "va-state",
+  "new_title": "Virginia Stormwater Management Handbook, Version 1.2 (Guidance Memo GM24-2001 V1.2)",
+  "new_edition": "Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)",
+  "new_date": "2025-12-18",
+  "pdf_url": "https://townhall.virginia.gov/L/GetFile.cfm?File=C:\\TownHall\\docroot\\GuidanceDocs\\440\\GDoc_DEQ_7941_v1.pdf",
+  "landing_url": "https://townhall.virginia.gov/L/ViewGDoc.cfm?gdid=7941",
+  "note": "V1.2 (1656 PDF pages) is a complete handbook; the cited 2013 Chapter 8 'BMP Overview and Selection Criteria' (never adopted) and its selection matrices (Table 8.6) no longer exist. Chapter 8 of V1.2 now holds the post-construction BMP design specifications (P-BAS, P-CNV, P-FIL, P-SUP). A Version 1.3 is in public comment on Town Hall (forum 11/30/2026 to 12/30/2026), not final. Downloaded copy: WORK/pdfs-extra/batch2/va-state__new.pdf/.json.",
+  "values": [
+   {
+    "field": "design_parameters.design_infiltration_rate_in_per_hr",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "Infiltration practices have the greatest runoff reduction capability of any stormwater practice and are suitable for use in residential and other urban areas where measured soil permeability rates exceed 1/2 inch per hour.",
+    "page": "PDF p. 1089 (printed Chapter 8-250), P-FIL-04 Infiltration Practices 1.0 Definition",
+    "note": "Same sentence as 2013 Ch. 8 (now '1/2 inch'). Also P-FIL-04 5.1: 'A field-verified minimum infiltration rate of at least 1/2 inch per hour is needed for the practice to work.' (PDF p. 1103, printed 8-264). Note the 0.5 in/hr is a minimum MEASURED rate; the design rate is 50% of measured (Table P-FIL-04-1, PDF p. 1090).",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_parameters.permanent_pool_depth_inches",
+    "old_value": 48,
+    "new_value": null,
+    "qualifier": "max",
+    "quote": null,
+    "page": null,
+    "note": "The 2013 selection-matrix item 'max. normal pool depth of 4 feet' is not in V1.2. Wet pond spec P-BAS-02 gives no general maximum permanent pool depth; it requires benches where 'pool areas greater than 4 feet deep' (PDF p. 897), and in karst 'Maximum temporary or permanent water elevations within the basin do not exceed 6 feet.' (PDF p. 888).",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_parameters.ed_drain_time_hours",
+    "old_value": 48,
+    "new_value": "24 (Level 1) / 36 (Level 2) ED pond Tv drawdown",
+    "qualifier": "design",
+    "quote": "Methods for calculating the required orifice size for achieving the target drawdown of the Tv for the Level 1 (24 hours) and Level 2 (36 hours) design are provided in Appendix A.",
+    "page": "PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2)",
+    "note": "The 2013 '> 48 hrs for max bacteria die-off' statement is gone (no 'bacteria die-off' anywhere in V1.2). Table P-BAS-03-5 (PDF p. 912, printed 8-73): 'Average Tv Drawdown Time = 24 hours' (Level 1) / '= 36 hours' (Level 2). Only remaining 48-hour ED is the Safe Harbor option: '48-hour Extended Detention of the water quality volume (WQv)' (PDF p. 166, printed Chapter 5-35). Paper value 48 (min) has no direct V1.2 source.",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_parameters.wetland_detention_hours",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "Pond/Wetland Combination: ED for 50% of Tv (24 hr)3 per cell",
+    "page": "PDF p. 863 (printed Chapter 8-24), P-BAS-01 Constructed Wetlands design table",
+    "note": "Old wording was a goal ('hold the flows for at least 24 hours'); V1.2 gives a 24-hour ED for 50% of Tv in wetland/pond-wetland designs. Not identical in meaning; qualifier might better be 'design'.",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Treatment Volume (Tv) from impervious surfaces sized to at least the first 1 inch of rainfall ...",
+    "new_value": "unchanged (Tv = (1.0)(Rv)(A)/12 for Level 1, 1.5 x for Level 2 designs)",
+    "qualifier": null,
+    "quote": "While the ponding depths for the more frequent Tv storm (1 inch of rainfall) and channel protection storm (1-year event) are limited in order to avoid adverse impacts to the planting pallet, the overflow for the less frequent 10- and 100-year storms should likewise be carefully designed to minimize the depth of ponding.",
+    "page": "PDF p. 872 (printed Chapter 8-33), P-BAS-01",
+    "note": "Wet pond Table P-BAS-02-8 (PDF p. 894): 'Tv = [(1.0)(Rv)(A)/12]' (Level 1), 'Tv = [1.5 (Rv) (A) /12]' (Level 2).",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "1; 100",
+    "new_value": "1; 10; 100 (1-yr channel protection, 10-yr flood/sheet flow, 100-yr pass/floodplain)",
+    "qualifier": null,
+    "quote": "When stormwater from a development is discharged to a natural stormwater conveyance system, the maximum allowable peak flowrate from the 1-year, 24-hour storm following the LDA must be calculated either using the Energy Balance method or another methodology demonstrated by the VESMP authority to achieve equivalent results and approved by the VDEQ.",
+    "page": "PDF p. 169 (printed Chapter 5-38)",
+    "note": "10-year: sheet flow 'no increase in the 10-year, 24-hour storm post- development runoff volume and velocity' (PDF p. 166, printed 5-35); 10- and 100-year overflow design (PDF p. 872). Safe Harbor also references 1-, 2-, 5- and 10-year storms (PDF p. 166).",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "Runoff volume reduction (...); Swales or open channels (...); Filtering systems (...); Infiltration practices (...); Basins (...); MTDs ...; Treatment trains",
+    "new_value": "Reorganized: Basins (P-BAS: constructed wetlands, wet pond, ED pond, rainwater harvesting); Conveyance (P-CNV: grass channels, dry swales, wet swales, regenerative stormwater conveyance); Filtration and Infiltration (P-FIL: disconnection, ... infiltration, permeable pavement, bioretention etc.); Support Components (P-SUP)",
+    "qualifier": null,
+    "quote": "P-BAS – Basins; P-CNV – Conveyance; P-FIL – Filtration and Infiltration; and P-SUP – Support Components.",
+    "page": "PDF p. 848 (printed Chapter 8-9), Sections 8.2.2-8.3",
     "paper_field": false,
     "in_paper": false
    }

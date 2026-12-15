@@ -1,4 +1,145 @@
 {
+ "al-aldot-drainage": {
+  "slug": "al-aldot-drainage",
+  "new_title": "ALDOT Hydraulic Manual, Version 1.0",
+  "new_edition": "Version 1.0 (final; PDF created 2022-04-06)",
+  "new_date": "2022-04",
+  "pdf_url": "https://www.dot.state.al.us/publications/Design/pdf/HydraulicManual.pdf",
+  "landing_url": "https://www.dot.state.al.us/publications/Design/HydraulicResources.html",
+  "note": "475-page final. All three design storms and the culvert software carry over (pages shift by +1 to +3). Fixes: drop HEC-RAS from peak_flow_calculation_method; add USGS regression equations; practice_mentions over-reach (only swale/detention pond in final). Final Ch. 9 is shorter than the 2018 draft: the old draft's BMP safety text (fencing >24 in for >48 h, clear-zone <2 ft, K<1e-4 cm/s infeasibility) was not found in the final. Downloaded to WORK/pdfs-extra/batch2/al-aldot-drainage__new.pdf/.json.",
+  "values": [
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": [
+     10,
+     50,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": "10-yr lateral storm drains/driveway pipes, 50-yr median storm drains, 100-yr abutment riprap; final also uses 25-yr culvert minimum and the 95th-percentile rain event for post-development",
+    "quote": "Lateral longitudinal pipes for storm drains shall be designed to accommodate the 10- year frequency storm. Median storm drains shall be designed for a 50-year frequency.",
+    "page": "PDF p. 164 (printed 7-2)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": null,
+    "new_value": "95th percentile rainfall event (statewide isohyetal map); runoff volume via volumetric runoff coefficient and modified NRCS curve number",
+    "qualifier": "record null in both editions (the 2018 draft also had the 95th-percentile policy); candidate addition, not a change",
+    "quote": "In turn, for stormwater runoff calculation, the design storm to be used in the analysis will be the 95th percentile rainfall event.",
+    "page": "PDF p. 258 (printed 9-2)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": [
+     "Rational Method",
+     "NRCS / SCS Curve Number (TR-55)",
+     "HEC-RAS"
+    ],
+    "new_value": [
+     "Rational Method",
+     "NRCS TR-55 (calibrated to USGS regression equations)",
+     "USGS regression equations",
+     "Small storm hydrology (95th pct, modified CN) for post-construction"
+    ],
+    "qualifier": "HEC-RAS is a hydraulic (water-surface profile) program, not a peak-flow method; it belongs only in software",
+    "quote": "Table 4.1 Typical Applications of Acceptable Hydrologic Methods Application Hydrologic Methods Rational Method NRCS TR-55 Method* USGS Equations Small Storm Hydrology Post Construction X Channel Protection X X Overbank Flood Protection X X Extreme Flood Protection X X Storage Facilities X Outlet Control Structures X X X Gutter Spread X Storm Drain Pipes X Culverts X X X Bridges X X Small Channels X X X Natural Channels X X Energy Dissipation X X X *NRCS TR-55 method shall be calibrated to USGS regression equations when used.",
+    "page": "PDF p. 60 (printed 4-1)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.required_hydrologic_hydraulic_software",
+    "old_value": [
+     "HEC-RAS",
+     "HY-8"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "culverts: HY-8, WSPRO or HEC-RAS culvert module are the only programs allowed (WSPRO could be added); post-dev models listed as acceptable: HEC-1, HEC-HMS, SWMM, WinTR-20, WinTR-55",
+    "quote": "HY-8, WSPRO and the HEC-RAS culvert module are the only computer programs allowed for the hydraulic analysis of a culvert.",
+    "page": "PDF p. 202 (printed 8-3)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": [],
+    "new_value": "unchanged (empty)",
+    "qualifier": "final Ch. 9 only names infiltration swale (LID/GI) and detention pond as examples",
+    "quote": "Low- Impact Development (LID) and Green Infrastructure (GI) BMPs that utilize natural materials and processes (e.g., infiltration swale) should be considered whenever possible, in deference to the policy stated in Section 9.2, but non-LID/GI BMPs (e.g., detention pond) may be employed as warranted.",
+    "page": "PDF p. 286 (printed 9-30)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[10]",
+    "old_value": {
+     "years": 10,
+     "purposes": [
+      "conveyance"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "driveway pipe culverts; quote moved to PDF p. 203 (was 200)",
+    "quote": "Driveway pipe culverts: All driveway pipe culverts (side drain pipes) shall be designed for the 10-year frequency storm.",
+    "page": "PDF p. 203 (printed 8-4)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[50]",
+    "old_value": {
+     "years": 50,
+     "purposes": [
+      "conveyance"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "median storm drains; now PDF p. 164 (was 161)",
+    "quote": "Median storm drains shall be designed for a 50-year frequency.",
+    "page": "PDF p. 164 (printed 7-2)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[100]",
+    "old_value": {
+     "years": 100,
+     "purposes": [
+      "flood"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "bridge abutment riprap (HEC-23) - scour design, not a stormwater flood criterion; now PDF p. 312 (was 311)",
+    "quote": "The 100-year flood should be used for this design.",
+    "page": "PDF p. 312 (printed 11-6)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.practice_mentions",
+    "old_value": [
+     "constructed_wetland",
+     "extended_detention",
+     "permeable_pavement",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": [
+     "swale"
+    ],
+    "qualifier": "final manual mentions infiltration swale and detention pond; 'extended detention' (old: acronym list only), 'permeable pavement' (old: impervious-area definition) and wet pond are absent; 'constructed wetland' only as a reference title in Ch. 10",
+    "quote": "(e.g., infiltration swale) should be considered whenever possible, in deference to the policy stated in Section 9.2, but non-LID/GI BMPs (e.g., detention pond)",
+    "page": "PDF p. 286 (printed 9-30)",
+    "paper_field": false
+   }
+  ]
+ },
+ "austin-tx-ecm": {
+  "slug": "austin-tx-ecm",
+  "new_title": "City of Austin Environmental Criteria Manual, current Municode codification",
+  "new_edition": "current codification (post-2018 amendments incl. Oct. 27, 2022 GSI ordinance and Mar. 27, 2025 ordinance); exact version date not verified",
+  "new_date": null,
+  "pdf_url": null,
+  "landing_url": "https://library.municode.com/tx/austin/codes/environmental_criteria_manual",
+  "note": "blocked: the newer edition exists only as the Municode online codification (no PDF). rc-currency already records Municode as bot-checked, and a scripted fetch here was refused, so it was not retried. Main session should read ECM 1.3/1.5.3/1.6.7/1.6.9 and 1.7.1 in a browser. Record values to re-check: design_storm_return_periods_years [100] (ECM 1.7.1 floodplain modification intro); approved_bmp_categories (vegetative filter strips, rain gardens, biofiltration ponds, irrigation, infiltration, sedimentation/filtration ponds, SOS ponds; ECM 1.5.3 H); design_storms 100-yr flood; practice_mentions bioretention, infiltration_basin, permeable_pavement, sand_filter, wet_pond. Also note the record's source PDF is a 29-page 2018 amending rule (R161-18.05), not the full ECM, so after re-reading, page cites should become ECM section numbers.",
+  "values": []
+ },
  "charlotte-nc": {
   "slug": "charlotte-nc",
   "new_title": "Charlotte-Mecklenburg Stormwater Design Manual (Hydrology, Channels, Closed Pipe Systems, Culverts, Energy Dissipators)",
@@ -246,6 +387,185 @@
    }
   ]
  },
+ "fargo-nd": {
+  "slug": "fargo-nd",
+  "new_title": "City of Fargo Policy on Stormwater Discharge and Treatment Requirements, April 2023 Update",
+  "new_edition": "April 2023 Update",
+  "new_date": "2023-04",
+  "pdf_url": "https://download.fargond.gov/0/stormwater_policy_april_2023.pdf",
+  "landing_url": "https://download.fargond.gov/",
+  "note": "All record values carry over. Changes: appendix letters (release rates now App. C/D, WQ App. E, ponds App. F); new re-development release-rate table (App. D); HydroCAD-or-equal now explicit (software field was empty). Record leaves max_drawdown_hours / ed_drain_time_hours null although App. E (p. 15) states ED Vwqed drawdown 'minimum of 24 hours and not more than 72 hours' and wet pond Vwq drawdown 'minimum of 12 hours' - candidate additions (paper fields).",
+  "values": [
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": [
+     2,
+     10,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": "2-, 10-, 100-yr 24-hr modeling; Appendix G (new) also notes City street sewers designed for 2-yr (local) and 5-yr (arterial)",
+    "quote": "Drainage and pond modeling shall include 2-, 10-, and 100-year, 24-hour rainfall events as part of the analysis.",
+    "page": "PDF p. 17 (printed 17)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Sites >3 acres: max discharge 1 cfs/acre; 1-3 acre sites per table. ... wet detention Vwq = 1800 cu-ft per impervious acre; extended detention Vwqed = 1800 cu-ft; infiltration Vwq = 0.5 inches from impervious; manufactured devices treat first 0.5 inches from impervious.",
+    "new_value": "unchanged (WQ criteria now Appendix E, taken from NDR04-0000 MS4 permit dated April 1, 2021; release-rate tables now Appendix C (new/undeveloped) and Appendix D (re-development, 1 cfs/ac at >=8 ac, table for 1-8 ac))",
+    "qualifier": "release-rate part has a new re-development table (Appendix D) not in the record text",
+    "quote": "Wet Detention Ponds Water Quality Volume (Vwq) = 1800 ft3 per impervious acre draining to the pond. The drawdown time for the Vwq should be a minimum of 12 hours. Dry Detention Ponds (w/Extended Detention) Extended Detention / Water Quality Volume (Vwqed) = 1800 ft3 per impervious acre draining to pond. The drawdown time for the Vwqed should be a minimum of 24 hours and not more than 72 hours. Infiltration Water Quality Volume (Vwq) = 0.5 inches from impervious area. The volume captured in rain gardens, or passed through bio filters with under drains, would be grouped with infiltration for water quality treatment. Flow-Through Treatment Devices Size devices to treat the first 0.5 inches of runoff from impervious area. Redevelopment / Retrofit Incorporate water quality criteria by reducing impervious surface area and implementing controls to treat the first 0.5 inches of runoff from impervious areas.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": [
+     "NOAA Atlas 14 (Fargo) for 2-/10-/100-year storms",
+     "Allowable release rate tables (Appendix B)",
+     "Detention/retention pond design (Appendix D)"
+    ],
+    "new_value": [
+     "NOAA Atlas 14 for 2-/10-/100-year 24-hr storms",
+     "Allowable release rate tables (Appendix C new development; Appendix D re-development)",
+     "Detention/retention pond design (Appendix F)"
+    ],
+    "qualifier": "appendix letters changed in 2023 edition",
+    "quote": "Minimum pond design shall be for a 100-year storm event based upon the most recent NOAA Atlas 14 Point Precipitation Frequency Estimates data, and shall include one (1) foot freeboard.",
+    "page": "PDF p. 17 (printed 17)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.required_hydrologic_hydraulic_software",
+    "old_value": [],
+    "new_value": [
+     "HydroCAD (or equal commercially available software with similar reporting)"
+    ],
+    "qualifier": "required for pond design modeling (Appendix F)",
+    "quote": "All design modeling shall be done using HydroCAD or equal commercially available modeling software that produces similar model reporting as HydroCAD.",
+    "page": "PDF p. 17 (printed 17)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": [
+     "Wet detention ponds",
+     "Extended detention",
+     "Infiltration",
+     "Manufactured treatment devices",
+     "Regional or on-site detention/retention"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "Appendix E table; regional/on-site per Appendix A item 6",
+    "quote": "Wet Detention Ponds Water Quality Volume (Vwq) = 1800 ft3 per impervious acre draining to the pond. The drawdown time for the Vwq should be a minimum of 12 hours. Dry Detention Ponds (w/Extended Detention) Extended Detention / Water Quality Volume (Vwqed) = 1800 ft3 per impervious acre draining to pond. The drawdown time for the Vwqed should be a minimum of 24 hours and not more than 72 hours. Infiltration Water Quality Volume (Vwq) = 0.5 inches from impervious area. The volume captured in rain gardens, or passed through bio filters with under drains, would be grouped with infiltration for water quality treatment. Flow-Through Treatment Devices Size devices to treat the first 0.5 inches of runoff from impervious area. Redevelopment / Retrofit Incorporate water quality criteria by reducing impervious surface area and implementing controls to treat the first 0.5 inches of runoff from impervious areas.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.wqv_depth_inches",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "design; infiltration Vwq = 0.5 in from impervious area; flow-through devices treat first 0.5 in of runoff (wet/ED ponds use 1800 ft3 per impervious acre instead)",
+    "quote": "Infiltration Water Quality Volume (Vwq) = 0.5 inches from impervious area.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": true
+   },
+   {
+    "field": "design_parameters.design_storms[2]",
+    "old_value": {
+     "years": 2,
+     "purposes": [
+      "other"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "2-yr modeling and outlet max water elevation",
+    "quote": "2. Model calculations for the post-development 2-, 10-, and 100-year storm events as identified under the most current NOAA Atlas precipitation data for Fargo.",
+    "page": "PDF p. 6 (printed 6)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[10]",
+    "old_value": {
+     "years": 10,
+     "purposes": [
+      "conveyance"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "ditch minimum conveyance; quote wording changed slightly ('primary surface water collector'); now Appendix F p. 19 (was p. 12)",
+    "quote": "When ditches serve as a primary surface water collector in the upper part of a drainage basin, they shall be designed per NDCC 89-14-01 except that as a minimum, shall convey the 10-year storm event without ponding in the roadway or adjacent private property.",
+    "page": "PDF p. 19 (printed 19)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[100]",
+    "old_value": {
+     "years": 100,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "100-yr minimum pond design; 100-yr allowable release rate in storm system table; quote moved to p. 6 (was p. 4)",
+    "quote": "2. Model calculations for the post-development 2-, 10-, and 100-year storm events as identified under the most current NOAA Atlas precipitation data for Fargo.",
+    "page": "PDF p. 6 (printed 6)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.value_qualifiers.wqv_depth_inches",
+    "old_value": "design",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Infiltration Water Quality Volume (Vwq) = 0.5 inches from impervious area.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": true
+   },
+   {
+    "field": "design_parameters.wqv_basis",
+    "old_value": "runoff",
+    "new_value": "unchanged",
+    "qualifier": "flow-through devices: 'first 0.5 inches of runoff from impervious area'",
+    "quote": "Flow-Through Treatment Devices Size devices to treat the first 0.5 inches of runoff from impervious area.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.practice_mentions",
+    "old_value": [
+     "bioretention",
+     "extended_detention",
+     "infiltration_basin",
+     "manufactured_treatment",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "rain gardens/bio filters, grassy swales, ED ponds, wet ponds, flow-through devices all still named",
+    "quote": "The volume captured in rain gardens, or passed through bio filters with under drains, would be grouped with infiltration for water quality treatment.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.ed_drain_time_hours",
+    "old_value": null,
+    "new_value": 24,
+    "qualifier": "min (24 h min, 72 h max) for dry ED pond Vwqed; record field is null in both editions - candidate addition",
+    "quote": "The drawdown time for the Vwqed should be a minimum of 24 hours and not more than 72 hours.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": true
+   },
+   {
+    "field": "design_parameters.max_drawdown_hours",
+    "old_value": null,
+    "new_value": 72,
+    "qualifier": "max, dry ED pond Vwqed drawdown; record field is null - candidate addition",
+    "quote": "The drawdown time for the Vwqed should be a minimum of 24 hours and not more than 72 hours.",
+    "page": "PDF p. 15 (printed 15)",
+    "paper_field": true
+   }
+  ]
+ },
  "fl-fsesci-tier1": {
   "slug": "fl-fsesci-tier1",
   "new_title": "Florida Stormwater Erosion and Sedimentation Control Inspectors Manual (FSESCI Tier I Manual)",
@@ -421,6 +741,463 @@
    }
   ]
  },
+ "lacey-wa": {
+  "slug": "lacey-wa",
+  "new_title": "City of Lacey 2022 Stormwater Design Manual",
+  "new_edition": "2022 (June 2022)",
+  "new_date": "2022-06",
+  "pdf_url": "https://cityoflacey.org/wp-content/uploads/sites/3/2022/09/Lacey_2022_SDM_Complete-with-TOC.pdf",
+  "landing_url": "https://cityoflacey.org/resource_library/2022-stormwater-design-manual/",
+  "note": "2022 manual is the complete manual (986 pp) vs. the 2010 Ch. 1-5 excerpt. Changes: green roof media min 3 -> 4 in; WQ volume definition drops '24-hour' and Thurston County WWHM enhancements; TR-55 dropped from methods; 5-yr storm not used. Paper-field readings the record lacks are given as extra rows (old_value null): bioretention soil min 18 in, infiltration SHWT separation 5 ft.",
+  "values": [
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": [
+     2,
+     5,
+     10,
+     25,
+     50,
+     100
+    ],
+    "new_value": [
+     2,
+     10,
+     25,
+     50,
+     100
+    ],
+    "qualifier": "5-yr: no design use found in 2022 manual (only '5-year TOT zone' for wells); 2/10/25/50/100 still used",
+    "quote": "Conveyance systems shall be designed, at a minimum, to convey the 25-year storm event under fully developed conditions.",
+    "page": "PDF p. 400 (printed 6-6)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Water Quality Design Storm Volume is the 91st percentile, 24-hour runoff volume calculated using WWHM with Thurston County enhancements ...; downstream of detention, use the full 2-year release rate ...",
+    "new_value": "WQ design volume = simulated daily volume that is the upper limit of daily volumes accounting for 91 percent of the entire runoff volume over a multi-decade record (approved continuous model, e.g., WWHM); WQ design flow = rate at or below which 91% of runoff volume is treated (preceding detention) or full 2-year release rate (downstream of detention)",
+    "qualifier": "'Thurston County enhancements' and '24-hour' wording dropped (Ecology 2019 SWMMWW basis)",
+    "quote": "Water Quality Design Volume Using an approved continuous simulation model (e.g., the Western Washington Hydrology Model [WWHM]), the water quality design volume shall be the simulated daily volume that represents the upper limit of the range of daily volumes that accounts for 91 percent of the entire runoff volume over a multi-decade period of record. Water Quality Design Flow Rate Downstream of Detention BMPs: The water quality design flow rate shall be the full 2-year release rate from the detention BMP.",
+    "page": "PDF p. 724 (printed 8-24)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": [
+     "WWHM continuous simulation (default; Thurston County enhancements)",
+     "Calibrated continuous simulation based on EPA HSPF (prior City approval; large/complicated sites)",
+     "SBUH",
+     "NRCS TR-55",
+     "Rational Method (when no hydrologic analysis is otherwise required)"
+    ],
+    "new_value": [
+     "Continuous simulation: HSPF-based (WWHM or approved equivalent) for flow control and treatment BMPs",
+     "SBUH (preferred) or SCSUH single-event for conveyance only",
+     "Rational Method for conveyance on sites <=25 acres with tc <100 min",
+     "Basin-specific HSPF calibration may be required for >320 acres"
+    ],
+    "qualifier": "TR-55 no longer listed as a method (Table 6.1 lists SCSUH/SBUH and Rational); Rational limits changed",
+    "quote": "If the engineer decides to use a single event runoff model for conveyance design, the preferred method is the SBUH method, or the SCSUH method as a second choice. The rational method may be used for conveyance sizing on sites of 25 acres or less that have a time of concentration of less than 100 minutes.",
+    "page": "PDF p. 397 (printed 6-3)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.required_hydrologic_hydraulic_software",
+    "old_value": [
+     "WWHM with Thurston County enhancements / WWHM3",
+     "EPA HSPF (calibrated continuous model; prior approval)"
+    ],
+    "new_value": [
+     "WWHM (2012 or newest version) or other HSPF-based approved continuous model; other models need prior City concurrence"
+    ],
+    "qualifier": "WWHM3/Thurston enhancements no longer named",
+    "quote": "For the purpose of designing flow control BMPs, a calibrated continuous simulation model based on the HSPF or an approved equivalent model (e.g., Western Washington Hydrology Model [WWHM]) must be used.",
+    "page": "PDF p. 395 (printed 6-1)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "13 categories (construction ESC, conveyance, LID, roof downspout, bioretention/permeable/vegetated roofs, detention, infiltration, pre-treatment, biofiltration, wet pool, media filtration, oil control, source control)",
+    "new_value": "unchanged (same categories, reorganized on Ecology 2019 model: Ch. 5 construction, Ch. 7 flow control/LID, Ch. 8 runoff treatment incl. wet pool, biofiltration, oil-water separators)",
+    "qualifier": null,
+    "quote": "Wet pool BMPs include wet ponds, wet vaults, and constructed stormwater wetlands.",
+    "page": "PDF p. 702 (printed 8-2)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.permanent_pool_depth_inches",
+    "old_value": 36,
+    "new_value": 36,
+    "qualifier": "design; 2022 manual has no '3 ft permanent pool' checklist item. Stormwater treatment wetland sizing uses average water depth 3 ft; wet pond first cell min 4 ft (max 8 ft per cell) - if field means wet pond, value would be 48 min",
+    "quote": "Calculate the surface area of the stormwater treatment wetland by using the volume from Step 1 and dividing by the average water depth (use 3 feet).",
+    "page": "PDF p. 823 (printed 8-123)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.length_to_width_ratio",
+    "old_value": 3,
+    "new_value": "unchanged",
+    "qualifier": "min, wet pond flow path (single-cell ponds <=4,000 cf: at least 4:1, preferably 5:1)",
+    "quote": "The ratio of flow path length to width from the inlet to the outlet shall be at least 3:1.",
+    "page": "PDF p. 807 (printed 8-107)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.swale_bottom_width_inches",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "min; biofiltration swale bed width 2-10 ft (Table 8.11)",
+    "quote": "Bed width (bottom) (2–10 feet)",
+    "page": "PDF p. 775 (printed 8-75)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.green_roof_media_depth_inches",
+    "old_value": 3,
+    "new_value": 4,
+    "qualifier": "min (vegetated roof growth media); old 3 in came from WWHM3 '3-8 in' category",
+    "quote": "The growth media must be a minimum of 4 inches deep.",
+    "page": "PDF p. 588 (printed 7-136)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.value_qualifiers",
+    "old_value": {
+     "green_roof_media_depth_inches": "min",
+     "length_to_width_ratio": "min",
+     "permanent_pool_depth_inches": "design",
+     "swale_bottom_width_inches": "min"
+    },
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[2]",
+    "old_value": {
+     "years": 2,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "construction terrace; wording now 'shall have'",
+    "quote": "The terrace shall have enough capacity to handle the peak runoff expected from a 2-year, 24-hour design storm without overtopping.",
+    "page": "PDF p. 301 (printed 5-91)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[5]",
+    "old_value": {
+     "years": 5,
+     "purposes": [
+      "other"
+     ]
+    },
+    "new_value": null,
+    "qualifier": "no 5-year design event found in 2022 manual",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[10]",
+    "old_value": {
+     "years": 10,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "sediment pond principal spillway; wording changed from 'pre-developed 10-year peak flow (Q10)' to Type 1A 10-yr 24-hr storm for developed conditions",
+    "quote": "The diameter shall be the minimum necessary to pass the peak volumetric flow rate using a 15-minute time step from a Type 1A, 10-year, 24-hour frequency storm for the developed conditions.",
+    "page": "PDF p. 383 (printed 5-173)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[25]",
+    "old_value": {
+     "years": 25,
+     "purposes": [
+      "conveyance",
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "conveyance",
+    "quote": "Drains and culverts passing under public roads and arterial streets shall be designed to convey the 25-year storm event under fully developed conditions.",
+    "page": "PDF p. 401 (printed 6-7)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[50]",
+    "old_value": {
+     "years": 50,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "flow duration standard 50% of 2-yr to full 50-yr",
+    "quote": "Stormwater discharges shall match developed discharge durations to predeveloped durations for the range of predeveloped discharge rates from 50 percent of the 2-year recurrence interval peak flow up to the full 50-year peak flow.",
+    "page": "PDF p. 98 (printed 2-26)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[100]",
+    "old_value": {
+     "years": 100,
+     "purposes": [
+      "peak_control",
+      "flood",
+      "conveyance"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "sediment pond spillways; also 100-yr backwater analysis (p. 401)",
+    "quote": "These outlets must pass the peak runoff expected from the contributing drainage area for a 100-year recurrence interval storm.",
+    "page": "PDF p. 383 (printed 5-173)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.practice_mentions",
+    "old_value": [
+     "bioretention",
+     "constructed_wetland",
+     "extended_detention",
+     "green_roof",
+     "infiltration_basin",
+     "infiltration_trench",
+     "manufactured_treatment",
+     "permeable_pavement",
+     "sand_filter",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "all still covered (vegetated roofs, bioretention, permeable pavements, sand filters, wet ponds/wetlands, biofiltration swales)",
+    "quote": "rain gardens, permeable pavements, roof downspout controls, dispersion, post-construction soil quality and depth, minimal excavation foundations, vegetated roofs, and rainwater harvesting.",
+    "page": "PDF p. 49 (printed Glossary-21)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.bioretention_media_depth_min_inches",
+    "old_value": null,
+    "new_value": 18,
+    "qualifier": "min; record field null - candidate addition from 2022 manual",
+    "quote": "Minimum depth of treatment soil must be 18 inches",
+    "page": "PDF p. 518 (printed 7-66)",
+    "paper_field": true
+   },
+   {
+    "field": "design_parameters.shwt_separation_inches",
+    "old_value": null,
+    "new_value": 60,
+    "qualifier": "min, infiltration basins/trenches/galleries (down to 3 ft may be considered with groundwater mounding analysis); record field null - candidate addition",
+    "quote": "The base of all infiltration basins, trenches, or galleries shall be a minimum of 5 feet above seasonal high groundwater levels",
+    "page": "PDF p. 458 (printed 7-6)",
+    "paper_field": true
+   }
+  ]
+ },
+ "mckinney-tx": {
+  "slug": "mckinney-tx",
+  "new_title": "City of McKinney Engineering Design Manual, Edition 2-2 (Revision 7, Ordinance 2026-05-059)",
+  "new_edition": "Edition 2-2 (Revision 7)",
+  "new_date": "2026-05-05 (adopted)",
+  "pdf_url": "https://www.mckinneytexas.org/DocumentCenter/View/16490",
+  "landing_url": "https://www.mckinneytexas.org/1507/Engineering-Resources---Forms-Notes",
+  "note": "Downloaded with curl (428 pp.); cover 'Adopted: May 5, 2026 Edition 2-2'; Record of Revisions (PDF p. 3): '2-2 Revision 7 (Ordinance 2026-05-059) 05/05/2026'. The cited Rev 6 copy is no longer served (same DocumentCenter ID), so no side-by-side diff; but both old quotes (5-yr swale, 100-yr floodplain preservation) are found verbatim on the same PDF pages (101, 247) in Edition 2-2. Printed labels are section-page numbers from the page header (PDF p. 92 = 4-1). All record values carry over. All paper fields stay null: Section 8.4 lists approved BMPs but defers sizing (WQv, drawdown, media depth) to the NCTCOG iSWM Technical Manual. The old quote for design_storms[5] in the record was truncated mid-sentence; the full sentence is given here.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     5,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": "fully developed 5-year and 100-year flows",
+    "quote": "Plans shall indicate existing and proposed velocities for the fully developed 5-year and 100-year flows.",
+    "page": "PDF p. 94 (printed 4-3)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=5] (flood)",
+    "old_value": 5,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "When constructing a swale parallel to the main channel where the swale also ties to the main channel, the lowest elevation of excavated areas shall not be lower than one-third of the depth of the main channel, as measured down from the top of bank of the main channel, or the water surface elevation resulting from the 5-year flood, whichever is lower.",
+    "page": "PDF p. 101 (printed 4-10)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=100] (flood, conveyance)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "20. Preservation of the 100-year Floodplain - must meet the following: a. No disturbance or reclamation of the 100-year fully developed floodplain or FEMA floodplain, whichever is larger.",
+    "page": "PDF p. 247 (printed 8-9)",
+    "paper_field": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Section 4 Stormwater Design Requirements cover detention basins and fully developed 100-year criteria. Section 8 Environmental Design Requirements include Post Construction Stormwater Quality Plan permanent controls and reference iSWM Technical Manual structural control screening.",
+    "new_value": "unchanged",
+    "qualifier": "no numeric WQv; BMP count by disturbed area (Table 8-1) and iSWM design criteria",
+    "quote": "8.4.A. General Requirements – A Post Construction Stormwater Quality Plan (PCSQP) shall be prepared for all developments with plans that disturb a surface area of 1 acre or greater.",
+    "page": "PDF p. 244 (printed 8-6)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[0]",
+    "old_value": "Fully developed 100-year design storm / water surface elevation",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The goal of these facilities is to prevent flood and erosion damage to all public and private property from storms up to and including the fully developed 100-year storm.",
+    "page": "PDF p. 93 (printed 4-2)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[1]",
+    "old_value": "5-year and 100-year open-channel flows",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Plans shall indicate existing and proposed velocities for the fully developed 5-year and 100-year flows. Refer to Section 4.8 for open channel design requirements.",
+    "page": "PDF p. 94 (printed 4-3)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[2]",
+    "old_value": "Modified Rational Method detention pond design",
+    "new_value": "unchanged",
+    "qualifier": "detention pond sizing only",
+    "quote": "4. Modified Rational Method – The Modified Rational Method is used for detention pond sizing only. For further information refer to Section 4.10.",
+    "page": "PDF p. 113 (printed 4-22)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[3]",
+    "old_value": "iSWM Technical Manuals referenced for BMPs",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "This information can also be found in the current edition of NCTCOG iSWM™ Technical Manual for Site Development Controls for applicability and specific design information.",
+    "page": "PDF p. 245 (printed 8-7)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[0]",
+    "old_value": "Detention / retention facilities",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "7. Detention and Retention Facilities Plans – Detention and retention facilities are a means to mitigate the impacts of land use changes on downstream properties and drainage facilities.",
+    "page": "PDF p. 94 (printed 4-3)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[1]",
+    "old_value": "iSWM structural controls / BMPs",
+    "new_value": "unchanged",
+    "qualifier": "8.4.D lists 18 structural BMPs (bioretention, enhanced swales, organic filters, planter boxes, dry wells, infiltration/soakage trenches, stormwater ponds, green roofs, rain harvesting, wetlands, grass channels, dry/extended dry detention, filter strips, inlet baskets, hydrodynamic devices, proprietary systems) plus non-structural",
+    "quote": "Table 8-2 –Structural Control Screening Matrix (iSWM Technical Manual-Site Development Controls, April 2010, Rev9/2014)",
+    "page": "PDF p. 250 (printed 8-12)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[2]",
+    "old_value": "Post-construction stormwater quality permanent controls",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "8.4. Post Construction Stormwater Quality Plan – Permanent Controls",
+    "page": "PDF p. 244 (printed 8-6)",
+    "paper_field": false
+   }
+  ]
+ },
+ "mesa-az": {
+  "slug": "mesa-az",
+  "new_title": "City of Mesa Engineering & Design Standards (2025 Engineering & Design Standards / Engineering Procedure Manual)",
+  "new_edition": "2025 (cover and running header 'September 2025'; landing page says effective 8/7/25)",
+  "new_date": "2025-09 (effective 2025-08-07 per landing page)",
+  "pdf_url": "https://www.mesaaz.gov/files/assets/public/v/3/business-development/engineering/designstandards/engdesstands2025.pdf",
+  "landing_url": "https://www.mesaaz.gov/Business-Development/Engineering/Mesa-Design-Standards",
+  "note": "curl got HTTP 403; PDF obtained through WebFetch (raw bytes saved) and extracted to WORK/pdfs-extra/batch2/mesa-az__new.json (229 pp.). Printed page = PDF page - 5 in Chapter 8. The cited 2022 edition was not available locally for a side-by-side diff; every record value is still supported by the 2025 edition. The record leaves paper fields null, but the 2025 edition states values that could fill them: max_drawdown_hours = 36 ('806.20.3 Time Period: The required retention volume for a land development project shall be drained within a 36-hour period following a storm event.' PDF p. 149, printed 144; bleed-off lines 'complete within 36 hours but no sooner than 24 hours' PDF p. 151, printed 146); retention design storm 100-year, 2-hour with rainfall depth 2.2 in or NOAA Atlas 14 90% CI mean, whichever is greater ('806.4 Rainfall Depth: The rainfall depth corresponding to the 100-year, 2-hour storm is 2.2 inches, or the mean of the 90% confidence interval of the current NOAA Atlas 14 point precipitation frequency estimates, whichever is greater.' PDF p. 144, printed 139) - this is a flood-retention depth, not a WQV, so wqv_depth_inches should probably stay null; design_storm_return_periods_years (empty in record) could take 100 (2-hr retention) plus 2/5/10/25/50 frequencies from Table 8.1.",
+  "values": [
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Chapter 8 Storm Water Drainage & Retention: on-site stormwater management and retention basin requirements. LID landscape guidance in Section 1112. Mesa LID Toolkit referenced as guideline.",
+    "new_value": "unchanged",
+    "qualifier": "retention of the 100-yr, 2-hr storm (2/3 in Downtown Redevelopment Area)",
+    "quote": "806.3.1 Retention Volume: Citywide (including all areas within Mesa’s planning area) shall provide storm water retention for events up to and including the 100-year frequency, 2-hour duration storm event, except for areas within the Downtown Redevelopment Area, which are discussed in the next paragraph.",
+    "page": "PDF p. 144 (printed 139)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[0]",
+    "old_value": "On-site storm water management per Section 806",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Section 806 - On-Site Storm Water Management 806.1 This section discusses the requirements and provides the criteria for storm water management of the on-site portion of the proposed land development site, exclusive of public street right-of-way whether internal in the development or adjoining the project site.",
+    "page": "PDF p. 143 (printed 138)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[1]",
+    "old_value": "Street drainage and off-site storm water management per Section 807",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "807.1 This section discusses the requirements and provides the criteria for off-site drainage and the street portion of the proposed private land development site, including upstream flows, and drainage in any adjacent streets, public right-of-way",
+    "page": "PDF p. 154 (printed 149)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[2]",
+    "old_value": "Developed-condition runoff C coefficients by storm frequency (Table 8.1)",
+    "new_value": "unchanged",
+    "qualifier": "rational method; columns 2/5/10, 25, 50, 100-year",
+    "quote": "806.7 Runoff Coefficients: The City of Mesa uses the following runoff coefficients for the rational method: Table 8.1 - Developed Condition Runoff (C) Coefficients by Storm Frequency1",
+    "page": "PDF p. 144 (printed 139)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[3]",
+    "old_value": "Public and private retention basins (Sections 808–809)",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Section 808 - Public versus Private Retention Basins 808.1 The following types of developments shall utilize private retention basins to handle the storm water retention requirements:",
+    "page": "PDF p. 163 (printed 158)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[0]",
+    "old_value": "Retention basins",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Section 809 - Public Retention Basins In addition to complying with the above sections, retention basins that have been approved for maintenance by the City of Mesa are required to comply with the following requirements:",
+    "page": "PDF p. 163 (printed 158)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[1]",
+    "old_value": "Storm drains",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "807.12 Storm Drain Facilities: Where the peak flows exceed the capacity of the public street to convey the peak flows, storm drains shall be installed and sized to carry the excess flows",
+    "page": "PDF p. 155 (printed 150)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[2]",
+    "old_value": "Low Impact Development (LID) landscape features",
+    "new_value": "unchanged",
+    "qualifier": "LID Toolkit is a resource, not mandatory criteria",
+    "quote": "Section 1112– Low Impact Development (LID) Landscape 1112.1 The City had partnered with several local agencies to develop a Low Impact Development (LID) Toolkit which can be found on the City’s website.",
+    "page": "PDF p. 211 (printed 206)",
+    "paper_field": false
+   }
+  ]
+ },
  "mi-mdot-drainage": {
   "slug": "mi-mdot-drainage",
   "new_title": "MDOT Drainage Manual Chapter 7 - Inlet and Enclosed Storm Drainage Systems",
@@ -578,6 +1355,138 @@
   "landing_url": "https://www.dot.state.mn.us/bridge/hydraulics/drainagemanual.html",
   "note": "Nothing to reread: the record has no values (all design_criteria lists empty, all design_parameters null; the 2000 PDF was text-less when enriched). New edition is split by chapter: Ch.1 docId=38620480, Ch.2 38620487, Ch.3 Hydrology 38625200, Ch.4 38670893, Ch.5 38670902, Ch.8 Storm Drainage Systems 39113050 (all at edocs-public.dot.state.mn.us/edocs_public/DMResultSet/download?docId=...). Not downloaded. If the record is re-enriched, Ch.3 and Ch.8 are the relevant chapters; pdf_url above is Ch.8.",
   "values": []
+ },
+ "wa-wsdot-hr": {
+  "slug": "wa-wsdot-hr",
+  "new_title": "WSDOT Highway Runoff Manual M 31-16.05 (complete manual)",
+  "new_edition": "M 31-16.05",
+  "new_date": "2019-04-30",
+  "pdf_url": "https://wsdot.wa.gov/publications/manuals/fulltext/M31-16/M31-16.05Complete.pdf",
+  "landing_url": "https://wsdot.wa.gov/engineering-standards/all-manuals-and-standards/manuals/highway-runoff-manual",
+  "note": "Record only carries design storms (2/25/50/100) and practice mentions; all still supported in .05 (Chapter 3 pp. 3-25 to 3-27). Eastern WA 2-yr criterion is now '50% of predeveloped 2-year' (old record quote cited the irrigation-return-flow item, which in .05 no longer carries a peak-matching sentence). Paper fields remain null in the record; .05 states: infiltration treatment soil depth min 18 in (p. 4-29), western WA infiltration of 91st pct 24-h volume within 48 h (p. 4-10), eastern WA infiltration of 6-month 24-h volume within 72 h (p. 4-20) - candidate additions if the Atlas wants the complete manual.",
+  "values": [
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": [
+     2,
+     25,
+     50,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": "2-yr/25-yr eastern WA peak control; 50% of 2-yr to 50-yr duration (western WA); 100-yr check",
+    "quote": "Using a single-event model, flow control design requirements for projects must limit the peak release rate of the postdeveloped 2-year peak flow to 50% of the predeveloped 2-year peak flow and maintain the predeveloped 25-year peak runoff rate. Check the 100-year event for downstream flooding and property damage.",
+    "page": "PDF p. 70 (printed 3-26)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": null,
+    "new_value": "unchanged (null in record)",
+    "qualifier": "still a continuous-model 91st percentile basis, not a depth; record left null",
+    "quote": "For infiltration facilities, the PEO must infiltrate the 91st percentile, 24-hour runoff volume within 48 hours.",
+    "page": "PDF p. 96 (printed 4-10)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": [],
+    "new_value": "unchanged (empty in record)",
+    "qualifier": "manual names MGSFlood continuous simulation (western WA) and single-event SCS/SBUH (eastern WA); record left empty",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.required_hydrologic_hydraulic_software",
+    "old_value": [],
+    "new_value": "unchanged (empty in record)",
+    "qualifier": "MGSFlood named in .05 (see p. 68)",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": [],
+    "new_value": "unchanged (empty in record)",
+    "qualifier": null,
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[2]",
+    "old_value": {
+     "years": 2,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "eastern WA: postdeveloped 2-yr peak limited to 50% of predeveloped 2-yr (old quote 'match the predeveloped 2-year and 25-year peak runoff rates' for irrigation-return-flow discharges is gone from .05; that item is now just an exempt category)",
+    "quote": "Using a single-event model, flow control design requirements for projects must limit the peak release rate of the postdeveloped 2-year peak flow to 50% of the predeveloped 2-year peak flow and maintain the predeveloped 25-year peak runoff rate. Check the 100-year event for downstream flooding and property damage.",
+    "page": "PDF p. 70 (printed 3-26)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[25]",
+    "old_value": {
+     "years": 25,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "eastern WA: maintain predeveloped 25-yr peak runoff rate",
+    "quote": "Using a single-event model, flow control design requirements for projects must limit the peak release rate of the postdeveloped 2-year peak flow to 50% of the predeveloped 2-year peak flow and maintain the predeveloped 25-year peak runoff rate. Check the 100-year event for downstream flooding and property damage.",
+    "page": "PDF p. 70 (printed 3-26)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[50]",
+    "old_value": {
+     "years": 50,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "western WA duration standard",
+    "quote": "Western Washington Design Criteria Ensure stormwater discharges match developed discharge durations to predeveloped durations for the range of predeveloped discharge rates from 50% of the 2-year peak flow up to the full 50-year peak flow.",
+    "page": "PDF p. 69 (printed 3-25)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[100]",
+    "old_value": {
+     "years": 100,
+     "purposes": [
+      "peak_control"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "Table 3-6 infiltration facilities; wording now adds 'up to the 100-year event'",
+    "quote": "Infiltration facilities Size facility to infiltrate sufficient volumes so that the overflow matches the duration standard, and check the 100-year peak flow to estimate the potential for downstream property damage, or infiltrate the entire runoff file up to the 100-year event.",
+    "page": "PDF p. 70 (printed 3-26)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.practice_mentions",
+    "old_value": [
+     "constructed_wetland",
+     "extended_detention",
+     "infiltration_basin",
+     "permeable_pavement",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "e.g., RT.13 Constructed Stormwater Treatment Wetland; CO.02 combined wetland/detention provides extended detention",
+    "quote": "is best described as a wetland system that provides for the extended detention of runoff during and following storm events.",
+    "page": "PDF p. 322 (printed 5-118)",
+    "paper_field": false
+   }
+  ]
  },
  "wi-wisdot-drainage": {
   "slug": "wi-wisdot-drainage",
