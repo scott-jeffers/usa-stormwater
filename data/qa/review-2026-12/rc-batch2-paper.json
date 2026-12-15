@@ -483,6 +483,150 @@
    }
   ]
  },
+ "fl-swfwmd-erp-ah2": {
+  "slug": "fl-swfwmd-erp-ah2",
+  "new_title": "SWFWMD Environmental Resource Permit Applicant's Handbook Volume II - Design Requirements for Stormwater Treatment and Management Systems, Water Quality and Water Quantity",
+  "new_edition": "Effective October 31, 2025 (with appendices, as adopted)",
+  "new_date": "2025-10-31",
+  "pdf_url": "https://www.swfwmd.state.fl.us/sites/default/files/medias/documents/SWFWMD%20AHVII%20with%20Appendices-Adopted%20on%2010-31-25.pdf",
+  "landing_url": "https://www.swfwmd.state.fl.us/business/epermitting/rules",
+  "note": "Text at WORK/pdfs-extra/batch2/fl-swfwmd-erp-ah2__new.json (67 pp; printed page = PDF page - 3). The record cites the 2018 draft with NEW DATE markers. The adopted Oct 2025 Vol. II no longer sizes treatment volume itself. The 1-inch (wet detention) / 1/2-inch (retention, filtration, exfiltration) / first-1-inch-of-rainfall volumes and the 50% OFW surcharge are gone (no hits for 'one inch of runoff', 'first one inch', 'Outstanding Florida Waters'). Treatment is now set by the Vol. I nutrient-load-reduction performance standard (Vol. I Part II, Sections 8.3 and 9). The four paper values are all unchanged: 72-h recovery for retention/exfiltration, 1-ft SHWL separation, the 8-ft PPV credit limit, and the 1/2-inch mixing volume bled down in 24 h. The old 25-year 'terminal discharge structures' sentence was not found; 25-yr now appears in the 3.1 discharge criteria and the treatment-pond flushing check.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     25,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "the proposed stormwater management system shall not be required to account for storm events less frequent than the 25-year event for the rate of discharge in an open basin or the 100-year event for the volume of discharge in a closed basin.",
+    "page": "PDF p. 18 (printed 15), 3.1.e",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "District Vol. II criteria work with statewide ERP Applicant's Handbook Volume I performance standards: wet detention sized for one inch of runoff from the contributing area; retention, effluent filtration, or exfiltration sized for one-half inch of runoff (or, for several BMP types, treat runoff from the first one inch of rainfall, with an option for drainage areas under 100 acres of the first one-half inch of runoff) ...",
+    "new_value": "Treatment volume is set by the Vol. I performance standard (nutrient load reduction per Vol. I Sections 8.3 and 9), determined by the type of treatment system and its treatment efficiency; Vol. II no longer prescribes 1-inch / 1/2-inch volumes or the OFW 50% increase.",
+    "qualifier": "changed",
+    "quote": "The required water quality system must have treatment capacity for the volume of runoff necessary to meet the performance standard specified in Part II of Volume I.",
+    "page": "PDF p. 20 (printed 17), 3.5.a; wet detention: PDF p. 22 (printed 19) 'Treatment volume shall be determined by the treatment efficiency.'",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "Historic peak discharge or legally allowable discharge (open basins)",
+     "NRCS Type II Florida Modified 24-hour rainfall distribution with AMC II on SWFWMD 24-hour/25-year (open) or 24-hour/100-year (closed) rainfall maps",
+     "Soil Conservation Service / NRCS National Engineering Handbook Section 4 hydrology methods",
+     "Rainfall minus losses and storage",
+     "Rational method (projects less than 10 acres ..."
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "off-site discharges and peak stages for the existing and developed conditions shall be computed using the Southwest Florida Water Management District's 24-hour, 25-year rainfall maps and the Natural Resources Conservation Service type II Florida Modified 24-hour rainfall distribution with an antecedent moisture condition II.",
+    "page": "PDF p. 17 (printed 14), 3.1; 6.7 methods incl. 'Rational method, for systems serving projects of less than 10 acres total contributing area.' at PDF p. 31 (printed 28)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Wet detention systems",
+     "Detention with effluent filtration (manmade underdrains)",
+     "On-line retention treatment systems",
+     "Off-line retention treatment systems",
+     "Underground exfiltration treatment systems",
+     "Dry grassed swales / sediment-oil-grease pretreatment",
+     "Sensitive karst area stormwater systems"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "a. Wet Detention Systems 19 b. Detention with Effluent Filtration System (Manmade Underdrains) 20 c. On-line Treatment Systems 21 d. Off-line Treatment Systems 21 e. Underground Exfiltration Systems 21",
+    "page": "PDF p. 3 (printed iii), Table of Contents; dry grassed swale at PDF p. 23 (printed 20); 5.10 Sensitive Karst Areas at PDF p. 29 (printed 26)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "max_drawdown_hours",
+    "old_value": 72,
+    "new_value": "unchanged",
+    "qualifier": "max; on-line and off-line retention (also exfiltration 4.1.e.6)",
+    "quote": "Total treatment volume shall again be available within 72 hours, however, only that volume which can again be available within 36 hours may be counted as part of the volume required for water quantity storage under Part III of this Volume II.",
+    "page": "PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "shwt_separation_inches",
+    "old_value": 12,
+    "new_value": "unchanged",
+    "qualifier": "min; exfiltration (also filtration underdrain, 4.1.b.2)",
+    "quote": "The seasonal high water level must be at least one foot below the bottom of the exfiltration pipe.",
+    "page": "PDF p. 24 (printed 21), 4.1.e.3",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "permanent_pool_depth_inches",
+    "old_value": 96,
+    "new_value": "unchanged",
+    "qualifier": "max credited depth",
+    "quote": "Credit for the PPV is limited to a maximum depth of 8 feet since stratification and low light penetration may hamper proper mixing and biological processes below this depth.",
+    "page": "PDF p. 22 (printed 19), 4.1.a.3",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "ed_drain_time_hours",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "design; wet detention mixing volume bleed-down (filtration detention volume: 36 h, 4.1.b.4)",
+    "quote": "first having a “v”-notch or other gravity drawdown control device sized to discharge ½ inch of detention runoff (mixing volume) from the contributing area in 24 hours with 10-inches maximum head;",
+    "page": "PDF p. 22 (printed 19), 4.1.a.3",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_storms[years=25] (peak_control)",
+    "old_value": 25,
+    "new_value": "unchanged",
+    "qualifier": "old quote (terminal discharge structures) not found; 25-yr open-basin discharge criterion",
+    "quote": "the proposed stormwater management system shall not be required to account for storm events less frequent than the 25-year event for the rate of discharge in an open basin",
+    "page": "PDF p. 18 (printed 15), 3.1.e",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=100] (flood)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Industrial, commercial or other non-residential buildings susceptible to flood damage should have the lowest floor elevated above the 100-year flood elevation.",
+    "page": "PDF p. 18 (printed 15)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "extended_detention",
+     "infiltration_trench",
+     "sand_filter",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Normally, a dry grassed swale system designed for detention of the first one-fourth inch of runoff with an overall depth of no more than 4 inches will satisfy the requirement for prior removal of sediment, oils and greases.",
+    "page": "PDF p. 23 (printed 20), 4.1.a.4(c)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
  "houston-tx": {
   "slug": "houston-tx",
   "new_title": "City of Houston Infrastructure Design Manual (2026), Chapter 9 Stormwater Design Requirements",
@@ -1297,9 +1441,22 @@
   "new_edition": "continuously updated online manual",
   "new_date": null,
   "pdf_url": null,
-  "landing_url": "https://stormwater.pca.state.mn.us/",
-  "note": "blocked: stormwater.pca.state.mn.us returned a Radware CAPTCHA page (\"Radware Captcha Page ... made us think that you are a bot\") on 2026-12-15; not bypassed. The newer edition is a wiki, not a PDF, so it needs a browser read. Pages to check: bioretention design criteria (48 h drawdown, 3 ft separation, media depth), stormwater ponds (3 ft permanent pool, Vcp 24 h) and infiltration (3 ft separation).",
-  "values": []
+  "landing_url": "https://stormwater.pca.state.mn.us/design_criteria_for_bioretention",
+  "note": "blocked: stormwater.pca.state.mn.us returned a Radware CAPTCHA page (\"Radware Captcha Page ... made us think that you are a bot\") on 2026-12-15; not bypassed. The newer edition is a wiki, not a PDF, so it needs a browser read. Pages to check: bioretention design criteria (48 h drawdown, 3 ft separation, media depth), stormwater ponds (3 ft permanent pool, Vcp 24 h) and infiltration (3 ft separation). | Main session, 2026-12-15: read the bioretention design-criteria page in the Claude app's browser (V1858 below). The next page (design_criteria_for_infiltration) served a Radware hCaptcha; I did not solve it, so V1859 (SHWT 36 in) and V1862 (ED 24 h) are still unchecked. Scott can clear the CAPTCHA himself in the app browser if he wants them read.",
+  "values": [
+   {
+    "id": "V1858",
+    "field": "design_parameters.max_drawdown_hours",
+    "old_value": "48",
+    "new_value": "unchanged",
+    "qualifier": "max",
+    "paper_field": true,
+    "in_paper": true,
+    "quote": "Bioretention practices shall discharge through the soil or filter media in 48 hours or less.",
+    "page": "Design criteria for bioretention (web page, read 2026-12-15)",
+    "note": "Same page: '48 hours is the maximum for bioretention under the CSW Permit.' Quote transcribed from the page's accessibility text."
+   }
+  ]
  },
  "ne-ndot-stf": {
   "slug": "ne-ndot-stf",
