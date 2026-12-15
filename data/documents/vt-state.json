@@ -3,10 +3,10 @@
     "jurisdiction_name": "Vermont",
     "jurisdiction_level": "state",
     "state_code": "VT",
-    "document_title": "The Vermont Stormwater Management Manual Volume I – Stormwater Treatment Standards",
-    "version_or_edition": "DRAFT March 1, 2016",
-    "adoption_or_effective_date": null,
-    "last_revised_date": "2016-03-01",
+    "document_title": "2017 Vermont Stormwater Management Manual Rule and Design Guidance",
+    "version_or_edition": "2017 VSMM (Environmental Protection Rule, Chapter 36, effective July 1, 2017), combined Rule and Design Guidance document",
+    "adoption_or_effective_date": "2017-07-01",
+    "last_revised_date": null,
     "relationship_to_state_manual": "independent",
     "issuing_agency_category": "dep_deq"
   },
@@ -16,177 +16,233 @@
       10,
       100
     ],
-    "water_quality_volume_method": "WQv = (P)(Rv)(A) / 12, where P = 1.0 inch, Rv = 0.05 + 0.009(I), I = percent impervious, A = site area in acres.",
+    "water_quality_volume_method": "Water Quality Treatment Standard: capture and treat the runoff from the 90th percentile rainfall event (first 1.0 inch of rainfall). WQV = (P)(Rv)(A)/12 with P = 1.0 inch across Vermont, Rv = 0.05 + 0.009(I), I = percent impervious, A = site area (acres); minimum WQV of 0.2 watershed inches. Practices are selected by Tier 1 (infiltration/disconnection), Tier 2 and Tier 3 preference. Redevelopment treats 50% of WQV (or impervious reduction equivalents).",
     "peak_flow_calculation_method": [
-      "NRCS Runoff methods",
-      "Watershed Lag Method",
-      "TR-55",
-      "TR-20"
+      "NRCS curve number runoff method (modified CN for the water quality storm)",
+      "Watershed Lag Method (Lag/CN) for time of concentration",
+      "TR-20 hydrograph routing"
     ],
     "required_hydrologic_hydraulic_software": [
-      "TR-55",
-      "TR-20",
-      "HECRAS"
+      "TR-20 (or approved equivalent)",
+      "HEC-RAS (or approved equivalent) for downstream hydraulic analysis"
     ],
     "approved_bmp_categories": [
-      "Pre-Treatment Practices",
-      "Non-Structural Practices",
-      "Structural Stormwater Treatment Practices",
-      "Alternative Stormwater Treatment Practices"
+      "Pre-treatment swale",
+      "Pre-treatment filter strip",
+      "Sediment forebay",
+      "Deep sump catch basins",
+      "Proprietary pre-treatment devices",
+      "Reforestation and tree planting",
+      "Simple disconnection",
+      "Disconnection to filter strips and vegetated buffers",
+      "Watershed hydrology protection",
+      "Bioretention",
+      "Dry swales",
+      "Infiltration trenches and basins",
+      "Filtering systems (sand filters)",
+      "Treatment wetlands (shallow surface and gravel wetlands)",
+      "Wet ponds",
+      "Green roofs",
+      "Permeable pavement",
+      "Rainwater harvesting",
+      "Dry detention ponds",
+      "Storage vaults",
+      "Conveyance swales",
+      "Infiltration berm (public transportation projects)",
+      "Media filter drain (public transportation projects)"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_name",
-      "excerpt": "The Vermont Stormwater Management Manual",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Vermont Agency of Natural Resources",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "Natural Resource Conservation Service (NRCS) methods for calculating runoff have been found to underestimate the volume and rate of runoff for rainfall events less than 2\". In order to adapt NRCS methods for the water quality storm, a modified Curve Number (CN) shall be",
-      "page_or_section": "p. 17"
-    },
-    {
       "field": "document_metadata.document_title",
-      "excerpt": "The Vermont Stormwater Management Manual Volume I – Stormwater Treatment Standards",
-      "page_or_section": "Title Page"
+      "excerpt": "2017 Vermont Stormwater Management Manual Rule and Design Guidance",
+      "page_or_section": "PDF p. 1 (cover)"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Vermont Agency of Natural Resources",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "DRAFT March 1, 2016",
-      "page_or_section": "Title Page"
+      "excerpt": "This document combines the duly adopted 2017 Vermont Stormwater Management Manual Rule (Environmental Protection Rule, Chapter 36, effective July 1, 2017) and the Agency’s Design Guidance for applying the Rule.",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
-      "field": "document_metadata.last_revised_date",
-      "excerpt": "DRAFT March 1, 2016",
-      "page_or_section": "Title Page"
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "Effective Date. This Rule shall take effect on July 1, 2017.",
+      "page_or_section": "PDF p. 12 (printed 1-3), Section 1.4 Effective Date and Transition"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "This manual was produced to provide technical analysis and design guidance for the Vermont Agency of Natural Resources Stormwater Management Program.",
-      "page_or_section": "1-1"
+      "excerpt": "Authority. This Rule establishes the post-construction stormwater treatment standards for projects subject to stormwater discharge permitting in Vermont, and is adopted pursuant to 10 V.S.A. § 1264.",
+      "page_or_section": "PDF p. 11 (printed 1-2), Section 1.1 Regulatory Authority and Applicability"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Channel Protection Standard Control the post-developed runoff from the 1-year 24 hour storm by one of two methods ... Overbank Flood Protection Standard Control the post-developed peak discharge from the 10-year storm to 10- year pre-development rates Extreme Flood Protection Standard",
-      "page_or_section": "PDF p. 11 (Section 2.0 standards table)"
+      "excerpt": "To comply with the Channel Protection Standard, the 1-year, 24-hour storm shall be managed to protect stream channels from the changes in timing, runoff volume, and peak flow rate of stormwater runoff that occurs as the result of development activities.",
+      "page_or_section": "PDF p. 31 (printed 2-19), Section 2.2.5 Channel Protection Standard"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "To comply with the Overbank Flood Protection Standard, the post-development peak discharge rate shall not exceed the pre-development peak discharge rate for the 10-year, 24-hour storm event.",
+      "page_or_section": "PDF p. 36 (printed 2-24), Section 2.2.6 Overbank Flood Protection Standard (QP10)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "To comply with the Extreme Flood Protection Standard, the post-development peak discharge rate shall not exceed the pre-development peak discharge rate for the 100-year, 24-hour storm event.",
+      "page_or_section": "PDF p. 37 (printed 2-25), Section 2.2.7 Extreme Flood Protection Standard (QP100)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "WQv = (P)(Rv)(A) 12 where: WQv = water quality treatment volume (acre-feet) P = 1.0 inch across Vermont Rv = volumetric runoff coefficient, equal to: [0.05 + 0.009(I)] I = whole number percent impervious of the site A = site area (in acres)",
-      "page_or_section": "PDF p. 16"
+      "excerpt": "to comply with the Water Quality Treatment Standard (WQTS), the runoff resulting from the 90th percentile rainfall event, which is equivalent to the first inch of rainfall, shall be captured and treated.",
+      "page_or_section": "PDF p. 22 (printed 2-10), Section 2.2.4 Water Quality Treatment Standard"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "A minimum WQV of 0.2 watershed inches is required to treat the runoff from pervious surfaces on sites with low impervious cover.",
+      "page_or_section": "PDF p. 22 (printed 2-10), Section 2.2.4, Equation 2-2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The models TR-55 and TR-20 (or approved equivalent) will be used for determining peak discharge rates, and for routing detention ponds.",
-      "page_or_section": "PDF p. 23 (also PDF p. 19, 24); Watershed Lag PDF p. 21-22"
+      "excerpt": "The calculated CN shall be used to estimate the peak discharge rate of the water quality storm using a computer aided hydrologic model (TR-20 or an approved equivalent).",
+      "page_or_section": "PDF p. 29 (printed 2-17), Section 2.2.4.2 Water Quality Peak Flow Calculation"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Time of concentration shall be determined using the Watershed Lag Method (Lag/CN Method) as described by NRCS and shown below:",
+      "page_or_section": "PDF p. 29 (printed 2-17), Section 2.2.4.3 Time of Concentration"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Runoff depth (Q) shall be calculated by the NRCS runoff methods or approved equivalent pre- and post-development condition.",
+      "page_or_section": "PDF p. 32 (printed 2-20), Section 2.2.5.1 Hydrologic Condition Method"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The models TR-55 and TR-20 (or approved equivalent) will be used for determining peak discharge rates",
-      "page_or_section": "2-14"
+      "excerpt": "The model TR-20, or approved equivalent, shall be used for determining peak discharge rates, and for routing detention ponds.",
+      "page_or_section": "PDF p. 36 (printed 2-24), Section 2.2.6"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "WQv = (P)(Rv)(A) 12 where: WQv = water quality treatment volume (acre-feet) P = 1.0 inch across Vermont",
-      "page_or_section": "PDF p. 16 (printed 2-7)"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "equivalent to the first inch of rainfall",
-      "page_or_section": "Section 2.2.4, page 16"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Dewatering Time Maximum dewatering time for Tv of 48 hours",
-      "page_or_section": "PDF p. 124 (printed 4-81)"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Dry Swale Dewatering Maximum dewatering time of 48 hours",
-      "page_or_section": "Section 4.3.2.1, page 111"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Water Table Vertical separation by at least three feet from the seasonally high groundwater table (SHGWT) or bedrock.",
-      "page_or_section": "PDF p. 124 (printed 4-81)"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "minimum 3 foot separation to SHGWT from the bottom of the practice",
-      "page_or_section": "Section 4.3.1.2 Bioretention Feasibility, page 101"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Max. Ponding Depth 12 inches Filter Bed Depth 24-48 inches Filter Media Soil media as detailed in Appendix B7, VSMM, Vol. 2",
-      "page_or_section": "PDF p. 97 (printed 4-54)"
-    },
-    {
-      "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Max. Ponding Depth 12 inches Filter Bed Depth 24-48 inches",
-      "page_or_section": "PDF p. 97 (printed 4-54)"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Soils Infiltration rate of 0.2 in/hr or greater if exfiltrating",
-      "page_or_section": "PDF p. 97 (printed 4-54)"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "infiltration rate (fc) of at least 0.2 inches per hour",
-      "page_or_section": "Section 4.3.1.2, page 101"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "The remaining 65% of the WQv shall be provided in some combination of shallow permanent pool and ED. ED storage volume shall not exceed 50% of the WQv and shall drain over 24 hours.",
-      "page_or_section": "PDF p. 147 (printed 4-104)"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "12 hours of extended detention is required ... 24 hours of extended detention is required",
-      "page_or_section": "Section 2.2.5.2 Extended Detention Method, page 19"
-    },
-    {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Geometry (length to width ratio) 3:1 or more",
-      "page_or_section": "Section 4.3.6.1 Wet Pond Design Summary, page 159"
-    },
-    {
-      "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "Swales shall have a bottom width between two and eight feet.",
-      "page_or_section": "PDF p. 117, Section 4.3.2.5"
-    },
-    {
-      "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "Open channels constructed without check dams shall have a maximum longitudinal slope of 2%. Open channels constructed on steeper slopes, to a maximum longitudinal slope of 6%, shall include check dams, step pools, or other grade controls.",
-      "page_or_section": "PDF p. 114, Section 4.3.2.2 Dry Swale and Wet Swale Feasibility"
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "a hydraulic analysis of the stream channel below the practice to the location of the 10% rule (e.g., a HECRAS water surface profile analysis or approved equivalent).",
+      "page_or_section": "PDF p. 41 (printed 2-29), Section 2.5 Downstream Analysis for QP10 and QP100"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Designers are encouraged to consider which pre-treatment practice is best suited to the STPs selected for the site.",
-      "page_or_section": "PDF p. 37"
+      "excerpt": "Bioretention ........................................................................................................................................................... 4-35",
+      "page_or_section": "PDF p. 4 (Table of Contents), Section 4.3 Structural Stormwater Treatment Practices"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Infiltration Trenches and Basins ......................................................................................................................... 4-48",
+      "page_or_section": "PDF p. 4 (Table of Contents)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "After consideration of appropriate site planning and design strategies, the designer shall select one or more STPs presented in Subchapter 4.0 or, for public transportation projects, Subchapter 6.0 to meet the specified treatment standards",
+      "page_or_section": "PDF p. 18 (printed 2-6), Section 2.2 Treatment Standards"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Water Quality Treatment Standard Treat the runoff from the 90th percentile (1.0 inch) 24-hour storm event",
+      "page_or_section": "PDF p. 18 (printed 2-6), Table 2-1 Treatment Standard Summary"
     },
     {
       "field": "design_parameters.wqv_basis",
-      "excerpt": "The critical specification for a drain layer is the maximum volumetric flow rate, which is determined based on the design precipitation of 1 inch for the WQv.",
-      "page_or_section": "PDF p. 177"
+      "excerpt": "the runoff resulting from the 90th percentile rainfall event, which is equivalent to the first inch of rainfall, shall be captured and treated.",
+      "page_or_section": "PDF p. 22 (printed 2-10), Section 2.2.4"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "All infiltration systems shall be designed to fully de-water the treatment volume (TV) within 48 hours after the storm event.",
+      "page_or_section": "PDF p. 98 (printed 4-52), Section 4.3.3.3 Infiltration Conveyance"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "The maximum allowable temporary ponding time within a channel shall be less than 48 hours.",
+      "page_or_section": "PDF p. 89 (printed 4-43), Section 4.3.2.2 Dry Swale Conveyance"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "The bottom of the infiltration practice shall be separated by at least 3 feet vertically from the seasonal high groundwater table (SHGWT) or bedrock layer, as documented by on-site soil testing.",
+      "page_or_section": "PDF p. 96 (printed 4-50), Section 4.3.3.1 Infiltration Feasibility"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Bioretention systems shall consist of the following treatment components: a 24 to 48-inch deep planting soil bed (depending on the requirements of proposed vegetation)",
+      "page_or_section": "PDF p. 85 (printed 4-39), Section 4.3.1.4 Bioretention Treatment"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Maximum ponding depth shall be no more than 12 inches above the surface of the filter bed",
+      "page_or_section": "PDF p. 85 (printed 4-39), Section 4.3.1.4 Bioretention Treatment"
+    },
+    {
+      "field": "design_parameters.permeable_pavement_storage_depth_inches",
+      "excerpt": "The base course or reservoir layer shall be a minimum 6 inches, but is generally 12 to 24 inches or greater.",
+      "page_or_section": "PDF p. 135 (printed 4-89), Section 4.3.8.3 Permeable Pavement Treatment"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "For structural infiltration-based practices including infiltration trenches and infiltration basins, permeable pavements, dry wells, and bioretention and dry swales designed to infiltrate, a minimum field infiltration rate (fc) of 0.2 inches per hour shall be required.",
+      "page_or_section": "PDF p. 97 (printed 4-51), Section 4.3.3.2.1 Soil Testing Requirements for Infiltration Practices"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "If a stormwater discharge is to a cold water fish habitat, 12 hours of extended detention shall be provided, and if a stormwater discharge is to a warm water fish habitat, 24 hours of extended detention shall be provided.",
+      "page_or_section": "PDF p. 34 (printed 2-22), Section 2.2.5.2 Extended Detention Method"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "The minimum flow path length to practice width ratio is 3:1.",
+      "page_or_section": "PDF p. 125 (printed 4-79), Section 4.3.6.4 Wet Pond Treatment"
+    },
+    {
+      "field": "design_parameters.wetland_detention_hours",
+      "excerpt": "The remaining WQV shall be provided through a combination of shallow permanent pool with depth less than 4 feet and the extended detention (ED) storage volume above the permanent pool, as applicable. ED storage volume shall not exceed 50% of the WQV and shall drain over 24 hours.",
+      "page_or_section": "PDF p. 118 (printed 4-72), Section 4.3.5.4 Treatment Wetland Treatment (shallow surface treatment wetlands)"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Swales shall have a bottom width between 2 and 8 feet.",
+      "page_or_section": "PDF p. 91 (printed 4-45), Section 4.3.2.4 Dry Swale Treatment"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Dry swales constructed without check dams shall have a maximum longitudinal slope of 5%.",
+      "page_or_section": "PDF p. 89 (printed 4-43), Section 4.3.2.1 Dry Swale Feasibility"
+    },
+    {
+      "field": "design_parameters.green_roof_slope_percent",
+      "excerpt": "The system shall have a maximum slope of 20%, unless specific measures from the manufacturer are provided to retain the system on steeper slopes.",
+      "page_or_section": "PDF p. 128 (printed 4-82), Section 4.3.7.1 Green Roof Feasibility"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "Technology Acceptance Reciprocity Partnership (TARP), with evaluations by UMass Amherst Massachusetts Stormwater Evaluation Project (MASTEP)",
+      "page_or_section": "PDF p. 142 (printed 4-96), Section 4.4.1 Existing Alternative Systems"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "Washington Department of Ecology’s Technology Assessment Protocol (TAPE)",
+      "page_or_section": "PDF p. 142 (printed 4-96), Section 4.4.1 Existing Alternative Systems"
     }
   ],
   "extraction_quality": {
     "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (approved_bmp_categories).",
-    "fields_not_found": []
+    "review_notes": "Replaces the March 2016 legislative draft. Source file: '2017 VSMM_Rule_and_Design_Guidance_04172017.pdf' (180 PDF pages, text layer; Vermont ANR/DEC), the combined adopted Rule (Environmental Protection Rule Ch. 36, effective July 1, 2017) and the Agency's Design Guidance. Gray 'Design Guidance' items are not part of the Rule; recorded design_parameters come from Rule 'Required Elements' text only (green roof 3-inch media depth is design guidance only and was not recorded). Page offsets: printed Subchapter 1 page 1-1 = PDF p. 10; Subchapter 2 printed 2-N = PDF p. N+12; Subchapter 4 printed 4-N = PDF p. N+46 (through 4-96 = PDF p. 142). Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "document_metadata.last_revised_date",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.green_roof_media_depth_inches"
+    ]
   },
   "source": {
-    "document_url": "http://legislature.vermont.gov/Documents/2016/WorkGroups/House%20Fish%20and%20Wildlife/Stormwater%20Manual%20Revisions/W~Kevin%20Burke~Draft%20Stormwater%20Manual%20Revisions%20DEC~3-22-2016.pdf",
+    "document_url": "https://dec.vermont.gov/sites/dec/files/wsm/stormwater/docs/Permitinformation/2017%20VSMM_Rule_and_Design_Guidance_04172017.pdf",
     "landing_page_url": "https://dec.vermont.gov/watershed/stormwater",
-    "retrieved_at": "2026-08-07T11:29:27.033Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "vt-state.pdf"
   },
   "design_parameters": {
@@ -195,17 +251,62 @@
     "shwt_separation_inches": 36,
     "bioretention_media_depth_min_inches": 24,
     "bioretention_ponding_depth_inches": 12,
-    "permeable_pavement_storage_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": 6,
     "design_infiltration_rate_in_per_hr": 0.2,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": 24,
-    "length_to_width_ratio": 2,
-    "wetland_detention_hours": null,
+    "length_to_width_ratio": 3,
+    "wetland_detention_hours": 24,
     "swale_bottom_width_inches": 24,
-    "swale_longitudinal_slope_percent": 2,
+    "swale_longitudinal_slope_percent": 5,
     "green_roof_media_depth_inches": null,
-    "green_roof_slope_percent": null,
-    "mtd_verification_program": null,
+    "green_roof_slope_percent": 20,
+    "mtd_verification_program": "TARP (UMass Amherst MASTEP), U.S. EPA ETV, or Washington Ecology TAPE (Section 4.4.1, alternative STPs; also referenced for proprietary pre-treatment devices)",
+    "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "design_infiltration_rate_in_per_hr": "min",
+      "ed_drain_time_hours": "design",
+      "green_roof_slope_percent": "max",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "permeable_pavement_storage_depth_inches": "min",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
+      "wetland_detention_hours": "design",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": "To comply with the Channel Protection Standard, the 1-year, 24-hour storm shall be managed to protect stream channels from the changes in timing, runoff volume, and peak flow rate of stormwater runoff that occurs as the result of development activities.",
+        "page": 31
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "To comply with the Overbank Flood Protection Standard, the post-development peak discharge rate shall not exceed the pre-development peak discharge rate for the 10-year, 24-hour storm event.",
+        "page": 36
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "To comply with the Extreme Flood Protection Standard, the post-development peak discharge rate shall not exceed the pre-development peak discharge rate for the 100-year, 24-hour storm event.",
+        "page": 37
+      }
+    ],
     "practice_mentions": [
       "bioretention",
       "constructed_wetland",
@@ -213,64 +314,18 @@
       "green_roof",
       "infiltration_basin",
       "infiltration_trench",
+      "manufactured_treatment",
       "permeable_pavement",
       "sand_filter",
       "swale",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T10:30:00.163Z",
-    "enrich_model": "composer-2.5:run-04344fd1-11a2-45d2-9bba-38e073f0f471",
-    "enrich_notes": "WQv uses P=1.0 inch (90th percentile / first inch). Minimum 0.2 watershed inches WQV for low-impervious pervious areas. SHGWT separation is tiered for bioretention/dry swale/filtering when infiltrating >WQv: 36 in (3 ft) default, 24 in if CDA ≤1 ac and >50% impervious, 12 in if CDA ≤1 ac and ≤50% impervious. Infiltration trenches/basins require 36 in to SHGWT/bedrock (12 in for qualifying dry wells). Channel protection extended detention: 12 h cold-water fisheries, 24 h warm-water. Shallow surface treatment wetland minimum flowpath 2:1; gravel wetland 1:1; wet pond 3:1. Bioretention filter drain time recommended max 48 h.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "2017 VSMM Rule values (Required Elements). WQV P = 1.0 inch (90th percentile); minimum WQV 0.2 watershed inches. SHGWT: infiltration practices 3 ft (dry wells with <=1,000 sf residential roof: 1 ft); bioretention/dry swale/filters infiltrating more than WQV: 3 ft, or 2 ft / 1 ft for CDA <= 1 ac; permeable pavement 3 ft. Infiltration TV dewater within 48 h; dry swale ponding < 48 h. Channel protection ED: 12 h (cold water) or 24 h (warm water). Wetland and gravel wetland ED <= 50% WQV, drain over 24 h. L:W: wet pond 3:1, shallow surface wetland 2:1, gravel wetland 1:1 (min 15 ft flow path). Wet pond deep zones 4-8 ft for >= 25% WQV (no single permanent pool depth). Filter bed min 18 in (perimeter filter 12 in). Dry swale slope max 5% without check dams, up to 6% with. Green roof media 3 in is design guidance only.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "permeable_pavement_storage_depth_inches",
-      "wetland_detention_hours",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
-    "wqv_basis": "rainfall",
-    "value_qualifiers": {
-      "bioretention_media_depth_min_inches": "min",
-      "bioretention_ponding_depth_inches": "max",
-      "design_infiltration_rate_in_per_hr": "min",
-      "ed_drain_time_hours": "design",
-      "length_to_width_ratio": "min",
-      "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min",
-      "swale_bottom_width_inches": "min",
-      "swale_longitudinal_slope_percent": "max",
-      "wqv_depth_inches": "design"
-    },
-    "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "channel_protection",
-          "water_quality"
-        ],
-        "quote": "Extended Detention Method – Provide 12 or 24 hour detention of the 1 year storm.",
-        "page": 11
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "flood",
-          "channel_protection"
-        ],
-        "quote": "Swales shall be designed to safely convey the 10-year, 24-hour storm.",
-        "page": 115
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood",
-          "peak_control",
-          "conveyance"
-        ],
-        "quote": "The green roof system shall safely convey runoff from the 100-year storm away from the building (i.e, so as not to flood the building) and into a downstream drainage system.",
-        "page": 176
-      }
+      "permanent_pool_depth_inches",
+      "green_roof_media_depth_inches"
     ]
   }
 }

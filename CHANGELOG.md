@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.50 — 2026-12-15: Coverage gaps, follow-up (manuals saved by hand, Vermont 2017, code checks)
+
+- **Places that now show their own manual** (saved by hand from sites that block scripts; same checks as batch B, every record marked for review): Montgomery (Post Construction Stormwater Management Technical Memorandum, January 2026; the scanned 1981 manual was read with OCR but is not cited by the memo), Pearland (Engineering Design Criteria Manual, October 2020), Franklin TN (BMP Manual 2021), Yuma (Drainage Policy, Ordinances 1670 and 1836) and Asheville (Standard Specifications and Details Manual, Section 8 Stormwater, revised June 2025).
+- **Vermont** now shows the adopted 2017 Vermont Stormwater Management Manual Rule and Design Guidance instead of the 2016 legislative draft. Length-to-width (3:1) and swale slope (5%) change; permeable pavement storage, wetland detention, green roof slope and the device verification programs are added. Burlington and Montpelier follow.
+- **Brownsville** is a clean stand-in for the San Antonio manual (its record had a Brownsville title on San Antonio's PDF). Its stormwater ordinance (Ch. 46 Art. V) was read and sets no design criteria; its 2023 Drainage Policy is not yet in the Atlas.
+- **City codes read:** Evansville adopts the Indiana Storm Water Quality Manual (§ 16.20.140), now state manual; Jefferson City requires the APWA/MARC BMP manual (Sec. 31-200), now regional manual; Jackson MS and Cleveland set their own rules or only the state construction permit and stay stand-ins.
+
 ## 2026.12.49 — 2026-12-15: Coverage gaps, batch D (scanned manuals, Gilbert, Bridgeport, 27 coverage rechecks)
 
 - **Scanned manuals, read with OCR (Tesseract 5.4):** ARDOT Drainage Manual (1982, new state record; design storms and methods only, its stormwater-management chapter was never issued), City of Cincinnati Stormwater Management Design Manual (1990) and City of Casper Stormwater Management Design Manual. Quotes are copied from the OCR text and every number was checked against the page image.

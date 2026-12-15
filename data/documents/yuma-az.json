@@ -3,79 +3,160 @@
     "jurisdiction_name": "City of Yuma",
     "jurisdiction_level": "municipality",
     "state_code": "AZ",
-    "document_title": "Drainage Policies and Standards Manual for Maricopa County (adopted by Yuma SWMP)",
-    "version_or_edition": "revised 11/2025",
-    "adoption_or_effective_date": null,
-    "last_revised_date": "2025-11",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "Drainage Policy, Ordinances No. 1670 & 1836",
+    "version_or_edition": "Composite of Ordinance 1670 (effective October 12, 1977) as amended by Ordinance 1836 (approved June 20, 1979)",
+    "adoption_or_effective_date": "1977-10-12",
+    "last_revised_date": "1979-06-20",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2,
       10,
       50,
       100
     ],
-    "water_quality_volume_method": "Yuma SWMP/code adopt Maricopa County Erosion Control Drainage Design Manual and Drainage Policies as technical guidance. Maricopa Policy 3.6.6 First Flush: retain or treat the first 0.5 inches of direct runoff; Standard 6.10.2: new developments retain stormwater from a 100-year, 2-hour duration storm. City Code §192-04 retention also references 100-year 2-hour (1.22 in/hr) for residential basins.",
+    "water_quality_volume_method": "No water-quality volume. The ordinance is a total-retention policy: each lot or development must store the total runoff from the design storm. Residential retention basins: volume from the area under a 100-year, 2-hour storm hydrograph (1.22 in/hr, Rational Q=CIA, volume = 7200 Q ft3, Exhibit B) plus the greater of 1 ft freeboard or 25% extra capacity. Residential on-site (lot) retention: 100-year, 24-hour storm (3.85 in), no credit for evaporation or percolation. Commercial/industrial on-site retention: all runoff from the 100-year, 1-hour storm (2.25 in); dry wells allowed but not credited against volume. Exception only where runoff can go to a storm sewer, channel or drainageway with capacity to an approved disposal site.",
     "peak_flow_calculation_method": [
-      "Local 2-year, 24-hour storm peak control (Yuma §195-09)",
-      "100-year 2-hour retention volume (Maricopa / Yuma §192-04)",
-      "10-year 2-hour street conveyance"
+      "Rational Method (Q = CIA)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Retention basins",
-      "Infiltration / LID BMPs per Maricopa ECDDM",
-      "Detention / conveyance controls"
+      "On-site (lot) retention",
+      "Combination storage",
+      "Dry wells"
     ]
   },
   "evidence": [
     {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "This minimum standard is “First Flush”, and consists of retaining or treating the first 0.5 inches of direct runoff from a storm event.",
-      "page_or_section": "PDF p. 37"
+      "field": "document_metadata.document_title",
+      "excerpt": "ORDINANCES NO. 1670 & 1836",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "This minimum standard is “First Flush”, and consists of retaining or treating the first 0.5 inches of direct runoff from a storm event.",
-      "page_or_section": "PDF p. 37, Policy 3.6.6 (glossary definition PDF p. 151: 'The first flush is defined as the first one-half (1/2) inch of direct runoff from the contributing drainage basin.')"
+      "field": "document_metadata.document_title",
+      "excerpt": "DRAINAGE POLICY",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Analysis confirming basin draining within 36 hours of the end of the design precipitation event is required.",
-      "page_or_section": "PDF p. 131"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "CITY OF YUMA DEPARTMENT OF DEVELOPMENT SERVICES ENGINEERING DIVISION",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Interceptor channels (and other low impact development techniques, such as: bioswales, microbasins) may be required/needed to collect offsite flow into an onsite channel.",
-      "page_or_section": "Section 7.2 / page 140"
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "Effective Dates October 12, 1977 June 20, 1979",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "2.7.4 Pervious Concrete ... pervious concrete \"is usually part of a water management system used to reduce runoff rates and volumes from on-grade surfaces such as patios, walkways, driveways, fire lanes, and parking spaces\"",
-      "page_or_section": "Summary of Changes 6th Edition Draft, page 195"
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "Ordinance 1836 as approved June 20, 1979, amends Ordinance 1670.",
+      "page_or_section": "PDF p. 2 (printed 1), footnote"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "In addition, post-development peak discharges may not exceed pre-development peak discharges for the 2-, 10-, 50-, and 100-year storm events for the design of detention basins.",
-      "page_or_section": "PDF p. 116 · found by QA search"
+      "excerpt": "The minimum storage volume shall be computed by estimating the area under a hydrograph of a 100 year storm of 2 hour duration (1.22 inches per hour)",
+      "page_or_section": "PDF p. 4 (printed 3), Section IV.A.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All residential streets shall be designed to carry the runoff from a 10 year 2 hour storm between the curbs.",
+      "page_or_section": "PDF p. 5 (printed 4), Section IV.A.6"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The peak flow from a 50 year storm must be carried within the cross-section between buildings (front yards and street) for subdivisions served by retention basins.",
+      "page_or_section": "PDF p. 5 (printed 4), Section IV.A.6"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The purpose of this Ordinance is to require the owner/developer of each lot, plot or parcel of land within the City Limits of the City of Yuma to provide storage of sufficient volume to hold the total runoff from the design storm falling on that lot, plot or parcel of land.",
+      "page_or_section": "PDF p. 3 (printed 2), Section II.A"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "all storm water from a 100 year storm of 1 hour duration (2.25 inches) must be retained on-site.",
+      "page_or_section": "PDF p. 8 (printed 7), Section IV.C"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The lot depth below the back edge of the sidewalk shall be computed using a 100 year storm of 24 hour duration with 3.85 inches of total rainfall.",
+      "page_or_section": "PDF p. 7 (printed 6), Section IV.B.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Use Q=CIA where Q equals the peak rate of runoff (cfs), C equals the runoff coefficient as shown below, I equals the rainfall intensity of 1.22 inches/hour, and A equals the watershed area (acres).",
+      "page_or_section": "PDF p. 12, Exhibit B"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Storm water shall be contained within each lot, plot, or parcel of land by any of the following methods: 1. On-Site Retention 2. Retention Basin 3. Combination Storage",
+      "page_or_section": "PDF p. 4 (printed 3), Section III.A"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Dry wells will be permitted to drain surface retention areas.",
+      "page_or_section": "PDF p. 8 (printed 7), Section IV.C"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Each retention basin shall be constructed so that storm water will not stand longer than five (5) days after termination of the storm.",
+      "page_or_section": "PDF p. 5 (printed 4), Section IV.A.8"
+    },
+    {
+      "field": "design_parameters.practice_mentions.infiltration_basin",
+      "excerpt": "Basin drainage shall be accomplished by infiltration or by controlled flow into an existing facility suitable to receive, transport and dispose of storm water.",
+      "page_or_section": "PDF p. 5 (printed 4), Section IV.A.8"
+    },
+    {
+      "field": "extraction_quality.review_notes",
+      "excerpt": "Maximum basin depth shall not exceed 3.5 feet unless otherwise approved by the City Engineer.",
+      "page_or_section": "PDF p. 4 (printed 3), Section IV.A.2"
+    },
+    {
+      "field": "extraction_quality.review_notes",
+      "excerpt": "Maximum sides slope shall be 4:1 unless otherwise approved by the City Engineer.",
+      "page_or_section": "PDF p. 4 (printed 3), Section IV.A.3"
+    },
+    {
+      "field": "extraction_quality.review_notes",
+      "excerpt": "The maximum design depth of storm water storage on any lot shall not exceed 8 inches except as approved by the City Engineer.",
+      "page_or_section": "PDF p. 7 (printed 6), Section IV.B.1"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Yuma explicitly adopts Maricopa ECDDM/Drainage Policies; local retention rates in City Code Ch.192. Citation QA 2026-11-18: 1 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": []
+    "review_notes": "Source: City of Yuma 'Drainage Policy 1670  1836.pdf' (12 pages, text PDF), composite of Ordinance 1670 (effective Oct 12, 1977) as amended by Ordinance 1836 (June 20, 1979); pages 1-12 all from this one file. Replaces the earlier stand-in record that showed the Maricopa County Drainage Policies and Standards manual. Total-retention ordinance with no water-quality or LID practice criteria. Only numeric atlas field: retention basins must not hold water longer than 5 days (120 h) after the storm. Other stated limits without an atlas field: retention basin max depth 3.5 ft, max side slope 4:1, freeboard greater of 1 ft or 25% capacity; lot retention max depth 8 in, min lot 8,000 sf; min storm pipe 12 in; building floor 10 in above design high water; dry wells at least 20 ft from buildings. Rainfall depths from Exhibit A (NWS, Yuma WBO). Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "document_metadata.issuing_agency_category",
+      "design_criteria.required_hydrologic_hydraulic_software",
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.shwt_separation_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
+    ]
   },
   "source": {
-    "document_url": "https://www.esd.maricopa.gov/DocumentCenter/View/2369/Drainage-Policies-and-Standards-Manual-for-Maricopa-County---revised-112025-PDF",
+    "document_url": "https://yumaaz.gov/home/showpublisheddocument/354/637309677149470000",
     "landing_page_url": "https://www.yumaaz.gov/",
-    "retrieved_at": "2026-08-10T10:44:44.192Z",
+    "retrieved_at": "2026-12-15T22:44:43.000Z",
     "original_filename": "yuma-az.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 0.5,
-    "max_drawdown_hours": 36,
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": 120,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -91,14 +172,13 @@
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
-      "permeable_pavement",
-      "swale"
+      "infiltration_basin"
     ],
-    "enriched_at": "2026-08-13T10:38:34.927Z",
-    "enrich_model": "composer-2.5:run-01ada31c-662b-4c95-a9c6-46612b27ea57",
-    "enrich_notes": "Corpus defines First Flush as the first 0.5 inch of direct runoff (Glossary). Hydrology report checklist requires retention basin drain analysis within 36 hours after the design precipitation event. Retention basin checklist references jurisdiction-specific max depth and first-flush documentation but numeric SCM dimensions, SHWT separation, and infiltration rates are not in these excerpts (revision history references Standard 6.10.10–6.10.13 without criteria text).",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "Yuma Drainage Policy (Ord. 1670/1836). Retention basins: storm water shall not stand longer than 5 days (120 h) after the storm; drained by infiltration or controlled flow. No water-quality volume, SHWT separation, infiltration rate or LID practice criteria in the ordinance. Basin max depth 3.5 ft and side slope 4:1, lot retention max 8 in depth have no matching atlas field.",
     "enrich_schema_version": 2,
     "fields_not_found": [
+      "wqv_depth_inches",
       "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
@@ -114,44 +194,34 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "wqv_basis": "runoff",
     "value_qualifiers": {
-      "max_drawdown_hours": "max",
-      "wqv_depth_inches": "design"
+      "max_drawdown_hours": "max"
     },
     "design_storms": [
       {
-        "years": 2,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "Maricopa County Drainage Policies and Standards 93 Revised August 22, 2018 Table 6.7 Minimum Drainage Design Criteria Drainage Feature Flood Event Return Interval 2-year through 50-year 100-year",
-        "page": 93
-      },
-      {
         "years": 10,
         "purposes": [
-          "peak_control"
+          "conveyance"
         ],
-        "quote": "Maricopa County Drainage Policies and Standards 100 Revised August 22, 2018 on maintaining a 12-foot dry lane in each direction for the 10-year event, and 10-year peak flow depths shall not exceed the top-of-curb for local streets.",
-        "page": 100
+        "quote": "All residential streets shall be designed to carry the runoff from a 10 year 2 hour storm between the curbs.",
+        "page": 5
       },
       {
         "years": 50,
         "purposes": [
-          "water_quality"
+          "conveyance"
         ],
-        "quote": "2-, 10- and 50-year peak discharge: Qpost reduced to < Qpre And First flush per policy 3.6.6 Qpost reduced to < Qpre and First flush per policy 3.6.6 6.4 STORMWATER QUALITY The following minimum standards will be utilized for protection of stormwater quality in Maricopa County.",
-        "page": 98
+        "quote": "The peak flow from a 50 year storm must be carried within the cross-section between buildings (front yards and street) for subdivisions served by retention basins.",
+        "page": 5
       },
       {
         "years": 100,
         "purposes": [
           "flood",
-          "conveyance"
+          "other"
         ],
-        "quote": "The 100-year floodplain limits shall be delineated and shown on the subdivision Final Plat or Map of Dedication.",
-        "page": 106
+        "quote": "The minimum storage volume shall be computed by estimating the area under a hydrograph of a 100 year storm of 2 hour duration (1.22 inches per hour)",
+        "page": 4
       }
     ]
   }
