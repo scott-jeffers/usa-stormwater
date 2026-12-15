@@ -3,10 +3,10 @@
     "jurisdiction_name": "City of Akron",
     "jurisdiction_level": "municipality",
     "state_code": "OH",
-    "document_title": "Rainwater and Land Development — Ohio's Standards for Stormwater Management (city MS4)",
-    "version_or_edition": "Third Edition 2006",
-    "adoption_or_effective_date": "2006-12-01",
-    "last_revised_date": null,
+    "document_title": "Rainwater and Land Development (Ohio EPA) - current separately issued chapters",
+    "version_or_edition": "Ch 2.16 Water Quality Volume Oct 2021; Ch 2.9 Bioretention Apr 2026; Ch 2.0 Oct 2021; App. 2.A.3 May 2022",
+    "adoption_or_effective_date": "2026-04",
+    "last_revised_date": "2026-04",
     "relationship_to_state_manual": "adopts_state_manual_directly"
   },
   "design_criteria": {
@@ -35,64 +35,19 @@
   },
   "evidence": [
     {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "for construction activities. WQv (ac-ft) = C * 0.7\u0018 * A / \u00182 (Equation \u0018) Where: C = runoff coefficient A = area draining into the BMP in acres The runoff coefficient, C, is calculated using the following equation or alternatively values provided in the current Ohio EPA NP",
-      "page_or_section": "p. 37"
-    },
-    {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "P = 0.75 inch precipitation depth",
-      "page_or_section": "CHAPTER 2 Bioretention Design Checklist, page 83"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "WQv (ac-ft) = C * 0.75 * A / 12 (Equation 1)",
-      "page_or_section": "CHAPTER 2 Water Quality Volume, pages 37/376"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "A minimum 2ft of separation is recommended and a minimum 1ft of separation required between the water table and the bioretention practice.",
-      "page_or_section": "CHAPTER 2 Bioretention, page 77"
+      "excerpt": "A precipitation depth of 0.90 inches captures approximately 90 percent of the average annual runoff with an efficiently designed standard stormwater management practice.",
+      "page_or_section": "Ch 2.16 (Oct 2021) PDF p. 2 (printed Page 2)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "ds = planting soil depth (2.5 feet minimum)",
-      "page_or_section": "CHAPTER 2 Bioretention, page 84"
-    },
-    {
-      "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "may be designed up to 12 inches provided ponding will not damage plant materials",
-      "page_or_section": "CHAPTER 2 Bioretention, page 80"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "draw down the extended detention volume over a 48-hour period",
-      "page_or_section": "Dry Extended Detention Basin – Design Criteria, page 40/377"
-    },
-    {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "length generally exceeding 2:1 (length:width)",
-      "page_or_section": "CHAPTER 2 Bioretention, pages 80/84"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "drained over a 24-48 hour period",
-      "page_or_section": "Water Quality Volume (all pond configurations), page 37"
+      "excerpt": "The media layer shall be a minimum of two feet thick to develop sufficient contact time for these treatment processes to occur.",
+      "page_or_section": "Ch 2.9 (Apr 2026) PDF p. 5 (printed Page 5)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Design Storm Peak Discharge Rate (cfs) 24-hour Runoff Volume (show units) Percent Increase Design Discharge (cfs) Pre-Development Post- Development 1-year 2-year 5-year 10-year 25-year 50-year 100-year 3.",
-      "page_or_section": "PDF p. 83 · found by QA search"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Manning’s Equation or other suitable method should be used to determine design velocity.",
-      "page_or_section": "PDF p. 94 · found by QA search"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "shallow enough to leave at least 3 feet between the seasonal high-water table or bedrock and the trench bottom",
-      "page_or_section": "2.7 Infiltration Trench, page 51"
+      "excerpt": "matching the peak rate of runoff for the 1-, 2-, 5-, 10-, 25-, 50-, and 100-year storms is considered adequate",
+      "page_or_section": "App. 2.A.3 (May 2022) PDF p. 1 (printed Page 1)"
     }
   ],
   "extraction_quality": {
@@ -102,22 +57,22 @@
     "fields_not_found": []
   },
   "source": {
-    "document_url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/storm/technical_assistance/ARCHIVE-RaLD-2006.pdf",
+    "document_url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/storm/technical_assistance/2.16_Water_Quality_Volume.pdf",
     "landing_page_url": "https://epa.ohio.gov/divisions-and-offices/surface-water/guides-manuals/rainwater-and-land-development",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "akron-oh.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 0.75,
+    "wqv_depth_inches": 0.9,
     "max_drawdown_hours": null,
     "shwt_separation_inches": 36,
-    "bioretention_media_depth_min_inches": 30,
+    "bioretention_media_depth_min_inches": 24,
     "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": 48,
-    "length_to_width_ratio": 2,
+    "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
@@ -156,7 +111,6 @@
       "bioretention_media_depth_min_inches": "min",
       "bioretention_ponding_depth_inches": "max",
       "ed_drain_time_hours": "range",
-      "length_to_width_ratio": "min",
       "shwt_separation_inches": "min",
       "wqv_depth_inches": "design"
     },

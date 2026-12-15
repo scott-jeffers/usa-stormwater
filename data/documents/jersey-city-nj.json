@@ -13,9 +13,10 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Adopts N.J.A.C. 7:8 design and performance standards for stormwater management measures (groundwater recharge, stormwater quality, and quantity), emphasizing nonstructural strategies and green infrastructure before structural BMPs.",
     "peak_flow_calculation_method": [
-      "N.J.A.C. 7:8 runoff quantity standards",
-      "Groundwater recharge standards",
-      "Stormwater quality standards"
+      "SWMM 5",
+      "XP-SWMM",
+      "TR-55 (NRCS)",
+      "Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -53,8 +54,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "DESIGN AND PERFORMANCE STANDARDS",
-      "page_or_section": "Section 3.0"
+      "excerpt": "The engineer must provide proof that these criteria can be met by using SWMM 5, XP-SWMM, TR-55 or the Rational Method model in order to provide adequate proof that these criteria can be met.",
+      "page_or_section": "PDF p. 33 (Section 3.2.3)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -110,6 +111,56 @@
       "field": "design_parameters.mtd_verification_program",
       "excerpt": "provided the pollutant removal rates are verified by the New Jersey Corporation for Advanced Technology and certified by the Department",
       "page_or_section": "Section 6.C Manufactured treatment devices, page 90-91"
+    },
+    {
+      "field": "design_parameters.practice_mentions.bioretention",
+      "excerpt": "4.3.1 Bioretention Basins Bioretention systems filter stormwater runoff through vegetative layer planted on a soil layer and convey the water",
+      "page_or_section": "PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.constructed_wetland",
+      "excerpt": "4.3.2 Constructed Stormwater Wetlands Constructed stormwater wetlands use vegetation to maximize the removal of pollutants from runoff through settling, uptake, and",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.extended_detention",
+      "excerpt": "These requirements apply to all best management practices involving basins, such as wet ponds and detention basins.",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.green_roof",
+      "excerpt": "The vegetated roof will retain stormwater and aid in the reduction of stormwater runoff.",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.infiltration_basin",
+      "excerpt": "an underdrain, soil permeability must be greater than 0.5 inches/hour to ensure proper functioning (based on design criteria for Infiltration Basins, another BMP described in Chapter 9.5 of the New Jersey Stormwater Best Management Practices Manual).",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.manufactured_treatment",
+      "excerpt": "4.3.6 Manufactured Treatment Devices Manufactured treatment devices (MTDs) are pre-fabricated stormwater treatment structures used to remove pollutants from",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.permeable_pavement",
+      "excerpt": "4.2.5 Permeable Pavement Driveways and Access Ways The ordinance will describe the procedure for construction of any new driveway or access way to",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.sand_filter",
+      "excerpt": "filters, bioretention systems (in which case the standard underdrain can be replaced by the infiltration basin), and certain sand filters.",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.swale",
+      "excerpt": "4-3 4.2.3 Vegetated Swale Curbs and Gutters The ordinance will require that concrete curb and gutter, concrete curb, or Belgian block curb be installed",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+    },
+    {
+      "field": "design_parameters.practice_mentions.wet_pond",
+      "excerpt": "These requirements apply to all best management practices involving basins, such as wet ponds and detention basins.",
+      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
     }
   ],
   "extraction_quality": {

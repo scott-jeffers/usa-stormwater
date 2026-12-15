@@ -13,9 +13,7 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Priority Development Projects must implement LID BMPs to infiltrate, evapotranspire, harvest/use, or biotreat runoff. Design Capture Volume (DCV) is based approximately on the 85th percentile 24-hour storm event (isohyetal map Exhibit A). Remaining DCV may be addressed with treatment-control BMPs; hydromodification criteria apply in the Santa Ana Region.",
     "peak_flow_calculation_method": [
-      "Design Capture Volume (85th percentile 24-hour)",
-      "LID BMP sizing (area- and volume-based)",
-      "Hydromodification criteria for Santa Ana Region"
+      "Rational method (Q = C·i·A, i = 0.2 in/hr) for flow-based Treatment Control BMPs"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -63,8 +61,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "HYDROMODIFICATION CRITERIA FOR THE SANTA ANA REGION",
-      "page_or_section": "Section 3.6 / Figure 3-7"
+      "excerpt": "For flow-based Treatment Control BMPs, the 2010 SAR MS4 Permit specifies the rational method be used to determine flow. The rational method uses the equation: QBMP = C ∙i ∙ATRIB Where: QBMP = the Design Flow Rate (cfs) i = rainfall intensity (0.2 inches/hour)",
+      "page_or_section": "PDF p. 28 (printed 23)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -115,6 +113,11 @@
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
       "excerpt": "If the average 'in-situ' tested infiltration rate for the site is less than 1.6 inches per hour, LID Infiltration BMPs ... shall not be used.",
       "page_or_section": "Chapter 2, page 38"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "To simplify design calculations (that is, to avoid the need to perform continuous simulation for design of all BMPs), the 85th percentile, 24-hour storm event is taken as the “Design Storm” for this WQMP.",
+      "page_or_section": "PDF p. 28"
     }
   ],
   "extraction_quality": {

@@ -62,8 +62,8 @@
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Calculations for sizing water quality capture volumes for detention basins should use the maximized detention volume calculation (per Water Environment Federation [WEF] Manual of Practice [MOP] No. 23), a 24-hr drain time",
-      "page_or_section": "Section 1207.1 / page 468"
+      "excerpt": "Calculations for sizing water quality capture volumes for detention basins should use the maximized detention volume calculation (per Water Environment Federation [WEF] Manual of Practice [MOP] No. 23), a 24-hr drain time and the appropriate adjustment factor as described below.",
+      "page_or_section": "PDF p. 468 (printed 1214)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -134,6 +134,11 @@
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "Hydraulic calculations for culverts and storm drains.",
       "page_or_section": "PDF p. 645 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "1. Determine BMP Design Precipitation - 85th Percentile Rainfall Depth a.",
+      "page_or_section": "PDF p. 541 (printed 1509)"
     }
   ],
   "extraction_quality": {
@@ -196,7 +201,7 @@
     ],
     "wqv_basis": null,
     "value_qualifiers": {
-      "ed_drain_time_hours": "range",
+      "ed_drain_time_hours": "design",
       "length_to_width_ratio": "min",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min",

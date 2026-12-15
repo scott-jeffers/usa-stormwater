@@ -11,7 +11,7 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Omaha Municipal Code Ch.32/53 PCSMP: low-impact development BMPs providing water quality control of the first one-half inch (0.5\") of runoff from the site (required for plats on/after July 1, 2008; maximize 0.5\" control where reasonably practical for older plats / ≥1-acre disturbance). ORSDM Chapter 8 provides BMP design criteria, pretreatment, and feasibility. Full ORSDM is chaptered and often 403-blocked on city servers.",
+    "water_quality_volume_method": "Omaha Municipal Code Ch.32/53 PCSMP: low-impact development BMPs providing water quality control of the first one-half inch (0.5\") of runoff from the site (required for plats on/after July 1, 2008; maximize 0.5\" control where reasonably practical for older plats / >=1-acre disturbance). ORSDM Chapter 8 provides BMP design criteria, pretreatment, and feasibility.",
     "peak_flow_calculation_method": [
       "ORSDM hydrology / detention criteria (Chapters 2+)",
       "PCSMP BMP sizing calculations"
@@ -31,8 +31,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "provide water quality control of the first one-half inch of runoff from the site",
-      "page_or_section": "Table 1 / §1.2 Applicability"
+      "excerpt": "Calculating the volume of selected BMPs is simply based on the first one‐half inch (0.5”) of stormwater runoff.",
+      "page_or_section": "PDF p. 11 (printed 11), section 2.4 BMP Calculations"
     },
     {
       "field": "document_metadata.document_title",
@@ -53,6 +53,21 @@
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "In all cases where control of the first 0.5 inch of runoff cannot be achieved, the management plan should provide BMPs that maximize control",
       "page_or_section": "Section 2.0, page 7"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "2.4 BMP Calculations This section of the PCSMP provides data and calculations supporting the selection and sizing of stormwater management structures.",
+      "page_or_section": "PDF p. 11"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The stormwater BMPs listed in Chapter 8 emulate natural systems by integrating a variety of dispersed treatments at multiple scales, from backyard rain gardens to district‐level bioretention basins (Table 2).",
+      "page_or_section": "PDF p. 14"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "In all cases where control of the first 0.5 inch of runoff cannot be achieved, the management plan should provide BMPs that maximize control and provide a calculation of amount of control that can be practicably attained.",
+      "page_or_section": "PDF p. 7"
     }
   ],
   "extraction_quality": {

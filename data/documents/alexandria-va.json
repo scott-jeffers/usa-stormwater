@@ -12,10 +12,7 @@
   "design_criteria": {
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "ROW BMP water quality sizing per Virginia BMP Clearinghouse standards: runoff from the 90th percentile 1-inch rainfall (VSMP) and/or the City Water Quality Volume Default of the first ½ inch of runoff from total impervious area. Urban bioretention and permeable pavement are primary ROW BMPs.",
-    "peak_flow_calculation_method": [
-      "Virginia BMP Clearinghouse sizing",
-      "Virginia Stormwater Management Program criteria"
-    ],
+    "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Urban bioretention / tree wells",
@@ -57,11 +54,6 @@
       "page_or_section": "Water Quality Sizing"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Virginia BMP Clearinghouse standards and specifications",
-      "page_or_section": "Water Quality Sizing"
-    },
-    {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "the bottom of the the soil underneath the proposed bioretention must be at least 2 feet above bedrock or the seasonal high groundwater table",
       "page_or_section": "3.1 PLANNING FOR STORMWATER, page 31"
@@ -95,6 +87,11 @@
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "meet the design dewatering time for the facility",
       "page_or_section": "Maintenance / sand wicks, page 46"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Urban bioretention facilities and permeable pavement are called best management practices (BMPs) under state and local stormwater regulations.",
+      "page_or_section": "PDF p. 10 (printed 6)"
     }
   ],
   "extraction_quality": {

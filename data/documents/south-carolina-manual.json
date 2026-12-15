@@ -12,7 +12,7 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Wet detention ponds: permanent pool volume equals 1 inch of runoff per impervious acre (0.5 inch for wet extended ponds with aquatic bench; 0.1 inch for micropool extended ponds). Dry detention lower stage detains the water quality volume for at least 24 hours.",
+    "water_quality_volume_method": "Wet detention pond: permanent pool equal to the water quality volume; wet extended pond: WQv split evenly between permanent pool and extended detention released over 24 h; micropool extended pond: outlet detains the WQv for 24 h; dry detention: lower stage detains the WQv for a minimum of 24 h.",
     "peak_flow_calculation_method": [
       "Hydrologic analysis for outlet structure sizing (water quality and quantity control)"
     ],
@@ -70,6 +70,16 @@
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "released over a period of 24-hours",
       "page_or_section": "south-carolina-manual-c0059, page 139 (Extended Detention Shallow Wetland)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Wet Detention Pond. Wet ponds have a permanent (dead storage) pool of water equal to the water quality volume. Temporary storage (live storage) may be added above the permanent pool elevation for larger flows. • Wet Extended Pond. A wet extended pond is a wet pond where the water quality volume is split evenly between the permanent pool and extended detention storage provided above the permanent pool. During storm events, water is stored above the permanent pool and released over 24-hours.",
+      "page_or_section": "PDF p. 129 (Stormwater BMP Field Manual 02/2025)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The outlet structure is designed to detain the water quality volume for 24-hours.",
+      "page_or_section": "PDF p. 129"
     }
   ],
   "extraction_quality": {

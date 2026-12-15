@@ -115,6 +115,46 @@
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "P= rainfall depth in inches and is equal to 1.0\" in the Eastern Rainfall Zone and 0.9\" in the Western Rainfall Zone",
       "page_or_section": "Table 2.1, Chapter 2 (page 39)"
+    },
+    {
+      "field": "design_parameters.practice_mentions.bioretention",
+      "excerpt": "Appendix B contains detailed specifications for constructing infiltration practices, filters, bioretention areas and open channels.",
+      "page_or_section": "PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+    },
+    {
+      "field": "design_parameters.practice_mentions.constructed_wetland",
+      "excerpt": "¾ Stormwater Ponds ¾ Stormwater Wetlands ¾ Infiltration Practices ¾ Filtering Systems ¾ Open Channel Practices ¾ Non-structural Practices Lastly, the chapter presents a",
+      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+    },
+    {
+      "field": "design_parameters.practice_mentions.extended_detention",
+      "excerpt": "practice qp water quality peak discharge cfs cubic feet per second Rev recharge volume Cpv channel protection storage volume (extended detention of the 1-year post development runoff) Rv volumetric runoff coefficient CMP corrugated metal pipe R/W right of way CN curve",
+      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+    },
+    {
+      "field": "design_parameters.practice_mentions.infiltration_basin",
+      "excerpt": "I-1 infiltration trench I-2 infiltration basin BMP Group 4.",
+      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+    },
+    {
+      "field": "design_parameters.practice_mentions.infiltration_trench",
+      "excerpt": "Step-by-step design examples are provided for a pond, a sand filter, an infiltration trench, a dry swale, and a bioretention area.",
+      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+    },
+    {
+      "field": "design_parameters.practice_mentions.sand_filter",
+      "excerpt": "Step-by-step design examples are provided for a pond, a sand filter, an infiltration trench, a dry swale, and a bioretention area.",
+      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+    },
+    {
+      "field": "design_parameters.practice_mentions.swale",
+      "excerpt": "This prevents costly damage or maintenance for culverts, drainage structures, and swales.",
+      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+    },
+    {
+      "field": "design_parameters.practice_mentions.wet_pond",
+      "excerpt": "P-1 micropool extended detention pond P-2 wet pond P-3 wet extended detention",
+      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
     }
   ],
   "extraction_quality": {
@@ -195,9 +235,7 @@
       {
         "years": 2,
         "purposes": [
-          "channel_protection",
-          "water_quality",
-          "flood"
+          "peak_control"
         ],
         "quote": "DIAPHRAGM POND DRAIN REVERSE PIPE 100 YEAR LEVEL INFLOW PLAN VIEW PROFILE SAFETY BENCH SAFETY BENCH Cpv or 2 YEAR LEVEL OUTFALL EMERGENCY SPILLWAY Multiple pond systems provide WQv storage in two or more cells that create longer pollutant removal pathways.",
         "page": 87
@@ -205,8 +243,7 @@
       {
         "years": 10,
         "purposes": [
-          "flood",
-          "channel_protection"
+          "peak_control"
         ],
         "quote": "4) one (1) foot of freeboard shall be provided above the design high water for the 10 year storm.",
         "page": 89
@@ -214,8 +251,7 @@
       {
         "years": 100,
         "purposes": [
-          "flood",
-          "conveyance"
+          "flood"
         ],
         "quote": "5 Extreme Flood Volume (Qf) N/A N/A provide safe passage for the 100-year event in final design.",
         "page": 72

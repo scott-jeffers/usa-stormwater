@@ -21,8 +21,9 @@
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Detention",
-      "C.3 stormwater quality measures (referenced)"
+      "Retention facilities",
+      "Detention facilities (parking lot, conduit, channel storage, multi-purpose areas)",
+      "C.3 measures: pervious ground cover, grassy swales, tree wells, rain gardens, infiltration, retention"
     ]
   },
   "evidence": [
@@ -43,8 +44,8 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "................................ 5 3.6. Detention Facilities..................................................................................................... 5 4. TAILWATER ELEVATIONS IN FLOOD ZONES & DESIGN DISCHARGE FREQUENCIES ..............................................",
-      "page_or_section": "p. 3"
+      "excerpt": "Commonly utilized storm water quality control measures shown in the Alameda Countywide Clean Water Program (C.3 Requirements) such as pervious ground cover, grassy swales, tree wells, rain gardens, infiltration, retention, and other methods acceptable by the City, may be utilized in attenuation runoff and reducing impervious ground cover.",
+      "page_or_section": "PDF p. 6"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -65,6 +66,16 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Be certain that the detention basin returns to the starting elevation within 24 hours of the end of the 100-year storm event.",
       "page_or_section": "PDF p. 10 · found by QA search"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Commonly utilized storm water quality control measures shown in the Alameda Countywide Clean Water Program (C.3 Requirements) such as pervious ground cover, grassy swales, tree wells, rain gardens, infiltration, retention, and other methods acceptable by ... In addition, to the maximum extent possible, the existing peak discharge may be reduced by a factor of 25%.",
+      "page_or_section": "[C.3] PDF p. 6; [25%] PDF p. 9"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "and Synthetic Unit Hydrograph Method are accepted computation techniques to estimate the storm water runoff in watersheds. Rational Method is suitable for drainage areas less than 320 acres or half square mile. ... For drainage areas equal or greater than 320 acres, the Synthetic Unit Hydrograph Method is acceptable. ... The detention pond shall be designed such that the water surface returns to its base or starting elevation within 24 hours after the cessation of a 24-hour, 100-year storm. ... In addition, to the maximum extent possible, the existing peak discharge may be reduced by a factor of 25%.",
+      "page_or_section": "[Rational <320 ac] PDF p. 11; [unit hydrograph >=320 ac] PDF p. 11; [100-yr detention] PDF p. 9; [25%] PDF p. 9"
     }
   ],
   "extraction_quality": {
@@ -106,9 +117,7 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "constructed_wetland",
       "extended_detention",
-      "infiltration_basin",
       "permeable_pavement",
       "swale"
     ],

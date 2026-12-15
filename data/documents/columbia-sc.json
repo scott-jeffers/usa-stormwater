@@ -13,7 +13,10 @@
     "design_storm_return_periods_years": [
       1,
       2,
+      5,
+      10,
       25,
+      50,
       100
     ],
     "water_quality_volume_method": "Sites disturbing >1 acre: treat runoff from a 1.2-inch rainfall event (WQv via Unified Stormwater Sizing Criteria / GSMM methods), released over ≥24 hours for detention ponds. Also treat Channel Protection Volume (CPv) for the 1-year storm (≥24-hour release). Overbank flood protection Q25 and extreme flooding addressed. Pretreatment required; commercial/parking >2,000 sf need hydrocarbon capture.",
@@ -110,6 +113,11 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Overbank Flood Protection Provide peak discharge control of the 25-year storm event such that the postdevelopment peak rate does not exceed the predevelopment rate to reduce overbank flooding (2-, 5-, 10- and 50-yr events are also detained/retained to meet pre-development rates.) Extreme Flood Protection Evaluate the effects of the 100-year storm on the stormwater management system, adjacent",
       "page_or_section": "PDF p. 20 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "For the City, this equates to providing water quality treatment for the runoff (from an entire site) from 1.2 inches of rainfall.",
+      "page_or_section": "PDF p. 20"
     }
   ],
   "extraction_quality": {
@@ -200,21 +208,43 @@
         "page": 29
       },
       {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 25,
         "purposes": [
           "peak_control",
-          "water_quality",
-          "channel_protection",
           "flood"
         ],
         "quote": "For developments 40 acres and larger, post-development peak discharge rates shall not exceed predevelopment peak discharge rates for the 25-year frequency 24-hour duration storm event.",
         "page": 33
       },
       {
+        "years": 50,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
-          "flood",
-          "channel_protection"
+          "flood"
         ],
         "quote": "When deemed appropriate, the City’s SWD can require that the limits of flooding under a 100-year event be established on the site, regardless of drainage area.",
         "page": 7

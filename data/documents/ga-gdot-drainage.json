@@ -13,8 +13,10 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
+      5,
       10,
       25,
+      50,
       100,
       500
     ],
@@ -34,8 +36,8 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "latory standard also referred to as the 100-year flood. Bent – A substructure unit supporting the superstructure. It is usually",
-      "page_or_section": null
+      "excerpt": "Table 7.1 Culvert Design Criteria Facility Headwater to Roadway Base Headwater to Shoulder Breakpoint Required Freeboard (ft) Design Storm Frequency Required Freeboard (ft) Check Storm Frequency Interstates & State Routes 1.0 50-yr 1.0 ft below breakpoint 100-yr Hurricane Evacuation Routes 1.0 50-yr 1.0 ft below breakpoint 100-yr Non-state Routes: ADT=0-99 ADT = 100-399 ADT = 400-1499 ADT > 1499 1.0 1.0 1.0 1.0 5-yr 10-yr 25-yr 50-yr 1.0 ft below breakpoint 1.0 ft below breakpoint 1.0 ft below breakpoint 1.0 ft below breakpoint 10-yr 25-yr 50-yr 100-yr",
+      "page_or_section": "PDF p. 106 (printed 7-2), Table 7.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -102,7 +104,6 @@
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
-      "permeable_pavement",
       "swale"
     ],
     "enriched_at": "2026-08-13T08:24:55.298Z",
@@ -137,6 +138,14 @@
         "page": 138
       },
       {
+        "years": 5,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 10,
         "purposes": [
           "conveyance"
@@ -151,6 +160,14 @@
         ],
         "quote": "event, if less than the 25-year tide event. ** For tidal bridge replacement, minimum of 2 ft of freeboard above the roadway overtopping flood is required for overtopping event less than or equal to the 10-year tide event.",
         "page": 136
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

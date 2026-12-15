@@ -22,11 +22,13 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "HEC-RAS"
+      "USGS regional or local regression equations",
+      "Rational Method (drainage areas up to 600 acres)",
+      "Stormwater management facility outfalls: the facility's design method"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-RAS"
+      "Bridges over riverine waterways (acceptable programs): FESWMS, HEC-RAS, SRH-2D, StormWise/ICPR v4, RMA-2",
+      "Tidal crossings (acceptable programs): HEC-RAS, RMA-2, ADCIRC, FESWMS"
     ],
     "approved_bmp_categories": []
   },
@@ -48,18 +50,13 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "sion Equations developed by the USGS b. Rational Equation for drainage areas up to 600 acres c. For outfalls from stormwater man",
-      "page_or_section": null
+      "excerpt": "a. Regional or Local Regression Equations developed by the USGS b. Rational Equation for drainage areas up to 600 acres c. For outfalls from stormwater management facilities, use the method for the design of the stormwater management facility; see Chapter 5",
+      "page_or_section": "PDF p. 15 (printed 2-2)"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
       "excerpt": "With facilities designed to be wet, provide a minimum permanent pool depth of six feet to minimize aquatic growth.",
       "page_or_section": "Section 5.4.4.2 item 4, page 5-12"
-    },
-    {
-      "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "The minimum channel bottom width is five feet to accommodate mitered end sections",
-      "page_or_section": "Section 2.4.4 Channel Bottom, page 2-3"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
@@ -83,8 +80,8 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The computer programs acceptable for hydraulic analyses at tidal crossing are HEC-RAS, RMA-2, ADCIRC, and FESWMS.",
-      "page_or_section": "PDF p. 56 · found by QA search"
+      "excerpt": "4.8.1.1 Bridges USGS Finite Element Surface Water Modeling System (FESWMS), USACE’s HEC­ RAS, U.S. Bureau of Reclamation (USBR) SRH-2D, StormWise/ICPR Version 4, and RMA-2 are acceptable computer programs to analyze the hydraulic performance of bridges over riverine waterways.",
+      "page_or_section": "PDF p. 56 (printed 4-4), Sec. 4.8.1.1 and 4.8.2"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -134,14 +131,13 @@
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": 60,
+    "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": 0.05,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "extended_detention",
       "infiltration_trench",
       "manufactured_treatment",
       "swale",
@@ -167,7 +163,6 @@
     ],
     "value_qualifiers": {
       "permanent_pool_depth_inches": "min",
-      "swale_bottom_width_inches": "min",
       "swale_longitudinal_slope_percent": "min"
     },
     "design_storms": [

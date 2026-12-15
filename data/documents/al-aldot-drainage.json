@@ -3,10 +3,10 @@
     "jurisdiction_name": "Alabama",
     "jurisdiction_level": "state",
     "state_code": "AL",
-    "document_title": "ALDOT Hydraulic Manual",
-    "version_or_edition": null,
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
+    "document_title": "ALDOT Hydraulic Manual, Version 1.0",
+    "version_or_edition": "Version 1.0 (final; PDF created 2022-04-06)",
+    "adoption_or_effective_date": "2022-04",
+    "last_revised_date": "2022-04",
     "relationship_to_state_manual": "independent",
     "issuing_agency_category": "dot"
   },
@@ -16,11 +16,12 @@
       50,
       100
     ],
-    "water_quality_volume_method": null,
+    "water_quality_volume_method": "95th percentile rainfall event (statewide isohyetal map); runoff volume via volumetric runoff coefficient and modified NRCS curve number",
     "peak_flow_calculation_method": [
       "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)",
-      "HEC-RAS"
+      "NRCS TR-55 (calibrated to USGS regression equations)",
+      "USGS regression equations",
+      "Small storm hydrology (95th pct, modified CN) for post-construction"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-RAS",
@@ -31,13 +32,13 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "ease the water surface elevation of the 100-year flood to more than the local ordinance requirement at any point within the comm",
-      "page_or_section": null
+      "excerpt": "Lateral longitudinal pipes for storm drains shall be designed to accommodate the 10- year frequency storm. Median storm drains shall be designed for a 50-year frequency.",
+      "page_or_section": "PDF p. 164 (printed 7-2)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "............................... 4-8 The Rational Method ........................................................................",
-      "page_or_section": null
+      "excerpt": "Table 4.1 Typical Applications of Acceptable Hydrologic Methods Application Hydrologic Methods Rational Method NRCS TR-55 Method* USGS Equations Small Storm Hydrology Post Construction X Channel Protection X X Overbank Flood Protection X X Extreme Flood Protection X X Storage Facilities X Outlet Control Structures X X X Gutter Spread X Storm Drain Pipes X Culverts X X X Bridges X X Small Channels X X X Natural Channels X X Energy Dissipation X X X *NRCS TR-55 method shall be calibrated to USGS regression equations when used.",
+      "page_or_section": "PDF p. 60 (printed 4-1)"
     },
     {
       "field": "design_parameters.practice_mentions.permeable_pavement",
@@ -46,18 +47,8 @@
     },
     {
       "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Grass channels and filter strips would be examples of LID/GI BMPs",
-      "page_or_section": "August 2018 9-35 / Section 9.3"
-    },
-    {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "natural ponds, detention ponds, and water quality ponds that contain water over 24 inches deep",
-      "page_or_section": "August 2018 9-37 / Section 9.4"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "ED Extended Detention",
-      "page_or_section": "Appendix A Acronyms"
+      "excerpt": "Low- Impact Development (LID) and Green Infrastructure (GI) BMPs that utilize natural materials and processes (e.g., infiltration swale) should be considered whenever possible",
+      "page_or_section": "PDF p. 286, Ch 9 post-construction BMPs"
     },
     {
       "field": "design_parameters.practice_mentions.constructed_wetland",
@@ -67,12 +58,17 @@
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "HY-8, WSPRO and the HEC-RAS culvert module are the only computer programs allowed for the hydraulic analysis of a culvert.",
-      "page_or_section": "PDF p. 199 · found by QA search"
+      "page_or_section": "PDF p. 202 (printed 8-3)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "The 2-, 5-, 10-, 25-, 50-, 100-, 200-, and 500-year floods shall be modeled for the project site.",
       "page_or_section": "PDF p. 329 · found by QA search"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "In turn, for stormwater runoff calculation, the design storm to be used in the analysis will be the 95th percentile rainfall event.",
+      "page_or_section": "PDF p. 258 (printed 9-2)"
     }
   ],
   "extraction_quality": {
@@ -86,9 +82,9 @@
     ]
   },
   "source": {
-    "document_url": "https://www.dot.state.al.us/publications/Design/pdf/HydraulicManualDraft.pdf",
+    "document_url": "https://www.dot.state.al.us/publications/Design/pdf/HydraulicManual.pdf",
     "landing_page_url": "https://www.dot.state.al.us/publications/Design/HydraulicResources.html",
-    "retrieved_at": "2026-08-11T17:59:10.548Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "al-aldot-drainage.pdf"
   },
   "design_parameters": {
@@ -109,11 +105,7 @@
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
-      "constructed_wetland",
-      "extended_detention",
-      "permeable_pavement",
-      "swale",
-      "wet_pond"
+      "swale"
     ],
     "enriched_at": "2026-08-13T07:20:36.042Z",
     "enrich_model": "composer-2.5:run-6d67bb98-9d16-448f-8dac-6ebb00d45740",

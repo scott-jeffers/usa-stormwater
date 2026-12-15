@@ -3,10 +3,10 @@
     "jurisdiction_name": "City of Phoenix",
     "jurisdiction_level": "municipality",
     "state_code": "AZ",
-    "document_title": "City of Phoenix Stormwater Policies and Standards Manual",
-    "version_or_edition": "2nd Edition, April 2011",
-    "adoption_or_effective_date": "2011-04",
-    "last_revised_date": "2011-04",
+    "document_title": "City of Phoenix Storm Water Policies and Standards, 3rd Edition (with revision memos 2019-2025)",
+    "version_or_edition": "3rd Edition, December 2013; revision memos 11-21-2019 (basin access), 05-14-2021 (6.8.3 First Flush), 04-04-2022 (headwalls), 07-03-2023 (4.5.6 Post-Construction Program), 08-07-2025 (3.5.3.4 Lot Grading)",
+    "adoption_or_effective_date": "2013-12",
+    "last_revised_date": "2013-12",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
@@ -23,7 +23,7 @@
       "Maricopa County Drainage Design Manual procedures"
     ],
     "required_hydrologic_hydraulic_software": [
-      "Phoenix-DDMSW (Drainage Design Management System for Windows)"
+      "FCDMC Drainage Design Management System for Windows (DDMSW), with Phoenix criteria being incorporated (no separate Phoenix-DDMSW)"
     ],
     "approved_bmp_categories": [
       "On-Lot Retention Basins",
@@ -68,8 +68,8 @@
     },
     {
       "field": "document_metadata.last_revised_date",
-      "excerpt": "Updated 4/2011",
-      "page_or_section": "Revisions, Page i"
+      "excerpt": "City of Phoenix Storm Water Policies and Standards Revisions Updated 12/2013 3rd Edition i ... 3rd Edition December 2013",
+      "page_or_section": "PDF p. 3 (printed i), Revisions"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
@@ -78,33 +78,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Street Storm Drains 2-year... Storm Water Storage Facilities 100-year, 2-hour rainfall... Post-development peak discharges shall not exceed pre-development peak discharges for the 2-, 10-, and 100-year storm events.",
-      "page_or_section": "Table 6.2.1 and Section 6.8.3, Pages 6-55 to 6-89"
+      "excerpt": "Post-development peak discharges shall not exceed pre-development peak discharges for the 2-, 10-, and 100-year storm events.",
+      "page_or_section": "PDF p. 113 (printed 87), Section 6.8.3"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "All new developments shall make provisions to retain the storm water runoff from a 100-year, 2-hour duration storm... This minimum standard is \"First Flush\", and consists of retaining or treating the first 0.5 inch of direct runoff from a storm event.",
-      "page_or_section": "Sections 6.8.1 and 6.8.3, Pages 6-88 to 6-89"
+      "excerpt": "Normally, this minimum level of control is met by following the City retention requirement to capture the 100-year, 2-hour storm.",
+      "page_or_section": "PDF p. 113 (printed 87), Section 6.8.3; 2021 memo PDF p. 1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Peak discharges and runoff volumes shall be calculated in accordance with the procedures in the Drainage Design Manuals... Runoff calculations for the sizing of storm drain catch basin inlets and connector pipes shall be based on the Rational formula.",
-      "page_or_section": "Sections 3.3.1, 6.3.2, and 8.3, Pages 3-15, 6-59, 8-121"
+      "excerpt": "For contributing drainage areas greater than 160 acres, and for channel routing and detention storm water storage facilities design, the HEC-1 methodology described in the FCDMC Drainage Design Manual (Hydrology) shall be used.",
+      "page_or_section": "PDF p. 83 (printed 57), Section 6.2.2"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The website contains the following documents relating to this manual: ... the City of Phoenix stormwater design software – Drainage Design Management System for Windows (Phoenix – DDMSW)",
-      "page_or_section": "Section 7 and Section 8.1, Pages 7-119 to 8-121"
+      "excerpt": "The City is working with FCDMC to incorporate Phoenix design criteria such as runoff coefficients and minimum time of concentration into the FCDMC Drainage Design Management System software for Windows (DDMSW) to facilitate drainage analysis, submittals, review and archival purposes.",
+      "page_or_section": "PDF p. 143 (printed 117), Chapter 8 Software"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "All new developments shall make provisions to retain the storm water runoff from a 100-year, 2-hour duration storm... Sedimentation basins as required per Section 6.10 shall be located at the upstream (inlet) end of stormwater storage facilities.",
-      "page_or_section": "Sections 6.8 and 6.10, Pages 6-88 to 6-90"
+      "excerpt": "Sedimentation basins as required per Section 6.10 shall be located at the upstream (inlet) end of storm water storage facilities.",
+      "page_or_section": "PDF p. 115 (printed 89), Section 6.8.6"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "retaining or treating the first 0.5 inch of direct runoff from a storm event",
-      "page_or_section": "6.8.3 First Flush, page 89"
+      "excerpt": "This minimum standard is “First Flush”, and consists of retaining or treating the first 0.5 inch of direct runoff from a storm event.",
+      "page_or_section": "PDF p. 113 (printed 87), Section 6.8.3 First Flush"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -113,8 +113,8 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "the stored runoff shall be emptied completely from the facility within 36 hours after the runoff event has ended",
-      "page_or_section": "6.8.10 Basin Drain Time, page 92"
+      "excerpt": "The design of all storm water storage facilities shall be such that the stored runoff shall be emptied completely from the facility within 36 hours after the runoff event has ended by infiltration, controlled bleed-off, dry well or discharge pump to an approved facility.",
+      "page_or_section": "PDF p. 116 (printed 90), Section 6.8.10 Basin Drain Time"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -135,6 +135,11 @@
       "field": "design_parameters.practice_mentions.infiltration_basin",
       "excerpt": "Required retention basin volume shall be obtained by using the following equation",
       "page_or_section": "6.8.4 Retention Volume, page 90"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "P = first 0.5 inch of direct runoff",
+      "page_or_section": "PDF p. 113 (printed 87)"
     }
   ],
   "extraction_quality": {
@@ -144,9 +149,9 @@
     "fields_not_found": []
   },
   "source": {
-    "document_url": "https://www.phoenix.gov/content/dam/phoenix/streetssite/documents/swpolicy.pdf",
-    "landing_page_url": "https://www.phoenix.gov/streets/stormwater",
-    "retrieved_at": "2026-08-08T01:05:00.000Z",
+    "document_url": "https://www.phoenix.gov/content/dam/phoenix/streetssite/documents/107171.pdf",
+    "landing_page_url": "https://www.phoenix.gov/administration/departments/city-engineer/floodplain-management.html",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "phoenix-az.pdf"
   },
   "design_parameters": {

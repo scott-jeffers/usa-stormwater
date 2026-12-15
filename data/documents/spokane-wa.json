@@ -14,6 +14,7 @@
       2,
       10,
       25,
+      50,
       100
     ],
     "water_quality_volume_method": "Basic Requirement No. 3 Water Quality Treatment: size treatment BMPs for the volume (or peak) equivalent of the 6-month NRCS Type II 24-hour water quality storm; 6-month precipitation ≈ 0.69 × 2-year precipitation. Flow control (Basic Requirement No. 4) and conveyance (Basic Requirement No. 5) apply per chapters 7–8.",
@@ -90,8 +91,8 @@
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Use a treatment depth of 6 inches",
-      "page_or_section": "Appendix 6A – Example Calculation: Bio-Infiltration Swale"
+      "excerpt": "Bio-infiltration ponds/swales shall have a maximum treatment design depth (from pond/swale bottom to elevation of drywell grate or first overflow/outflow mechanism) of 6 inches.",
+      "page_or_section": "PDF p. 81; also Section 6 text PDF p. 181-182 (printed 6-15 to 6-16)"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -110,8 +111,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Spokane for the 2-, 10-, 25-, 50-, and 100-year storm events.",
-      "page_or_section": "PDF p. 139 · found by QA search"
+      "excerpt": "Constructed and natural channels shall be designed with sufficient capacity to convey, at a minimum, the depth associated with the 50-year design storm event peak flow rate plus an additional 30%",
+      "page_or_section": "PDF p. 57 (printed 2-17)"
     }
   ],
   "extraction_quality": {
@@ -172,7 +173,7 @@
       "green_roof_slope_percent"
     ],
     "value_qualifiers": {
-      "bioretention_ponding_depth_inches": "design",
+      "bioretention_ponding_depth_inches": "max",
       "design_infiltration_rate_in_per_hr": "min",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min"
@@ -196,6 +197,14 @@
       },
       {
         "years": 25,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
         "purposes": [
           "other"
         ],

@@ -15,9 +15,7 @@
     ],
     "water_quality_volume_method": "WQv = 1.2 * Rv * A / 12 (acre-feet). Treat runoff from rainfalls up to 1.2 inches (85th percentile / Middle Tennessee). Streambank Protection Volume (SPv): controlled release of the 3.1-inch storm over 24 hours. Flood control: convey full build-out 100-year on-site without habitable structural flooding; downstream options per assessment.",
     "peak_flow_calculation_method": [
-      "Water Quality Protection Volume (WQv)",
-      "Streambank Protection Volume (SPv) — 3.1-inch / 24-hr release",
-      "Downstream hydrologic analysis for flood control"
+      "NRCS/SCS TR-55 hydrograph methods"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -49,8 +47,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Provide on-site controlled release of the 3.1” storm event over a period of 24 hours (Streambank Protection Volume, SPV)",
-      "page_or_section": "Table 1.2-1 Step 2"
+      "excerpt": "Hydrograph Generation: The SCS TR-55 hydrograph methods provided in Section 2.1.5 can be used to compute the runoff hydrograph for the 1-year, 24-hour storm.",
+      "page_or_section": "PDF p. 24 (printed 24)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -76,6 +74,16 @@
       "field": "design_parameters.swale_longitudinal_slope_percent",
       "excerpt": "The channel slope shall be 3 percent or less",
       "page_or_section": "1.2.2.2 Enhanced Swales, page 22"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": " What are the opportunities for utilizing site design practices to minimize the need for and the size of structural stormwater controls? ... 3. Structural stormwater controls should be implemented only after all site design and nonstructural options have been exhausted. ... The appropriate type of detention facility could be designed with outlet controls to address each of the steps of the Design Approach.",
+      "page_or_section": "[site design] PDF p. 6 (printed 6); [structural controls] PDF p. 7 (printed 7); [detention with outlet controls] PDF p. 17 (printed 17)"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "provide stormwater pollution prevention by reducing total suspended solids from the development site for runoff resulting from rainfalls of up to 1.2 inches (85th percentile storm);",
+      "page_or_section": "PDF p. 16 (printed 16)"
     }
   ],
   "extraction_quality": {
@@ -115,7 +123,6 @@
       "constructed_wetland",
       "extended_detention",
       "green_roof",
-      "infiltration_basin",
       "infiltration_trench",
       "manufactured_treatment",
       "permeable_pavement",

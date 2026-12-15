@@ -12,15 +12,17 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      5,
+      10,
+      30,
       50,
-      100,
-      500
+      100
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "NRCS / SCS Curve Number (TR-55)",
-      "HEC-RAS"
+      "USGS regression equations",
+      "Rational Method",
+      "NRCS / SCS Curve Number (WinTR-55/WinTR-20)",
+      "HEC-1/HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-RAS"
@@ -37,13 +39,13 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "foot above the applicable base flood or 100-year frequency flood elevation. D. \"Office of Water Resources\" means the Illinois De",
-      "page_or_section": null
+      "excerpt": "Q10 is the minimum standard. High volume expressways or new freeways may require a higher design standard.",
+      "page_or_section": "PDF p. 40 (printed 1-30), Table 1-305 Design Flood Frequency"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Natural Resource Conservation Service (NRCS), National Highway Institute (NHI) and the Federal Highway Administration (FHWA",
-      "page_or_section": null
+      "excerpt": "a comparison of the peak discharge Method (USGS or Rational) with a hydrograph- based method (NRCS or HEC-1/HEC-HMS) may be desirable.",
+      "page_or_section": "PDF p. 183 (printed 4-1), section 4-002 Hydrologic Method Selection; Table 4-002 on p. 184"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -168,12 +170,20 @@
     ],
     "design_storms": [
       {
-        "years": 5,
+        "years": 10,
         "purposes": [
-          "flood"
+          "other"
         ],
-        "quote": "In general, temporary structures which will be in service from one to three months can be designed for a minimum 1-year frequency flood event and structures to be in service longer than three months to one construction season can be designed for a minimum 5-year frequency flood event.",
-        "page": 61
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 30,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 50,
@@ -191,14 +201,6 @@
         ],
         "quote": "Most NFIP communities have established a permit requirement for all development within the base (100 year) floodplain.",
         "page": 170
-      },
-      {
-        "years": 500,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "These plots should show the 10, 50, 100 and 500 year flood profiles.",
-        "page": 134
       }
     ]
   }

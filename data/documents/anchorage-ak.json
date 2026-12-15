@@ -3,35 +3,40 @@
     "jurisdiction_name": "Municipality of Anchorage",
     "jurisdiction_level": "municipality",
     "state_code": "AK",
-    "document_title": "Anchorage Stormwater Manual Volume 1 – Management and Design Criteria (Design Criteria Manual Chapter 2 – Drainage)",
-    "version_or_edition": "Version 1.0, DRAFT March 2015",
-    "adoption_or_effective_date": null,
-    "last_revised_date": "2015-03",
+    "document_title": "Anchorage Stormwater Manual Volume 1 (DCM Chapter 2): Management and Design Criteria",
+    "version_or_edition": "Version 1.0, December 2017 (Final)",
+    "adoption_or_effective_date": "2017-12",
+    "last_revised_date": "2017-12",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       1,
       2,
-      5,
       10,
       25,
-      50,
       100
     ],
-    "water_quality_volume_method": "Treat runoff from the first 0.52 inches of rainfall from a 24-hour event preceded by 48 hours of no precipitation (90th-percentile water quality storm) using Green Infrastructure (retention, infiltration, bioretention, evaporation, rainfall harvesting, and/or combinations). Volume estimated by Direct Determination Method or SWMM. Extended detention (when GI not used for WQ): detain post-development excess over pre-development for the 1-year, 24-hour storm for 6 hours. Oil/grit separator annual goals include 80% reduction of inorganic sediment ≥100 μm when traditional treatment is used.",
+    "water_quality_volume_method": "Treat runoff from the first 0.52 inches of rainfall from a 24-hour event preceded by 48 hours of no precipitation (90th-percentile water quality storm) using Green Infrastructure (retention, infiltration, bioretention, evaporation, rainfall harvesting, and/or combinations). Volume estimated by Direct Determination Method or SWMM. Extended detention (when GI not used for WQ): detain post-development excess over pre-development for the 1-year, 24-hour storm for 6 hours. Oil and grit separators must be NJDEP-certified devices with at least 50% annual TSS capture.",
     "peak_flow_calculation_method": [
       "Rational Method",
-      "NRCS (SCS) Peak Flow Method (Tabular Method) / TR-55",
-      "NRCS (SCS) Tabular Hydrograph Method",
-      "Direct Determination Method (water quality volume)",
+      "NRCS Peak Flow (TR-55) Method",
       "USGS Regression Equations",
-      "Unit Hydrographs",
-      "Kinematic-Wave Method",
-      "Non-Linear Reservoir Method",
-      "SCS Type I, 24-hour rainfall distribution"
+      "NRCS Tabular Hydrograph",
+      "NRCS Unit Hydrograph",
+      "Kinematic Wave",
+      "Non-Linear Reservoir Routing",
+      "Direct Determination (WQ volume)",
+      "design storm distributions from NOAA Atlas 14 IDF data via the NRCS (WinTR-20) method, no longer SCS Type I"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "SWMM",
+      "HEC-HMS",
+      "PondPack",
+      "HEC-RAS",
+      "HY-8",
+      "Autodesk Storm and Sanitary Analysis"
+    ],
     "approved_bmp_categories": [
       "Bioretention",
       "Soakaway Pits",
@@ -53,8 +58,8 @@
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "MUNICIPALITY OF ANCHORAGE PROJECT MANAGEMENT & ENGINEERING DEPARTMENT",
-      "page_or_section": "Title Page"
+      "excerpt": "The manual provides design criteria and guidance for managing stormwater runoff within the Municipality of Anchorage (MOA).",
+      "page_or_section": "PDF p. 25 (printed 1-1), Section 1.1"
     },
     {
       "field": "document_metadata.jurisdiction_level",
@@ -73,13 +78,13 @@
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "Version 1.0 DRAFT March 2015",
-      "page_or_section": "Title Page"
+      "excerpt": "ANCHORAGE STORMWATER MANUAL Volume 1 Management and Design Criteria (Design Criteria Manual Chapter 2 – Drainage) Version 1.0 December 2017",
+      "page_or_section": "PDF p. 1, Title Page"
     },
     {
       "field": "document_metadata.last_revised_date",
-      "excerpt": "DRAFT March 2015",
-      "page_or_section": "Title Page"
+      "excerpt": "Version 1.0 December 2017",
+      "page_or_section": "PDF p. 1, Title Page"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
@@ -88,18 +93,13 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 4.2-1: MOA Design Storm Depths... 10-year, 24-hour... 100-year, 24-hour... Extended Detention 1-year, 24-hour... Peak Flow Control 2-year, 24-hour... 10-year, 24-hour... 100-year, 24-hour",
-      "page_or_section": "Table 4.2-1, Page 4-4"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "= Intensity (in/hr) D = Duration (hr) 100-Year: I=0.5484D-0.5283 50-Year: I=0.4976D-0.5257 25-Year: I=0.4465D-0.5226 10-Year: I=0.3814D-0.5174 5-Year: I=0.3308D-0.5120 2-Year: I=0.2590D-0.5010 1-Year: I=0.2155D-0.4911 100-Year IDF Curve 50-Year IDF Curve 25-Year IDF Curve 10-Ye",
-      "page_or_section": "pp. 56–57"
+      "excerpt": "25-year, 24-hour Non-Regulated Streams 2.79 6.69 ... Extended Detention 1-year, 24-hour Channel Protection 1.04 3.35 Peak Flow Control 2-year, 24-hour Peak Control / Channel Protection 1.40 4.05 10-year, 24-hour Peak Control / Channel Protection 2.28 5.72 100-year, 24-hour Peak Control / Channel Protection 3.59 8.20",
+      "page_or_section": "PDF p. 61 (printed 4-5), Table 4.2-1 MOA Design Storm Depths"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
       "excerpt": "Treatment must be provided for runoff generated from the first 0.52 inches of rainfall from a 24-hour rainfall event preceded by 48 hours of no precipitation.",
-      "page_or_section": "Section 3.2.2.1, Page 3-4"
+      "page_or_section": "PDF p. 44 (printed 3-4), 3.3.2.1 Requirement 1 – Water Quality Treatment"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -112,14 +112,9 @@
       "page_or_section": "Section 3.2.2.2, Page 3-6"
     },
     {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "An 80 percent reduction of inorganic sediment particles equal to or greater than 100 μm.",
-      "page_or_section": "Section 6.6.16 Oil and Grit Separators, Page 6-130"
-    },
-    {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "4.5.2 Rational Method... 4.5.3 NRCS (SCS) Peak Flow Method (Tabular Method)... 4.5.4 USGS Regression Equations... 4.5.5 NRCS (SCS) Tabular Hydrograph Method",
-      "page_or_section": "Table of Contents / Chapter 4"
+      "excerpt": "Design storm distributions for MOA drainage applications were developed using NOAA Atlas 14 IDF data and utilizing the NRCS method presented in the draft Chapter 4 of NRCS’s National Engineering Handbook. The method has been incorporated into the NRCS program WinTR-20.",
+      "page_or_section": "PDF p. 61 (printed 4-5), 4.2.4 Storm Distribution"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -127,14 +122,9 @@
       "page_or_section": "Section 4.5.1, Page 4-16"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Design storms for MOA drainage applications are based on an SCS Type I, 24-hour rainfall distribution",
-      "page_or_section": "Section 4.2.4, Page 4-5"
-    },
-    {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention • Soakaway Pits • Infiltration Basins • Infiltration Trenches • Vegetative Swales • Pervious Pavement • Chamber Systems • Wet Ponds • Dry Ponds (if they are enhanced) • Sedimentation Basins • Filter Strips • Constructed Wetlands • Canopy Cover/Vegetation Retention • Landscaped Depressions",
-      "page_or_section": "Section 3.2.2.1, Page 3-4"
+      "excerpt": "A. Bioretention – Section 6.6.1 B. Soakaway Pits – Section 6.6.2 C. Infiltration Basins – Section 6.6.3 D. Infiltration Trenches – Section 6.6.4",
+      "page_or_section": "PDF p. 44 (printed 3-4), 3.3.2.1"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -144,12 +134,12 @@
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "Treatment must be provided for runoff generated from the first 0.52 inches of rainfall from a 24-hour rainfall event preceded by 48 hours of no precipitation.",
-      "page_or_section": "Section 3.2.2.1 Requirement 1 – Water Quality Treatment (page 44)"
+      "page_or_section": "PDF p. 44 (printed 3-4), 3.3.2.1 Requirement 1"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "In order for the soil to provide adequate treatment, the minimum depth of engineered soils is 3.0 feet.",
-      "page_or_section": "Section 6.6 Bioretention Facilities – Engineered Soil (page 125)"
+      "page_or_section": "PDF p. 128 (printed 6-18), Bioretention Facilities"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
@@ -175,6 +165,11 @@
       "field": "design_parameters.permanent_pool_depth_inches",
       "excerpt": "For these cases, the depth to the seasonally high groundwater table should be a minimum of 4-feet from the facility floor",
       "page_or_section": "Section 6.6 Wet Ponds (page 177)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Autodesk Storm and Sanitary Analysis Autodesk Both Autodesk SSA is a comprehensive hydrologic modeling software that incorporates many of the methods presented in this manual.",
+      "page_or_section": "PDF p. 86 (printed 4-30), Table 4.8-1 Common Computer Models"
     }
   ],
   "extraction_quality": {
@@ -187,8 +182,8 @@
   },
   "source": {
     "document_url": "https://www.muni.org/Documents/Departments/Public%20Works%20and%20Infrastructure/Project%20Management%20and%20Engineering/watershed%20management/Development/ASM_Volume1_Final_December2017.pdf",
-    "landing_page_url": "https://www.muni.org/Departments/project_management/",
-    "retrieved_at": "2026-08-08T11:41:43.812Z",
+    "landing_page_url": "https://www.muni.org/departments/public_works_infrastructure/project_management_engineering/watershed_management/development.php",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "anchorage-ak.pdf"
   },
   "design_parameters": {
@@ -248,7 +243,7 @@
       {
         "years": 1,
         "purposes": [
-          "other"
+          "channel_protection"
         ],
         "quote": null,
         "page": null
@@ -256,24 +251,18 @@
       {
         "years": 2,
         "purposes": [
-          "flood",
+          "peak_control",
           "channel_protection"
         ],
         "quote": "No seedlings shall be planted below the elevation of the 2-year recurrence interval flood in the channel.",
         "page": 103
       },
       {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
-          "peak_control"
+          "conveyance",
+          "peak_control",
+          "channel_protection"
         ],
         "quote": "Anchorage Stormwater Manual (Draft) Volume 1 – Management and Design Criteria March 2015 ix LIST OF FIGURES Figure 2.1-1: Pre- and Post-Development 10-Year Hydrograph .................................................",
         "page": 11
@@ -281,24 +270,16 @@
       {
         "years": 25,
         "purposes": [
-          "flood"
+          "conveyance"
         ],
         "quote": "Intermediate floodplain benches that are designed to accommodate the 25-year flood may be incorporated as appropriate.",
         "page": 102
       },
       {
-        "years": 50,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 100,
         "purposes": [
-          "flood",
           "conveyance",
+          "peak_control",
           "channel_protection"
         ],
         "quote": "The channel improvements shall not extend the 100-year floodplain limits.",

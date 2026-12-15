@@ -11,15 +11,7 @@
     "issuing_agency_category": "dot"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [
-      2,
-      5,
-      10,
-      25,
-      50,
-      100,
-      500
-    ],
+    "design_storm_return_periods_years": [],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
@@ -45,11 +37,6 @@
       "page_or_section": "Title / header"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "...... 11-6 Figure 11-5 Data Points and 100-year Peak Discharge Relation for R1 .................................... 11-7 Figure",
-      "page_or_section": null
-    },
-    {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "s. The two analytic methods are: 1. The Rational Method. Used for uniform drainage areas that are less than 160 acres in size. 2",
       "page_or_section": null
@@ -58,11 +45,6 @@
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "Execute the HEC-HMS model.",
       "page_or_section": "PDF p. 98 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Develop the D-D-F table for storm frequencies: 1-year, 2-year, 5-year, 10-year, 25-year, 50- year, 100-year, and 500-year and durations: 5-minutes, 10-minutes, 15-minutes, 30- minutes, 60-minutes, 2-hours, 3-hours, 6-hours, 12-hours and 24-hours.",
-      "page_or_section": "PDF p. 18 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -119,63 +101,6 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 50,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 500,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
-    ]
+    "design_storms": []
   }
 }

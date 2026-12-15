@@ -16,8 +16,10 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "NRCS / SCS Curve Number (TR-55)",
-      "HEC-RAS"
+      "NRCS TR-55",
+      "HEC-HMS",
+      "USGS regional regression equations",
+      "Rational equation"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -43,8 +45,13 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "HEC has developed and maintains programs that compute runoff and flood profiles, the most familiar being HECHMS and HEC-RAS.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "HEC has developed and maintains programs that compute runoff and flood profiles, the most familiar being HEC- HMS and HEC-RAS.",
+      "page_or_section": "PDF p. 10 (DR-103 Guiding Policies)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Design criteria and procedures for reducing peak flows via storage methods such as culvert sizing and detention/retention basins.",
+      "page_or_section": "PDF p. 2"
     }
   ],
   "extraction_quality": {

@@ -130,7 +130,7 @@
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Target drain time, t. (48 hour min., 168 hour max.)",
-      "page_or_section": "Design Guidance Worksheet TC-40, page 316"
+      "page_or_section": "PDF p. 316 (Design Guidance Worksheet TC-40)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
@@ -151,6 +151,11 @@
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Since conventional storm drainage systems are typically constructed to convey flows from the larger storm events (the 5-year up to the 100-year peak flow) without regard for treatment, the design engineer must ensure there is sufficient capacity in the diversion structure to accommodate overflows.",
       "page_or_section": "PDF p. 98 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "For the Truckee Meadows, the 90th percentile event is approximately at the knee of the curve, corresponding to 0.6 inches of rainfall (Figure 3-5).",
+      "page_or_section": "PDF p. 38"
     }
   ],
   "extraction_quality": {
@@ -216,7 +221,7 @@
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
       "design_infiltration_rate_in_per_hr": "min",
-      "ed_drain_time_hours": "range",
+      "ed_drain_time_hours": "min",
       "length_to_width_ratio": "min",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min",
