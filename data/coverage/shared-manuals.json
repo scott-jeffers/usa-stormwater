@@ -30,14 +30,19 @@
     {
       "id": "bernalillo-gsi",
       "issuer": "Bernalillo County",
-      "representative": "albuquerque-nm-gsi",
+      "representative": "bernalillo-county-nm",
       "document_urls": [
         "https://swefc.unm.edu/gardb/wp-content/uploads/2025/03/61-Green_Infrastructure_and_Low_Impact_Design_Guide_1-1.pdf"
       ],
       "members": [
         {
-          "slug": "albuquerque-nm-gsi",
+          "slug": "bernalillo-county-nm",
           "basis": "issuer"
+        },
+        {
+          "slug": "albuquerque-nm-gsi",
+          "basis": "stand_in",
+          "note": "Placeholder only: City of Albuquerque has its own manual, City of Albuquerque Development Process Manual (DPM), Chapter 6 - Drainage, Flood Control, and Erosion Control (DPM signed June 2, 2020), https://documents.cabq.gov/planning/development-process-manual/DPM-2020-06-02_signed.pdf, not yet in the atlas (December 2026 gap fill)."
         },
         {
           "slug": "las-cruces-nm",
@@ -118,6 +123,11 @@
           "slug": "stamford-ct",
           "basis": "stand_in",
           "note": "Placeholder only: stamford-ct has its own manual, City of Stamford Stormwater Drainage Manual (Effective June 10, 2020), not yet in the atlas (December 2026 review)."
+        },
+        {
+          "slug": "waterbury-ct",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Stormwater management measures shall be designed in accordance with the Connecticut Department of Environmental Protection Stormwater Quality Manual (\"Stormwater Manual\"), as may be amended. The minimum design criteria established in these Regulations and the Stormwater Manual are as follows.\" (https://www.waterburyct.org/filestorage/103431/108302/108357/108359/Waterbury_Zoning_Regs_Revised_to_February_1%2C_2026.pdf)."
         }
       ]
     },
@@ -148,6 +158,11 @@
           "slug": "waco-tx",
           "basis": "stand_in",
           "note": "Placeholder only: waco-tx has its own manual, City of Waco Stormwater Design Criteria (Storm Drainage Design Manual) (January 22, 2025), not yet in the atlas (December 2026 review)."
+        },
+        {
+          "slug": "irving-tx",
+          "basis": "stand_in",
+          "note": "Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill). Adoption of this manual is likely (https://ecode360.com/47700930) but the place's own text could not be read; marked stand_in until it is."
         }
       ]
     },
@@ -173,6 +188,11 @@
           "slug": "dover-de",
           "basis": "state_manual",
           "note": "Only the draft Wet Ponds chapter of the state manual is ingested."
+        },
+        {
+          "slug": "new-castle-county-de",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"New Castle County Dept. of Land Use (Licensing Division) - delegated area: \"All unincorporated areas of New Castle County\"; delegated agencies hold delegation of \"plan review, construction inspection, and maintenance inspection\"; DNREC administers the program \"under the Delaware Sediment and Stormwa\" (https://dnrec.delaware.gov/watershed-stewardship/sediment-stormwater/delegated-agencies/)."
         }
       ]
     },
@@ -201,6 +221,16 @@
           "slug": "colorado-springs-co",
           "basis": "stand_in",
           "note": "Placeholder only: colorado-springs-co has its own manual, City of Colorado Springs Drainage Criteria Manual, Volume I and Volume II (stormwater quality) (Vol. I Rev. January 2021 (Table 8-2 Aug 2025); Vol. II Rev. December 2020; update in progress), not yet in the atlas (December 2026 review)."
+        },
+        {
+          "slug": "arapahoe-county-co",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Storm drainage system planning, analysis, and design that require policies and technical criteria not specifically addressed in these Criteria shall follow the provisions of the Urban Drainage and Flood Control District's (UDFCD) Urban Storm Drainage Criteria Manual, Volumes 1, 2, and 3, as amended \" (https://www.cherryhillsvillage.com/DocumentCenter/View/1940/Arapahoe-County-Stormwater-Management-Manual-PDF?bidId=). The place also has its own Arapahoe County Stormwater Management Manual (Stormwater Management Criteria) (Revised July 5, 2011), http://www.arapahoeco.gov/Your-County/County-Departments/Public-Works-and-Development/PWD-Divisions/Engineering-Services/Land-Use-Development/Stormwater-Management-Manual."
+        },
+        {
+          "slug": "lakewood-co",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"By adoption of these Engineering Regulations and Design Standards, the City of Lakewood adopts ... the Urban Drainage and Flood Control District's current edition of the Drainage Criteria Manual as revised.\" (https://www.lakewoodco.gov/files/assets/public/public-works/pdfs/engineering/enginering-regulations-construction-specifications-and-design-standards-updated-through-march-2021.pdf). The place also has its own Storm Drainage Criteria Manual of the City of Lakewood, Colorado (August 9, 1982 (adopted by reference in Engineering Regulations, Construction Specifications and Design Standards, updated through March 2021)), https://www.lakewoodco.gov/files/assets/public/public-works/pdfs/engineering/enginering-regulations-construction-specifications-and-design-standards-updated-through-march-2021.pdf."
         }
       ]
     },
@@ -267,6 +297,11 @@
         {
           "slug": "pensacola-fl",
           "basis": "regional_manual"
+        },
+        {
+          "slug": "escambia-county-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The method of treatment shall comply with the design methods referenced in the latest edition of the Environmental Resources Permit Applicants Handbook Volume II. ... All stormwater ponds or impoundments shall comply with the design standards provided in the Environmental Resource Permitting Applica\" (https://agenda.myescambia.com/docs/2018/DSMPAC/20180131_4044/4033%5F01%2D31%2D18%5F1608%5FAGENDApacket%2Epdf). The place also has its own Escambia County Design Standards Manual (LDC), Chapter 1 Stormwater, Sec. 1-1 (text as in Jan 31, 2018 DSMPAC agenda packet (current adopted edition not verified)), https://agenda.myescambia.com/docs/2018/DSMPAC/20180131_4044/4033%5F01%2D31%2D18%5F1608%5FAGENDApacket%2Epdf."
         }
       ]
     },
@@ -310,6 +345,21 @@
         {
           "slug": "macon-ga",
           "basis": "state_manual"
+        },
+        {
+          "slug": "columbus-ga",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Water quality treatment shall be in accordance with the provisions of the Georgia Stormwater Management Manual.\" (https://www.zoneomics.com/code/columbus-GA/chapter_7)."
+        },
+        {
+          "slug": "clayton-county-ga",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"These Stormwater Development Guidelines are organized in accordance with the current version of the Georgia Stormwater Management Manual (GSMM), which provides the primary guidance for the design and evaluation of stormwater management systems unless otherwise noted.\" (https://www.ccwa.us/DocumentCenter/View/288). The place also has its own Clayton County Water Authority Stormwater Development Guidelines (August 2024), https://www.ccwa.us/DocumentCenter/View/288."
+        },
+        {
+          "slug": "cobb-county-ga",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Residential and non-residential customers with a privately maintained on-site structural stormwater facility that is designed to meet current Georgia Stormwater Management Manual (Volume 2, 2016) requirements and Cobb County Development Standards may be eligible ... * Current design standards as req\" (https://assets.cobbcounty.gov/files/2026-04/Stormwater-Credit-Manual-11-12-2025_0.pdf)."
         }
       ]
     },
@@ -396,6 +446,16 @@
         {
           "slug": "independence-mo",
           "basis": "regional_manual"
+        },
+        {
+          "slug": "kansas-city-mo",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"APWA 5600 design criteria for Storm Drainage Systems & Facilities, APWA 2600 Specifications for Storm Sewers, and BMP manual: City Code Chapter 88 Series 400 and 500 require a macro/micro stormwater drainage study for development or re-development, and adherence to APWA 5600 design criteria for Stor\" (http://www.kcwater.us/wp-content/uploads/2025/10/FY25-Annual-MS4-Report-2.pdf). KC Water hosts the 2008 edition; the atlas record is the October 2012 edition."
+        },
+        {
+          "slug": "kansas-city-ks",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"In 2009, the UG adopted the Stormwater Treatment Ordinance which identifies stormwater quality requirements for projects. In general, sites disturbing greater than 1 acre of land are required to meet the 2012 Mid-America Regional Council (MARC) Best Management Practices (BMP) Manual.\" (https://wycokck.org/files/assets/public/v/1/planning-amp-urban-design/documents/engineering/planning-engineering-guidance.pdf)."
         }
       ]
     },
@@ -418,6 +478,16 @@
         {
           "slug": "evansville-in",
           "basis": "state_manual"
+        },
+        {
+          "slug": "indianapolis-in",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Stormwater Design and Construction Specifications Manual (City of Indianapolis, DPW) (current edition not confirmed (indy.gov page is JS-rendered; not readable by fetch)), https://www.indy.gov/activity/public-works-specifications-and-manuals, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "gary-in",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, City of Gary Stormwater Technical Standards Manual (Gary Storm Water Management District) (unknown (not posted online; referenced in GSWMD MCM plans posted 2024-06)), not yet in the atlas (December 2026 gap fill)."
         }
       ]
     },
@@ -505,6 +575,21 @@
           "slug": "yuma-az",
           "basis": "stand_in",
           "note": "Maricopa County's manual used as a placeholder for Yuma (Yuma County)."
+        },
+        {
+          "slug": "tempe-az",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, City of Tempe Engineering Design Criteria (Drainage and Stormwater Retention section) (July 19, 2024 (per search snippet of the Standards & Details page)), https://tempe.gov/home/showpublisheddocument/108904/638569794309100000, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "glendale-az",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, City of Glendale Engineering Design and Construction Standards (2015), https://www.glendaleaz.gov/files/assets/city/v/1/engineering/documents/design-standards/2015-engineering-design-standards.pdf, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "gilbert-az",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Town of Gilbert Public Works and Engineering Standards (Section 3 Stormwater/Drainage) (2024 (April 4, 2024; amendments through 2025)), https://www.gilbertaz.gov/home/showpublisheddocument/34923/639040940793670000, not yet in the atlas (December 2026 gap fill)."
         }
       ]
     },
@@ -531,6 +616,26 @@
         {
           "slug": "annapolis-md",
           "basis": "state_manual"
+        },
+        {
+          "slug": "anne-arundel-county-md",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Anne Arundel County Stormwater Management Practices and Procedures Manual is provided in a single volume and is to be used in conjunction with the 2000 Maryland Stormwater Design Manual, Volumes I & II (Maryland Department of the Environment, April 2000), and all subsequent revisions. This docum\" (https://www.aacounty.org/sites/default/files/2023-03/Practices_Procedures_Manual.pdf). The place also has its own Anne Arundel County Stormwater Management Practices and Procedures Manual (Revised October 1, 2017 (effective Oct 1, 2017)), https://www.aacounty.org/sites/default/files/2023-03/Practices_Procedures_Manual.pdf."
+        },
+        {
+          "slug": "baltimore-county-md",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Stormwater management design shall be based on the following: 1. Baltimore County Code, Article 33, Title 4, Stormwater Management ... 2. 2000 Maryland Stormwater Design Manual (Vol. I & II). 3. MD 378 specifications: Appendix B.1 of the 2000 Maryland Stormwater Design Manual (Vol. I & II)\" (https://resources.baltimorecountymd.gov/Documents/Environment/swm/swmdevelopmentchecklist.pdf)."
+        },
+        {
+          "slug": "montgomery-county-md",
+          "basis": "stand_in",
+          "note": "Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill). Adoption of this manual is likely (https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md/0-0-0-127320) but the place's own text could not be read; marked stand_in until it is."
+        },
+        {
+          "slug": "howard-county-md",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"\"Design requirements are found in the Howard County Design Manual, Volume I, Storm Drainage.\" DED ensures development meets \"current requirements as set forth by the Maryland Department of the Environment (MDE)\" and the Howard County Code.\" (https://www.howardcountymd.gov/planning-zoning/development-engineering-division). The place also has its own Howard County Design Manual, Volume I: Storm Drainage (2017 revision (posted 2020-02)), https://www.howardcountymd.gov/sites/default/files/media/2020-02/DMV.pdf."
         }
       ]
     },
@@ -549,6 +654,43 @@
         {
           "slug": "miami-fl",
           "basis": "regional_manual"
+        },
+        {
+          "slug": "west-palm-beach-fl",
+          "basis": "regional_manual"
+        },
+        {
+          "slug": "boca-raton-fl",
+          "basis": "regional_manual"
+        },
+        {
+          "slug": "hialeah-fl",
+          "basis": "regional_manual"
+        },
+        {
+          "slug": "port-st-lucie-fl",
+          "basis": "stand_in",
+          "note": "Placeholder only: port-st-lucie-fl has its own manual, City of Port St. Lucie Engineering Standards for Land Development (1st Edition, December 2020), not yet in the atlas (December 2026 review)."
+        },
+        {
+          "slug": "fort-lauderdale-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Per ULDR Sec. 47-20.13.D - On-site stormwater retention shall be provided in accordance with the requirements of the regulatory authority with jurisdiction over stormwater management System. Therefore, please provide drainage calculation showing proposed design will meet applicable South Florida Wat\" (https://webdocs.fortlauderdale.gov/WebLink/edoc/11969585/UDP-S24040_Comments%20(3).pdf?dbid=0&repo=COFTL)."
+        },
+        {
+          "slug": "lee-county-fl",
+          "basis": "stand_in",
+          "note": "Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill). Adoption of this manual is likely (https://www.leefl.gov/DocumentCenter/View/7948/05-14) but the place's own text could not be read; marked stand_in until it is."
+        },
+        {
+          "slug": "palm-beach-county-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Secondary facilities for development subject to permitting by individual or general permit from SFWMD pursuant to Chapter 40E-4, F.A.C., Chapter 40E-40, F.A.C., or Chapter 40E-41, F.A.C., shall meet all requirements for issuance of the applicable permit\" (https://pbc.gov/uldc/pdf/Article11.pdf)."
+        },
+        {
+          "slug": "hollywood-fl",
+          "basis": "stand_in",
+          "note": "Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill). Adoption of this manual is likely (https://broward.org/Environment/WaterPrograms/Pages/SurfaceWaterManagement.aspx) but the place's own text could not be read; marked stand_in until it is."
         }
       ]
     },
@@ -689,6 +831,11 @@
         {
           "slug": "asheville-nc",
           "basis": "state_manual"
+        },
+        {
+          "slug": "cumberland-county-nc",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"D. Stormwater. New subdivisions and other developments that will disturb one acre or more of land or is part of a larger plan that will disturb at least an acre of land is subject to the Post-Construction Stormwater Management Permitting Program administered by the Division of Water Quality, N. C. D\" (https://www.cumberlandcountync.gov/docs/default-source/planning-documents/ordinances/county/cumberland-county-subdivision-ordinance-(revised-8-21-23).pdf?sfvrsn=93a55ef5_2)."
         }
       ]
     },
@@ -928,6 +1075,36 @@
         {
           "slug": "lakeland-fl",
           "basis": "regional_manual"
+        },
+        {
+          "slug": "st-petersburg-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Compliance with the adopted technical standards and the standards and criteria contained in F.A.C. 40D-4.091 shall be deemed to demonstrate reasonable assurance of compliance with the requirements of this section.\" (https://www.zoneomics.com/code/saint-petersburg-FL/chapter_36)."
+        },
+        {
+          "slug": "hillsborough-county-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Hillsborough County requires that all development and re-development projects comply with the State of Florida's Environmental Resource Permitting Rules per Chapter 62-330, Florida Administrative Code (F.A.C.), which the SWFWMD, an ancillary of the FDEP, enforces locally. ... 5.2.1 All development p\" (https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blta9f2730c09b8d79e/6aecd9f4c46295393717f746/Stormwater_Management_Technical_Manual_(2026).pdf). The place also has its own Hillsborough County Stormwater Management Technical Manual (SMTM) (October 2026 (listed as 2026; prior Revised October 2022 archived)), https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blta9f2730c09b8d79e/6aecd9f4c46295393717f746/Stormwater_Management_Technical_Manual_(2026).pdf."
+        },
+        {
+          "slug": "polk-county-fl",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Polk County Land Development Code Section 740 (Storm Water Management) and LDC Appendix A Technical Standards Manual (current LDC (date not confirmed)), https://www.zoneomics.com/code/polk-county-unincorporated-FL/chapter_9, not yet in the atlas (December 2026 gap fill). Adoption of this manual is likely (https://www.zoneomics.com/code/polk-county-unincorporated-FL/chapter_9) but the place's own text could not be read; marked stand_in until it is."
+        },
+        {
+          "slug": "sarasota-county-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The UDC explicitly adopts SWFWMD criteria provided in SWFWMD's Permit Information Manual and applicants are directed to SWFWMD's Environmental Resource Permit (ERP) Applicants Handbook I and II for further guidance on state criteria. The County requires additional stormwater design criteria that are\" (https://ftp.scgov.net/stormwater/Resources/SWM2024.pdf). The place also has its own Sarasota County Stormwater Manual (Public Works/Stormwater; prepared by Jones Edmunds) (Updated June 2024), https://ftp.scgov.net/stormwater/Resources/SWM2024.pdf."
+        },
+        {
+          "slug": "manatee-county-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The design requirements for water quality treatment shall, in general, be reviewed under SWFWMD criteria. However, Manatee County has criteria which exceed those required by SWFWMD, which sets the minimum size of underdrain to be of a six (6) inch diameter.\" (https://www.mymanatee.org/media/docs/default-source/public-works-department-documents/stormwater-management-division-documents/stormwater-management-design-manual-edit-april-2025.pdf). The place also has its own Manatee County Public Works Standards, Part 2. Stormwater Management Design Manual (June 2015, revision in progress 2025 (April 2025 edit draft; cover reads 'Revised (Month) (Date), 2025')), https://www.mymanatee.org/media/docs/default-source/public-works-department-documents/stormwater-management-division-documents/stormwater-management-design-manual-edit-april-2025.pdf."
+        },
+        {
+          "slug": "pasco-county-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The rate of stormwater discharge from new developments shall be limited to amounts which are equal to or less than the rate of discharge which existed prior to development in accordance with Chapters 40D-4 and 40D-40, Florida Administrative Code (F.A.C.), in effect on December 29, 2011; ... The volu\" (https://pascolibraries.org/files/Flood Information/902.2. Stormwater Management Requirements.pdf)."
         }
       ]
     },
@@ -978,33 +1155,16 @@
         {
           "slug": "bellingham-wa",
           "basis": "state_manual"
-        }
-      ]
-    },
-    {
-      "id": "sfwmd-erp-ah2-draft",
-      "issuer": "South Florida WMD (draft handbook)",
-      "representative": "west-palm-beach-fl",
-      "document_urls": [
-        "https://www.sfwmd.gov/sites/default/files/documents/draft_erp%20vol%20ii%20swerp%20ii_2104_10.pdf"
-      ],
-      "members": [
-        {
-          "slug": "west-palm-beach-fl",
-          "basis": "regional_manual"
         },
         {
-          "slug": "boca-raton-fl",
-          "basis": "regional_manual"
-        },
-        {
-          "slug": "hialeah-fl",
-          "basis": "regional_manual"
-        },
-        {
-          "slug": "port-st-lucie-fl",
+          "slug": "pierce-county-wa",
           "basis": "stand_in",
-          "note": "Placeholder only: port-st-lucie-fl has its own manual, City of Port St. Lucie Engineering Standards for Land Development (1st Edition, December 2020), not yet in the atlas (December 2026 review)."
+          "note": "Placeholder only: the place has its own manual, Pierce County Stormwater and Site Development Manual (2026 edition, effective July 1, 2026 (approved by County Council June 23, 2026; 2021 edition still applies to vested applications)), https://www.piercecountywa.gov/swmmanual, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "snohomish-county-wa",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Snohomish County Drainage Manual, Volumes I-VI (Effective July 1, 2026 (prior editions 2016, 2021)), https://snohomishcountywa.gov/1130/Drainage-Manual, not yet in the atlas (December 2026 gap fill)."
         }
       ]
     },
@@ -1099,6 +1259,352 @@
           "slug": "daytona-beach-fl",
           "basis": "regional_manual",
           "note": "SJRWMD Environmental Resource Permit rules apply in this city; it is inside the St. Johns River Water Management District."
+        },
+        {
+          "slug": "orange-county-fl",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Orange County Stormwater Low Impact Development Manual, Volumes 1 and 2 (Final, December 28, 2023), https://www.ocfl.net/Portals/0/Library/Development-Planning/docs/Orange%20County%20Low%20Impact%20Development%20Manual%20Volume%201%20-%20Geosyntec%20-%2020231228-CMcert.pdf, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "seminole-county-fl",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"All design, construction and maintenance for public and private Surface Water Management Systems used for the conveyance of storm water must conform to requirements of the St. Johns River Water Management District (SJRWMD), the Florida Department of Environmental Protection (FDEP), and the Florida D\" (https://www.seminolecountyfl.gov/core/fileparse.php/3212/urlt/0024041-publicworksengineeringmanual.pdf). The place also has its own Seminole County Public Works Engineering Manual, Chapter 2 Surface Water Management Standards (July 24, 2013), https://www.seminolecountyfl.gov/core/fileparse.php/3212/urlt/0024041-publicworksengineeringmanual.pdf."
+        }
+      ]
+    },
+    {
+      "id": "la-county-lid",
+      "issuer": "County of Los Angeles Department of Public Works",
+      "representative": "los-angeles-county-ca",
+      "document_urls": [
+        "https://dpw.lacounty.gov/ldd/lddservices/docs/Low_Impact_Development_Standards_Manual.pdf"
+      ],
+      "members": [
+        {
+          "slug": "los-angeles-county-ca",
+          "basis": "issuer"
+        },
+        {
+          "slug": "los-angeles-ca",
+          "basis": "stand_in",
+          "note": "Placeholder only: City of Los Angeles has its own manual, Planning and Land Development Handbook for Low Impact Development (LID), Part B Planning Activities (Development Best Management Practices Handbook) (5th Edition, May 9, 2016), https://sanitation.lacity.gov/documents/low-impact-development-handbook, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "glendale-ca",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Glendale Municipal Code stormwater / Low Impact Development ordinance (SUSMP conditions consisting of LID measures) (not confirmed), https://ecode360.com/43350467, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "el-monte-ca",
+          "basis": "stand_in",
+          "note": "Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill)."
+        },
+        {
+          "slug": "inglewood-ca",
+          "basis": "stand_in",
+          "note": "Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill)."
+        }
+      ]
+    },
+    {
+      "id": "sbdd-criteria",
+      "issuer": "South Broward Drainage District",
+      "representative": "south-broward-drainage-district-fl",
+      "document_urls": [
+        "https://www.sbdd.org/pdfs/Criteria%20Manual%202015/Criteria%20Manual-March2015.pdf"
+      ],
+      "members": [
+        {
+          "slug": "south-broward-drainage-district-fl",
+          "basis": "issuer"
+        },
+        {
+          "slug": "broward-county-fl",
+          "basis": "stand_in",
+          "note": "Placeholder only: Broward County licenses surface water management under its Code Ch. 27 Art. V, with the SFWMD Applicant's Handbook applying by state rule; this is the South Broward Drainage District manual (December 2026 gap fill)."
+        }
+      ]
+    },
+    {
+      "id": "mt-postconstruction-bmp",
+      "issuer": "Montana MS4 municipalities (with Montana DEQ)",
+      "representative": "mt-postconstruction-bmp",
+      "document_urls": [
+        "https://mt-billingspublicworks.civicplus.com/DocumentCenter/View/119/Montana-Post-Construction-Storm-Water-Best-Management-Practices-BMP-Design-Guidance-Manual-PDF"
+      ],
+      "members": [
+        {
+          "slug": "mt-postconstruction-bmp",
+          "basis": "issuer"
+        },
+        {
+          "slug": "billings-mt",
+          "basis": "stand_in",
+          "note": "Placeholder only: City of Billings has its own manual, City of Billings Stormwater Management Manual (Public Works Department) (February 2018, with Addendum #1 (council packet 2025-05-27)), https://public.destinyhosted.com/bilmtdocs/2025/CC/20250527_1830/11556_Exhibit_K.1_-_2018_SWMM_with_Addendum_%231.pdf, not yet in the atlas (December 2026 gap fill)."
+        }
+      ]
+    },
+    {
+      "id": "riverside-county-ca-shared",
+      "issuer": "Riverside County",
+      "representative": "riverside-county-ca",
+      "document_urls": [
+        "https://moval.org/departments/public_works/pdf/MV-WQMP.pdf"
+      ],
+      "members": [
+        {
+          "slug": "riverside-county-ca",
+          "basis": "issuer"
+        },
+        {
+          "slug": "riverside-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"New Development and Significant Redevelopment projects, as defined in the table below, shall be required to submit a project-specific WQMP prior to the first discretionary project approval or permit. ... County Resources Listed below are guidelines and forms to help comply with this post-constructio\" (https://riversideca.gov/publicworks/engineering/land-development/water-quality-management)."
+        },
+        {
+          "slug": "moreno-valley-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Water Quality Management Plan (WQMP) is a guidance document to help you to design your project in compliance with Santa Ana Regional Water Quality Control Board (Santa Ana Regional Board) requirements for Priority Development Projects. These requirements are specified in the National Pollutant D\" (https://moval.gov/departments/public_works/plan-wqmp.html)."
+        }
+      ]
+    },
+    {
+      "id": "michigan-manual-shared",
+      "issuer": "Michigan",
+      "representative": "michigan-manual",
+      "document_urls": [
+        "https://www.kalcounty.gov/DocumentCenter/View/2059/EGLE-Nonpoint-Source-Best-Management-Practices-Manual-PDF"
+      ],
+      "members": [
+        {
+          "slug": "michigan-manual",
+          "basis": "issuer"
+        },
+        {
+          "slug": "sterling-heights-mi",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, City of Sterling Heights Stormwater Management Standards (per City Code Chapter 53, Article VIII) (Effective May 17, 2023), https://www.sterlingheights.gov/DocumentCenter/View/13209/City-of-Sterling-Heights-Stormwater-Management-Standards-eff-5-17-2023, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "warren-mi",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Macomb County Public Works Office Procedures and Design Standards for Storm Water Management (PDSSM) (most recent version (adopted by reference in Warren Code Sec. 41-155(d); Ord. 80-796, Dec 2021)), not yet in the atlas (December 2026 gap fill)."
+        }
+      ]
+    },
+    {
+      "id": "va-state-shared",
+      "issuer": "Virginia Department of Environmental Quality (DEQ)",
+      "representative": "va-state",
+      "document_urls": [
+        "https://townhall.virginia.gov/L/GetFile.cfm?File=C:\\TownHall\\docroot\\GuidanceDocs\\440\\GDoc_DEQ_7941_v1.pdf"
+      ],
+      "members": [
+        {
+          "slug": "va-state",
+          "basis": "issuer"
+        },
+        {
+          "slug": "newport-news-va",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Stormwater management facility designs must conform to the Virginia Stormwater Management Handbook. Water bodies not specifically designed and constructed in accordance with BMP specifications in the Virginia Stormwater Management Handbook cannot be used to address water quality and quantity require\" (https://nnva.gov/DocumentCenter/View/1001/Engineering-Design-Criteria-Manual). The place also has its own City of Newport News Design Criteria Manual (and Site Plan Supplement) (Third Edition, December 2025 (revision March 2026)), https://nnva.gov/DocumentCenter/View/1001/Engineering-Design-Criteria-Manual."
+        },
+        {
+          "slug": "chesterfield-county-va",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"All BMPs that are designed to treat water quality for compliance with the Part IIB technical criteria must be design in accordance with the Virginia Department of Environmental Quality detailed standards and specifications provided on the Virginia Stormwater BMP Clearinghouse.\" (https://www.chesterfield.gov/DocumentCenter/View/393/Environmental-Engineering-Reference-Manual-PDF). The place also has its own Chesterfield County Environmental Engineering Reference Manual (September 2022), https://www.chesterfield.gov/DocumentCenter/View/393/Environmental-Engineering-Reference-Manual-PDF."
+        },
+        {
+          "slug": "virginia-beach-va",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"All proposed drainage systems within the City of Virginia Beach shall be designed and constructed in accordance with this Chapter, as well as the criteria and provisions contained in the below listed references. ... Virginia Stormwater BMP Clearinghouse, Draft 2013 version, website ... Virginia Stor\" (https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pw/Bid-Opportunities/Contracts-Specifications/Public-Works-Design-Standards-Manual.pdf). The place also has its own City of Virginia Beach Department of Public Works Design Standards Manual (PWDSM) (March 2022 (effective March 1, 2022)), https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pw/Bid-Opportunities/Contracts-Specifications/Public-Works-Design-Standards-Manual.pdf."
+        },
+        {
+          "slug": "portsmouth-va",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Stormwater quality calculations shall be subject to the Part II C technical criteria of the VSMP regulation for grandfathered projects in accordance with section 32.1-10 of the City Code. All other projects shall adhere to the current water quality requirements for the local Virginia Stormwater Mana\" (https://content.civicplus.com/api/assets/va-portsmouth/77025450-3324-4688-9a95-579e82c512ac?cache=1800)."
+        },
+        {
+          "slug": "henrico-county-va",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Other approved SWM facilities may be found on the Virginia Stormwater Management Handbook website at https://online.encodeplus.com/regs/deq-va/index.aspx. SWM facilities that are not listed on the Stormwater Management Handbook website must be reviewed and approved by the Director of DEQ in accordan\" (https://henrico.gov/pdfs/works/environmental/ECM_Ch9.pdf). The place also has its own Henrico County Environmental Compliance Manual (Ch. 9 Stormwater Management Plan Requirements) (Revised July 2026), https://henrico.gov/works/engineering-environmental-services/environmental-manual/."
+        },
+        {
+          "slug": "hampton-va",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Sec. 33.2-4. Definitions. In addition to the definitions set forth in 9VAC25-870-10 of the Virginia Stormwater Management Program (\"VSMP\") regulations, as amended, which expressly are adopted and incorporated herein by reference, ...\" (https://vtod.frec.vt.edu/Documents/Hampton.pdf)."
+        },
+        {
+          "slug": "prince-william-county-va",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"All Best Management Practice Facilities shall meet the design requirements of the Virginia Stormwater BMP Clearinghouse Website and Virginia Stormwater Management Handbook (latest version as amended) except as noted in this manual.\" (https://pwcva.gov/assets/2025-04/DORAC-DCSM700_Final.pdf). The place also has its own Prince William County Design and Construction Standards Manual (DCSM), Section 700 Environmental Systems (DORAC final, 2025 (file posted 2025-04)), https://pwcva.gov/assets/2025-04/DORAC-DCSM700_Final.pdf."
+        }
+      ]
+    },
+    {
+      "id": "alabama-handbook-shared",
+      "issuer": "Alabama",
+      "representative": "alabama-handbook",
+      "document_urls": [
+        "https://alabamasoilandwater.gov/wp-content/uploads/2026/08/20260826_2026_BlueBookVolume1.pdf"
+      ],
+      "members": [
+        {
+          "slug": "alabama-handbook",
+          "basis": "issuer"
+        },
+        {
+          "slug": "jefferson-county-al",
+          "basis": "state_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"By reference in this Section, the County adopts the following as design references to meet the design standards: a) The latest version of the \"Alabama Handbook for Erosion Control, Sedimentation Control and Stormwater Management on Construction Sites and Urban Areas,\" Volumes 1 and 2. b) The latest \" (https://www.jccal.org/Sites/Jefferson_County/Documents/Development%20Services/Documents/Article%2014%202019-003%20Storm%20Water%20Post-Construction-080420.pdf). The place also has its own Jefferson County MS4 Program Post-Construction Stormwater Management Technical Memorandum (Addendum A to Subdivision and Construction Regulations Article 14) (Effective October 1, 2020), https://www.jccal.org/Sites/Jefferson_County/Documents/Development%20Services/Documents/Article%2014%202019-003%20Storm%20Water%20Post-Construction-080420.pdf."
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-shared",
+      "issuer": "Clark County Regional Flood Control District",
+      "representative": "las-vegas-nv",
+      "document_urls": [
+        "https://gustfront.ccrfcd.org/pdf_arch1/hcddm/current%20manual%20(complete)/hcddm.pdf"
+      ],
+      "members": [
+        {
+          "slug": "las-vegas-nv",
+          "basis": "issuer"
+        },
+        {
+          "slug": "north-las-vegas-nv",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"[City of North Las Vegas] has adopted the criteria for drainage studies provided by the Clark County Regional Flood Control District's Hydrologic Criteria and Drainage Design Manual.\" (https://www.cityofnorthlasvegas.com/business/development-services/development-and-flood-control/flood-control-and-drainage)."
+        },
+        {
+          "slug": "henderson-nv",
+          "basis": "stand_in",
+          "note": "Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill). Adoption of this manual is likely (https://henderson-nv.prod.govaccess.org/home/showpublisheddocument/4518/637740423015370000) but the place's own text could not be read; marked stand_in until it is."
+        }
+      ]
+    },
+    {
+      "id": "fremont-ca-shared",
+      "issuer": "Alameda Countywide Clean Water Program (ACCWP) / City of Fremont",
+      "representative": "fremont-ca",
+      "document_urls": [
+        "https://cleanwaterprogram.org/wp-content/uploads/2024/05/C3TG-8.2-compiled-20240519.pdf"
+      ],
+      "members": [
+        {
+          "slug": "fremont-ca",
+          "basis": "issuer"
+        },
+        {
+          "slug": "berkeley-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"construction projects in the City of Berkeley are required to comply with the Alameda County Clean Water Program.\" (https://rentboard.berkeleyca.gov/sites/default/files/2022-02/Stormwater-Overview_2019-11-21.pdf)."
+        },
+        {
+          "slug": "hayward-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"Use the specifications in the C.3 Technical Guidance or for small projects see the BASMAA Pervious Paving Factsheet. For these documents and others go to www.cleanwaterprogram.org and click on \"Resources.\"\" (https://www.hayward-ca.gov/sites/default/files/documents/C3-Checklist-MRP3.0-COH-031924.pdf)."
+        }
+      ]
+    },
+    {
+      "id": "san-bernardino-county-ca-shared",
+      "issuer": "San Bernardino County",
+      "representative": "san-bernardino-county-ca",
+      "document_urls": [
+        "https://dpw.sbcounty.gov/wp-content/uploads/sites/87/docs/SantaAnaRiver-WQMP-Final-June2013.pdf"
+      ],
+      "members": [
+        {
+          "slug": "san-bernardino-county-ca",
+          "basis": "issuer"
+        },
+        {
+          "slug": "ontario-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The San Bernardino County Municipal Separate Storm Sewer System Permit (MS4 Permit) requires project-specific Water Quality Management plans (WQMP) to be prepared for all priority new development and significant redevelopment projects ... (see Section 4.2.1-4.2.3 of the SB County WQMP Technical Guid\" (https://content.ontarioca.gov/sites/default/files/2025-08/Engineering%20Documents%20-%20PWQMP.pdf)."
+        }
+      ]
+    },
+    {
+      "id": "south-carolina-manual-shared",
+      "issuer": "South Carolina",
+      "representative": "south-carolina-manual",
+      "document_urls": [
+        "https://www.des.sc.gov/sites/des/files/Documents/BOW/Stormwater/BMP/BMPFieldManual.pdf"
+      ],
+      "members": [
+        {
+          "slug": "south-carolina-manual",
+          "basis": "issuer"
+        },
+        {
+          "slug": "greenville-county-sc",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Greenville County Stormwater Management Design Manual (January 2018 (chapter revisions 'revJan2018')), https://greenvillecountysc.gov/LandDevelopment/DesignManual.aspx, not yet in the atlas (December 2026 gap fill)."
+        },
+        {
+          "slug": "richland-county-sc",
+          "basis": "stand_in",
+          "note": "Placeholder only: the place has its own manual, Richland County Land Development Manual (stormwater design standards; successor to the County Stormwater Design Manual) (2024 Update), https://richlandcountysc.gov/Portals/0/Departments/PublicWorks/Engineering/RichlandCountyLDM_2024Update_FINAL.pdf, not yet in the atlas (December 2026 gap fill)."
+        }
+      ]
+    },
+    {
+      "id": "wayne-county-mi-shared",
+      "issuer": "Wayne County",
+      "representative": "wayne-county-mi",
+      "document_urls": [
+        "https://www.waynecountymi.gov/files/assets/mainsite/v/1/environmental-services/documents/land-resource-management/wqm-wcsw-mgmt-plan-9-3-2021.pdf"
+      ],
+      "members": [
+        {
+          "slug": "wayne-county-mi",
+          "basis": "issuer"
+        },
+        {
+          "slug": "livonia-mi",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"All detention facilities shall be designed in accordance with the Wayne County Storm Water Management Ordinance. ... Detention must be provided to store a volume as required by the Wayne County Storm Water Management Program.\" (https://livonia.gov/DocumentCenter/View/5420/Site-Plan-Design-Standards---2021-PDF)."
+        }
+      ]
+    },
+    {
+      "id": "wcwrc-rules",
+      "issuer": "Washtenaw County Water Resources Commissioner",
+      "representative": "washtenaw-county-mi",
+      "document_urls": [
+        "https://annarborchronicle.com/wp-content/uploads/2014/08/WCWRC-Rules-2014_071614.pdf"
+      ],
+      "members": [
+        {
+          "slug": "washtenaw-county-mi",
+          "basis": "issuer"
+        },
+        {
+          "slug": "ann-arbor-mi",
+          "basis": "regional_manual",
+          "note": "Ann Arbor follows the WCWRC rules: \"The City of Ann Arbor follows the rules of the Washtenaw County Water Resources Commissioner for post construction controls. These rules are incorporated by reference into Chapter 63 of the City Code - Stormwater Management and Erosion and Sedimentat\" (https://a2gov.org/systems-planning/water-resources/post-construction-stormwater-management) (December 2026 gap fill)."
+        }
+      ]
+    },
+    {
+      "id": "kern-county-drainage",
+      "issuer": "Kern County Public Works",
+      "representative": "kern-county-ca",
+      "document_urls": [
+        "https://www.kernpublicworks.com/home/showpublisheddocument/10468/638385981778770000"
+      ],
+      "members": [
+        {
+          "slug": "kern-county-ca",
+          "basis": "issuer"
+        },
+        {
+          "slug": "bakersfield-ca",
+          "basis": "stand_in",
+          "note": "Placeholder only: Bakersfield has its own manual, City of Bakersfield Subdivision & Engineering Design Manual, Division Three - Standards for Drainage (Adopted March 8, 2021 (pages dated January 8, 2021); pages 3-1 to 3-25, details D-1 to D-21, Appendix A Channels), https://content.civicplus.com/api/assets/54d8943b-b023-4f1b-9bf7-67ec66ccbe96; the Kern County standards are not adopted by the city as far as could be found (December 2026 gap fill)."
         }
       ]
     }
@@ -1126,6 +1632,24 @@
       "basis": "stand_in",
       "issuer": "Illinois (model ordinance)",
       "note": "A statewide model ordinance template used as a placeholder; not Springfield's adopted manual."
+    },
+    {
+      "slug": "boston-ma",
+      "basis": "stand_in",
+      "issuer": "Boston Water and Sewer Commission",
+      "note": "Placeholder only: this is BWSC's 2024 Stormwater Management Report, not a design manual; its values are kept but do not count as a design manual (December 2026 gap fill)."
+    },
+    {
+      "slug": "salt-lake-city-ut",
+      "basis": "stand_in",
+      "issuer": "Salt Lake City",
+      "note": "Placeholder only: this is the city's MS4 Storm Water Management Plan, not a design manual; its values are kept but do not count as a design manual (December 2026 gap fill)."
+    },
+    {
+      "slug": "jersey-city-nj",
+      "basis": "stand_in",
+      "issuer": "City of Jersey City",
+      "note": "Placeholder only: this is the city's Stormwater Management Plan, not a design manual; its values are kept but do not count as a design manual (December 2026 gap fill)."
     }
   ]
 }
