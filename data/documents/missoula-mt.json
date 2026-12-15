@@ -3,11 +3,11 @@
     "jurisdiction_name": "City of Missoula",
     "jurisdiction_level": "municipality",
     "state_code": "MT",
-    "document_title": "Montana Circular DEQ-8 — Subdivision Storm Water Drainage Standards",
-    "version_or_edition": "2024 Edition",
-    "adoption_or_effective_date": "2024",
-    "last_revised_date": "2024",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Missoula Standards and Specifications Manual, Chapter 6 – Stormwater System",
+    "version_or_edition": "January 2026, Revision 1",
+    "adoption_or_effective_date": "2026-01",
+    "last_revised_date": "2026-01",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
@@ -15,82 +15,175 @@
       10,
       100
     ],
-    "water_quality_volume_method": "Initial Storm Water Facility must infiltrate, evapotranspire, and/or capture for reuse post-development runoff from the first 0.5 inches of rainfall on impervious areas (V = 0.5 × Aimp / 12).",
+    "water_quality_volume_method": "Medium and high priority sites must infiltrate, evapotranspire, and/or capture for reuse the post-construction runoff volume from the first 0.5 inch of rainfall from a 24-hour storm preceded by 48 hours of no measurable precipitation (Runoff Reduction Volume, sized per the Montana Post-Construction Stormwater BMP Design Guidance Manual, MDEQ 2017; each standard drywell credits 160 ft3). Sites that cannot meet 100% must treat on site with controls expected to remove 80% TSS (proprietary devices need Washington Ecology TAPE General Use Level Designation), or manage/treat off site in the same sub-watershed. Projects that infiltrate the 100-year event are exempt from the RRV/RTF demonstration.",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "TR-55 / SCS Curve Number Method",
-      "Storage-Indication Routing"
+      "Rational Method (conveyance design, contributing areas under 5 acres; not for volume or routing)",
+      "SCS Curve Number Method with SCS Type II rainfall distribution (areas under 1,920 acres)",
+      "TR-55 Method (time of concentration)",
+      "EPA SWMM (with City Utility Engineer approval)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "Hydraflow Hydrographs Extension for Autodesk Civil 3D (preferred)",
+      "Autodesk Storm and Sanitary Analysis (preferred)",
+      "EPA SWMM (with City Utility Engineer approval)"
+    ],
     "approved_bmp_categories": [
-      "Initial Storm Water Facility",
-      "Retention / Detention / Infiltration",
-      "Bioretention"
+      "Detention facilities",
+      "Surface infiltration facilities (retention basins, infiltration trenches, bioretention/bioinfiltration basins)",
+      "Shallow infiltration facilities (half depth sumps, infiltration galleries, boulder pits, swale underdrains)",
+      "Deep infiltration facilities (drywells)",
+      "Vegetated swale pretreatment",
+      "Proprietary treatment devices (TAPE General Use Level Designation)",
+      "Permeable pavers",
+      "Open channels"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "The measured infiltration must be divided by a safety factor of 2.0 to arrive at the design infiltration rate.",
-      "page_or_section": "Appendix A, page 39-40"
+      "field": "document_metadata.document_title",
+      "excerpt": "City of Missoula Standards and Specifications Manual CHAPTER 6 – STORMWATER SYSTEM",
+      "page_or_section": "PDF p. 628, Chapter 6 title page"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "The BMPs may include infiltration basins, bioretention, biofiltration swales, extended detention basins, wet detention basins, and proprietary treatment devices.",
-      "page_or_section": "Section 3 (standard plans BMPs), page 16"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "City of Missoula Standards and Specifications Manual January 2026 Revision 1",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "Permeable pavement systems and dispersion BMPs are not allowed as the initial storm water facility.",
-      "page_or_section": "Section 3, page 16"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "This chapter establishes the minimum standards and specifications for the design, construction, and testing of all stormwater system improvements within the City of Missoula's jurisdiction.",
+      "page_or_section": "PDF p. 631 (printed 6-4), Section 6.1.1"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The stormwater design criteria presented in this Chapter are based on standard engineering practice for stormwater management, modified to suit the needs of the City of Missoula.",
+      "page_or_section": "PDF p. 632 (printed 6-5), Section 6.1.6"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "(2) a 10-year storm event; and (3) a 100-year storm event.",
-      "page_or_section": "PDF p. 11 · found by QA search"
+      "excerpt": "Detention facilities shall discharge a peak flow rate equal to or less than the pre-development peak flow rate for the 2-year, 10-year, and 100-year 24-hour storm events.",
+      "page_or_section": "PDF p. 650 (printed 6-23), Section 6.3.10.A"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "for a 60-minute storm at the 2-year recurrence interval at Helena Airport is 0.51 in/hour.",
-      "page_or_section": "PDF p. 58 · found by QA search"
+      "excerpt": "The Minor Drainage System shall be designed to carry runoff from the peak flow rate from the 10-year storm event.",
+      "page_or_section": "PDF p. 642 (printed 6-15), Section 6.2.7.A.2"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Stormwater management controls shall be designed to infiltrate, evapotranspire, and/or capture for reuse the post-construction runoff volume generated from the first 0.5 inch of rainfall from a 24- hour storm preceded by 48 hours of no measurable precipitation.",
+      "page_or_section": "PDF p. 641 (printed 6-14), Section 6.2.6.C"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Developments that cannot meet 100% of this runoff reduction requirement must 1. Treat onsite using controls expected to remove 80% TSS; or",
+      "page_or_section": "PDF p. 641 (printed 6-14), Section 6.2.6.D"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "3.7.4 STORAGE-INDICATION ROUTING Storage-indication routing may be used to calculate detention or infiltration facility volumes.",
-      "page_or_section": "PDF p. 22 · found by QA search"
+      "excerpt": "May be used to determine runoff peak flow for the design of conveyance systems for contributing areas less than 5 acres. Rational Method may not be used for volume- based calculations or routing.",
+      "page_or_section": "PDF p. 643 (printed 6-16), Section 6.2.7.D.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The rational method may also be used to estimate the volume of runoff from a drainage area for design of retention facilities.",
-      "page_or_section": "PDF p. 18 · found by QA search"
+      "excerpt": "May be used to determine runoff volume and peak flow for the design of conveyance systems, storage facilities, and routing effects for contributing areas less than 1,920 acres. The SCS Type II rainfall distribution shall be used for the analysis.",
+      "page_or_section": "PDF p. 643 (printed 6-16), Section 6.2.7.D.3 (SCS Curve Number Method)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Time of concentration shall be calculated using the TR-55 Method",
+      "page_or_section": "PDF p. 643 (printed 6-16), Section 6.2.7.E"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Preferred software to use for analysis include Hydraflow Hydrographs Extension for Autodesk Civil 3D and Autodesk Storm and Sanitary Analysis.",
+      "page_or_section": "PDF p. 637 (printed 6-10), Section 6.2.3.A.1.d"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "EPA SWMM a. Consult the City Utility Engineer for approval for use of this method.",
+      "page_or_section": "PDF p. 643 (printed 6-16), Section 6.2.7.D.4"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Surface Infiltration Facilities infiltrate stormwater at the ground surface. Examples include retention basins, infiltration trenches, and bioretention/bioinfiltration basins.",
+      "page_or_section": "PDF p. 653 (printed 6-26), Section 6.3.11.A.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Shallow Infiltration Facilities infiltrate stormwater at depths less than eight feet below the ground surface. Examples include: half depth sumps, infiltration galleries, boulder pits, and swale underdrains.",
+      "page_or_section": "PDF p. 653 (printed 6-26), Section 6.3.11.A.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Proprietary treatment devices must be approved by the Washington Department of Ecology (WDOE) through the TAPE process and have a general use level designation to demonstrate 80% TSS removal.",
+      "page_or_section": "PDF p. 642 (printed 6-15), Section 6.2.6.D.1.a"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Permeable pavers that have vehicular traffic should be PaveDrain, TRUEGRID, or Public Works-approved equivalent.",
+      "page_or_section": "PDF p. 633 (printed 6-6), Section 6.2.1.G.4"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Stormwater management controls shall be designed to infiltrate, evapotranspire, and/or capture for reuse the post-construction runoff volume generated from the first 0.5 inch of rainfall from a 24- hour storm preceded by 48 hours of no measurable precipitation.",
+      "page_or_section": "PDF p. 641 (printed 6-14), Section 6.2.6.C"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "the post-construction runoff volume generated from the first 0.5 inch of rainfall from a 24- hour storm",
+      "page_or_section": "PDF p. 641 (printed 6-14), Section 6.2.6.C"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Infiltration facilities must: A. Be constructed two feet above a limiting layer; B. Be lined with a minimum 30 mil filter fabric or other material approved by the reviewing authority when needed to prevent clogging; C. Be sized based on test data for the specified fill material or by assuming a fill material void space of 30%; D. Be sized to drain within 48 hours; and E. Include a pre-treatment facility, designed in accordance with Chapter 8.",
-      "page_or_section": "PDF p. 34 (printed Page 34 of 61), §7.2 Designs"
+      "excerpt": "Stormwater shall not be held in an infiltration facility for more than 72 hours, unless pre- approved by the City Utility Engineer.",
+      "page_or_section": "PDF p. 653 (printed 6-26), Section 6.3.11.F"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Stormwater shall not be held in a storage facility for more than 72 hours, unless designed for the purposeful creation of wetland and wildlife habitat.",
+      "page_or_section": "PDF p. 651 (printed 6-24), Section 6.3.10.B"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Infiltration facilities must: A. Be constructed two feet above a limiting layer;",
-      "page_or_section": "PDF p. 34 (printed Page 34 of 61), §7.2 Designs"
+      "excerpt": "There shall be a minimum 4-foot separation between the bottom of the infiltration facility or drywell and the seasonally high groundwater table as measured from the bottom of the drain rock.",
+      "page_or_section": "PDF p. 653 (printed 6-26), Section 6.3.11.D"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "Proprietary treatment devices must be approved by the Washington Department of Ecology (WDOE) through the TAPE process and have a general use level designation to demonstrate 80% TSS removal.",
+      "page_or_section": "PDF p. 642 (printed 6-15), Section 6.2.6.D.1.a"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via Montana DEQ-8 (Helena pattern). Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": []
+    "review_notes": "Source: City of Missoula Standards and Specifications Manual (COMSSM), January 2026 Revision 1, full 854-page PDF from missoula.gov DocumentCenter/View/80342. Chapter 6 Stormwater System is PDF pp. 628-654 (printed 6-1 to 6-27); its Appendices 6-A to 6-G follow at PDF pp. 655-748. Replaces the earlier placeholder record that showed Montana DEQ-8. Chapter 6 is the City's own standard; it lists DEQ-8 and the Montana Post-Construction Stormwater BMP Design Guidance Manual (MDEQ 2017) among references and points to the latter for RRV/RTF sizing guidance and infiltration test methods, but does not adopt either as its standard, so relationship is 'independent'. Design infiltration rate limits for right-of-way facilities (350 in/hr max, 50 in/hr min after safety factor, PDF p. 653) are drywell-specific and were not mapped to design_infiltration_rate_in_per_hr. Detention storage needs 3 ft above seasonal high groundwater (PDF p. 651); the 4 ft infiltration separation was recorded. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent"
+    ]
   },
   "source": {
-    "document_url": "https://deq.mt.gov/files/Water/Forms/DEQ_8_2024_FINAL_2024_09_20.pdf",
-    "landing_page_url": "https://deq.mt.gov/water",
-    "retrieved_at": "2026-08-10T10:27:43.524Z",
+    "document_url": "https://www.missoula.gov/DocumentCenter/View/80342/2026-COMSSM",
+    "landing_page_url": "https://www.missoula.gov/DocumentCenter/View/80342/2026-COMSSM",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
     "original_filename": "missoula-mt.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": 48,
-    "shwt_separation_inches": 24,
+    "wqv_depth_inches": 0.5,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 48,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
@@ -103,23 +196,56 @@
     "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": null,
+    "mtd_verification_program": "TAPE (Washington Ecology, General Use Level Designation)",
+    "value_qualifiers": {
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control",
+          "channel_protection"
+        ],
+        "quote": "Detention facilities shall discharge a peak flow rate equal to or less than the pre-development peak flow rate for the 2-year, 10-year, and 100-year 24-hour storm events.",
+        "page": 650
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "The Minor Drainage System shall be designed to carry runoff from the peak flow rate from the 10-year storm event.",
+        "page": 642
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood",
+          "peak_control"
+        ],
+        "quote": "The Major Drainage System shall be designed to safely carry runoff from the 100-year storm, without inundating structures and drainfields, overtopping roadways, or interrupting traffic and emergency services.",
+        "page": 642
+      }
+    ],
     "practice_mentions": [
       "bioretention",
-      "extended_detention",
+      "green_roof",
       "infiltration_basin",
       "infiltration_trench",
       "manufactured_treatment",
       "permeable_pavement",
-      "swale",
-      "wet_pond"
+      "swale"
     ],
-    "enriched_at": "2026-08-13T09:13:14.517Z",
-    "enrich_model": "composer-2.5:run-6850f362-3e07-4cea-b7d1-b5d020bb3243",
-    "enrich_notes": "Montana DEQ-8 (Sanitation Act subdivisions): Initial Storm Water Facility volume is referenced via Chapter 3/Section 3.4 but the 0.5-inch WQv depth is not in these excerpts. Standard-plan BMPs may follow Montana Post-Construction Storm Water BMP Design Manual (Sept 2017) for 80% TSS; permeable pavement and dispersion BMPs are not allowed as the initial facility. Infiltration requires 24 in (2 ft) above a limiting layer at the infiltrative surface—broader than the 12 in SHWT/bedrock separation for detention; retention requires pond bottom 12 in above any limiting layer. Infiltration facilities must drain within 48 hours; retention and detention should not hold runoff more than 72 hours. Design infiltration rate is measured rate ÷ 2.0 safety factor per Appendix A; Table 3 rates are not included in excerpts.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "WQ: retain runoff from first 0.5 in rainfall (24-h storm, 48 h antecedent dry) by infiltration/ET/reuse, else 80% TSS treatment (TAPE GULD for proprietary devices). Storage and infiltration facilities may not hold water more than 72 h. Infiltration facilities/drywells: 4 ft to seasonal high groundwater (Table 6-5 also 5 ft to first limiting layer); detention storage 3 ft above SHWT. ROW infiltration facilities: design rate after safety factor 50-350 in/hr (not mapped). Infiltration safety factor 2.0 with pretreatment, 3.0 without. 24-h design depths at Fort Missoula (NOAA Atlas 14): 2-yr 1.24 in, 10-yr 1.74 in, 100-yr 2.52 in.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
@@ -131,39 +257,7 @@
       "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min"
-    },
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "The minimum storage volume of infiltration facilities must be the difference between the preand post-development runoff volume from the 2-year 24-hour storm event.",
-        "page": 35
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "conveyance",
-          "peak_control"
-        ],
-        "quote": "Conveyance structures must be designed to meet the following during a 10-year storm event: A.",
-        "page": 26
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "Detention facilities must include a description of routing 100-year peak flows without damaging adjacent or down-gradient buildings.",
-        "page": 32
-      }
+      "green_roof_slope_percent"
     ]
   }
 }

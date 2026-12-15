@@ -3,78 +3,108 @@
     "jurisdiction_name": "City of Davenport",
     "jurisdiction_level": "municipality",
     "state_code": "IA",
-    "document_title": "SUDAS Design Manual — Chapter 2 Stormwater (city uses SUDAS + ISWMM)",
-    "version_or_edition": "Chapter 02 (SUDAS Design Manual)",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
+    "document_title": "City of Davenport Stormwater Management Manual",
+    "version_or_edition": "July 2014; Rev. January 2018, July 2019, June 2021",
+    "adoption_or_effective_date": "2014-07",
+    "last_revised_date": "2021-06",
     "relationship_to_state_manual": "adopts_state_manual_directly"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [
-      2,
-      10,
-      100
-    ],
-    "water_quality_volume_method": "Davenport follows statewide SUDAS Design Manual Chapter 2 and Iowa Stormwater Management Manual (ISWMM) for post-construction practices. SUDAS defines Water Quality Volume (WQv) and Recharge Volume (Rev) plus conveyance/detention (2G); ISWMM guides practice sizing.",
-    "peak_flow_calculation_method": [
-      "Minor design storm (generally 2- to 10-year) for conveyance",
-      "Major design storm (typically 100-year) for flood routing",
-      "Detention basin design methods (Section 2G)",
-      "ISWMM criteria for post-construction practices"
-    ],
+    "design_storm_return_periods_years": [],
+    "water_quality_volume_method": "The manual does not size the water quality volume itself: the WQv to be treated on site is as explained in Chapter 2 of the Iowa Stormwater Management Manual, practices are sized with the Iowa manual's unified sizing criteria (Section 2B-1), and detention volume follows Davenport Municipal Code Sections 13.34.220 and 13.34.230. Applies to new development and redevelopment creating 5,000 sf or more of impervious surface. The stated program goal is to keep runoff on site for the 90% of rainfall events of 1.25 in or less in 24 hours.",
+    "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Detention practices",
-      "Storm sewer / intake conveyance",
-      "Water quality / recharge volume practices (ISWMM)"
+      "Infiltration practices (rain gardens, bioretention cells, swales, soil quality restoration)",
+      "Water quality detention with forebays",
+      "Wet ponds",
+      "Green roofs",
+      "Pervious pavement / permeable pavers",
+      "Hydrodynamic separators",
+      "Subsurface storage",
+      "Inlet filters"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "For Iowa, this equates to providing water quality treatment for the runoff resulting from a rainfall depth of 1.25 inches or less.",
-      "page_or_section": "2A-1 D. Unified Sizing Criteria, Table 2A-1.01 (page 9)"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "CITY OF DAVENPORT STORMWATER MANUAL",
+      "page_or_section": "PDF p. 2 (printed Page 2 of 16), running header"
     },
     {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Channel Protection Storage Volume, Cpv — Provide 24 hours of extended detention of the runoff from the 1 year 24 hour duration storm event",
-      "page_or_section": "2A-1 D. Unified Sizing Criteria, Table 2A-1.01 (page 9)"
+      "field": "document_metadata.document_title",
+      "excerpt": "STORMWATER MANAGEMENT MANUAL",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Open Channel Flow - Swales and Ditches: 1) Describe swale and ditch design.",
-      "page_or_section": "2A-4 Project Drainage Report, 4.d (page 22)"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Rev. January 2018, July 2019, June 2021",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "Provide 24 hours of extended detention of the runoff from the 1 year 24 hour duration storm event",
-      "page_or_section": "2A-1 Table 2A-1.01 (page 9)"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Chapter 2, Sections 2-D through 2-K of the Iowa Stormwater Management Manual provide information about most management practices used for control and treatment of stormwater, including minimum control requirements, and other design criteria for stormwater quality.",
+      "page_or_section": "PDF p. 8 (printed Page 8 of 16), Section 3.2"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Size (Acres) Predominant Land Use Watershed Length Time of Concentration Runoff Coefficient Runoff (Q) 2 yr 5 yr 10 yr 25 yr 50 yr 100 yr Table 2A-4.02: Hydrology Summary (Critical Points) Design Flows Critical Point 1 Critical Point 2 Critical Point 3 Critical Point 4 2 yr 5 yr 10 yr 25 yr 50 yr 100 yr",
-      "page_or_section": "PDF p. 26 · found by QA search"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Chapter 2, Section 2B-1 of the Iowa Stormwater Management Manual provides unified sizing criteria which can be used to determine the appropriate size of a practice necessary to achieve a selected stormwater detention or water quality goal for the site.",
+      "page_or_section": "PDF p. 10 (printed Page 10 of 16), Section 3.4"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Detention Basin Design Methods A detention basin is to be designed to reduce the peak inflow by temporarily storing the excess stormwater and then releasing the water volume at allowable rates over an extended period.",
-      "page_or_section": "PDF p. 175 · found by QA search"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The water quality volume (WQv) is the volume that will be required to be treated on-site and is explained in Chapter 2 of the Iowa Stormwater Management Manual.",
+      "page_or_section": "PDF p. 10 (printed Page 10 of 16), Section 3.5"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The detention volume is that as described in Sections 13.34.220 and 13.34.230 of the Davenport Municipal Code.",
+      "page_or_section": "PDF p. 10 (printed Page 10 of 16), Section 3.6"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Stormwater management and water quality practices apply to all new land development and redevelopment projects that will create 5,000 square feet or more of impervious surface area, regardless of pre-existing impervious area.",
+      "page_or_section": "PDF p. 3 (printed Page 3 of 16), Section 1.2"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "According to historical rainfall data, 90% of the rainfall events in Scott County, IA amount to 1.25 inches of less or rainfall in a twenty-four hour (24 HR) period.",
+      "page_or_section": "PDF p. 2 (printed Page 2 of 16), introduction"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Infiltration (rain gardens, bio-retention cells, swales, soil quality restoration)",
+      "page_or_section": "PDF p. 8 (printed Page 8 of 16), Section 3.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Pervious Pavement/Permeable Pavers",
+      "page_or_section": "PDF p. 8 (printed Page 8 of 16), Section 3.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Allowable practices are not limited to what is included in the Iowa Stormwater Management Manual and can be selected from other acceptable design manuals, per approval of the Public Works Director, or their Designee.",
+      "page_or_section": "PDF p. 8 (printed Page 8 of 16), Section 3.2"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via SUDAS + ISWMM (Cedar Rapids pattern). Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 2 removed because no supporting text was found (jurisdiction_name, water_quality_volume_method).",
-    "fields_not_found": []
+    "review_notes": "City of Davenport Stormwater Management Manual, July 2014, Rev. January 2018, July 2019, June 2021 (16-page PDF, PDF pp. 1-16 = printed Page 1-16 of 16). The manual is procedural: it defers design criteria, water quality volume and unified sizing to the Iowa Stormwater Management Manual (Chapter 2) and detention volume to Davenport Municipal Code 13.34, so it states no numeric design parameters or design storms of its own. The 1.25 in figure is the program goal (90% of 24-hour rainfall events) and the 24-40 hour drawdown appears only in a list of typical practices, so neither is recorded as a design parameter. The City of Davenport Supplemental Design Specifications to SUDAS (2023/2024) were not ingested. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_criteria.design_storm_return_periods_years",
+      "design_criteria.peak_flow_calculation_method",
+      "design_criteria.required_hydrologic_hydraulic_software"
+    ]
   },
   "source": {
-    "document_url": "https://www.iowasudas.org/wp-content/uploads/sites/15/2020/03/Chapter_02.pdf",
-    "landing_page_url": "https://iowasudas.org/manuals/design-manual/",
-    "retrieved_at": "2026-08-10T10:02:27.846Z",
+    "document_url": "https://cityofdavenportiowa.hosted.civiclive.com//Userfiles/DBFiles/server_6481372/202106/17787771/davenport_stormwater_manual_june_2021.pdf",
+    "landing_page_url": "https://www.davenportiowa.com",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
     "original_filename": "davenport-ia.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.25,
+    "wqv_depth_inches": null,
     "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
@@ -82,7 +112,7 @@
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": 24,
+    "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
@@ -90,15 +120,22 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {},
+    "design_storms": [],
     "practice_mentions": [
+      "bioretention",
       "extended_detention",
-      "swale"
+      "green_roof",
+      "manufactured_treatment",
+      "permeable_pavement",
+      "swale",
+      "wet_pond"
     ],
-    "enriched_at": "2026-08-13T08:01:23.290Z",
-    "enrich_model": "composer-2.5:run-c9c20956-f09f-40dd-b61c-e9f453792174",
-    "enrich_notes": "SUDAS Chapter 2 states stormwater quality practice design is not in this manual; refer to Iowa Stormwater Management Manual (ISWMM). Provided excerpts define unified sizing only: Iowa WQv rainfall depth 1.25 inches (90% of storms) and Channel Protection Volume as 24 hours extended detention for 1-year 24-hour runoff. Detention basin outlet guidance mentions orifice for water quality and 2-year low flows but no BMP-specific numeric criteria in corpus.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "Procedural city manual; design values come from the Iowa Stormwater Management Manual (WQv per Ch. 2, unified sizing per 2B-1). Program goal: retain runoff from the 90% of events <= 1.25 in/24 hr (not stated as a sizing requirement). Typical-practices list mentions water quality detention with 24-40 hr drawdown (listing only).",
     "enrich_schema_version": 2,
     "fields_not_found": [
+      "wqv_depth_inches",
       "max_drawdown_hours",
       "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
@@ -106,6 +143,7 @@
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
@@ -113,39 +151,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "wqv_basis": "rainfall",
-    "value_qualifiers": {
-      "ed_drain_time_hours": "design",
-      "wqv_depth_inches": "design"
-    },
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "Some jurisdictions may require peak discharge control for the 2 year storm event.",
-        "page": 9
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "conveyance",
-          "flood"
-        ],
-        "quote": "The Engineer may require 10 year frequency for intakes for major collectors, arterials, expressways, and freeways.",
-        "page": 16
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood",
-          "conveyance"
-        ],
-        "quote": "The 100 year flood is checked to determine if streets will provide access or be inundated.",
-        "page": 123
-      }
     ]
   }
 }

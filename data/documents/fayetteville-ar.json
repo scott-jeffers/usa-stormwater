@@ -3,183 +3,361 @@
     "jurisdiction_name": "City of Fayetteville",
     "jurisdiction_level": "municipality",
     "state_code": "AR",
-    "document_title": "NWA Stormwater BMP Manual (Fayetteville MS4 / Northwest Arkansas)",
-    "version_or_edition": "Revised December 2016 / NWA 2016",
-    "adoption_or_effective_date": "2016-12",
+    "document_title": "Drainage Criteria Manual",
+    "version_or_edition": "July 1, 2014",
+    "adoption_or_effective_date": "2014-07-01",
     "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
       2,
+      5,
       10,
       25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Northwest Arkansas regional Stormwater BMP Manual used by Fayetteville and peer NWA MS4s. Construction sediment traps and retention/detention sized to municipal design storms; LID Appendix B addresses rain gardens, bioretention, infiltration, and green roofs. No single regional WQv equation — follow host municipality + NWA manual.",
+    "water_quality_volume_method": "Minimum Standard #1: treat an onsite impervious area equal to the added impervious area (projects adding more than 2,000 sf) to remove 80% TSS. Either the TSS Reduction Method, with WQv = 1.2 in x Rv x A / 12 (Rv = 0.05 + 0.009 I) treated by structural controls in series (Chapter 4), or the Runoff Reduction Method, capturing and treating the runoff from the first 1 inch of rainfall with green stormwater practices (Chapter 5, Appendix B).",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "Hydrologic analysis (2-/10-/100-year peaks)",
-      "Pre-developed allowable discharge methods"
+      "Rational Method (0-40 acres; not for detention)",
+      "SCS TR-55 / TR-20 (preferred)",
+      "HEC-HMS (or other USACE / FEMA-authorized methods)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS",
+      "Hydraflow Hydrographs",
+      "PondPack",
+      "Hydraflow Express",
+      "HEC-RAS",
+      "CulvertMaster",
+      "FlowMaster",
+      "Hydraflow Storm Sewers",
+      "StormCAD"
+    ],
     "approved_bmp_categories": [
-      "Preserving Natural Vegetation / Buffer Zones",
-      "Retention / detention ponds",
-      "Bioretention / rain gardens",
-      "Infiltration practices",
-      "Construction ESC BMPs per NWA manual"
+      "Bioretention",
+      "Urban bioretention",
+      "Permeable pavement",
+      "Infiltration devices (trenches, basins, dry wells)",
+      "Water quality swale",
+      "Extended detention pond",
+      "Downspout disconnection",
+      "Grass channel",
+      "Sheet flow / vegetated filter strip",
+      "Reforestation",
+      "Rain tanks / cisterns",
+      "Green roof",
+      "Dry detention / dry ED basins",
+      "Multi-purpose detention areas",
+      "Underground detention",
+      "Stormwater ponds",
+      "Stormwater wetlands",
+      "Sand filters",
+      "Organic filter",
+      "Underground sand filter",
+      "Submerged gravel wetlands",
+      "Gravity (oil-grit) separator",
+      "Proprietary structural controls"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "CONTROL Best Management Practices Manual Revised December 2016 Little Flock, AR Permit No. ARR040035 AFIN no. 88-00855",
-      "page_or_section": "p. 1"
+      "field": "document_metadata.document_title",
+      "excerpt": "Drainage Criteria Manual July 1, 2014",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Retention ponds should be sized to hold the entire design storm of the municipality that they are located in",
-      "page_or_section": "BMP 410, page lxxxiii (83)"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "For the City of Fayetteville, this value is computed as 1.2 inches of rainfall over the catchment area multiplied by the runoff coefficient (Rv).",
+      "page_or_section": "PDF p. 30 (printed 2-3), Section 2.1.2"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Rain gardens are landscaped bio-retention facilities that soak up runoff displaced by the impervious area of a structure.",
-      "page_or_section": "Appendix B, page xcviii (98)"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "If a development project increases impervious area by more than 2000 SF, the stormwater management system shall be capable of removing at least 80% of TSS from an equivalent onsite impervious area.",
+      "page_or_section": "PDF p. 30 (printed 2-3), Section 2.1.2"
     },
     {
-      "field": "design_parameters.practice_mentions.green_roof",
-      "excerpt": "Green Rooftop is a layer of vegetation, shrubs, or trees planted on rooftops to absorb stormwater runoff.",
-      "page_or_section": "Appendix B, page xcviii (98)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Bio-retention and grassed swales are common infiltration techniques.",
-      "page_or_section": "Appendix B, page xcvii (97)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.sand_filter",
-      "excerpt": "In areas where local soils do not readily support infiltration, rain gardens can be modified to be underlain with a sand filtration system",
-      "page_or_section": "Appendix B, page xcviii (98)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "Provide an overflow lot utilizing grass or alternative pavers for peak demand parking.",
-      "page_or_section": "Appendix B, page xcviii (98)"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "If the discharge is directly or indirectly to a stream, the discharge flow rate shall not exceed 50% of the peak flow rate of the 2-year, 24-hour event for all storm events up to the 10-year, 24-hour event.",
-      "page_or_section": "PDF p. 86 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "These outlets must pass the peak runoff expected from the contributing drainage area for a 100-year storm.",
-      "page_or_section": "PDF p. 80 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Temporary secondary containment facilities shall provide for a spill containment volume able to contain precipitation from a 25 year, 24 hour storm event, plus 10% of the total enclosed container volume of all containers, or 110% of the capacity of the largest container within its boundary, whichever is greater.",
-      "page_or_section": "PDF p. 21 · found by QA search"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Low Impact Development strategies and the Runoff Reduction Method (RRM) may be used to design a system that captures and treats the runoff volume resulting from the first 1-inch of rainfall onto the contributing area.",
+      "page_or_section": "PDF p. 30 (printed 2-3), Section 2.1.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "If no hydrologic analysis is required, the Rational Method may be used.",
-      "page_or_section": "PDF p. 78 · found by QA search"
+      "excerpt": "Rational Method 0 to 40 acres. May be used only for inlet, culvert, gutter, storm sewer design. May not be used for detention. SCS TR-55 / TR-20 (preferred method) up to 2,000 acres",
+      "page_or_section": "PDF p. 34 (printed 3-1), Section 3.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "HEC-HMS (or other Corps of Engineers or FEMA-authorized methods) up to 2,000 acres",
+      "page_or_section": "PDF p. 34 (printed 3-1), Section 3.1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "SECTION 2: APPROVED SOFTWARE Table 2.1. Stormwater Modeling Software Programs and Design Tools.",
+      "page_or_section": "PDF p. 508 (Appendix H p. H-1)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "HEC-HMS X X Hydraflow Hydrographs X X PondPack X X X Hydraflow Express X X HEC-RAS X X CulvertMaster X X FlowMaster X X Hydraflow Storm Sewers X X X StormCad X",
+      "page_or_section": "PDF p. 508 (Appendix H p. H-1), Table 2.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Downstream overbank flood protection shall be provided by controlling the post-development peak discharge rate to not exceed the predevelopment rate for the 2, 5, 10, and 25-year, 24-hour return frequency storm event (Qp25).",
+      "page_or_section": "PDF p. 32 (printed 2-5), Section 2.1.4"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Extreme flood protection shall be provided by controlling and/or safely conveying the 100-year, 24-hour return frequency storm event (Qf).",
+      "page_or_section": "PDF p. 32 (printed 2-5), Section 2.1.5"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Principal and Minor Arterial Streets 50-year (2 %-annual-chance) 2 feet 1 foot",
+      "page_or_section": "PDF p. 118 (printed 6-15), Table 6.5 culvert design storm"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bioretention cells are vegetated, shallow depressions.",
+      "page_or_section": "PDF p. 173 (Appendix B GSP-01)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Permeable pavements allow stormwater runoff to filter through voids in the pavement surface into an underlying stone reservoir, where it is temporarily stored and/or infiltrated.",
+      "page_or_section": "PDF p. 218 (Appendix B GSP-03)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "There are four major types of infiltration devices: infiltration trenches, infiltration basins, dry wells, and subsurface structures.",
+      "page_or_section": "PDF p. 250 (Appendix B GSP-04)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "APPENDIX E: Detention Structural Controls APPENDIX F: Water Quality Structural Controls",
+      "page_or_section": "PDF p. 11, list of appendices"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Manufactured structural control systems available from commercial vendors designed to treat stormwater runoff and/or provide water quantity control.",
+      "page_or_section": "PDF p. 505 (Appendix F WSC-08)"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "For the City of Fayetteville, this value is computed as 1.2 inches of rainfall over the catchment area multiplied by the runoff coefficient (Rv).",
+      "page_or_section": "PDF p. 30 (printed 2-3), Section 2.1.2"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The Water Quality sizing criterion specifies a treatment volume, denoted WQv, required to size structural stormwater controls to meet Minimum Standard #1 using the TSS Reduction Method.",
+      "page_or_section": "PDF p. 30 (printed 2-3), Section 2.1.2"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Maximum drain time for the reservoir layer shall be not less than 24 hours and no more than 48 hours.",
+      "page_or_section": "PDF p. 235 (Appendix B GSP-03 p. 18), Permeable Pavement Section 6.1"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Tv infiltrates within 36 to 48 hours (Section 6.6)",
+      "page_or_section": "PDF p. 252 (Appendix B GSP-04), Infiltration Devices design table"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "A separation distance of 2 ft is required between the bottom of the excavated bioretention area and the seasonally high ground water table.",
+      "page_or_section": "PDF p. 181 (Appendix B GSP-01 p. 9), Bioretention Section 5.1"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "A minimum vertical distance of 2 ft must be provided between the bottom of the infiltration practice and the seasonal high water table or bedrock layer.",
+      "page_or_section": "PDF p. 258 (Appendix B GSP-04 p. 9), Infiltration Devices"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Filter Media Depth minimum = 24 inches; recommended maximum = 6 ft.",
+      "page_or_section": "PDF p. 180 (Appendix B GSP-01 p. 8), Table 1.2 Level 1 design"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Maximum Ponding Depth = 6 to 12 inches",
+      "page_or_section": "PDF p. 180 (Appendix B GSP-01 p. 8), Table 1.2"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Native soils in proposed infiltration areas must have a minimum infiltration rate of 0.5 inch per hour (typically Hydrologic Soil Group A and B soils meet this criterion).",
+      "page_or_section": "PDF p. 259 (Appendix B GSP-04 p. 10), Infiltration Devices Section 5"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "Maximum depth of permanent pool = 8 ft.",
+      "page_or_section": "PDF p. 291 (Appendix B GSP-06 p. 1), Extended Detention design considerations"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "Maximum depth of the permanent pool should generally not exceed 8 ft to avoid stratification and anoxic conditions.",
+      "page_or_section": "PDF p. 441 (Appendix F WSC-01), Stormwater Ponds"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "An under-sized outlet structure restricts stormwater flow so it is stored within the basin, with drawdown of 24-hours for the City of Fayetteville.",
+      "page_or_section": "PDF p. 292 (Appendix B GSP-06 p. 2), Extended Detention Section 1"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "The water quality treatment requirement can be met by providing a 24-hour drawdown of a portion of WQv in a stormwater pond or wetland system.",
+      "page_or_section": "PDF p. 54 (printed 4-3), Section 4.2"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Minimum length to width ratio = 3:1",
+      "page_or_section": "PDF p. 291 (Appendix B GSP-06 p. 1), Extended Detention design considerations"
+    },
+    {
+      "field": "design_parameters.wetland_detention_hours",
+      "excerpt": "Flow will first pass through this orifice, which is sized to release the water quality ED volume in 24 hours.",
+      "page_or_section": "PDF p. 461 (Appendix F WSC-02), Stormwater Wetlands outlet structures"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Swales should have a bottom width of from 2 to 8 ft to ensure that an adequate surface area exists along the bottom of the swale for filtering.",
+      "page_or_section": "PDF p. 282 (Appendix B GSP-05 p. 12), Water Quality Swale"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "The recommended swale slope is less than or equal to 2% for a Level 1 design and less than or equal to 1% for a Level 2 design, though slopes up to 4% are acceptable if check dams are used.",
+      "page_or_section": "PDF p. 283 (Appendix B GSP-05 p. 13), Water Quality Swale"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via Northwest Arkansas regional BMP Manual. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": []
+    "review_notes": "City of Fayetteville Drainage Criteria Manual, July 1, 2014 (main volume) plus Appendices B (GSP Specifications), C (Soil Infiltration and Soil Amendments), E (Detention Structural Controls), F (Water Quality Structural Controls) and H (Stormwater Management Software), all from the city's Drainage Criteria Manual page. Corpus page ranges: main manual PDF pp. 1-171; Appendix B pp. 172-402; Appendix C pp. 403-410; Appendix E pp. 411-427; Appendix F pp. 428-506; Appendix H pp. 507-513. Appendices A, D, G, I, J (plant lists, outlet design, construction BMPs, EPA fact sheets) were not included. The 1-year 24-hour depth is printed as 3.36 in in Section 2.1.3 item 1 but 3.50 in elsewhere. Replaces the NWA BMP Manual placeholder. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "document_metadata.last_revised_date"
+    ]
   },
   "source": {
-    "document_url": "https://cityoflittleflock.com/wp-content/uploads/2024/06/BMP-Manual-1-17-ALL.pdf",
-    "landing_page_url": "https://www.bentonville.ar.gov/422/Stormwater-Management",
-    "retrieved_at": "2026-08-10T10:18:37.456Z",
+    "document_url": "https://www.fayetteville-ar.gov/DocumentCenter/View/2248/Drainage-Criteria-Manual-2014-PDF",
+    "landing_page_url": "https://www.fayetteville-ar.gov/696/Drainage-Criteria-Manual",
+    "retrieved_at": "2026-12-15T16:10:00.000Z",
     "original_filename": "fayetteville-ar.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "wqv_depth_inches": 1.2,
+    "max_drawdown_hours": 48,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": 24,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
-    "length_to_width_ratio": null,
-    "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
+    "permanent_pool_depth_inches": 96,
+    "ed_drain_time_hours": 24,
+    "length_to_width_ratio": 3,
+    "wetland_detention_hours": 24,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 2,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "constructed_wetland",
-      "green_roof",
       "permeable_pavement",
-      "sand_filter",
+      "infiltration_trench",
+      "infiltration_basin",
       "swale",
-      "wet_pond"
+      "extended_detention",
+      "green_roof",
+      "wet_pond",
+      "constructed_wetland",
+      "sand_filter",
+      "manufactured_treatment"
     ],
-    "enriched_at": "2026-08-13T08:13:54.320Z",
-    "enrich_model": "composer-2.5:run-89cc2cb6-54b6-4459-ab66-3f1b69df4ec7",
-    "enrich_notes": "NWA 2016 manual excerpts are primarily construction ESC and planning; BMP 410 retention/detention sizing is deferred to the host municipality’s design storm, not a regional WQv depth. Appendix B describes rain gardens, bio-retention, infiltration, green rooftops, and sand filtration qualitatively (e.g., 10 ft setback from structures for rain gardens; green roof structural review if live load exceeds 17 psf) without minimum media, ponding, or drawdown numerics. Interceptor swale design tables (Table 8) are referenced in the TOC but not included in the corpus.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gap-fill-dec-2026",
+    "enrich_notes": "WQv rainfall 1.2 in (TSS Reduction Method); the Runoff Reduction Method alternative uses the first 1 inch. Channel protection: 1-year 24-hour increase released over 40 hours. Drawdown: permeable pavement reservoir 24-48 h, infiltration Tv within 36-48 h, water quality swale 24 h or less, sand filter bed typically 40 h or less. SHWT 2 ft for bioretention, infiltration, swales, ED ponds. Bioretention media min 24 in Level 1 / 36 in Level 2 (18-24 in rain gardens); ponding 6-12 in (6 in preferred); media infiltration 1-2 in/hr. ED pond: GSP-06 text gives 24-hour drawdown for Fayetteville; its Table 6.2 gives an average Tv ED time of 36 hours. Pond/ED permanent pool max 8 ft; stormwater pond L:W min 1.5:1 (ideally 3:1); wetland L:W min 2:1. Grass channel: bottom 4-8 ft (Table 8.2) and slope no greater than 4%. Green roof media depth by design level only (Level 1 up to 6 in, Level 2 > 6 in), no stated minimum, so not recorded. Proprietary devices need independent third-party verification (no named program).",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
+    "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "design_infiltration_rate_in_per_hr": "min",
+      "ed_drain_time_hours": "design",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "max",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
+      "wetland_detention_hours": "design",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
     "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": "Capture the increased runoff volume from the 1-year, 24-hour return frequency storm event (3.36 inches in 24 hours) so the post-development volume does not exceed the pre- development volume, and release that volume of runoff over a period of 40 hours.",
+        "page": 31
+      },
       {
         "years": 2,
         "purposes": [
           "peak_control"
         ],
-        "quote": "The terrace should have enough capacity to handle the peak runoff expected from a 2-year, 24-hour design storm without overtopping.",
-        "page": 48
+        "quote": "Downstream overbank flood protection shall be provided by controlling the post-development peak discharge rate to not exceed the predevelopment rate for the 2, 5, 10, and 25-year, 24-hour return frequency storm event (Qp25).",
+        "page": 32
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Downstream overbank flood protection shall be provided by controlling the post-development peak discharge rate to not exceed the predevelopment rate for the 2, 5, 10, and 25-year, 24-hour return frequency storm event (Qp25).",
+        "page": 32
       },
       {
         "years": 10,
         "purposes": [
-          "peak_control"
+          "peak_control",
+          "conveyance"
         ],
-        "quote": "The channel shall not be overtopped by the peak runoff from a 10-year, 24-hour design storm.",
-        "page": 52
+        "quote": "The hydraulic grade line for the system should be contained in the pipe and below the crown for the 10-year storm.",
+        "page": 115
       },
       {
         "years": 25,
         "purposes": [
-          "other"
+          "peak_control",
+          "conveyance"
         ],
-        "quote": null,
-        "page": null
+        "quote": "Collector Streets 25-year (4 %-annual-chance) 2 feet 1 foot",
+        "page": 118
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Principal and Minor Arterial Streets 50-year (2 %-annual-chance) 2 feet 1 foot",
+        "page": 118
       },
       {
         "years": 100,
         "purposes": [
-          "peak_control"
+          "flood",
+          "peak_control",
+          "conveyance"
         ],
-        "quote": "These outlets must pass the peak runoff expected from the contributing drainage area for a 100-year storm.",
-        "page": 80
+        "quote": "Extreme flood protection shall be provided by controlling and/or safely conveying the 100-year, 24-hour return frequency storm event (Qf).",
+        "page": 32
       }
     ]
   }

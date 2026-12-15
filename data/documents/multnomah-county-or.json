@@ -1,0 +1,200 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "Multnomah County",
+    "jurisdiction_level": "county",
+    "state_code": "OR",
+    "document_title": "Multnomah County Design and Construction Manual (Design Standards, Part I Section 5 - Drainage)",
+    "version_or_edition": null,
+    "adoption_or_effective_date": null,
+    "last_revised_date": null,
+    "relationship_to_state_manual": "independent"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      2,
+      5,
+      10,
+      25,
+      100
+    ],
+    "water_quality_volume_method": "No county sizing method: water quality facilities in the right-of-way are designed, installed and maintained per the current City of Portland Stormwater Management Manual (based on at least 70% TSS removal for the design storm) and the county NPDES permit.",
+    "peak_flow_calculation_method": [
+      "Rational Method (drainage areas of one acre or less)",
+      "SCS (NRCS) TR-55 Method",
+      "Santa Barbara Unit Hydrograph (SBUH) Method"
+    ],
+    "required_hydrologic_hydraulic_software": [],
+    "approved_bmp_categories": [
+      "Detention/retention facilities (flow control)",
+      "Water quality facilities per City of Portland Stormwater Management Manual",
+      "Pollution control manholes",
+      "Roadside ditches and open channels"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "This Design and Construction Manual is a comprehensive reference to all relevant roadway design standards in Multnomah County.",
+      "page_or_section": "PDF p. 5 (printed 1), Introduction"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "This manual includes the engineering standards and specifications to be followed in the design and construction of new and improved roadways in Multnomah County.",
+      "page_or_section": "PDF p. 5 (printed 1), Introduction"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Flow control and volume storage shall be analyzed for the 2, 5, 10, and 25 year storm events for the pre-development discharges, and the post development discharges.",
+      "page_or_section": "PDF p. 62 (printed 5-2), Section 5.1.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Public storm water infrastructure shall be designed to the 25-year storm, unless the structure is within a 100-year flood plain. Infrastructure within a 100-year flood plain shall be designed to the 100-year storm.",
+      "page_or_section": "PDF p. 62 (printed 5-2), Section 5.1.2"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Water quality control facilities required for projects shall be designed, installed and maintained in accordance with the City of Portland’s Stormwater Management Manual, which is based on achieving at least 70% removal of the Total Suspended Solids (TSS) from the flow entering the facility for the design storm.",
+      "page_or_section": "PDF p. 62 (printed 5-2), Section 5.1.3"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The County accepts the Rational Method, the SCS Method from TR 55, and the SBUH Method.",
+      "page_or_section": "PDF p. 63 (printed 5-3), Section 5.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational Method (Q=CIA) can be used for drainage areas of one acre or less.",
+      "page_or_section": "PDF p. 63 (printed 5-3), Section 5.2.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Use current City of Portland Stormwater Management Manual. Meet the requirements of Multnomah County NDPES Permit",
+      "page_or_section": "PDF p. 70 (printed 5-10), Section 5.3 Water Quality Facilities"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "identifies design standards for several different types of drainage facilities, including storm sewers, inlets, and detention ponds.",
+      "page_or_section": "PDF p. 7 (printed 3), Introduction"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "Multnomah County Design and Construction Manual, single 122-page PDF (PDF pp. 1-122; Section 5 Drainage = PDF pp. 61-82) from multco.us; no printed edition date (PDF metadata created 2003-09-02; references ODOT 1990/1996 and Portland 1999 documents), still the file the county serves. Roadway/ROW standards only; stormwater quality defers to Portland's SWMM. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "document_metadata.version_or_edition",
+      "document_metadata.adoption_or_effective_date",
+      "document_metadata.last_revised_date",
+      "design_criteria.required_hydrologic_hydraulic_software",
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.max_drawdown_hours",
+      "design_parameters.shwt_separation_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
+    ]
+  },
+  "source": {
+    "document_url": "https://multco.us/file/multnomah_county_design_and_construction_manual/download",
+    "landing_page_url": "https://multco.us/file/multnomah_county_design_and_construction_manual/download",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
+    "original_filename": "multnomah-county-or.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "practice_mentions": [],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "Road right-of-way design manual; water quality design deferred to the City of Portland Stormwater Management Manual, so no BMP numeric parameters are stated in this document. Initial discharge also limited to one half the pre-development 2-year flow.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ],
+    "value_qualifiers": {},
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Flow control and volume storage shall be analyzed for the 2, 5, 10, and 25 year storm events for the pre-development discharges, and the post development discharges.",
+        "page": 62
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Flow control and volume storage shall be analyzed for the 2, 5, 10, and 25 year storm events for the pre-development discharges, and the post development discharges.",
+        "page": 62
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Flow control and volume storage shall be analyzed for the 2, 5, 10, and 25 year storm events for the pre-development discharges, and the post development discharges.",
+        "page": 62
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "All pipes shall be designed to the 25 year storm, full build out of the right-of-way, and all natural runoff that drains into the right-of-way.",
+        "page": 73
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood",
+          "conveyance"
+        ],
+        "quote": "Infrastructure within a 100-year flood plain shall be designed to the 100-year storm.",
+        "page": 62
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "City of Oklahoma City",
+    "jurisdiction_level": "municipality",
+    "state_code": "OK",
+    "document_title": "Oklahoma City Drainage Criteria Manual",
+    "version_or_edition": "2024 revision issued with the revised Drainage Ordinance (Chapter 16); undated in text, PDF created 2025-01-02",
+    "adoption_or_effective_date": null,
+    "last_revised_date": null,
+    "relationship_to_state_manual": "independent"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      2,
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "water_quality_volume_method": null,
+    "peak_flow_calculation_method": [
+      "Rational Method",
+      "Modified Rational Method (detention volume)",
+      "SCS (NRCS) Unit Hydrograph Method",
+      "USGS Regression Equations (StreamStats, urbanized)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS",
+      "HEC-1",
+      "WinTR-55",
+      "HEC-RAS",
+      "HEC-2",
+      "FHWA HY-8",
+      "EPA-SWMM (with justification)",
+      "XP-SWMM (with justification)",
+      "Autodesk Storm and Sanitary Analysis (with justification)"
+    ],
+    "approved_bmp_categories": [
+      "Detention ponds",
+      "Underground detention"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "The City of Oklahoma City Public Works Department",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "Oklahoma City Drainage Criteria Manual",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This Drainage Criteria Manual (DCM), at the direction and approval of the City Engineer, provides supplemental information related to the Drainage Ordinance requirements and engineering design criteria for surface runoff, storm sewer and floodplain improvements within the City of Oklahoma City.",
+      "page_or_section": "PDF p. 7 (printed 5), Section 1.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Methods acceptable within the City depend on the type of design analysis and include the Rational Method, Modified Rational Method for stormwater detention, Soil Conservation Service (SCS) Method, and USGS Regression Equation Methods used within StreamStats.",
+      "page_or_section": "PDF p. 9 (printed 7), Section 2.3"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The NRCS program WinTR-55 or the U.S. Army Corps of Engineers computer programs HEC-HMS or HEC-1 are acceptable ways of utilizing the SCS methodology.",
+      "page_or_section": "PDF p. 13 (printed 11), Section 2.3.2"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The U.S. Army Corp of Engineers Programs HEC-RAS River Analysis System or HEC-2 Water Surface Profiles Program shall be used to analyze all open channels with drainage areas larger than 20-acres.",
+      "page_or_section": "PDF p. 15 (printed 13), Section 2.4.2"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Use of other software such as EPA-SWMM, XP-SWMM, AutoCAD Storm and Sanitary Analysis, or any other similar commercially available package is permitted if a justification for the value of parameters is provided by the engineering consultant.",
+      "page_or_section": "PDF p. 15 (printed 13), Section 2.4.3"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Analysis of bridges or culverts shall be prepared by using FHWA HY-8 Culvert Analysis, U.S. Army Corps HEC-RAS River Analysis System, or HEC-2 Water Surface Profiles Program",
+      "page_or_section": "PDF p. 25 (printed 23), Section 4.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All outlet control structures shall be configured and designed to maintain a discharge rate not to exceed the maximum allowable outflow, Qo, described in the previous sections for all the following storm events:",
+      "page_or_section": "PDF p. 33 (printed 31), Section 6.4"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The Oklahoma City drainage ordinance requires on-grade storm sewer systems carrying urbanized runoff from streets shall be designed to capture a minimum 25-year frequency storm.",
+      "page_or_section": "PDF p. 21 (printed 19), Section 3.7.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Bridges and culverts must be designed to pass the 50-year urbanized flow per zoning while ensuring the 100-year urbanized flow does not overtop the roadway.",
+      "page_or_section": "PDF p. 25 (printed 23), Section 4.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Stormwater detention is required for all development, unless the development meets one of the exemptions identified in the Drainage Ordinance.",
+      "page_or_section": "PDF p. 31 (printed 29), Chapter 6"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Underground detention systems may be used at the discretion of the engineer.",
+      "page_or_section": "PDF p. 34 (printed 32), Section 6.5"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "Oklahoma City Drainage Criteria Manual (Public Works Department), the new DCM prepared in 2024 with the revised Drainage Ordinance (Chapter 16); no edition date is printed in the text and the PDF metadata shows creation 2025-01-02. Single 34-page PDF, PDF pp. 1-34 (printed page numbers = PDF page - 2). The okc.gov site returns HTTP 403 to scripts, so the PDF was retrieved from the Wayback Machine capture of the official okc.gov document URL (snapshot 2025-03-07). The manual covers drainage and detention only; it has no water quality volume, so all design_parameters are null. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "document_metadata.adoption_or_effective_date",
+      "document_metadata.last_revised_date",
+      "design_criteria.water_quality_volume_method"
+    ]
+  },
+  "source": {
+    "document_url": "https://www.okc.gov/home/showpublisheddocument/46296/638714836219900000",
+    "landing_page_url": "https://www.okc.gov/departments/public-works/new-drainage-ordinance-revision-and-drainage-criteria-manual",
+    "retrieved_at": "2026-12-15T16:30:00.000Z",
+    "original_filename": "oklahoma-city-ok.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "practice_mentions": [],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gap-fill-dec-2026",
+    "enrich_notes": "Drainage/flood-control manual only: no water quality volume or water-quality BMP design standards. Detention must hold post-development discharge to the historic (pre-developed) rate for the 2-, 5-, 10-, 25-, 50- and 100-year events (Section 6.4). Parking-lot detention limited to 1 ft depth at the outlet for the 100-year event; ponds 3:1 max side slopes, 1 ft freeboard. No numeric green-infrastructure parameters stated.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ],
+    "value_qualifiers": {},
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "50% event (2-year storm, Q2)",
+        "page": 33
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "20% event (5-year storm, Q5)",
+        "page": 33
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "(10-year storm, Q10)",
+        "page": 33
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "The Oklahoma City drainage ordinance requires on-grade storm sewer systems carrying urbanized runoff from streets shall be designed to capture a minimum 25-year frequency storm.",
+        "page": 21
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "Bridges and culverts must be designed to pass the 50-year urbanized flow per zoning while ensuring the 100-year urbanized flow does not overtop the roadway.",
+        "page": 25
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood",
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "The overflow structure shall be designed to pass the fully developed 100-year runoff into the pond with all other discharge elements fully blocked without overtopping the pond dam.",
+        "page": 34
+      }
+    ]
+  }
+}

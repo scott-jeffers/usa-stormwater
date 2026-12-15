@@ -1,0 +1,175 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "Utah Department of Environmental Quality",
+    "jurisdiction_level": "state",
+    "state_code": "UT",
+    "document_title": "A Guide to Low Impact Development within Utah",
+    "version_or_edition": "December 2018, revised August 2020",
+    "adoption_or_effective_date": "2018-12",
+    "last_revised_date": "2020-08",
+    "relationship_to_state_manual": "independent",
+    "issuing_agency_category": "dep_deq"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [],
+    "water_quality_volume_method": "Project volume retention goal (Vgoal) = runoff over 24 hours from the 80th percentile storm (or the predevelopment condition, whichever is less); for redevelopment with >10% net impervious increase, the net increase in 80th percentile runoff volume. BMP water quality volume WQV = RV x 80th percentile depth x drainage area, with the 80th percentile depth taken from the permittee table in Appendix A (Method 1) or computed from 30+ years of daily rainfall (Method 2), and RV from imperviousness-based runoff coefficient equations.",
+    "peak_flow_calculation_method": [],
+    "required_hydrologic_hydraulic_software": [],
+    "approved_bmp_categories": [
+      "Minimize impervious area",
+      "Rain garden",
+      "Bioretention cell",
+      "Bioswale",
+      "Vegetated strip",
+      "Tree box filter",
+      "Green roof",
+      "Pervious surfaces",
+      "Infiltration basin",
+      "Infiltration trench",
+      "Dry well",
+      "Underground infiltration galleries",
+      "Harvest and reuse"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "A Guide to Low Impact Development within Utah Prepared for: Utah Department of Environmental Quality Division of Water Quality",
+      "page_or_section": "PDF p. 1 (cover)"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Salt Lake City, UT 84116 December 2018 Revised: August 2020",
+      "page_or_section": "PDF p. 1 (cover)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Vgoal for New Development: The volume of runoff generated within the project’s limits of disturbance over a 24-hour period during the 80th percentile storm event or a predevelopment condition, whichever is less.",
+      "page_or_section": "PDF p. 23 (printed 16), Developing the 80th Percentile Volume"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Water Quality Volume, WQV – The volume of runoff generated within a BMP’s drainage area over a 24-hour period during the 80th percentile storm event.",
+      "page_or_section": "PDF p. 24 (printed 17)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "A table of 80th percentile storm depths can be found in Appendix A. These values have been determined by the permittees.",
+      "page_or_section": "PDF p. 24 (printed 17), Step 1: 80th Percentile Depth"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Rain Garden",
+      "page_or_section": "PDF p. 5 (printed iii), Appendix C LID BMP Fact Sheets contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Underground Infiltration Galleries",
+      "page_or_section": "PDF p. 5 (printed iii), Appendix C LID BMP Fact Sheets contents"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Drawdown Time 12 hours 72 hours 24 to 48 hours preferred. Drawdown time may also depend on local mosquito abatement regulations.",
+      "page_or_section": "PDF p. 84 (printed C-11), Bioretention Cell design criteria table"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Depth to Historical High Groundwater 2 ft No maximum - Ponding Depth No minimum 18 in",
+      "page_or_section": "PDF p. 84 (printed C-11), Bioretention Cell design criteria table"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Depth to Historical High Groundwater 2 ft No maximum - Ponding Depth No minimum 18 in",
+      "page_or_section": "PDF p. 84 (printed C-11), Bioretention Cell design criteria table"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Design Infiltration Rate 0.25 in/hr 6 in/hr Field testing required for final design.",
+      "page_or_section": "PDF p. 84 (printed C-11), Bioretention Cell design criteria table"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Longitudinal Slope 0.50% 5% Underdrain recommended below minimum slope",
+      "page_or_section": "PDF p. 90 (printed C-17), Bioswale design criteria table"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "Utah DEQ Division of Water Quality guidance, 'A Guide to Low Impact Development within Utah', December 2018, revised August 2020 (single PDF, 158 pages, from the DEQ Laserfiche public portal linked on the DWQ LID page). It is a statewide guidance document for MS4 permittees: retention of the 80th percentile storm (depths by location in Appendix A, so no single wqv depth) and per-BMP min/max design-criteria tables in Appendix C (PDF pp. 74-158). It sets no design storm return periods, peak-flow methods or required software. There is no extended detention BMP, so the infiltration-basin drawdown (24-72 h) is not recorded as ed_drain_time_hours. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_criteria.design_storm_return_periods_years",
+      "design_criteria.peak_flow_calculation_method",
+      "design_criteria.required_hydrologic_hydraulic_software",
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
+    ]
+  },
+  "source": {
+    "document_url": "https://lf-public.deq.utah.gov/WebLink/ElectronicFile.aspx?docid=12628&eqdocs=DWQ-2019-000161&dbid=0",
+    "landing_page_url": "https://deq.utah.gov/dwq/lid",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
+    "original_filename": "ut-udeq-lid.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": 18,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": 0.25,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": 5,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "value_qualifiers": {
+      "bioretention_ponding_depth_inches": "max",
+      "design_infiltration_rate_in_per_hr": "min",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "swale_longitudinal_slope_percent": "max"
+    },
+    "design_storms": [],
+    "practice_mentions": [
+      "bioretention",
+      "green_roof",
+      "infiltration_basin",
+      "infiltration_trench",
+      "manufactured_treatment",
+      "permeable_pavement",
+      "swale"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "Appendix C design-criteria tables (min/max): rain garden and bioretention cell - depth to historical high groundwater >=2 ft, ponding <=18 in, drawdown 12-72 h (24-48 preferred), design infiltration rate 0.25-6 in/hr; bioswale longitudinal slope 0.5-5%, velocity <=1.0 ft/s, residence time >=5 min; infiltration basin drawdown 24-72 h (48 recommended); infiltration trench depth >=2 ft, width >=2 ft, slope 0-1%; pervious surfaces drain time 12-72 h; green roof drawdown 12 h, roof slope '5:1 maximum' (not converted to percent), growth media <6 in extensive / 6+ in intensive (type classes, not a requirement).",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "bioretention_media_depth_min_inches",
+      "permeable_pavement_storage_depth_inches",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ],
+    "wqv_basis": null
+  }
+}

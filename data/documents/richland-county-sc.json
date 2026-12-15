@@ -3,163 +3,274 @@
     "jurisdiction_name": "Richland County",
     "jurisdiction_level": "county",
     "state_code": "SC",
-    "document_title": "South Carolina Stormwater Management BMP Handbook (BMP Field Manual)",
-    "version_or_edition": "July 31, 2005 (structural BMP sections; handbook sections revised through 2025)",
-    "adoption_or_effective_date": null,
-    "last_revised_date": "2005-07-31",
-    "relationship_to_state_manual": "unknown",
-    "issuing_agency_category": null
+    "document_title": "Richland County Land Development Manual",
+    "version_or_edition": "2024 Revision",
+    "adoption_or_effective_date": "2024",
+    "last_revised_date": "2024",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Wet detention pond: permanent pool equal to the water quality volume; wet extended pond: WQv split evenly between permanent pool and extended detention released over 24 h; micropool extended pond: outlet detains the WQv for 24 h; dry detention: lower stage detains the WQv for a minimum of 24 h.",
-    "peak_flow_calculation_method": [
-      "Hydrologic analysis for outlet structure sizing (water quality and quantity control)"
+    "design_storm_return_periods_years": [
+      2,
+      10,
+      25,
+      50,
+      100
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "water_quality_volume_method": "Post-construction BMPs must meet one of two County WQ Design Standards, designed with the County's IDEAL model: (1) manage (infiltrate) the runoff from the Water Quality Storm Event, defined as the 90th percentile 24-hour storm or the 1.4-inch, 24-hour NRCS Type II storm, with infiltration within 72 hours of the end of the storm; or (2) remove 85% of the annual TSS load (sensitive/TMDL watersheds must also show no increase in annual pollutant loading).",
+    "peak_flow_calculation_method": [
+      "Rational Method (single pipe or culvert draining 2 acres or less)",
+      "NRCS (SCS) Unit Hydrograph methodology (areas over 2 acres; SCS Type II 24-hour storm)",
+      "Hydrologic pond routing (NRCS routing methods accepted)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "IDEAL model (Richland County water quality design)",
+      "HEC-2 or HEC-RAS (or equivalent) step-backwater for downstream analysis"
+    ],
     "approved_bmp_categories": [
-      "Erosion Prevention BMPs",
-      "Sediment Control BMPs",
-      "Runoff Control and Conveyance BMPs",
-      "Alternative Erosion Prevention and Sediment BMPs",
-      "Low Impact Development (LID) BMPs",
-      "Structural Water Quality BMPs"
+      "Wet detention ponds",
+      "Wet modified extended detention ponds",
+      "Dry extended detention ponds",
+      "Infiltration trenches and dry wells",
+      "Bioretention",
+      "Vegetated filter strips",
+      "Manufactured treatment devices (MTD Type 1 and Type 2)",
+      "Grass swales",
+      "Enhanced swales",
+      "Porous paver systems",
+      "Porous asphalt or concrete",
+      "MTD Type 3 (media filter inserts)",
+      "Infiltration basins (minimal application)",
+      "Constructed stormwater wetlands (minimal application)"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "South Carolina Department of Environmental Services",
-      "page_or_section": "BMP Handbook landing page"
+      "field": "document_metadata.document_title",
+      "excerpt": "RICHLAND COUNTY GOVERNMENT DEVELOPED BY: DEPARTMENT OF COMMUNITY PLANNING AND DEVELOPMENT DEPARTMENT OF PUBLIC WORKS 2024 REVISION",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
-      "field": "document_metadata.state_code",
-      "excerpt": "construct across or along a stream to South Carolina Department of Environmental Services (SCDES). Temporary stream crossings require authorization. Refer to the US Army Corps of Engineers and SCDES nationwide 401 and 404 regulations for information on permit requirements. When",
-      "page_or_section": "pp. 106–107"
+      "field": "document_metadata.document_title",
+      "excerpt": "The purpose of the Land Development Manual (Manual) is to establish minimum standards for design and construction of site grading and land development and re-development projects",
+      "page_or_section": "PDF p. 8 (printed 7), Chapter 1 Purpose"
     },
     {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The following Erosion Prevention Measures are discussed in this handbook: ... The following sediment control BMPs are discussed in this handbook:",
-      "page_or_section": "PDF p. 6; PDF p. 53"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Updated definition of Land Development Manual to establish that it is to be used synonymously with “BMPs Design Manual” and “Stormwater Design Manual”",
+      "page_or_section": "PDF p. 12 (printed 11), Table 1 Errata"
     },
     {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The following runoff control BMPs are discussed in this handbook: ... To encourage the development and testing of innovative alternative EPSC BMPs, alternative management practices that are not included in the Handbook, Standard Specifications and Standard Drawings may be allowed upon review and approval.",
-      "page_or_section": "PDF p. 103; PDF p. 120"
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Post-development peak discharge rates shall not exceed pre-development discharge rates for the 2-, 10-, and 25-year frequency, 24-hour duration storm event at all existing and proposed points of discharge from the site.",
+      "page_or_section": "PDF p. 32 (printed 31), Water Quantity Design Requirements"
     },
     {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Structural storm water quality controls are classified into the following categories:",
-      "page_or_section": "PDF p. 128"
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "0 to 40 10-year; 25-year for ditches and channels 41 to 100 25-year 101 to 300 50-year 301 and larger 100-year",
+      "page_or_section": "PDF p. 20 (printed 19), Table 2 Design Storm Recurrence Interval"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The runoff volume gradually exfiltrates through the bottom and sides of the trench into the subsoil over a maximum period of 72 hours (three days), and eventually reaches the water table.",
-      "page_or_section": "PDF p. 146"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "They are only applicable for Hydrologic Soil Group A soils, or soils that have a minimum infiltration rate of 0.3-inches per hour.",
-      "page_or_section": "PDF p. 146"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "During storm events, water is stored above the permanent pool and released over 24-hours.",
-      "page_or_section": "PDF p. 129"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "detain the water quality volume for 24-hours",
-      "page_or_section": "south-carolina-manual-c0055, page 129 (Micropool Extended Pond)"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "detain the storm water runoff for the water quality volume for a minimum duration of 24-hours",
-      "page_or_section": "south-carolina-manual-c0057, page 133 (Dry Detention Pond)"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "released over a period of 24-hours",
-      "page_or_section": "south-carolina-manual-c0059, page 139 (Extended Detention Shallow Wetland)"
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "An emergency spillway shall be required for detention and retention basins to discharge flows for the 100-year, 24-hour storm event with one (1) foot of freeboard.",
+      "page_or_section": "PDF p. 35 (printed 34), Detention and Retention Design Parameters"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Wet Detention Pond. Wet ponds have a permanent (dead storage) pool of water equal to the water quality volume. Temporary storage (live storage) may be added above the permanent pool elevation for larger flows. • Wet Extended Pond. A wet extended pond is a wet pond where the water quality volume is split evenly between the permanent pool and extended detention storage provided above the permanent pool. During storm events, water is stored above the permanent pool and released over 24-hours.",
-      "page_or_section": "PDF p. 129 (Stormwater BMP Field Manual 02/2025)"
+      "excerpt": "BMPs shall be designed (using the IDEAL model) and constructed to manage (infiltrate) the runoff generated by the WQ Storm Event from the developed or redeveloped portion of the site. This infiltration shall occur within 72 hours of the end of the storm event.",
+      "page_or_section": "PDF p. 28 (printed 27), WQ Design Standard #1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Richland County has adopted a BMP performance standard that requires all permanent BMPs be designed (using the IDEAL model) and constructed to accommodate the expected sediment loading from post-construction land use with a removal efficiency of 85 percent of total suspended solids (TSS) based on an annual removal basis.",
+      "page_or_section": "PDF p. 28 (printed 27), WQ Design Standard #2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The outlet structure is designed to detain the water quality volume for 24-hours.",
-      "page_or_section": "PDF p. 129"
+      "excerpt": "The design discharge rate for a single pipe or culvert that is not part of a pipe network or system draining a watershed of two (2) acres or less may be calculated using the rational method.",
+      "page_or_section": "PDF p. 21 (printed 20), Rational Method"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Runoff calculations involving any watershed greater than two (2) acres, multiple sub-watersheds or multiple drainage inlets and pipes must be analyzed using computer or numerical models that model complex hydrologic and hydraulic watershed responses. Models that incorporate the NRCS/SCS unit hydrograph methodology are acceptable.",
+      "page_or_section": "PDF p. 23 (printed 22), NRCS (SCS) Unit Hydrograph"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Pond routing is required for computing flow rates through detention ponds. Multiple methods, including the NRCS routing methods are accepted.",
+      "page_or_section": "PDF p. 23 (printed 22)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Selection of a particular BMP to achieve the required pollutant removal efficiency shall be determined through the use of the IDEAL model, or through the review of monitoring studies of similar BMPs",
+      "page_or_section": "PDF p. 27 (printed 26), IDEAL Model"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Hydraulic step-backwater calculations (Corps of Engineer’s HEC-2 or HEC-RAS models or equivalent) shall be performed to determine flood elevations of any downstream impacted areas",
+      "page_or_section": "PDF p. 26 (printed 25), Downstream Analysis Design Storm Events"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Wet Detention Ponds • Wet Modified Extended Detention Ponds • Dry Extended Detention Ponds • Infiltration Trenches and Dry Wells • Bioretention • Vegetated Filter Strip",
+      "page_or_section": "PDF p. 72 (printed 71), Table 14 Acceptable Post-Construction Water Quality BMPs"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Grass Swale • Enhanced Swale • Porous Paver Systems • Porous Asphalt or Concrete • MTD Type 3 (Media Filter Inserts) • Infiltration Basin • Constructed Stormwater Wetlands",
+      "page_or_section": "PDF p. 72 (printed 71), Table 14"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "The 1.4-inch, 24-hour duration, NRCS Type II storm event.",
+      "page_or_section": "PDF p. 28 (printed 27), WQ Design Standard #1 (WQ Storm Event definition B)"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "This infiltration shall occur within 72 hours of the end of the storm event.",
+      "page_or_section": "PDF p. 28 (printed 27), WQ Design Standard #1"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "The basin bottom should be located two (2) feet above the seasonal high groundwater table to avoid standing water in dry basins or groundwater intrusion in wet basins to the maximum extent practicable.",
+      "page_or_section": "PDF p. 39 (printed 38), Relationship to Groundwater"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "The minimum allowable infiltration rates of all underlying soils shall be greater than 0.5 inches per hour.",
+      "page_or_section": "PDF p. 71 (printed 70), Infiltration BMP Design Requirements"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "The minimum allowable permanent pool depth is four (4) feet and the maximum allowable",
+      "page_or_section": "PDF p. 36 (printed 35), Permanent Pool Detention"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Provide a long and narrow basin shape, with a minimum flow length to flow width ratio of 2L: 1W and an optimum flow length to flow width ratio of 3L: 1W.",
+      "page_or_section": "PDF p. 35 (printed 34), Detention Structure Design Criteria: Shape"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Richland County coverage via South Carolina Stormwater Management BMP Handbook (BMP Field Manual) (July 31, 2005 (structural BMP sections; handbook sections revised through 2025)); values copied from south-carolina-manual. Basis: stand_in. Placeholder only: the place has its own manual, Richland County Land Development Manual (stormwater design standards; successor to the County Stormwater Design Manual) (2024 Update), https://richlandcountysc.gov/Portals/0/Departments/PublicWorks/Engineering/RichlandCountyLDM_2024Update_FINAL.pdf, not yet in the atlas (December 2026 gap fill).",
+    "review_notes": "Richland County Land Development Manual, 2024 Revision (single PDF, 158 pages; the manual states it is used synonymously with the county's 'BMPs Design Manual' and 'Stormwater Design Manual'). Live county URL returns HTTP 403 to scripts; the PDF was retrieved from the Wayback Machine copy of the county URL (capture 2025-03-26). Stormwater design is Chapter 3 (PDF pp. 19-77). The manual sets performance standards (WQ storm 1.4 in or 90th percentile, 72-hour infiltration, 85% TSS via IDEAL) but has no per-practice design sheets, so bioretention/swale/permeable pavement dimensions are not stated. Some cross-references in the PDF read 'Error! Reference source not found.' Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.version_or_edition",
-      "document_metadata.last_revised_date"
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
     ]
   },
   "source": {
-    "document_url": "https://www.des.sc.gov/sites/des/files/Documents/BOW/Stormwater/BMP/BMPFieldManual.pdf",
-    "landing_page_url": "https://www.des.sc.gov/programs/bureau-water/stormwater/best-management-practices-bmps/bmp-handbook",
-    "retrieved_at": "2026-12-15T20:42:39.000Z",
+    "document_url": "https://www.richlandcountysc.gov/Portals/0/Departments/PublicWorks/Engineering/RichlandCountyLDM_2024Update_FINAL.pdf",
+    "landing_page_url": "https://www.richlandcountysc.gov/ldm",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
     "original_filename": "richland-county-sc.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
+    "wqv_depth_inches": 1.4,
     "max_drawdown_hours": 72,
-    "shwt_separation_inches": null,
+    "shwt_separation_inches": 24,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.3,
-    "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": 24,
-    "length_to_width_ratio": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
+    "permanent_pool_depth_inches": 48,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": 2,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "design_infiltration_rate_in_per_hr": "min",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "min",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharge rates shall not exceed pre-development discharge rates for the 2-, 10-, and 25-year frequency, 24-hour duration storm event at all existing and proposed points of discharge from the site.",
+        "page": 32
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Post-development peak discharge rates shall not exceed pre-development discharge rates for the 2-, 10-, and 25-year frequency, 24-hour duration storm event at all existing and proposed points of discharge from the site.",
+        "page": 32
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Post-development peak discharge rates shall not exceed pre-development discharge rates for the 2-, 10-, and 25-year frequency, 24-hour duration storm event at all existing and proposed points of discharge from the site.",
+        "page": 32
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "0 to 40 10-year; 25-year for ditches and channels 41 to 100 25-year 101 to 300 50-year 301 and larger 100-year",
+        "page": 20
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood"
+        ],
+        "quote": "An emergency spillway shall be required for detention and retention basins to discharge flows for the 100-year, 24-hour storm event with one (1) foot of freeboard.",
+        "page": 35
+      }
+    ],
     "practice_mentions": [
       "bioretention",
       "constructed_wetland",
       "extended_detention",
+      "infiltration_basin",
       "infiltration_trench",
       "manufactured_treatment",
       "permeable_pavement",
       "swale",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T10:12:07.479Z",
-    "enrich_model": "composer-2.5:run-8f92e4c7-4b45-462b-a23f-dff6ad8aa241",
-    "enrich_notes": "Atlas WQv depths (1.0 / 0.5 / 0.1 in per impervious acre) are not stated in these excerpts. Open vegetated conveyance flat bottom is 2–8 ft wide (pages 123–124). Infiltration trench 72 hr max exfiltration is drawdown, not ED outlet design. Enhanced swale maintenance cites 48 hr drawdown if clogged (page 150).",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "WQ storm event is the 90th percentile 24-hour storm or the 1.4-inch 24-hour NRCS Type II storm; runoff must be infiltrated within 72 hours (WQ Standard #1), otherwise 85% annual TSS removal via IDEAL (Standard #2). Infiltration BMPs require underlying soil infiltration rates greater than 0.5 in/hr. Detention basins: L:W minimum 2:1 (3:1 optimum), forebay 2:1; permanent pool depth 4-12 ft (6-8 ft reasonable); basin bottom 2 ft above seasonal high groundwater. Peak control 2/10/25-yr 24-hr; 100-yr emergency spillway with 1 ft freeboard.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
-      "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "permanent_pool_depth_inches",
-      "length_to_width_ratio",
+      "ed_drain_time_hours",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "design_infiltration_rate_in_per_hr": "min",
-      "ed_drain_time_hours": "design",
-      "max_drawdown_hours": "max"
-    },
-    "design_storms": []
+    ]
   }
 }

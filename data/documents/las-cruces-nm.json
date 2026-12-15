@@ -3,70 +3,138 @@
     "jurisdiction_name": "City of Las Cruces",
     "jurisdiction_level": "municipality",
     "state_code": "NM",
-    "document_title": "Green Infrastructure and Low Impact Design Guide (Albuquerque/Bernalillo — NM municipal reference)",
-    "version_or_edition": null,
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "unknown"
+    "document_title": "The City of Las Cruces and Five-Mile Planning and Platting Jurisdiction (Extraterritorial Zone) Design Standards (Municipal Code Chapter 32), Article III Drainage, Division 2 Urban Drainage Criteria",
+    "version_or_edition": "Version 4-4-2005 (Ord. No. 949, 1987, as amended); PDF posted 2021",
+    "adoption_or_effective_date": "1987-09-08",
+    "last_revised_date": "2005-04-04",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "No durable city design-manual PDF found. Using Albuquerque/Bernalillo GSI/LID Guide as New Mexico municipal green infrastructure reference for volume reduction / LID practices.",
-    "peak_flow_calculation_method": [],
-    "required_hydrologic_hydraulic_software": [],
+    "design_storm_return_periods_years": [
+      10,
+      100
+    ],
+    "water_quality_volume_method": "No separate water quality volume. Sites under 3 acres must retain runoff on site computed as impervious area x a runoff coefficient (2.8 in valley areas, 2.0 in mesa areas); sites of 3 acres or more use the SCS method, and on-site retention or detention is required for all sites (detention must hold the 1% chance storm and release no more than the predeveloped flow). Water quality measures must follow the City's stormwater management plan.",
+    "peak_flow_calculation_method": [
+      "Simplified runoff coefficient method (developments under 3 acres: impervious area x flow coefficient x runoff coefficient)",
+      "SCS method with modified SCS Type II storm (developments 3 acres or more)",
+      "Hydrograph flood routing or FAA method for detention pond volumes"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-1",
+      "HEC-HMS",
+      "SCS Hydro",
+      "TRSS",
+      "HEC-RAS (channel velocities / backwater)"
+    ],
     "approved_bmp_categories": [
-      "Green infrastructure / LID practices",
-      "Infiltration / bioretention",
-      "Harvest and use"
+      "Open retention ponds",
+      "French drains",
+      "Underground storage",
+      "Detention ponds",
+      "On-lot ponds",
+      "Private, City drainage facility and park/dual-use ponding areas (Types A, B, C)"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Requires permeable soils for infiltration in under 96 hours.",
-      "page_or_section": "PDF p. 26"
+      "field": "document_metadata.document_title",
+      "excerpt": "This chapter shall be entitled \"The City of Las Cruces and Five-Mile Planning and Platting Jurisdiction (Extraterritorial Zone) Design Standards\" and may be referred to as \"the design standards.\"",
+      "page_or_section": "PDF p. 3, Sec. 32-1"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Recognized and established engineering practices and principles shall be followed in all engineering projects within the city and the five-mile planning and platting jurisdiction (ETZ).",
+      "page_or_section": "PDF p. 51 (printed 50), Sec. 32-101"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "to reduce street maintenance costs, and to provide orderly urban drainage ways. Version 4-4-2005",
+      "page_or_section": "PDF p. 51 (printed 50), page footer"
+    },
+    {
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "(Ord. No. 949, § 3.1A, 9-8-87; Ord. No. 1224, § 1, 3-18-91)",
+      "page_or_section": "PDF p. 51 (printed 50), Sec. 32-101 history note"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This division contains guidelines for drainage system design and establishes a policy for recognized and established engineering design of storm drain facilities to protect the health, safety and welfare of the general public.",
+      "page_or_section": "PDF p. 51 (printed 50), Sec. 32-101"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The initial 10 year/10% chance and major 100 year/1% design storms shall apply to all land uses including but not limited to residential, Planned Unit Development (PUD), general commercial, parks, and open channels.",
+      "page_or_section": "PDF p. 52 (printed 51), Sec. 32-102(B)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "(a) Valley areas runoff, 2.8 inches. (71.12mm) (b) Mesa areas runoff, 2.0 inches. (50.80mm)",
+      "page_or_section": "PDF p. 54 (printed 53), Sec. 32-103(B)(2)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "On-site retention or detention is required for all sites. Detention Ponds must detain the 1% chance rainfall allowing the predeveloped flow or less to flow off the development.",
+      "page_or_section": "PDF p. 57 (printed 56), Sec. 32-103(C)(2)(f)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Runoff analysis for developments of less than three acres can be based on general runoff coefficients for valley and/or mesa areas.",
+      "page_or_section": "PDF p. 54 (printed 53), Sec. 32-103(B)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The City of Las Cruces requires the use of a modified S.C.S. Type II Storm with a minimum of 75% of rainfall occurring in a one-hour period.",
+      "page_or_section": "PDF p. 56 (printed 55), Sec. 32-103(C)(1)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Detention pond storage volumes shall be calculated for the ten (10% chance) and 100-year (1% chance) storms by flood routing using a hydrographic method (HEC-1, HEC-HMS, SCS Hydro, TRSS, or generally recognized method) or by the FAA method.",
+      "page_or_section": "PDF p. 57 (printed 56), Sec. 32-103(C)(2)(f)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Average velocities need to be determined by mixed flow analysis using HEC-RAS which account for drops, expansions, contractions and other structural controls.",
+      "page_or_section": "PDF p. 81 (printed 80), Sec. 32-105"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Acceptable types of drainage structures are as follows (a) Open ponding.",
+      "page_or_section": "PDF p. 55 (printed 54), Sec. 32-103(B)(6)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "French drains are acceptable in areas that have poor percolation rates, i.e., clay.",
+      "page_or_section": "PDF p. 55 (printed 54), Sec. 32-103(B)(6)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Three specific types of storm water ponding areas will be permitted.",
+      "page_or_section": "PDF p. 86 (printed 85), Sec. 32-107(E)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Intended to release water into the soil within 96 hours.",
-      "page_or_section": "Glossary — Passive Rainwater Harvesting, page 26"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Bottom of trench should be at least 3' above seasonal high water table",
-      "page_or_section": "PDF p. 9"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "18\" minimum depth of planting soil mix, for low plantings only, and 24\" minimum for trees",
-      "page_or_section": "Stormwater Planter Box DPM Detail 8.1, page 16"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "18\" minumum depth shown for planting soil mix for low plantings only, minimum depth for tree plantings should be increased To 24\"",
-      "page_or_section": "Stormwater Curb Extension DPM Detail 5.1, page 11"
+      "excerpt": "Storage time Must drain or percolate within 24 hours",
+      "page_or_section": "PDF p. 86 (printed 85), Sec. 32-107(E) ponding facility design table (Type A; Types B and C same as Type A)"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Regional NM GI placeholder — replace with city drainage criteria when found. Pipeline excerpt repair removed 1 unlocated citation(s).",
-    "fields_not_found": [
-      "design_criteria.design_storm_return_periods_years",
-      "document_metadata.jurisdiction_name"
-    ]
+    "review_notes": "City of Las Cruces Design Standards (Municipal Code Chapter 32), page footer 'Version 4-4-2005', PDF posted by the City in 2021 (119 pages; scanned street drawings on PDF pp. 14-42 have poor OCR but the drainage text has a clean text layer). Drainage criteria are Article III Division 2, Secs. 32-101 to 32-108, PDF pp. 51-87 (printed page = PDF page - 1). This is a flood-control and drainage standard; it sets no water quality volume or BMP design criteria for bioretention, permeable pavement, swales or wet ponds, and refers water quality to the City's Storm Water Management Policy Plan (not ingested). Ponding facilities: minimum depth 18 in, maximum 4 ft, must drain or percolate within 24 hours. Added in the December 2026 gap fill.",
+    "fields_not_found": []
   },
   "source": {
-    "document_url": "https://swefc.unm.edu/gardb/wp-content/uploads/2025/03/61-Green_Infrastructure_and_Low_Impact_Design_Guide_1-1.pdf",
-    "landing_page_url": "https://www.bernco.gov/",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://lascruces.gov/wp-content/uploads/2024/06/City-of-Las-Cruces-Design-Standards-PDF_202105051256229885.pdf",
+    "landing_page_url": "https://lascruces.gov",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
     "original_filename": "las-cruces-nm.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
-    "max_drawdown_hours": 96,
-    "shwt_separation_inches": 36,
-    "bioretention_media_depth_min_inches": 18,
+    "max_drawdown_hours": 24,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
@@ -79,18 +147,39 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "bioretention",
-      "infiltration_trench",
-      "permeable_pavement",
-      "swale"
+    "value_qualifiers": {
+      "max_drawdown_hours": "max"
+    },
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "The initial 10 year/10% chance and major 100 year/1% design storms shall apply to all land uses including but not limited to residential, Planned Unit Development (PUD), general commercial, parks, and open channels.",
+        "page": 52
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood",
+          "peak_control"
+        ],
+        "quote": "Detention Ponds must detain the 1% chance rainfall allowing the predeveloped flow or less to flow off the development.",
+        "page": 57
+      }
     ],
-    "enriched_at": "2026-08-13T08:55:39.387Z",
-    "enrich_model": "composer-2.5:run-88fe7f9b-c99e-4e0c-804b-0faa5c89493a",
-    "enrich_notes": "Las Cruces proxy uses Albuquerque/Bernalillo GSI/LID Guide. Arid-context glossary prefers bioinfiltration over bioretention; 96-hour drawdown appears for passive harvesting and infiltration trenches. No municipal WQv depth or NJCAT/TAPE programs in excerpts.",
+    "practice_mentions": [
+      "infiltration_basin"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "Ponding areas (Types A/B/C) must drain or percolate within 24 hr; depth 18 in min, 4 ft max. Sites < 3 ac retain impervious area x 2.8 in (valley) or 2.0 in (mesa) runoff. Sites >= 3 ac: SCS method, modified Type II storm (>= 75% of rain in 1 hr). Detention routed for 10% and 1% chance storms (HEC-1, HEC-HMS, SCS Hydro, TRSS, or FAA method). French drains: 12 in clearance between grate and rock. A 2-year storm is used only for construction erosion control (SWPPP) and is not recorded.",
     "enrich_schema_version": 2,
     "fields_not_found": [
       "wqv_depth_inches",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
@@ -103,11 +192,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "bioretention_media_depth_min_inches": "min",
-      "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min"
-    }
+    ]
   }
 }

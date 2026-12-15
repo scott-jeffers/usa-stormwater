@@ -3,182 +3,232 @@
     "jurisdiction_name": "City of Grand Prairie",
     "jurisdiction_level": "municipality",
     "state_code": "TX",
-    "document_title": "iSWM Criteria Manual for Site Development and Construction",
-    "version_or_edition": "Revised January 2015",
-    "adoption_or_effective_date": "2015-01",
-    "last_revised_date": "2015-01",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Grand Prairie Drainage Design Manual, Volumes 1 and 2 (with Unified Development Code Article 14: Drainage)",
+    "version_or_edition": "January 2017 (revisions to December 2016 edition); UDC Article 14 adopted 11-15-16, Ordinance No. 10188-2016",
+    "adoption_or_effective_date": "2017-01",
+    "last_revised_date": "2017-01",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
+      2,
+      10,
       25,
       100
     ],
-    "water_quality_volume_method": "Water Quality Protection Volume (WQv) based on 1.5 inches of rainfall (85th percentile storm). Streambank Protection: control 1-year, 24-hour storm; Conveyance: 25-year; Flood Mitigation: 100-year.",
+    "water_quality_volume_method": "No city water-quality volume requirement. The manual encourages permanent post-construction BMPs through the NCTCOG integrated Stormwater Management (iSWM) program and links to the iSWM Site Development Controls; construction must comply with TPDES/NPDES stormwater quality rules.",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "SCS Unit Hydrograph Method",
-      "Streambank Protection Volume (SPV)",
-      "25-year conveyance / 100-year flood mitigation"
+      "Rational Method (200 acres or less)",
+      "Modified Rational Method (ponds draining 25 acres or less)",
+      "SCS (NRCS) unit hydrograph method",
+      "Snyder's unit hydrograph method",
+      "Triangular Hydrograph Method (preliminary pond estimates)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS (HEC-1)",
+      "HEC-RAS",
+      "InfoWorks",
+      "StormCAD",
+      "XPSWMM / XPSTORM",
+      "Mike Urban"
+    ],
     "approved_bmp_categories": [
-      "Bioretention",
-      "Enhanced swales",
-      "Detention",
-      "Sand filters / filter boxes",
-      "Infiltration wells and trenches"
+      "Detention/retention basins",
+      "Wet detention ponds",
+      "Rain gardens",
+      "Bioretention areas",
+      "Riparian buffers",
+      "Drainage swales"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The Water Quality Protection Volume (WQv) is the runoff from the first 1.5 inches of rainfall.",
-      "page_or_section": "Section 3.2.3 Option 2, page 29"
+      "field": "document_metadata.document_title",
+      "excerpt": "DRAINAGE DESIGN MANUAL VOLUME 1 January 2017",
+      "page_or_section": "PDF p. 1, Volume 1 cover"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Treat the Water Quality Protection Volume ... for runoff resulting from rainfall of 1.5 inches (85th percentile storm).",
-      "page_or_section": "Section 3.2.3 Option 2, page 28"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "The procedures, policies and standards of this manual govern storm drainage facilities within the City of Grand Prairie and its extraterritorial jurisdiction.",
+      "page_or_section": "PDF p. 15 (printed 1.1), Section 1.2"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Infiltration Trenches Infiltration rate > 0.5 inch/hr",
-      "page_or_section": "Table 3.20 Soils, page 62"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "CITY OF GRAND PRAIRIE DRAINAGE DESIGN MANUAL JANUARY 2017 REVISIONS TO DECEMBER 2016 EDITION",
+      "page_or_section": "PDF p. 3 (printed ii), revisions page"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Modular Porous Paver Systems Infiltration rate > 0.5 inch/hr",
-      "page_or_section": "Table 3.20 Soils, page 62"
-    },
-    {
-      "field": "design_parameters.mtd_verification_program",
-      "excerpt": "Third-party sources could include Technology Acceptance Reciprocity Partnership, Technology Assessment Protocol – Ecology, or others.",
-      "page_or_section": "Table 3.2 footnote, TriSWM Appendix page 112"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This manual provides additional drainage requirements to those specified in City of Grand Prairie Unified Development Code (UDC) Article 14 Drainage and Article 15 Floodplain Management.",
+      "page_or_section": "PDF p. 15 (printed 1.1), Section 1.2"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event Throughout the manual the storms will be referred to by their storm event names.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "Storm drains (with inlets on grade) 10 year Storm drains draining low point inlets 100 year Culverts, bridges, channels, creeks, low point overflows1 100 year",
+      "page_or_section": "PDF p. 32 (printed 4.1), Table 4.1 Design Flood"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "No increase in discharge from pre- to post-development for the 2- (50% annual chance), 10- (10% annual chance), and 100-year (1% annual chance) floods.",
+      "page_or_section": "PDF p. 111 (printed 10.2), Section 10.1.E"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Channels draining an area of 200 acres but not more than 1,000 acres shall be concrete- lined to contain the runoff from a 25-year (4% annual chance) flood with the balance of the required design flood contained within grassed slopes no steeper than four feet horizontal to one foot vertical (4H:1V) and with a minimum of one foot freeboard.",
+      "page_or_section": "PDF p. 525 (UDC Article 14, printed 14-4), Section 4 open channels"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event Throughout the manual the storms will be referred to by their storm event names.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "The City encourages the use of permanent, post-construction Best Management Practices (BMPs) to address stormwater quality through the North Central Texas Council of Governments (NCTCOG) integrated Stormwater Management (iSWM™) program.",
+      "page_or_section": "PDF p. 22 (printed 2.6), Section 2.5.C"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "SCS Unit Hydrograph Method",
-      "page_or_section": "PDF p. 20 · found by QA search"
+      "excerpt": "The Rational method (Q=1.00833CIA) shall be used for determining the design discharge on small watersheds of 200 acres or less. Unit hydrograph techniques shall be used for areas greater than 200 acres.",
+      "page_or_section": "PDF p. 32 (printed 4.1), Section 4.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The required volume for extended detention is referred to as the Streambank Protection Volume (denoted SPv).",
-      "page_or_section": "PDF p. 34 · found by QA search"
+      "excerpt": "Ponds draining areas of 25 acres or less may be designed using either the Modified Rational Method (MRM) or the HEC-1 or HEC-HMS routing method described above.",
+      "page_or_section": "PDF p. 111 (printed 10.2), Section 10.1.C"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Modified Rational2 0 – 200 acres Method can be used for estimating runoff volumes for storage design.",
-      "page_or_section": "PDF p. 22 · found by QA search"
+      "excerpt": "4.5 SCS Hydrologic Method 4.7 4.6 Snyder’s Unit Hydrograph Method 4.20",
+      "page_or_section": "PDF p. 10 (printed ix), Table of Contents"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "HEC-HMS analysis shall be required if hydrographs are developed for sub-areas, routed and/or combined (regardless of sub-area size) to size drainage facilities.",
+      "page_or_section": "PDF p. 523 (UDC Article 14, printed 14-2), Section 3"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "In general, all culverts and bridges should be analyzed using HEC-RAS.",
+      "page_or_section": "PDF p. 93 (printed 9.1), Section 9.0"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Other acceptable models are listed below. The latest available version should be used and the program application limitations shall be observed.  InfoWorks (Innovyze Software)  StormCAD (Bentley/Haestad Methods)  XPSWMM and XPSTORM (XP-Solutions)  Mike Urban (Danish Hydraulic Institute - DHI)",
+      "page_or_section": "PDF p. 20 (printed 2.4), Section 2.4"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Enhanced swales (dry, wet, wetland) Alum treatment Detention Filter strips Sand filters, filter boxes, etc Infiltration wells and trenches",
-      "page_or_section": "PDF p. 29 · found by QA search"
+      "excerpt": "10.0 DETENTION/RETENTION BASIN DESIGN",
+      "page_or_section": "PDF p. 11 (printed x), Table of Contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Below are guidelines for wet detention basins in addition to those presented in Section 10.1.",
+      "page_or_section": "PDF p. 115 (printed 10.6), Section 10.2 Wet Detention Pond"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Stormwater management facilities shall include detention/retention basins, rain gardens, bio- retention areas, riparian buffers and associated inflow and outfall structures, pipes, pump stations, aeration facilities, drainage swales and channels and other associated storm drainage facilities designed to improve the quality of stormwater discharges",
+      "page_or_section": "PDF p. 534 (UDC Article 14, printed 14-13), Section 6"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Use a length to width ratio of at least 4:1, preferably 5:1 to minimize short-circuiting.",
+      "page_or_section": "PDF p. 115 (printed 10.6), Section 10.2.K Wet Detention Pond"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "NCTCOG iSWM regional criteria — confirm city adoption / local amendments. Pipeline excerpt repair removed 1 unlocated citation(s).",
-    "fields_not_found": [
-      "document_metadata.jurisdiction_name"
-    ]
+    "review_notes": "City of Grand Prairie Drainage Design Manual, January 2017. Three files concatenated: Volume 1 (PDF p. 1-232), Volume 2 iSWM appendices H-L (PDF p. 233-520), and UDC Article 14 Drainage adopted 11-15-16 (PDF p. 521-534). gptx.org returned 403 to scripts on 2026-12-15; Volumes 1 and 2 were taken from Wayback Machine copies of the gptx.org URLs (snapshots 2022-06-28); Article 14 came from the city's OpenCities file host (grandprairietx.prelive.opencities.com), byte-identical to the Wayback copy of the gptx.org URL. The city's Drainage and Stormwater Management page still names the Drainage Design Manual as the governing manual; no newer edition was found. Replaces the earlier stand-in record that pointed to the NCTCOG iSWM Criteria Manual. Added in the December 2026 gap fill.",
+    "fields_not_found": []
   },
   "source": {
-    "document_url": "https://iswm.nctcog.org/Documents/iSWM_Criteria_Manual_01142015.pdf",
-    "landing_page_url": "https://iswm.nctcog.org/criteria-manual.html",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://www.gptx.org/files/sharedassets/public/departments/engineering/documents/drainage-design/2017-drainage-design-manual-volume-1.pdf",
+    "landing_page_url": "https://www.gptx.org/Departments/Engineering/Drainage-and-Stormwater-Management",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
     "original_filename": "grand-prairie-tx.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.5,
+    "wqv_depth_inches": null,
     "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.5,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
-    "length_to_width_ratio": null,
+    "length_to_width_ratio": 4,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": "Technology Acceptance Reciprocity Partnership, Technology Assessment Protocol – Ecology",
-    "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "infiltration_trench",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
-    ],
-    "enriched_at": "2026-08-13T08:27:29.897Z",
-    "enrich_model": "composer-2.5:run-652503d5-5e33-4e50-84ae-ca83465d673d",
-    "enrich_notes": "Criteria Manual defers detailed BMP sizing to the Site Development Controls Technical Manual. Table 3.17/3.4 list practice-specific depth-to-water-table values (e.g., 2 ft bioretention/detention, 4 ft infiltration trenches) rather than one site-wide SHWT separation. Wet pond normal pool depth is stated as a maximum (~4 ft dugout), not a required minimum permanent pool depth.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "ed_drain_time_hours",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent"
-    ],
-    "wqv_basis": "rainfall",
+    "mtd_verification_program": null,
     "value_qualifiers": {
-      "design_infiltration_rate_in_per_hr": "min",
-      "wqv_depth_inches": "design"
+      "length_to_width_ratio": "min"
     },
     "design_storms": [
       {
-        "years": 1,
+        "years": 2,
         "purposes": [
+          "peak_control",
           "channel_protection"
         ],
-        "quote": "Local Provisions: Option 3: Control the Release of the 1-yr, 24-hour Storm Event Twenty-four hours of extended detention shall be provided for on-site, post-developed runoff generated by the 1-year, 24-hour rainfall event to protect downstream channels.",
-        "page": 34
+        "quote": "No increase in discharge from pre- to post-development for the 2- (50% annual chance), 10- (10% annual chance), and 100-year (1% annual chance) floods.",
+        "page": 111
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Streets and curb inlets shall be designed to flow not more than curb deep during a 10-year (10% annual chance) flood.",
+        "page": 532
       },
       {
         "years": 25,
         "purposes": [
           "conveyance"
         ],
-        "quote": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event T",
-        "page": 10
+        "quote": "Channels draining an area of 200 acres but not more than 1,000 acres shall be concrete- lined to contain the runoff from a 25-year (4% annual chance) flood with the balance of the required design flood contained within grassed slopes no steeper than four feet horizontal to one foot vertical (4H:1V) and with a minimum of one foot freeboard.",
+        "page": 525
       },
       {
         "years": 100,
         "purposes": [
+          "peak_control",
+          "conveyance",
           "flood"
         ],
-        "quote": "iSWMTM Criteria Manual TriSWM Appendix Ideally, riparian buffers should be sized to include the 100-year floodplain as well as steep banks and wetlands.",
-        "page": 103
+        "quote": "No increase in discharge from pre- to post-development for the 2- (50% annual chance), 10- (10% annual chance), and 100-year (1% annual chance) floods.",
+        "page": 111
       }
+    ],
+    "practice_mentions": [
+      "wet_pond",
+      "bioretention",
+      "swale",
+      "extended_detention"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gapfill-mb-4",
+    "enrich_notes": "Grand Prairie's Drainage Design Manual is a flood/conveyance manual. Water quality BMPs are encouraged (not required) through NCTCOG iSWM, linked rather than reproduced (Vol. 2 App. I); no WQ volume, drawdown or practice sizing values are set by the city. Vol. 2 App. H reproduces the iSWM Technical Manual Hydraulics category (storage design worked examples with a 24-h WQv drawdown) for reference; those were not recorded as city requirements. Wet detention pond: L:W at least 4:1 (preferably 5:1); depth generally 7-10 ft (descriptive), aerate if 3 ft depth not maintained in summer; pond drain for maintenance in < 4 h (not a WQ drawdown).",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
     ]
   }
 }

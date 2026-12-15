@@ -3,203 +3,250 @@
     "jurisdiction_name": "Gwinnett County",
     "jurisdiction_level": "county",
     "state_code": "GA",
-    "document_title": "Georgia Stormwater Management Manual (GCSMM technical basis / GSMM 2016)",
-    "version_or_edition": "2016 Edition",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "Gwinnett County Stormwater Management Manual (GCSMM), 2020 Edition, Volumes 1 and 2",
+    "version_or_edition": "Version 2.0, 12.10.2020 (2020 Edition; effective December 10, 2020)",
+    "adoption_or_effective_date": "2020-12-10",
+    "last_revised_date": "2020-12-10",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       1,
       2,
+      5,
       10,
       25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Sized to treat the runoff from 85% of the storms that occur in an average year, which equates to 1.2 inches of rainfall (Water Quality Volume, WQv), or the first 1.0 inch of rainfall using runoff reduction practices to the maximum extent practicable. If the entire 1.0 inch is reduced, the water quality volume may be waived. Otherwise, the remaining runoff from the 1.2-inch event must be treated to remove at least 80% of average annual TSS.",
+    "water_quality_volume_method": "Unified Stormwater Sizing Criteria: runoff reduction practices retain the first 1.0 inch of rainfall (RRv) to the maximum extent practicable; the water quality volume (WQv) is the runoff from 1.2 inches of rainfall (85% of storms), and any WQv not retained must be treated to remove 80% of average annual post-development TSS. WQv may be waived if 100% of the 1.0-inch runoff reduction volume is achieved.",
     "peak_flow_calculation_method": [
       "Rational Method",
-      "NRCS TR-55 Unit Hydrograph Method",
-      "USGS Regression Equations"
+      "NRCS TR-55 Hydrologic Method (including hydrograph generation)",
+      "U.S. Geological Survey Peak Flow and Hydrograph Method",
+      "Modified Rational Method (detention storage, drainage areas under 5 acres)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Bioretention Basin",
-      "Bioslopes",
-      "Dry Wells",
-      "Infiltration Trenches",
-      "Organic Filters",
-      "Regenerative Stormwater Conveyance",
-      "Sand Filters",
-      "Stormwater Planters/Tree Boxes",
-      "Downspout Disconnects",
-      "Site Reforestation/Revegetation",
-      "Soil Restoration",
-      "Vegetated Filter Strips",
-      "Dry Detention Basins",
-      "Dry Extended Detention Basins",
-      "Multi-Purpose Detention Basins",
-      "Stormwater Ponds",
-      "Stormwater Wetlands",
-      "Gravel Wetlands",
-      "Enhanced Dry Swales",
-      "Enhanced Wet Swales",
-      "Grass Channels",
-      "Gravity Separators",
-      "Proprietary Systems",
-      "Underground Detention",
-      "Green Roofs",
-      "Permeable Paver System",
-      "Pervious Concrete",
-      "Porous Asphalt",
-      "Rainwater Harvesting"
+      "Bioretention areas",
+      "Bioslope",
+      "Downspout disconnects",
+      "Dry detention basins",
+      "Dry extended detention basins",
+      "Dry wells",
+      "Dry enhanced swales / wet enhanced swales",
+      "Grass channels",
+      "Gravity (oil-grit) separators",
+      "Green roofs",
+      "Infiltration practices",
+      "Multi-purpose detention areas",
+      "Organic filters",
+      "Permeable paver systems",
+      "Pervious concrete",
+      "Porous asphalt",
+      "Proprietary systems",
+      "Rainwater harvesting",
+      "Regenerative stormwater conveyance",
+      "Sand filters",
+      "Site reforestation/revegetation",
+      "Soil restoration",
+      "Stormwater planters/tree boxes",
+      "Stormwater ponds",
+      "Stormwater wetlands",
+      "Submerged gravel wetlands",
+      "Underground detention",
+      "Vegetated filter strips"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Gwinnett County",
-      "page_or_section": "Coverage note"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "GEORGIA VOLUMES 1 & 2",
-      "page_or_section": "Title Page"
-    },
-    {
       "field": "document_metadata.document_title",
-      "excerpt": "STORMWATER MANAGEMENT MANUAL GEORGIA VOLUMES 1 & 2",
-      "page_or_section": "Title Page"
+      "excerpt": "GWINNETT COUNTY STORMWATER MANAGEMENT MANUAL 2020 EDITION VOLUMES 1 AND 2",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "2016 EDITION",
-      "page_or_section": "Title Page"
+      "excerpt": "Gwinnett County Stormwater Management Manual Version 2.0 | 12.10.2020 | GCSMM_2.0.pdf",
+      "page_or_section": "PDF p. 3, running footer"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "rules regard- ing the quantity and rate of runoff are applied to larger storm events (specifically, the 1-year, 25- year, and 100-year return intervals).",
-      "page_or_section": "PDF p. 114 (printed 105); Standard #6 PDF p. 121 (printed 112)"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Gwinnett County has chosen to modify the Georgia Stormwater Management Manual by merging it with the previous County Design Manual, the SSFISS. The result is this new manual, the Gwinnett County Stormwater Management Manual (GCSMM).",
+      "page_or_section": "PDF p. 14 (Vol. 1 printed 5), Section 1.6"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Stormwater management systems shall be designed to retain or treat the runoff from 85% of the storms that occur in an average year, and reduce average annual post-development total suspended solids loadings by 80%.",
-      "page_or_section": "PDF p. 120 (printed 111), Standard #4"
+      "excerpt": "This standard is quantified and expressed in terms of engineering design criteria through specification of the water quality volume (WQv), which is equal to the runoff generated on a site from 1.2 inches of rainfall. The WQV must be treated to the 80% TSS removal performance goal.",
+      "page_or_section": "PDF p. 120 (Vol. 1 printed 111), Standard #4 Water Quality"
     },
     {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Basin; Bioslopes; Dry Wells; Infiltration Trenches; Organic Filters; Regenerative Stormwater Conveyance; Sand Filters; and Stormwater Planters/Tree Boxes",
-      "page_or_section": "PDF p. 208 (printed 199); other groups PDF p. 210-217 (printed 201-208)"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "the water quality volume (WQv), which is equal to the runoff generated on a site from 1.2 inches of rainfall.",
-      "page_or_section": "PDF p. 120"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "If the entire 1.0-inch runoff reduction standard cannot be achieved, the remaining runoff from the 1.2-inch rainfall event must be treated by BMPs",
-      "page_or_section": "Vol 1, Standard #3 – Runoff Reduction (page 119)"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Stream channel protection shall be provided by using all of the following three approaches: (1) 24-hour extended detention storage of the 1-year, 24-hour return frequency storm event",
-      "page_or_section": "PDF p. 120"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "extended detention of the 1-year, 24-hour storm for a period of 24 hours using BMPs",
-      "page_or_section": "Vol 1, Standard #5 – Stream Channel Protection (page 120-121)"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "the following methods presented in this section have been selected to support hydrologic site analysis for the design methods and proce- dures included in the Manual: Rational Method NRCS TR-55 Unit Hydrograph Method U.S. Geological Survey (USGS) Regression Equations",
-      "page_or_section": "GSMM 2016 Vol. 2 PDF p. 75 (printed Vol 2 p. 57), Sec. 3.1.1"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Runoff reduction practices shall be sized and designed to retain the first 1.0 inch of rainfall on the site to the maximum extent practicable.",
+      "page_or_section": "PDF p. 119 (Vol. 1 printed 110), Standard #3 Runoff Reduction"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "This diagram shows the hydrograph for a typical 30-acre residential site during a 10-year storm event.",
-      "page_or_section": "PDF p. 20 · found by QA search"
+      "excerpt": "Stream channel protection shall be provided by using all of the following three approaches: (1) 24-hour extended detention storage of the 1-year, 24-hour return frequency storm event",
+      "page_or_section": "PDF p. 120 (Vol. 1 printed 111), Standard #5"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Overbank flood protection shall be provided by controlling the post-development peak discharge rate to the pre-development rate (natural or existing condition, as applicable) for the 2-year through the 25-year return frequency storm events.",
+      "page_or_section": "PDF p. 121 (Vol. 1 printed 112), Standard #6"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Extreme flood protection shall be provided by controlling and/or safely conveying the 100-year, 24-hour storm event (denoted Qf).",
+      "page_or_section": "PDF p. 121 (Vol. 1 printed 112), Standard #7"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "25-year design storm (for pipe design) • 10-year design storm (for inlet design) • 50-year design storm (for sumped inlets, unless overflow facilities are provided) • 100-year design storm (for culvert design)",
+      "page_or_section": "PDF p. 658 (Vol. 2 printed 412), Section 5.1.3 Design Storm Requirements"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational Method can be used to estimate stormwater runoff peak flows for the design of gutter flows, drainage inlets, storm drain pipe, culverts, and small ditches.",
+      "page_or_section": "PDF p. 308 (Vol. 2), Section 3.1.4.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "3.1.5 NRCS TR-55 Hydrologic Method",
+      "page_or_section": "PDF p. 229 (Vol. 2 table of contents); Section 3.1.5 at PDF p. 314"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "3.1.6 U.S. Geological Survey Peak Flow and Hydrograph Method",
+      "page_or_section": "PDF p. 230 (Vol. 2 table of contents); Section 3.1.6 at PDF p. 330"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "4.2 Bioretention Areas",
+      "page_or_section": "PDF p. 405 (Vol. 2 printed 159), Section 4.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "4.25 Stormwater Ponds",
+      "page_or_section": "PDF p. 600 (Vol. 2), Section 4.25"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "This standard is quantified and expressed in terms of engineering design criteria through specification of the water quality volume (WQv), which is equal to the runoff generated on a site from 1.2 inches of rainfall.",
+      "page_or_section": "PDF p. 120 (Vol. 1 printed 111), Standard #4 Water Quality"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Standing water has a maximum drain time of 24 hours",
+      "page_or_section": "PDF p. 405 (Vol. 2 printed 159), Section 4.2 Bioretention Areas key considerations"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Minimum Depth to Water Table – A minimum separation distance of 2 feet is required between the bottom of the bioretention area and the elevation of the seasonally high water table.",
+      "page_or_section": "PDF p. 408 (Vol. 2 printed 162), Section 4.2.4 Bioretention site feasibility"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "The recommended standard media depth is 36 inches, with a minimum depth of 18 inches and a maximum depth of 48 inches.",
+      "page_or_section": "PDF p. 408 (Vol. 2 printed 162), Section 4.2.4"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "The maximum recommended ponding depth of the bioretention areas is 12 inches.",
+      "page_or_section": "PDF p. 410 (Vol. 2 printed 164), Section 4.2.5.3 Physical Specifications/Geometry"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Infiltration Rate: Soils shall have an infiltration rate of at least 0.50 inches per hour (in/hr), although an infiltration rate of between 2 and 4 in/hr is preferred",
+      "page_or_section": "PDF p. 410 (Vol. 2 printed 164), Section 4.2.5.3 bioretention soil media"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "The Channel Protection sizing criterion specifies that 24 hours of extended detention be provided for runoff generated by the 1-year, 24-hour rainfall event to protect downstream channels.",
+      "page_or_section": "PDF p. 262 (Vol. 2 printed 16), Section 2.2.4.2 Channel Protection (CPv)"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "The minimum length-to-width ratio for the permanent pool shape is 1.5:1, and should ideally be greater than 3:1 to avoid short-circuiting.",
+      "page_or_section": "PDF p. 608 (Vol. 2 printed 362), Section 4.25.5.3 Stormwater Ponds"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Longitudinal Slope - Between 1-4%; slopes between 1-2% recommended.",
+      "page_or_section": "PDF p. 477 (Vol. 2 printed 231), Section 4.9.4 Grass Channel"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Base Width - Between 2-6 feet.",
+      "page_or_section": "PDF p. 477 (Vol. 2 printed 231), Section 4.9.4 Grass Channel"
+    },
+    {
+      "field": "design_parameters.green_roof_slope_percent",
+      "excerpt": "Extensive green roofs may be installed on rooftops with slopes of up to 25%, while Intensive green roofs are generally recommended to be installed with slopes less than 10%.",
+      "page_or_section": "PDF p. 493 (Vol. 2 printed 247), Section 4.11.5.2 Green Roof"
+    },
+    {
+      "field": "design_parameters.green_roof_media_depth_inches",
+      "excerpt": "For extensive green roofs, the engineered growing media should be between 4-6 inches deep",
+      "page_or_section": "PDF p. 494 (Vol. 2 printed 248), Section 4.11.5.2 Green Roof"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Official GCSMM PDF is portal/HTML-gated. Criteria taken from GSMM 2016 (same technical basis Gwinnett publishes). Prefer swapping source to direct GCSMM PDF if a durable public URL appears. Pipeline excerpt repair removed 1 unlocated citation(s). Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 2 removed because no supporting text was found (jurisdiction_name, peak_flow_calculation_method).",
+    "review_notes": "Gwinnett County Stormwater Management Manual (GCSMM) Version 2.0, 12.10.2020 (single combined PDF of Volumes 1 and 2, 1,111 pages; Volume 1 Local Government Guide PDF pp. 6-225, Volume 2 Technical Handbook from PDF p. 226, BMP chapter 4 PDF pp. 380-655, drainage system design chapter 5 from p. 656). The GCSMM is the Georgia Stormwater Management Manual (2016) modified and merged with the county's former SSFISS design manual, so it is recorded as the county's own manual rather than a direct adoption. Supersedes the 2017 GCSMM for applications received on or after December 10, 2020. Wet pond permanent pool depth is stated only as 'generally should not exceed 8 feet' with a 3-4 ft bottom, so it was not recorded. Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "document_metadata.adoption_or_effective_date",
-      "document_metadata.last_revised_date",
       "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.relationship_to_state_manual"
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.mtd_verification_program"
     ]
   },
   "source": {
-    "document_url": "https://documents.atlantaregional.com/gastormwater/GSMM_2016%20EDITION_FINAL_V1.pdf",
-    "landing_page_url": "https://www.gwinnettcounty.com/government/departments/water/develop-resources",
-    "retrieved_at": "2026-08-10T09:15:00.000Z",
+    "document_url": "https://www.gwinnettcounty.gov/documents/d/gwinnett-county/gcsmm-current-pdf",
+    "landing_page_url": "https://www.gwinnettcounty.com/departments/planninganddevelopment/documentsandregulations/stormwaterplanreviewdocuments",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
     "original_filename": "gwinnett-county-ga.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": 1.2,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "max_drawdown_hours": 24,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": 18,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": 24,
-    "length_to_width_ratio": null,
+    "length_to_width_ratio": 1.5,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
-    "green_roof_media_depth_inches": null,
-    "green_roof_slope_percent": null,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 4,
+    "green_roof_media_depth_inches": 4,
+    "green_roof_slope_percent": 25,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "infiltration_trench",
-      "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
-    ],
-    "enriched_at": "2026-08-13T08:29:50.756Z",
-    "enrich_model": "composer-2.5:run-51ec661a-f66d-4abf-84ca-5f08e34de872",
-    "enrich_notes": "Corpus is GSMM Vol. 1 (policy/BSD); WQv 1.2 in and RRV 1.0 in are explicit in Standards #3–#4. Channel protection uses 24-hour extended detention of the 1-year, 24-hour storm (Standard #5). BMP geometry, media depths, SHWT separation, and infiltration design rates are deferred to Volume 2 Chapter 4 in cited text.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
-    "wqv_basis": "rainfall",
     "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "design_infiltration_rate_in_per_hr": "min",
       "ed_drain_time_hours": "design",
+      "green_roof_media_depth_inches": "min",
+      "green_roof_slope_percent": "max",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
       "wqv_depth_inches": "design"
     },
+    "wqv_basis": "rainfall",
     "design_storms": [
       {
         "years": 1,
         "purposes": [
           "channel_protection"
         ],
-        "quote": "STANDARD #5 – STREAM CHANNEL PROTECTION Stream channel protection shall be provided by using all of the following three approaches: (1) 24-hour extended detention storage of the 1-year, 24-hour return frequency storm event;",
+        "quote": "Stream channel protection shall be provided by using all of the following three approaches: (1) 24-hour extended detention storage of the 1-year, 24-hour return frequency storm event",
         "page": 120
       },
       {
@@ -207,25 +254,42 @@
         "purposes": [
           "peak_control"
         ],
-        "quote": "If control of the 1-year, 24-hour storm (Standard #5) is exempted, then overbank flood protection shall be provided by controlling the post-development peak discharge rate to the pre-development rate (natural or existing condition, as applicable) for the 2-year through the 25-year return frequency s",
+        "quote": "Overbank flood protection shall be provided by controlling the post-development peak discharge rate to the pre-development rate (natural or existing condition, as applicable) for the 2-year through the 25-year return frequency storm events.",
+        "page": 121
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Overbank flood protection shall be provided by controlling the post-development peak discharge rate to the pre-development rate (natural or existing condition, as applicable) for the 2-year through the 25-year return frequency storm events.",
         "page": 121
       },
       {
         "years": 10,
         "purposes": [
-          "other"
+          "peak_control",
+          "conveyance"
         ],
-        "quote": null,
-        "page": null
+        "quote": "25-year design storm (for pipe design) • 10-year design storm (for inlet design)",
+        "page": 658
       },
       {
         "years": 25,
         "purposes": [
           "peak_control",
-          "flood"
+          "conveyance"
         ],
-        "quote": "VOL 1 112Implementing Stormwater Management Requirements for Development STANDARD #6 – OVERBANK FLOOD PROTECTION Overbank flood protection shall be provided by controlling the post-development peak discharge rate to the pre-development rate (natural or existing condition, as applicable) for the 25-y",
+        "quote": "Overbank flood protection shall be provided by controlling the post-development peak discharge rate to the pre-development rate (natural or existing condition, as applicable) for the 2-year through the 25-year return frequency storm events.",
         "page": 121
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "50-year design storm (for sumped inlets, unless overflow facilities are provided)",
+        "page": 658
       },
       {
         "years": 100,
@@ -233,9 +297,31 @@
           "flood",
           "conveyance"
         ],
-        "quote": "Ideally, the entire 100-year floodplain should be avoided for clearing or building activities, and should be preserved in a natural undisturbed state where possible.",
-        "page": 74
+        "quote": "Extreme flood protection shall be provided by controlling and/or safely conveying the 100-year, 24-hour storm event (denoted Qf).",
+        "page": 121
       }
+    ],
+    "practice_mentions": [
+      "bioretention",
+      "constructed_wetland",
+      "extended_detention",
+      "green_roof",
+      "infiltration_trench",
+      "manufactured_treatment",
+      "permeable_pavement",
+      "sand_filter",
+      "swale",
+      "wet_pond"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "Runoff reduction 1.0 in; WQv runoff from 1.2 in rainfall, 80% TSS. CPv: 24-hour extended detention of the 1-year, 24-hour storm. Overbank 2-25 yr peak control; extreme flood 100-yr. Bioretention: SHWT separation 2 ft required, media 18-48 in (36 in standard), ponding max 12 in (9 preferred), standing water max drain 24 h, soil media infiltration >=0.50 in/hr. Grass channel slope 1-4%, base width 2-6 ft. Wet pond L:W >=1.5:1 (3:1 ideal). Extensive green roof media 4-6 in, roof slope up to 25%. Conveyance: 25-yr pipes, 10-yr inlets, 50-yr sumped inlets, 100-yr culverts, 25-yr open channels.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "permeable_pavement_storage_depth_inches",
+      "permanent_pool_depth_inches",
+      "wetland_detention_hours",
+      "mtd_verification_program"
     ]
   }
 }
