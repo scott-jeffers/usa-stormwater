@@ -1,0 +1,344 @@
+[
+ {
+  "kind": "manual",
+  "id": "anaheim-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.anaheim.net/589/Storm-Drainage-Manual-Public-Private-Fac",
+  "note": "Anaheim's 'Storm Drainage Manual Public & Private Facilities' page still lists Introduction, Divisions I-IV and Appendices A-B; Division IV links to DocumentCenter/View/1077, the same August 2005 PDF the Atlas cites. No newer edition is listed.",
+  "cited": "Drainage Manual for Public and Private Drainage Facilities — Division IV Private Storm Drainage Facilities Requirements (August 2005)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "fresno-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.fresnofloodcontrol.org/documents-and-reports/",
+  "note": "FMFCD Documents & Reports page links one 'Post-Development Standards Technical Manual' (wp-content/uploads/2022/09/...pdf); that PDF's cover and page footers read June 2014. No newer edition listed.",
+  "cited": "Post-Development Standards Technical Manual (June 2014)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "las-vegas-nv",
+  "status": "newer_draft",
+  "newer": {
+   "title": "Clark County Hydro Criteria - Drainage Manual v11 (HCDDM update, Final Draft sections)",
+   "date": "2026-08-13 (draft; sections added 11/20/2025, 1/13/2026, 8/13/2026)",
+   "url": "https://regionalflood.org/programs_and_services/projects_engineering/hydrologic_criteria_and_drainage_design_manual_update.php"
+  },
+  "evidence_url": "https://regionalflood.org/programs_and_services/projects_engineering/hydrologic_criteria_and_drainage_design_manual_update.php",
+  "note": "RFCD update page says the District 'continue[s] to update' the HCDDM; a compiled 'Final Draft' (v11) now holds Sections 200-500, 900-1500 (Section 1200 and 1400 added 8/13/2026), with Section 700 comments due 9/4/2026 and one more comment period anticipated. Not adopted; the current manual is still the existing HCDDM (its sections carry dates 1999-2014).",
+  "cited": "Hydrologic Criteria and Drainage Design Manual (HCDDM) (edition blank)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "los-angeles-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://pw.lacounty.gov/DES/design_manuals/",
+  "note": "LA County Public Works Design Manuals page lists 'County of Los Angeles Low Impact Development (LID) Standards Manual', 475 pages, dated June 2025 (/ldd/lib/fp/Hydrology/Low Impact Development Standards Manual.pdf). That posted PDF's cover says '2025' but page headers say March 2026, so the 2025 manual has been re-posted with a March 2026 revision; no different edition exists. Confirm the Atlas extraction used the March 2026 revised copy.",
+  "cited": "Low Impact Development Standards Manual (2025)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "mesa-az",
+  "status": "superseded",
+  "newer": {
+   "title": "2025 Engineering & Design Standards Manual",
+   "date": "2025-08-07",
+   "url": "https://www.mesaaz.gov/files/assets/public/v/3/business-development/engineering/designstandards/engdesstands2025.pdf"
+  },
+  "evidence_url": "https://www.mesaaz.gov/Business-Development/Engineering/Mesa-Design-Standards",
+  "note": "Mesa Design Standards page lists the '2025 Engineering & Designs Standards Manual (effective 8/7/25)' as current; the 2023, 2022 (cited), 2021 and 2019 manuals are under 'For Reference Only'. Read via WebFetch because curl got HTTP 403.",
+  "cited": "Engineering & Design Standards (2022)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "phoenix-az",
+  "status": "superseded",
+  "newer": {
+   "title": "Storm Water Policies and Standards Manual, 3rd Edition (plus revisions: Basin Depths 11-21-2019, First Flush 05-14-2021, Headwalls 04-04-2022, Post-Construction Program 03-03-2023, Lot Grading 08-07-2025)",
+   "date": "2013-12",
+   "url": "https://www.phoenix.gov/content/dam/phoenix/streetssite/documents/107171.pdf"
+  },
+  "evidence_url": "https://www.phoenix.gov/administration/departments/city-engineer/floodplain-management.html",
+  "note": "Phoenix Floodplain Management page: 'The City of Phoenix Storm Water Policies and Standards Manual, 3rd Edition, December 2013, is now available for use', followed by five revision memos (2019-2025); the 2nd Edition (April 2011) is listed as swpolicy2011.pdf. Note: the Atlas pdf_url swpolicy.pdf still serves the 2nd Edition (its page 3 says '2nd Edition April 2011'), so Atlas values come from the superseded edition.",
+  "cited": "City of Phoenix Stormwater Policies and Standards Manual (2nd Edition, April 2011)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "prescott-valley-az",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.prescottvalley-az.gov/departments/public_works/index.php",
+  "note": "Public Works page lists '2025 Town of Prescott Valley Uniform Drainage Policies and Standards Manual (PDF)' linking TOPV DrainagePoliciesStandards 2025-02-10.pdf, the same file; its cover reads February 2025 (footer 10-Feb-25). Atlas edition field should be filled as February 2025.",
+  "cited": "Uniform Drainage Policies and Standards Manual (edition blank)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "riverside-county-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://rcwatershed.org/watersheds/middle-santa-ana-river-watershed/",
+  "note": "Riverside County Transportation WQMP page points to rcwatershed.org for Santa Ana WQMP compliance documents; that page lists 'WQMP 2012' and 'WQMP Errata - June, 2016' (no newer edition; page read via WebFetch, curl connection failed). The 2012 WQMP remains the base document but the June 2016 errata (revised Chapter 2) must be applied, so the first pass's 'superseded' is better described as current-with-errata; re-check Chapter 2 drawdown/infiltration values against the errata. The 2012 WQMP itself (p.6) says to use 'the most recent version of the WQMP, including updates and errata'.",
+  "cited": "Water Quality Management Plan — Santa Ana Region of Riverside County (Approved October 22, 2012)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "sacramento-ca",
+  "status": "superseded",
+  "newer": {
+   "title": "Onsite Design Manual for Onsite Drainage, Sewer, Water, Stormwater Quality and Erosion and Sediment Control (Rev. 09/01/2026)",
+   "date": "2026-09-01",
+   "url": "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/development-standards/OnsiteDesignManual.pdf"
+  },
+  "evidence_url": "https://www.cityofsacramento.gov/utilities/development-standards",
+  "note": "Sacramento DOU Development Standards page links 'Onsite design manual' (OnsiteDesignManual.pdf, same URL as Atlas). The file now served is dated September 1, 2026 on the cover with footers 'Rev. 09/01/2026', newer than the Atlas's Rev. 03/01/2026. Values should be re-checked against the September 2026 revision.",
+  "cited": "Onsite Design Manual (Rev. 03/01/2026)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "san-diego-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.sandiego.gov/planning/programs/landdevcode/landdevmanual",
+  "note": "City of San Diego Land Development Manual page lists 'Stormwater Standards Manual 2018 (Updated 2024)' linking 2024-08/sws_manual_august_2024_update.pdf, the same file the Atlas cites (minor update effective August 15, 2024).",
+  "cited": "Stormwater Standards (August 2024 Edition)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "san-francisco-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.sfpuc.gov/construction-contracts/new-developments/stormwater-management",
+  "note": "SFPUC Stormwater Management page states the Stormwater Management Requirements and Design Guidelines (SMR) links SMR_DesignGuide_May2016.pdf as the mandatory requirements; supporting items are newer (SMR Summary Flyer Feb 2025, BMP specifications Oct 2024, Rainwater Harvesting Policy Update 2022) but no new SMR edition.",
+  "cited": "San Francisco Stormwater Management Requirements and Design Guidelines (May 2016)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "san-jose-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://scvurppp.org/2024/10/28/c-3-stormwater-handbook-2024/",
+  "note": "SCVURPPP page 'C.3 Stormwater Handbook (October 2024)' (post updated April 14, 2026) is still the current edition. The single 'All Chapters' PDF is now ...2024-Oct-update_rev20250813.pdf (Chapter 2 rev 2025-07-28), a minor revision of the same edition; the Atlas used the November 2024 compiled file.",
+  "cited": "C.3 Stormwater Handbook (October 2024)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "santa-barbara-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://sustainability.santabarbaraca.gov/programs/storm-water-management-program-swmp",
+  "note": "City of Santa Barbara SWMP page lists 'Technical Guidance Manual: Storm Water BMP Technical Guidance Manual (2020)' (Final Guidance Manual.pdf, same file as Atlas), alongside 2025-2026 quick guides and Appendix J; no newer manual.",
+  "cited": "Storm Water BMP Technical Guidance Manual (December 2020)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "scottsdale-az",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.scottsdaleaz.gov/design/dspm",
+  "note": "Scottsdale DSPM page: 2018 updates approved Jan 18, 2018, effective Feb 20, 2018, 'final 2018 DSPM available through the link below'; also lists a 2023 DSPM Technical Bulletin (floodplain substantial improvements) and section interpretations (e.g. 4-1.203 B Waiver of First Flush). No newer full edition.",
+  "cited": "Design Standards & Policies Manual (2018)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "stockton-ca",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.sjwater.org/Stormwater-Management/Development",
+  "note": "SJWater development page links 'Stormwater Quality Control Criteria Plan' as FULL FINAL SWQCCP Stockton SJC March 2025_1.pdf, the same file as the Atlas (older Jan 22 2023 version still linked in one paragraph). March 2025 is the current edition.",
+  "cited": "Stormwater Quality Control Criteria Plan (SWQCCP) (March 2025)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "tahoe-trpa-bmp",
+  "status": "superseded",
+  "newer": {
+   "title": "TRPA BMP Handbook Chapter 5: Soil and Vegetation Management (December 2024)",
+   "date": "2024-12",
+   "url": "https://tahoebmp.org/Documents/BMPHandbook/Ch5_SoilandVegetationManagement.pdf"
+  },
+  "evidence_url": "https://tahoebmp.org/Documents/BMPHandbook/Ch5_SoilandVegetationManagement.pdf",
+  "note": "Partial supersession: the compiled BMP_Handbook.pdf the Atlas cites still has May 2014 chapters (Ch 6 March 2015), but Chapter 5 has been reissued separately dated December 2024. Other chapters (e.g. Ch 8) are still May 2014. A June 17, 2026 TRPA staff report puts further BMP Handbook updates in the FY 2026-27 work plan (not yet published). Landing page tahoebmp.org/bmphandbook.aspx could not be read (redirect loop).",
+  "cited": "TRPA Best Management Practices Handbook (May 2014)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "tucson-az",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.tucsonaz.gov/Departments/Planning-Development-Services/Codes/Engineering-Codes",
+  "note": "PDSD Engineering Codes page (read via WebFetch, curl 403) still links the City of Tucson 'Drainage Design Manual' (cot-drainage-manual-searchable.pdf, same file) and Technical Standards Manual 4-04.0.0 still names the 'City of Tucson Standards Manual for Drainage Design and Floodplain Management'. No newer edition listed.",
+  "cited": "Standards Manual for Drainage Design and Floodplain Management in Tucson, Arizona (December 1989 (Revised July 1998); Chapter IV revised April 1998)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "santa-rosa-ca",
+  "status": "unclear",
+  "newer": null,
+  "evidence_url": "https://www.srcity.org/1255/Low-Impact-Development",
+  "note": "srcity.org returns HTTP 403 to both curl and WebFetch, so the LID page and the cited PDF could not be read. A web search found only 2011 and 2017 editions of the Santa Rosa/Sonoma LID Technical Design Manual (Healdsburg also lists the 2017 manual); no evidence of a '2020' edition, and the Atlas pdf_url is the 2017 narrative (revised). Likely the Atlas title year is wrong (should be 2017), not that a newer edition exists.",
+  "cited": "2020 Storm Water Low Impact Development Technical Design Manual (2020)",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "tucson-az-detention",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.tucsonaz.gov/files/sharedassets/public/v/1/pdsd/documents/engineering-code/detention_retention_manual_tech_standards_amemdments.pdf",
+  "note": "Resolution 23289 (adopted January 5, 2021) adopts the Pima County RFCD 'Design Standards for Stormwater Detention and Retention Manual' (June 2014 First Edition, Rev. February 2015) with City local amendments (e.g. critical basins keep a 15% discharge reduction instead of 10%; 9-inch retention depth without infiltration testing), effective for projects submitted after June 1, 2021. Cited edition is current, but values should reflect the Tucson local amendments.",
+  "cited": "Design Standards for Stormwater Detention and Retention (First Edition June 2014; Chapter 6 revised February 2015)",
+  "region": "southwest"
+ },
+ {
+  "kind": "permit",
+  "id": "AZ",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://azdeq.gov/cgpfaq",
+  "note": "ADEQ CGP FAQ (revised Oct 28, 2025): the 2025 CGP (AZG2025-001) is a new permit effective Aug 29, 2025 and 'expires on Aug. 28, 2030'. The Atlas cites the 2025 CGP, but via a Mohave County fact sheet; better source is https://static.azdeq.gov/permits/cgp/2025permit.pdf.",
+  "cited": "AZPDES Construction General Permit (2025)",
+  "region": "southwest"
+ },
+ {
+  "kind": "permit",
+  "id": "CA",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.waterboards.ca.gov/water_issues/programs/stormwater/construction.html",
+  "note": "State Water Board construction page (updated 10/19/2026): 'The State Water Board adopted the 2022 Construction Stormwater General Permit, Order 2022-0057-DWQ, on September 8, 2022, and it went into effect on September 1, 2023.' No newer order or draft listed (only a 2026 El Nino guidance letter).",
+  "cited": "Construction Stormwater General Permit, Order 2022-0057-DWQ",
+  "region": "southwest"
+ },
+ {
+  "kind": "permit",
+  "id": "NV",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://ndep.nv.gov/water/water-pollution-control/permitting/stormwater-discharge-permits/construction-sites-greater-than-1-acre/",
+  "note": "NDEP construction page: 'The 2015 Construction Stormwater General Permit (NVR100000) has been administratively continued while a permit renewal is being drafted. Renewal notices will be mailed once the new permit has been reissued.' The 2015 text the Atlas quotes is still in force; no draft renewal is posted.",
+  "cited": "Construction Stormwater General Permit NVR100000",
+  "region": "southwest"
+ },
+ {
+  "kind": "manual",
+  "id": "austin-tx-ecm",
+  "cited": "ENVIRONMENTAL CRITERIA MANUAL | (edition blank) | last_revised (blank)",
+  "status": "superseded",
+  "newer": {
+   "title": "City of Austin Environmental Criteria Manual, current Municode codification (amended after 2018, including water-quality/green stormwater infrastructure changes following the Oct. 27, 2022 ordinance)",
+   "date": "after Aug 2018; exact current version date not verified (Municode blocked by bot check)",
+   "url": "https://library.municode.com/tx/austin/codes/environmental_criteria_manual"
+  },
+  "evidence_url": "https://www.austintexas.gov/watershed-protection/environmental-code-updates",
+  "note": "The cited pdf_url is not the full ECM: it is a 29-page amending rule, PDF title 'Rule No. 161-18.05' (created 2018-08-02), and all stored values cite its pages. The Watershed Protection page says Council approved an Oct. 27, 2022 ordinance making Green Stormwater Infrastructure the primary water-quality method, and a Mar. 27, 2025 ordinance; that page says more stormwater updates for redevelopment are still being planned. So the 2018 rule text is out of date. The Atlas should re-cite the current ECM sections (1.5.3 etc.).",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "el-paso-tx",
+  "cited": "Stormwater Design Manual | 2022 | last_revised 2022",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.elpasotexas.gov/planning-and-inspections/planning-division/division-sections",
+  "note": "The Planning Division Sections page still links the cited Combined-Storm-Water-Design-Manual.pdf as 'Link to Draft Storm Water Design Manual'. The PDF header reads 'DRAFT – May 2022'. No newer or adopted edition is posted, so the cited file is still the city's current posting but it is a draft. Change the Atlas edition to 'DRAFT May 2022'.",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "garland-tx",
+  "cited": "Technical Standards Manual | (edition blank) | last_revised (blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.garlandtx.gov/272/Technical-Standards-Manual",
+  "note": "Landing page says it 'will contain the City's most current version of the TSM' and links DocumentCenter/View/459 (the cited PDF). PDF cover: 'Adopted May 2015, Revised: January 2019 / February 2020 / April 2022'; Record of Revision last entry April 1, 2022 (sections 1, 2, 4, 8 & 9). Fill edition = April 2022 revision.",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "harris-county-tx",
+  "cited": "Harris County Low Impact Development & Green Infrastructure Design Criteria for Storm Water Management | Adopted April 2011 | last_revised 2011-04-01",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://oce.harriscountytx.gov/Services/Consultants-Resources-and-Specifications/Watershed-Protection/LID-Green-Infrastructure",
+  "note": "The Office of the County Engineer LID & Green Infrastructure page (c) 2026 still lists 'HC & HCFCD LID Criteria' linking the cited SWQ_LID_design_criteria.pdf (1.7 MB), plus the Commissioners Court approval and Appendices B/C. No replacement document is posted there.",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "houston-tx",
+  "cited": "Infrastructure Design Manual Chapter 9 Stormwater Design and Water Quality Requirements | 07-01-2022 | last_revised 2022-07-01",
+  "status": "superseded",
+  "newer": {
+   "title": "City of Houston 2026 Infrastructure Design Manual (Chapter 9 restructured)",
+   "date": "2026-03-02 (fully implemented for submittals on/after 2026-06-01)",
+   "url": "https://www.houstonpermittingcenter.org/news-events/announcement-2026-infrastructure-design-manual-now-effective"
+  },
+  "evidence_url": "https://www.houstonpermittingcenter.org/news-events/announcement-2026-infrastructure-design-manual-now-effective",
+  "note": "The Houston Permitting Center notice (revised 06/25/2026) says public/private projects submitted for initial review on or after June 1, 2026 must follow the 2026 IDM. Plans submitted before that date are held to the 2023 requirements. So the cited 07-01-2022 Chapter 9 is two editions old.",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "killeen-tx",
+  "cited": "Drainage Design Manual | November 8, 2011 (with later chapter amendments) | last_revised (blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.killeentexas.gov/303/Mowing-Drainage",
+  "note": "The Mowing & Drainage page still lists the Drainage Design Manual as '110811 DDM Body' (DocumentCenter/View/562, the cited file) plus Appendices A/B (11/08/11). It also lists amendments '080712 DDM Amendment Chapter 10', '080712 ... Appendix C' and '092413 DDM Amendment Portions of Chapters 1-3'. There is no newer edition. Check whether the stored values come from the amended chapters, and fill last_revised as 2013-09-24.",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "mckinney-tx",
+  "cited": "Engineering Design Manual | Engineering Design Manual (Rev. — DocumentCenter 16490) | last_revised (blank)",
+  "status": "superseded",
+  "newer": {
+   "title": "City of McKinney Engineering Design Manual, Edition 2-2 (Revision 7, Ordinance 2026-05-059)",
+   "date": "Adopted 2026-05-05",
+   "url": "https://www.mckinneytexas.org/DocumentCenter/View/16490"
+  },
+  "evidence_url": "https://www.mckinneytexas.org/1507/Engineering-Resources---Forms-Notes",
+  "note": "The Engineering Resources page links DocumentCenter/View/16490 as 'Engineering Design Manual Revision 7 - Effective Date, May 5, 2026'. The PDF now served at that ID reads 'Adopted: May 5, 2026 Edition 2-2'. Its Record of Revisions shows Revision 6 (Ord. 2024-11-101) adopted 11/19/2024, so the cited 'Proposed Rev 6 20241119' was adopted, and Revision 7 (Ord. 2026-05-059) adopted 05/05/2026 replaces it. Re-check the values against Edition 2-2.",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "mesquite-tx",
+  "cited": "Engineering Design Manual — Section 3 Drainage Design Requirements | Engineering Design Manual Sections 1–9 | last_revised (blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.cityofmesquite.com/2065/Engineering-Design-Manual",
+  "note": "The Engineering Design Manual page links DocumentCenter/View/13132 (the cited file) as 'Section 1-9' including 'Section 3 : Drainage Design Requirements', with Appendices A-F. No newer edition is listed. The PDF has no edition date in its text, and its file metadata says it was created 2020-11-18.",
+  "region": "texas-federal"
+ },
+ {
+  "kind": "manual",
+  "id": "plano-tx",
+  "cited": "Storm Drainage Design Manual | (edition blank) | last_revised (blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.plano.gov/300/Forms-Manuals-and-Details",
+  "note": "The Forms, Manuals & Details page links the same asset (a66735c2-...) as 'Stormwater Design Manual (PDF, 8.33 MB)', and its stored slug is '2020-city-of-plano-storm-drainage-design-manual.pdf'. The PDF served there (153 pp., modified 2024-05-14) is titled 'Stormwater Design Manual'. The asset has been re-uploaded several times, so the Atlas title should be 'Stormwater Design Manual' with the 2020 edition.",
+  "region": "texas-federal"
+ }
+]
