@@ -1,13 +1,13 @@
 # Full pass progress
 
-Values checked: 1266 of 1316 (237 of 242 records touched).
+Values checked: 1280 of 1316 (237 of 242 records touched).
 
 | Priority | Total | Done | verified | partly | wrong | not_found | unsure | could_not_open |
 |---|---|---|---|---|---|---|---|---|
 | 1 paper values | 364 | 364 | 331 | 25 | 3 | 0 | 0 | 5 |
 | 2 other numeric | 209 | 209 | 151 | 40 | 4 | 2 | 0 | 12 |
-| 3 lists and text | 743 | 693 | 409 | 217 | 16 | 6 | 5 | 40 |
-| All | 1316 | 1266 | 891 | 282 | 23 | 8 | 5 | 57 |
+| 3 lists and text | 743 | 707 | 420 | 220 | 16 | 6 | 5 | 40 |
+| All | 1316 | 1280 | 902 | 285 | 23 | 8 | 5 | 57 |
 
 ## Open-items retry (rc-full-pass-open-items.json)
 
