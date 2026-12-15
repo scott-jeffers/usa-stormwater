@@ -120,6 +120,42 @@
   "note": "Read via WebFetch. 40% is the article's overall salt-use cut, so the value 40 is right. The labeling point in the flag is fair: the article separately says about 500 lbs per lane mile at the start and 'just under 200 lbs/lane mile' in winter 2024-25 (~60%), and a per-storm goal of 150 lbs/lane mile; the article does not say how the 40% was computed. Label the metric 'overall salt use reduction (city-reported)'."
  },
  {
+  "id": "V3157",
+  "kind": "unsure_flag",
+  "slug": "wv-wvdoh-drainage",
+  "field": "design_criteria.peak_flow_calculation_method",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "https://transportation.wv.gov/highways/engineering/Manuals/Drainage/WVDOH%202007%20Drainage%20Manual%20with%20Addendum%201%20and%202.pdf returns HTTP 404 (WebFetch, Dec 2026); landing page transportation.wv.gov/highways/engineering/Pages/Manuals.aspx also 404. Web search still indexes the same URL only. The stored quote ('3.4 RESPONSIBILITY The designer is responsible') is plainly not a method list, so the citation is wrong at minimum; the methods themselves cannot be checked. A WVDOH Standards Committee packet (2023-09-06) mentions a pending update of the 2007 manual."
+ },
+ {
+  "id": "V3158",
+  "kind": "unsure_flag",
+  "slug": "wv-wvdoh-drainage",
+  "field": "design_criteria.required_hydrologic_hydraulic_software",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Same WVDOH 2007 Drainage Manual URL, HTTP 404 (WebFetch); no other copy found. HydroCAD as a WVDOH-required program remains unverified; no quote exists in the Atlas. Recommend dropping HydroCAD unless a quote is found."
+ },
+ {
+  "id": "V0138",
+  "kind": "unsure_flag",
+  "slug": "arlington-county-va",
+  "field": "design_criteria.peak_flow_calculation_method",
+  "verdict": "confirmed",
+  "correct_value": "Energy balance detention (1-yr 24-hr channel protection per 9VAC25-870-600 and flood control); otherwise detention to hold post-development peak flow ≤ pre-development, with downstream analysis to the '1% rule' limit (2-yr 24-hr channel/pipe erosion check). VRRM belongs in the water-quality method field.",
+  "correct_qualifier": null,
+  "quote": "Use of energy balance detention for flood control does not require any further analysis of the system. • Otherwise, follow the flood control flowchart. At a minimum, detention is required to maintain post-development peak flow at or less than pre-development peak flow.",
+  "page": "PDF p. 12 (printed 10), Section 2.2.3 Water Quantity Technical Criteria",
+  "note": "Cited pdf_url fetched via WebFetch (curl blocked); it now serves the 'September 2026' edition (text FP/agents/retry-1/arl.json), so wording may differ from the July 2025 cited edition. Compliance Flowchart for Water Quantity (PDF p. 16, printed 14): '1. Channel Protection – Energy Balance ... for 1 yr 24-hr storm using 9VAC25-870-600'. VRRM appears only as the water-quality credit method (e.g. PDF p. 35 'VRRM water quality credit'); the BMP Clearinghouse is cited only for setbacks (PDF p. 20). So VRRM in the peak-flow field is misfiled, as flagged."
+ },
+ {
   "id": "V2598",
   "kind": "unsure_flag",
   "slug": "san-antonio-tx",
@@ -142,6 +178,30 @@
   "quote": "5.3.3 Check Frequency The standard check flood is one having a return period of 100 years. ... In addition, it is recommended that a frequent event, such as a 2-year, be used to check low flow operation so as to ensure that no excessive cycling is likely.",
   "page": "PDF p. 64 (printed 5-8), Sections 5.3.2-5.3.3",
   "note": "HEC-24 (Feb 2001) obtained via WebFetch from the ROSAP copy https://rosap.ntl.bts.gov/view/dot/43744/dot_43744_DS1.pdf (text FP/agents/retry-1/hec24.json). Same page 5.3.2: 'The recommended design for a highway stormwater pump station is a return period of 50 years'. All three values are in the manual; qualifiers differ: 50 = design, 100 = check flood, 2 = recommended low-flow check. Also 9.2.3.1/9.2.3.2 (PDF p. 157). Suggest storing the roles."
+ },
+ {
+  "id": "V0082",
+  "kind": "quote_not_found",
+  "slug": "amarillo-tx",
+  "field": "design_criteria.water_quality_volume_method",
+  "verdict": "value_wrong",
+  "correct_value": "None stated (no water-quality volume criterion)",
+  "correct_qualifier": null,
+  "quote": "Because most pollutants are contained in the first flush, upstream management practices which control small volumes of initial runoff can be very effective, and enhance nonpoint source pollutant removal.",
+  "page": "PDF p. 384 (printed 9-28), Section 9.6 Water Quality",
+  "note": "Searched review-work/pages/amarillo-tx.json for water quality volume / WQv / first flush / capture: Section 9.6 only discusses first flush in general terms and sets no WQ volume or depth. The stored value (minor/major systems, Rational Method, street capacity, detention 1.3.15, 2-100 yr curves) describes drainage design criteria and belongs in other fields; for this field the correct entry is 'none stated'."
+ },
+ {
+  "id": "V0146",
+  "kind": "quote_not_found",
+  "slug": "arlington-county-va",
+  "field": "design_parameters.practice_mentions",
+  "verdict": "value_wrong",
+  "correct_value": "bioretention; green_roof; infiltration_trench; permeable_pavement",
+  "correct_qualifier": null,
+  "quote": "Designs that rely substantially on infiltration (using infiltration trenches or bioretention that relies solely on infiltration) on marginal soils require the submission of an alternate design",
+  "page": "PDF p. 26 (printed 24)",
+  "note": "Cited URL now serves the September 2026 edition (via WebFetch). Other tags: 'Standard Details for Permeable Pavement and Urban Bioretention' (PDF p. 15); vegetated roof SWMF (PDF p. 9). 'Extended detention' never appears; the manual has detention tanks/vaults (2.9.5.3) for quantity, not extended detention ponds. Drop extended_detention (or replace with a detention-vault tag)."
  },
  {
   "id": "V0156",
@@ -180,6 +240,18 @@
   "note": "All six tags supported by the one list; extended_detention maps to 'Dry Detention with Forebay' (p.114 requires detaining the first 1 inch of runoff 24-48 h), wet_pond to 'Retention Pond'."
  },
  {
+  "id": "V0224",
+  "kind": "quote_not_found",
+  "slug": "az-adot-drainage",
+  "field": "design_criteria.approved_bmp_categories",
+  "verdict": "not_found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Rechecked review-work/pages/az-adot-drainage.json (2014 ADOT Hydrology Manual). 'retention' appears only as 'surface retention loss' (Green-Ampt/HEC-HMS IA, Table 3-1, PDF pp. 44-49); 'basin' only as drainage basin / hydrologic regions; no 'detention' or 'BMP' hits. Retention Basin as an approved BMP category is unsupported by this hydrology manual."
+ },
+ {
   "id": "V0229",
   "kind": "quote_not_found",
   "slug": "bakersfield-ca",
@@ -214,6 +286,18 @@
   "quote": "402-1.11 DETENTION BASIN: is a storm water facility designed to affect flood hydrograph peak attenuation.",
   "page": "PDF p. 3 (printed 206)",
   "note": "Tags are loose mappings: the manual has detention basins (Ch. IX; outflow hydrograph up to five days) and retention basins/sumps (Ch. VIII, 'a terminal storm water facility for the storage of runoff', with borings and 'soil drainage rates', PDF p. 17/printed 220). The words 'extended detention' and 'infiltration basin' do not appear; Ch. IX says 'Infiltration effects from the detention facility shall not be included in the calculation of the outflow hydrograph.'"
+ },
+ {
+  "id": "V0239",
+  "kind": "quote_not_found",
+  "slug": "baltimore-md",
+  "field": "design_parameters.wqv_basis",
+  "verdict": "not_found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Rechecked review-work/pages/baltimore-md.json (DPW SWM Minimum Requirements Guidance, Oct 2019, 5 pp.). Only Table 1 (p. 5): 'New development Treatment of 1.0 inch' and 'Redevelopment Treatment of 0.5 inch'; the text never says whether the inch is rainfall or runoff (it defers to the MD Stormwater Design Manual). Basis 'rainfall' is plausible under Maryland ESD rules but is not stated in this source."
  },
  {
   "id": "V0440",
@@ -310,6 +394,54 @@
   "quote": "List of Controls o Dry and Wet Detention Basins o Parking Lot Storage o Underground Storage o Green Roof Technologies o Blue Roofs o Permeable Pavements o Rainwater Harvesting o Infiltration Basin o Constructed Wetland o Shallow Constructed Wetlands o Bioretention Facilities o Sand Filters o Vegetated Filter Strips",
   "page": "PDF p. 38 (Part I, Section 3 overview); Section 3.4 List of Controls begins printed 3-10",
   "note": "All 9 tags supported. Swales: constructed open watercourses 'include swales or ditches' (PDF p. 26). Extended detention: Figure 3-1 'Schematic of a Dry Extended Detention Basin' (printed 3-15) and Figure 3-4 'Wet Extended Detention Basin' (3-19)."
+ },
+ {
+  "id": "V0731",
+  "kind": "quote_not_found",
+  "slug": "dc-ddot-stormwater",
+  "field": "design_parameters.wqv_basis",
+  "verdict": "not_found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Rechecked review-work/pages/dc-ddot-stormwater.json (DDOT Green Infrastructure Standards supplement). It refers to the DDOE Guidebook for SWRv ('Stormwater Retention Volume is to be calculated based on areas of impervious cover, compacted cover and natural cover', p. D-3) and mentions 'the 1.2 inch retention volume requirement' (p. D-12) and a cap of 'the 1.7” runoff volume' (p. D-6), but never states whether 1.2 in is rainfall. Basis 'rainfall' (true under DOEE rules) is not stated here."
+ },
+ {
+  "id": "V0814",
+  "kind": "quote_not_found",
+  "slug": "detroit-mi",
+  "field": "design_parameters.wqv_basis",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-08/2025%20DWSD%20SW%20Design%20Manual.pdf : HTTP 403 to WebFetch; curl gets an HTML page; landing page detroitmi.gov/document/stormwater-management-design-manual also 403. Needs a browser read."
+ },
+ {
+  "id": "V0815",
+  "kind": "quote_not_found",
+  "slug": "detroit-mi",
+  "field": "design_parameters.design_storms",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Detroit DWSD 2025 Stormwater Design Manual PDF: HTTP 403 (WebFetch and curl). Needs a browser read."
+ },
+ {
+  "id": "V0816",
+  "kind": "quote_not_found",
+  "slug": "detroit-mi",
+  "field": "design_parameters.practice_mentions",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Detroit DWSD 2025 Stormwater Design Manual PDF: HTTP 403 (WebFetch and curl). Needs a browser read."
  },
  {
   "id": "V1040",
@@ -588,6 +720,30 @@
   "note": "From the current Chapter 7 (rev. Sept 2026); cited MS4 chapter URL 403. Swales supported (also 7.4.1.6, printed 7-18: 'Shallow swale sections at the edge of the roadway pavement or shoulder offer advantages over curbed sections'). 'Detention'/'extended detention' do not occur anywhere in the chapter, so extended_detention is unsupported."
  },
  {
+  "id": "V2015",
+  "kind": "quote_not_found",
+  "slug": "nh-nhdot-drainage",
+  "field": "design_parameters.design_storms",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "https://www.dot.nh.gov/sites/g/files/ehbemt811/files/inline-documents/manual-drainage-design.pdf : HTTP 403 to WebFetch (curl gets 'Access Denied' HTML); landing page dot.nh.gov/doing-business-nhdot/engineers-consultants/highway-design-manual also 403. Needs a browser read."
+ },
+ {
+  "id": "V2016",
+  "kind": "quote_not_found",
+  "slug": "nh-nhdot-drainage",
+  "field": "design_parameters.practice_mentions",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "NHDOT Drainage Design manual PDF: HTTP 403 (WebFetch and curl). Needs a browser read."
+ },
+ {
   "id": "V2075",
   "kind": "quote_not_found",
   "slug": "ny-nysdot-drainage",
@@ -646,5 +802,185 @@
   "quote": "Design Storm Frequency 1-year 2-year 5-year 10-year 25-year 50-year 100-year 500-year AEP 1.0 0.5 0.2 0.1 0.04 0.02 0.01 0.002",
   "page": "PDF p. 42 (printed 5.16), Table 5.5.2.1",
   "note": "From the April 2019 UDC Amendment Drainage Manual at the city's current sa.gov URL (cited sanantonio.gov URL dead). All eight storms, all 'other' (rainfall tables), match. This amendment only supplies Atlas 14 rainfall; it does not assign design roles."
+ },
+ {
+  "id": "V2741",
+  "kind": "quote_not_found",
+  "slug": "south-carolina-manual",
+  "field": "design_parameters.design_storms",
+  "verdict": "not_found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Rechecked review-work/pages/south-carolina-manual.json (SC DES Stormwater BMP Field Manual 02/2025). Searched 1-/2-/10-/100-year, frequency, recurrence, return period: year counts appear only as product longevity ('up to 1 year') and maintenance cycles ('5 to 10 year cycle'); the only storm depth is '2-inches of rainfall' for wetland monitoring. No design storm return periods. Note: some pages have garbled font text, so a table could be missed, but no evidence of 1/2/10/100-yr design storms. This field manual is a construction/maintenance guide, not a design manual."
+ },
+ {
+  "id": "V2748",
+  "kind": "quote_not_found",
+  "slug": "south-salt-lake-ut",
+  "field": "design_parameters.wqv_basis",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "For new developments, the new MS4 permit requires 80th percentile storm precipitation for the total disturbed area. ... 3.1 80th Percentile Volume 1. Calculated 80th Percentile Precipitation Depth, d80 in South Salt Lake 80th Percentile: 0.6 inches",
+  "page": "PDF p. 6 (printed 3), Chapter 3",
+  "note": "Browser-fetched copy (FP/pages/south-salt-lake-ut.json). Basis is rainfall (80th percentile precipitation depth 0.6 in), converted with a volumetric runoff coefficient (V80 = Rv · d80 · A, PDF p. 7). Same for redevelopment (PDF p. 9)."
+ },
+ {
+  "id": "V2749",
+  "kind": "quote_not_found",
+  "slug": "south-salt-lake-ut",
+  "field": "design_parameters.design_storms",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "Table 5-1 South Salt Lake City 24-hr Storm Event Intensity Rate Interval (min) Intensity Rate (in/hr) 10-year* 25-year* 50-year* 100-year",
+  "page": "PDF p. 12 (printed 9), Section 5.2",
+  "note": "Same page: 'The City of South Salt Lake requires 100 years 24 hours storm event for the new development/re- development hydrology calculations.' Table 6-2 (PDF p. 16, printed 13): Arterial/Collector and Local design frequency 10-year, check 50-year; major sags 25-year design, 50-year check. All four storms supported; roles could be refined (100-yr site detention, 10/25-yr roadway design, 50-yr check)."
+ },
+ {
+  "id": "V2750",
+  "kind": "quote_not_found",
+  "slug": "south-salt-lake-ut",
+  "field": "design_parameters.practice_mentions",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "Some common types are: triangular or trapezoidal bioswales and rain gardens, trapezoidal detention/retention ponds.",
+  "page": "PDF p. 17 (printed 14), Section 7.1",
+  "note": "Appendix A (PDF p. 18, printed 15): 'Post Construction BMPs Sheet BR – Bioretention Cell Sheet BS – Bioswale Sheet RG – Rain Garden Sheet TB – Tree Box Filters Sheet VS – Vegetated Strips'. Flowchart PDF p. 8: 'Detention Pond Retention Pond'. Weak tags: manufactured_treatment only via 'Tree Box Filters' (no proprietary/manufactured wording); extended_detention only via 'Detention Pond'; wet_pond via 'Retention Pond'."
+ },
+ {
+  "id": "V2808",
+  "kind": "quote_not_found",
+  "slug": "st-louis-mo",
+  "field": "design_parameters.wqv_basis",
+  "verdict": "not_found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Record has no PDF (source.document_url null). Landing page https://msdprojectclear.org/what-we-do/stormwater-management/bmp-toolbox/technology-matrix/ (read via WebFetch) mentions WQv only as table labels ('WQv Reduction Only' for Rainwater Harvesting and Green Roof) and gives no rainfall or runoff basis. It links to MSD Rules and Regulations and the Maryland Stormwater Design Manual (web pages, not fetched). Basis 'rainfall' unsupported by the cited source."
+ },
+ {
+  "id": "V2809",
+  "kind": "quote_not_found",
+  "slug": "st-louis-mo",
+  "field": "design_parameters.design_storms",
+  "verdict": "not_found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "Same landing page (WebFetch): no 2-year, 100-year or other return period is stated. Design storms would be in MSD Rules and Regulations (not the cited source)."
+ },
+ {
+  "id": "V2956",
+  "kind": "quote_not_found",
+  "slug": "tucson-az-detention",
+  "field": "design_parameters.wqv_basis",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "The first-flush runoff volume is the volume of stormwater runoff from 0.5 inch of rainfall that is expected to discharge from impervious and disturbed areas. The 0.5-inch rainfall event is the 85th percentile storm event",
+  "page": "PDF p. 20 (printed 8), Section 2.2",
+  "note": "Browser-fetched copy (FP/pages/tucson-az-detention.json, Design Standards for Stormwater Detention and Retention for Pima County). Basis is rainfall (0.5 in, 85th percentile), converted to runoff volumes per acre in Table 2.1 (1440 / 1815 ft3/ac impervious; PDF p. 21)."
+ },
+ {
+  "id": "V2957",
+  "kind": "quote_not_found",
+  "slug": "tucson-az-detention",
+  "field": "design_parameters.design_storms",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "New development located within a Balanced Basin must provide sufficient detention to reduce the post-developed 2-, 10- and 100-year peak discharge rates to the pre- developed rates.",
+  "page": "PDF p. 15 (printed 3)",
+  "note": "10-yr conveyance: PDF p. 40 'a scupper or other conveyance to prevent sidewalk or pathway overtopping by the 10-year design discharge'. 100-yr flood: 100-year synthetic flood hydrograph and spillways. Role labels slightly short: the 10-yr storm is also a peak-control storm (same sentence), which the value omits."
+ },
+ {
+  "id": "V2958",
+  "kind": "quote_not_found",
+  "slug": "tucson-az-detention",
+  "field": "design_parameters.practice_mentions",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "2.4.4 Bioretention Basins Bioretention is the practice of constructing a depressed area specifically to capture and infiltrate water using a constru",
+  "page": "PDF p. 31 (printed 19)",
+  "note": "Quote cut at the end of the extracted snippet; text continues on the page. Others: PDF p. 18 (printed 6) 'Surfaces designed with pervious pavement systems shall be analyzed as disturbed' and 'Maximization of time of concentration through the use of swales'; detention basins throughout. 'Extended detention' as a term is not used (detention basins)."
+ },
+ {
+  "id": "V2964",
+  "kind": "quote_not_found",
+  "slug": "tucson-az",
+  "field": "design_parameters.design_storms",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "The purpose of this chapter is to present a simple, step-by-step procedure for estimating 2-year, 5-year, 1O-year, 25-year, 50-year, and l00-year flood peaks and flood hydrographs",
+  "page": "PDF p. 75 (printed 4.01), Chapter IV",
+  "note": "Browser-fetched copy (FP/pages/tucson-az.json, Standards Manual for Drainage Design and Floodplain Management, 1989 rev. 1998; OCR text). Roles: PDF p. 49 (1.04) 'Runoff from a 10-year storm must be contained between the curbs of the street'; PDF p. 48 (1.03) 'Open channels shall be designed to convey at least the 100-year peak discharge'; PDF p. 66 basin routing 'for the 2-year, 10-year, and IOO-year design floods'. The 2-yr role is detention routing (peak control) rather than 'flood'."
+ },
+ {
+  "id": "V2965",
+  "kind": "quote_not_found",
+  "slug": "tucson-az",
+  "field": "design_parameters.practice_mentions",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "Detention/retention systems which utilize a method of subsurface disposal (i.e., dry wells, engineered basin floors, trenches, etc.) shall",
+  "page": "PDF p. 336 (printed 14.05), 14.5 Stormwater-Infiltration Systems",
+  "note": "Glossary PDF p. 28: 'INFILTRATION TRENCH is a rock-filled trench ... disposing of same within the sub-surface through the process of infiltration.' PDF p. 31: a RETENTION BASIN 'is not provided with a positive outlet ... but may be drained into the subsurface by infiltration' (= infiltration_basin, loose). Swales: '7.6.5 Drainage Swales, Roads, and P.A.A.L.'s'. extended_detention is loose: Chapter XIV detention basins; 'extended detention' not used."
+ },
+ {
+  "id": "V3076",
+  "kind": "quote_not_found",
+  "slug": "wayne-county-mi",
+  "field": "design_parameters.wqv_basis",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "6.3.1 First Flush Treatment Provide water quality control for the first one (1) inch of rainfall.",
+  "page": "PDF p. 43 (printed 37), Chapter 6",
+  "note": "Browser-fetched copy (FP/pages/wayne-county-mi.json, Stormwater Standards Manual, Sept 2021). Also PDF p. 33 (printed 27): 'limit the peak TSS concentration to 80 mg/L for the first one (1) inch of rainfall (First Flush Treatment/Water Quality Control, WQC)'."
+ },
+ {
+  "id": "V3077",
+  "kind": "quote_not_found",
+  "slug": "wayne-county-mi",
+  "field": "design_parameters.design_storms",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "For stormwater control systems with drainage areas greater than or equal to 100 acres, the peak flow rate of stormwater runoff leaving the development site must not exceed 0.15 cfs/acre for a 100-year recurrence interval storm.",
+  "page": "PDF p. 32 (printed 26), Section 5.1",
+  "note": "2-yr: PDF p. 11 'peak flow control for the 2-year, 24-hour storm' (describing NPDES Phase II/MS4 context) and CPRC volume based on the '2-year, 24-hour retained rainfall on pre-settlement conditions' (PDF p. 238). 100-yr flood storage: PDF p. 41 retention basins hold 'two consecutive 100-year storm events'. Roles slightly off: channel protection is tied to the 1-in/1.9-in events and 2-yr pre-settlement volume, not to the 100-yr; 10-yr conveyance IDF (PDF p. 36) is omitted."
+ },
+ {
+  "id": "V3078",
+  "kind": "quote_not_found",
+  "slug": "wayne-county-mi",
+  "field": "design_parameters.practice_mentions",
+  "verdict": "found",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "▪ Dry detention ponds (GIS ID = DPOND-1, DPOND-2, DPOND-X, etc.) – polygons ▪ Wet detention ponds ... ▪ Bioretention cells ... ▪ Bioswales ... ▪ Pervious pavement areas",
+  "page": "PDF p. 22",
+  "note": "Also: PDF p. 38 'Constructed wetlands, where over 50% of the surface area typically is covered by wetland vegetation'; PDF p. 34 'Rule 707: Bioretention Areas Rule 708: Manufactured Treatment Systems'. infiltration_basin is loose: the manual uses 'infiltration BMPs' and retention basins (PDF pp. 41, 43); 'infiltration basin' not found. Other 7 tags supported."
+ },
+ {
+  "id": "V3158",
+  "kind": "quote_not_found",
+  "slug": "wv-wvdoh-drainage",
+  "field": "design_criteria.required_hydrologic_hydraulic_software",
+  "verdict": "could_not_open",
+  "correct_value": null,
+  "correct_qualifier": null,
+  "quote": "",
+  "page": "",
+  "note": "https://transportation.wv.gov/highways/engineering/Manuals/Drainage/WVDOH%202007%20Drainage%20Manual%20with%20Addendum%201%20and%202.pdf returns HTTP 404 (WebFetch); earlier curl got a 'Site Under Construction' page. No text available."
  }
 ]
