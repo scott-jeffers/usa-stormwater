@@ -12,7 +12,6 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2,
       10,
       25,
       50,
@@ -21,18 +20,18 @@
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
+      "Regression equations (StreamStats / FHWA method)",
       "NRCS / SCS Curve Number (TR-55)",
       "TR-20",
-      "HEC-HMS",
-      "HEC-RAS",
-      "Modified Rational Method"
+      "HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
       "HydroCAD",
       "HEC-HMS",
       "HEC-RAS",
       "HY-8",
-      "StormCAD"
+      "StormCAD",
+      "SMS"
     ],
     "approved_bmp_categories": []
   },
@@ -49,13 +48,23 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "ping now represents something less than 100 year and generally becomes less accurate with the increasing frequency and intensity",
-      "page_or_section": null
+      "excerpt": "Culverts 4 Min. 50 yr. Check for 100 yr. Min. 50 yr. Check for 100 yr. Min. 25 yr. 1 Check for 50 yr.",
+      "page_or_section": "PDF p. 19 (printed 1-3)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Curbed Roadway & Roadside Ditches 10 yr. 10 yr. 10 yr. Storm Sewers 2 10 yr. 10 yr. 10 yr.",
+      "page_or_section": "PDF p. 19 (printed 1-3)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "............................ 3-10 3.2.1 Rational Method.........................................................................",
-      "page_or_section": null
+      "excerpt": "3.2 Methods Used by NHDOT for Estimating Peak Discharge 3-10 3.2.1 Rational Method 3-10 3.2.2 Regression Equations-StreamStats & The FHWA Method 3-19 3.2.3 NRCS Curve Number Method 3-21 3.2.4 Unit-Hydrograph Methods in General 3-24",
+      "page_or_section": "PDF p. 5 (printed iv)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Unit hydrograph methods such as the NRCS TR-20/TR-55 curve number method and the Corps of Engineers HEC-HMS program and other hydrograph routing methods are deterministic.",
+      "page_or_section": "PDF p. 45"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
@@ -68,18 +77,8 @@
       "page_or_section": "Section 4.0.3, 4-6"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Where stormwater can be temporarily impounded safely, such as open space areas, and some parking lot areas, or LID rain gardens; an inlet grate can be used effectively to slowly release water",
-      "page_or_section": "Section 4.0.15 Hydraulic Analysis of Pavement Inlets, 4-33"
-    },
-    {
       "field": "design_parameters.practice_mentions.permeable_pavement",
       "excerpt": "Porous pavement consists of pervious asphalt or concrete surfacing with several feet of free draining granular soil installed below the pavement to provide treatment to the infiltrating surface water.",
-      "page_or_section": "Section 4.0.23 Other Underdrain Applications, 4-53"
-    },
-    {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "Water Treatment Ponds – Some treatment ponds utilize underdrain between pond segments to collect water infiltrating through the soil.",
       "page_or_section": "Section 4.0.23 Other Underdrain Applications, 4-53"
     },
     {
@@ -90,27 +89,12 @@
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "Practice: Requiring models, such a HydroCAD, StormCAD, SMS, HEC RAS or HY8 should be submitted for review for timely reviews rather than just the results from print-outs in .pdf format.",
-      "page_or_section": "PDF p. 40 · found by QA search"
+      "page_or_section": "PDF p. 40"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "HEC- HMS and the NRCS TR-20 models are examples of deterministic models that are quasiempirical.",
-      "page_or_section": "PDF p. 144 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Storm sewers for depressed sections & underpasses Check for 50 yr.",
-      "page_or_section": "PDF p. 19 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Permanent slope drain systems are designed for the 10 yr. storm event.",
-      "page_or_section": "PDF p. 133 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Design flow for AOP is typically on the order of ~ 25% of the 2 yr. event.",
-      "page_or_section": "PDF p. 26 · found by QA search"
+      "page_or_section": "PDF p. 144"
     }
   ],
   "extraction_quality": {
@@ -146,10 +130,8 @@
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
-      "bioretention",
       "permeable_pavement",
-      "swale",
-      "wet_pond"
+      "swale"
     ],
     "enriched_at": "2026-08-13T09:23:52.728Z",
     "enrich_model": "composer-2.5:run-9098e2b1-14eb-465c-a758-fd49442b8457",
@@ -175,14 +157,6 @@
     ],
     "design_storms": [
       {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
           "conveyance"
@@ -193,6 +167,7 @@
       {
         "years": 25,
         "purposes": [
+          "conveyance",
           "flood"
         ],
         "quote": "Form losses for each hydraulic structure should be calculated using the methods described by HEC-22 After completing the HGL/EGL calculations, the designer should evaluate the system using a higher check flood, such as the 25 yr. storm, and adjust to reduce cost and risk as appropriate.",
@@ -201,7 +176,8 @@
       {
         "years": 50,
         "purposes": [
-          "other"
+          "conveyance",
+          "flood"
         ],
         "quote": null,
         "page": null

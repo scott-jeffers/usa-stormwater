@@ -25,7 +25,9 @@
     ],
     "required_hydrologic_hydraulic_software": [
       "WWHM",
-      "HSPF"
+      "HSPF",
+      "MGSFlood",
+      "KCRTS"
     ],
     "approved_bmp_categories": [
       "Flow Control BMPs",
@@ -48,8 +50,8 @@
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "The \"Default\" and \"Custom\" BSM depth must be 18 inches to provide Runoff Treatment and good growing conditions for selected plants.",
-      "page_or_section": "Volume V - Chapter 5 - Page 921"
+      "excerpt": "Soil Depth The \"Default\" and \"Custom\" BSM depth must be 18 inches to provide Runoff Treatment and good growing conditions for selected plants.",
+      "page_or_section": "PDF p. 921 (Volume V, Chapter 5)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -73,8 +75,13 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "WWHM uses the EPA HSPF software program to do all of the rainfall-runoff and routing computations.",
-      "page_or_section": "PDF p. 488 · found by QA search"
+      "excerpt": "Western Washington Hydrology Model (WWHM) l MGSFlood l King County Runoff Time Series (KCRTS) The approval status is specific to whether the program may be used to gain compliance with the 2024 – 2029 Municipal Stormwater General Permit requirements.",
+      "page_or_section": "PDF p. 485 (Volume III, III-2.2)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "an Ecology approved continuous simulation hydrologic model based on the EPA’s HSPF (Hydrologic Simulation Program-Fortran) program, or an approved equivalent model, must be used",
+      "page_or_section": "PDF p. 483 (Volume III, III-2.1)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",

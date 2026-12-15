@@ -25,10 +25,18 @@
       "HEC-1/HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-RAS"
+      "HEC-RAS",
+      "HY-8"
     ],
     "approved_bmp_categories": [
-      "Detention Basin"
+      "Ditch checks",
+      "Slope drains",
+      "Vegetated swales and buffers",
+      "Outlet protection",
+      "Detention Basin",
+      "Retention basin",
+      "Aggregate filter",
+      "Manufactured devices"
     ]
   },
   "evidence": [
@@ -49,8 +57,8 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Detention Basin",
-      "page_or_section": null
+      "excerpt": "Potential BMPs for incorporation into roadway projects generally include, but are not limited to, ditch checks, slope drains, vegetated swales and buffers, outlet protection, detention basin, retention basin, aggregate filter and manufactured devices.",
+      "page_or_section": "PDF p. 482 (printed 8-74)"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -89,8 +97,13 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HEC-RAS6 can model a three-sided structure.",
-      "page_or_section": "PDF p. 354 · found by QA search"
+      "excerpt": "In most cases, HY-8 or HEC-RAS will be the preferred program for culvert analysis",
+      "page_or_section": "PDF p. 765 (printed 14-7)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "HEC-RAS has become the Department’s primary, default model for bridge hydraulics.",
+      "page_or_section": "PDF p. 373 (printed 7-11)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

@@ -12,8 +12,12 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
       5,
-      100
+      10,
+      50,
+      100,
+      500
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
@@ -22,7 +26,6 @@
       "HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-HMS",
       "HEC-RAS",
       "HY-8"
     ],
@@ -34,8 +37,18 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "esign storm for the main stream and the 100-year design storm for the tributary. The other model will use the 100-year design st",
-      "page_or_section": null
+      "excerpt": "A storm drainage system should be designed so that the 10% AEP passes through the system via gravity. ... The storm drain network should accommodate the 2% AEP.",
+      "page_or_section": "PDF p. 69"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "should be based on a 10% AEP. If a natural stream or drainage ditch enters the side ditch, the design should be for a 1% AEP. ... A temporary lining should be designed for a 50% AEP.",
+      "page_or_section": "PDF p. 94"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "one model will calculate the headwater using the 5-year design storm for the main stream and the 100-year design storm for the tributary. ... For a new or replacement bridge, the scour should be computed for both the 1% AEP and 0.2% AEP.",
+      "page_or_section": "PDF p. 25; PDF p. 56"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -45,7 +58,7 @@
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "The detention basin should drain within 72 hours.",
-      "page_or_section": "203-5.03(02) Detention Basin, page 83"
+      "page_or_section": "PDF p. 83"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -55,12 +68,12 @@
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "The primary outlet should be designed to drain the entire detention volume within 72 hours.",
-      "page_or_section": "203-5.04(01) Detention Basin, page 87"
+      "page_or_section": "PDF p. 87"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "The bottom of the infiltration basin should be at least 2 ft above the high-water table.",
-      "page_or_section": "203-5.03(03) Infiltration Basin, page 84"
+      "page_or_section": "PDF p. 84"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -70,22 +83,12 @@
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
       "excerpt": "Only infiltration rates of at least 2 in. per hour should be used for sizing.",
-      "page_or_section": "203-5.04(02) Infiltration Basin, page 88"
+      "page_or_section": "PDF p. 88"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "HY-8 version 7.2 and the HEC-RAS culvert modules are the only computer programs allowed for the hydraulic analysis of a culvert.",
-      "page_or_section": "PDF p. 12 · found by QA search"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "structure elevation v. inlet-depression depth 5. hydrology calculations which can include the Rational Method, Hydrograph Method (TR- 20, HEC-HMS, etc.), curve numbers, Manning’s n values, time of concentration, etc.",
-      "page_or_section": "PDF p. 43 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The other model will use the 100-year design storm for the main stream and the 5-year design storm for the tributary.",
-      "page_or_section": "PDF p. 25 · found by QA search"
+      "page_or_section": "PDF p. 12"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -165,6 +168,14 @@
     },
     "design_storms": [
       {
+        "years": 2,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 5,
         "purposes": [
           "other"
@@ -173,7 +184,32 @@
         "page": null
       },
       {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 500,
         "purposes": [
           "other"
         ],

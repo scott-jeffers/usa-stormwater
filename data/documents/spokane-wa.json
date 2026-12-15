@@ -19,17 +19,20 @@
     ],
     "water_quality_volume_method": "Basic Requirement No. 3 Water Quality Treatment: size treatment BMPs for the volume (or peak) equivalent of the 6-month NRCS Type II 24-hour water quality storm; 6-month precipitation ≈ 0.69 × 2-year precipitation. Flow control (Basic Requirement No. 4) and conveyance (Basic Requirement No. 5) apply per chapters 7–8.",
     "peak_flow_calculation_method": [
-      "NRCS Type II 24-hour storms with regional isopluvial maps (2-, 10-, 25-, 100-year)",
-      "Flow control outflow structures (Chapter 7)",
-      "Natural and constructed conveyance systems (Chapter 8)"
+      "NRCS Urban Hydrograph Method (Curve Number; NRCS 24-hour storms with regional isopluvial maps)",
+      "Santa Barbara Urban Hydrograph Method",
+      "Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Basic treatment BMPs",
+      "Oil control treatment BMPs",
       "Metals treatment BMPs",
       "Phosphorus treatment BMPs",
       "Bioinfiltration / biofiltration",
+      "Vegetated buffer strips",
       "Oil-water separators",
+      "Wetlands",
       "Flow control / detention facilities"
     ]
   },
@@ -61,23 +64,43 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "treat the volume equivalent of the 6-month NRCS Type II 24-hour water quality",
-      "page_or_section": "Chapter 6"
+      "excerpt": "The 6-month NRCS (Natural Resources Conservation Service) Type II 24-hour storm event is the water quality design storm for both volume-based and flow rate-based water quality BMPs.",
+      "page_or_section": "PDF p. 51 (printed 2-11); 0.69 factor PDF p. 183"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Basic Requirement No. 4 - Flow Control",
-      "page_or_section": "Chapter 2 / 7"
+      "excerpt": "The Curve Number (CN) Method can be used to estimate peak flow rates and volumes; the most commonly used Curve Number Method in the Spokane Region is the Natural Resources Conservation Service Urban Hydrograph Method (NRCS Method); an acceptable but seldom-used alternative method is the Santa Barbara Urban Hydrograph Method",
+      "page_or_section": "PDF p. 117 (printed 5-1), Section 5.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational Method can be used to estimate peak runoff rates",
+      "page_or_section": "PDF p. 117 (printed 5-1), Section 5.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "5-1 2-year, 24 hour Isopluvial Map ... 5-2 10-year, 24 hour Isopluvial Map ... 5-3 25-year, 24 hour Isopluvial Map",
+      "page_or_section": "PDF p. 10, list of figures"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Basic Treatment / Metals Treatment / Phosphorus Treatment",
-      "page_or_section": "Chapter 6"
+      "excerpt": "6.6.1 Basic Treatment ... 6.6.2 Oil Control ... 6.6.3 Metals Treatment ... 6.6.4 Phosphorus Treatment",
+      "page_or_section": "PDF p. 6 (printed iv), contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "6.7.1 Bio-infiltration Swales ... 6.7.2 Biofiltration Channels ... 6.7.3 Vegetated Buffer Strips ... 6.7.4 Oil/Water Separators ... 6.7.5 Wetlands",
+      "page_or_section": "PDF p. 6 (printed iv), contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The following methods shall be used for the design of flow control and conveyance systems",
+      "page_or_section": "PDF p. 117 (printed 5-1)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Detention and infiltration facilities shall have a minimum subgrade infiltration rate of 0.15 inches/hour and drain completely within 72 hours after a storm event.",
-      "page_or_section": "Chapter 7 – 7.8.3 Drawdown Time"
+      "page_or_section": "PDF p. 222 (printed 7-18)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -97,7 +120,7 @@
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
       "excerpt": "Detention and infiltration facilities shall have a minimum subgrade infiltration rate of 0.15 inches/hour and drain completely within 72 hours after a storm event.",
-      "page_or_section": "Chapter 7 – 7.8.3 Drawdown Time"
+      "page_or_section": "PDF p. 222 (printed 7-18)"
     },
     {
       "field": "design_parameters.mtd_verification_program",

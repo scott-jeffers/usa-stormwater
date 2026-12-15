@@ -12,6 +12,7 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      25,
       100
     ],
     "water_quality_volume_method": "Permanent BMPs must remove at least 80% of the increase in TSS load from development; capture volume is sized from annual pollutant load (L = A × P × Rv × C × 0.226) and BMP-specific TSS removal efficiency.",
@@ -81,12 +82,17 @@
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Structural BMPs located in the floodplain should be constructed with the wall elevation of any basins or ponds higher than the elevation of the 100 year flood at that location.",
-      "page_or_section": "Chapter 3.1"
+      "page_or_section": "PDF p. 186"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For online facilities, the principal and emergency spillways must be sized to provide 1.0 foot of freeboard during the 25-year event and to safely pass the flow from 100-year storm.",
+      "page_or_section": "PDF p. 233"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "The selected BMP or combination of BMPs must reduce the increase in total suspended solids (TSS) load associated with development by at least 80%.",
-      "page_or_section": "Chapter 3.1"
+      "excerpt": "Under 30 TAC Chapter 213, 80% of the increase in TSS load resulting from development (over background) must be removed. ... Equation 3.1 L = A× P × Rv × C × 0.226",
+      "page_or_section": "PDF p. 210 (printed 3-26) and PDF p. 212 (printed 3-28), Sections 3.3.1-3.3.2"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -95,13 +101,13 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The runoff rate from the tributary area is calculated using the rational method as shown in Equation 3.4.",
-      "page_or_section": "Section 3.3.2"
+      "excerpt": "The runoff rate from the tributary area is calculated using the rational method as shown in Equation 3.4. Equation 3.4 Q = CiA",
+      "page_or_section": "PDF p. 214 (printed 3-30), Section 3.3"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Retention/Irrigation 100 ... Extended Detention Basin 75 ... Grassy Swales 70 ... Vegetative Filter Strips 85 ... Sand Filter Systems 89 ... Bioretention 89 ... Wet Basins 93 ... Constructed Wetlands 93 ... Permeable Concrete 89-100",
-      "page_or_section": "Table 3-1"
+      "excerpt": "Table 3-1 Summary of Permanent Structural BMPs with Verified Performance ... Retention/Irrigation ... Extended Detention Basin ... Grassy Swales ... Vegetative Filter Strips ... Sand Filter Systems ... AquaLogic Cartridge System ... Wet Basins ... Constructed Wetlands ... Bioretention ... Permeable Concrete",
+      "page_or_section": "PDF p. 188 (printed 3-4), Table 3-1; Wet Vaults Section 3.2.11 (TOC PDF p. 8); temporary BMPs in Chapter 1 (TOC PDF p. 7)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -110,18 +116,18 @@
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "The outflow structure should be sized to allow for complete drawdown of the water quality volume in 48 hours.",
-      "page_or_section": "3.4.5 Extended Detention Basins / page 3-49"
+      "excerpt": "The outflow structure should be sized to allow for complete drawdown of the water quality volume in 48 hours. No more than 50% of the water quality volume should drain from the facility within the first 24 hours.",
+      "page_or_section": "PDF p. 233 (printed 3-49)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
       "excerpt": "The minimum length to width ratio should be 1.0. Higher ratios are recommended.",
-      "page_or_section": "3.4.9 Wet Basins / page 3-66"
+      "page_or_section": "PDF p. 250 (printed 3-66)"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "the channel slope should be at least 0.5% and no greater than 2.5%",
-      "page_or_section": "Errata 3.4.5 Grassy Swales / page 326"
+      "excerpt": "The channel slope should be at least 0.5% and no greater than 2.5%.",
+      "page_or_section": "PDF p. 236 (printed 3-52)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -199,6 +205,14 @@
       "swale_longitudinal_slope_percent": "max"
     },
     "design_storms": [
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 100,
         "purposes": [

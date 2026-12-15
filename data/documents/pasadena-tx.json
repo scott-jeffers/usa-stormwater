@@ -13,8 +13,8 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Projects exceeding one acre require a Storm Water Quality (SWQ) Permit and SWQMP; treat the first 1 inch of runoff. LID IMPs may satisfy quality and detention credits per Harris County criteria. Conventional gravity detention minimum rate 0.55 ac-ft per acre.",
     "peak_flow_calculation_method": [
-      "Detention and hydrograph matching per HCPID-AED / HCFCD requirements",
-      "Minimum detention 0.55 ac-ft/acre for gravity systems"
+      "Rational Method (sites ≤ 10 acres; NRCS TR-55 for time of concentration)",
+      "HCFCD PCPM hydrologic methodology with detailed routing (sites > 10 acres)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -39,8 +39,8 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "P = depth of runoff to treat (1\" under these guidelines)",
-      "page_or_section": "3.5.2 Sizing a Bioretention System, page 15"
+      "excerpt": "Vwq = (P / 12) * A Where, • Vwq = water quality volume in Cubic Feet • P = depth of runoff to treat (1” under these guidelines)",
+      "page_or_section": "PDF p. 15, Section 3.5.2"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -66,6 +66,16 @@
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "Green Roof X X Disconnection X X Soil Amendment X X Rainwater Harvesting X* (2) X* (3) *(1) Voids within the permeable pavement itself can not be counted for detention, see section 3.6.1. *(2) Acceptable for Storm Water Quality if re-used for irrigation or other non-potable uses. *(3) Various LID practices will be considered, so long as sufficient volume reductions and the design approach are proven.",
       "page_or_section": "PDF p. 8 · found by QA search"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Site ≤ 10 Acres • No adverse impact for 2-Year, 10- Year, and 100-Year events. • Peak flow: Rational Method • NRCS TR-55 (Chapter 3) presents an acceptable method for calculating time of concentration (tc).",
+      "page_or_section": "PDF p. 10, Section 2.3.1 Table 4"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "10 Acres < Site < 640 Acres • No adverse impact for 2-Year, 10- Year, and 100-Year events. • Hydrologic Methodology (see PCPM for details). • Detailed routing may be required.",
+      "page_or_section": "PDF p. 10, Section 2.3.1 Table 4"
     }
   ],
   "extraction_quality": {

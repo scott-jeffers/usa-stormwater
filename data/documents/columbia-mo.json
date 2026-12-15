@@ -13,9 +13,8 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Water Quality Storm = event producing ≤90% of annual 24-hour stormwater runoff volume. WQv = storage to capture and treat 90% of average annual stormwater runoff volume = Water Quality Storm × volumetric runoff coefficient × site area. Channel protection detention and treatment-train BMPs; references APWA/MARC BMP Manual.",
     "peak_flow_calculation_method": [
-      "Water quality hydrology methods (Ch. 2)",
-      "Detention/retention methods (Ch. 6)",
-      "Rational / unit peak discharge methods (figures)"
+      "Rational Method",
+      "NRCS methodology (required for hydrograph modeling)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -26,7 +25,11 @@
       "Wet pond (permanent pool for WQv)",
       "Wetland treatment systems",
       "Channel protection detention",
-      "Non-structural / treatment train practices"
+      "Non-structural / treatment train practices",
+      "Sand filters",
+      "Vegetated filter strips",
+      "Infiltration trenches / rain gardens",
+      "Pervious pavement"
     ]
   },
   "evidence": [
@@ -42,18 +45,28 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume (WQv): The storage needed to capture and treat 90 percent of the average annual stormwater runoff volume",
-      "page_or_section": "§1.6 Definitions"
+      "excerpt": "Water Quality Storm: The storm event that produces less than or equal to 90 percent stormwater runoff volume of all 24-hour storms on an annual basis.",
+      "page_or_section": "PDF p. 14 (definitions); WQv = P * Rv methods PDF p. 42"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention: Soil and plant-based stormwater management practices... structural (grass swales, terraces, retention and detention ponds, and others)",
-      "page_or_section": "Definitions / Background"
+      "excerpt": "Infiltration practices at the source of runoff—including rain gardens, infiltration trenches or similar BMP's Filtration systems at the source of runoff—such as vegetated filter strips, sand filters, or bioretention basins Engineered swales for capture at the source or conveyance between BMPs Detention structures such as channel protection detention basins, wetlands, extended detention wetlands, and wet ponds.",
+      "page_or_section": "PDF p. 21 (printed Ch. 1 p. 17)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Extended Detention Wetlands Wetland Treatment Systems Pervious Pavement Wet Ponds",
+      "page_or_section": "PDF p. 22 (Figure 1.11.1)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bioretention: Soil and plant-based stormwater management practices designed to filter runoff from developed communities",
+      "page_or_section": "PDF p. 7"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "water quality storm, 1.3 inches, which constitutes 90% of the average annual rainfall in central Missouri",
-      "page_or_section": "Appendix A, A.1 Overview"
+      "excerpt": "The intent is to provide treatment of, and to infiltrate, rainfall events up to the water quality storm, 1.3 inches, which constitutes 90% of the average annual rainfall in central Missouri.",
+      "page_or_section": "PDF p. 113"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
@@ -67,8 +80,8 @@
     },
     {
       "field": "design_parameters.green_roof_media_depth_inches",
-      "excerpt": "An extensive vegetated roof, a minimum of 3\" thick, may be used for buildings",
-      "page_or_section": "Chapter 6, 6.8.3 Small Area BMP"
+      "excerpt": "An extensive vegetated roof, a minimum of 3” thick, may be used for buildings.",
+      "page_or_section": "PDF p. 99 (Chapter 6, 6.8.3); also footnote PDF p. 95: 'minimum growing medium thickness of 3 inches'"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -77,13 +90,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "2.3 WATER QUALITY HYDROLOGY METHODS Sizing BMPs properly is critical to their success.",
-      "page_or_section": "PDF p. 42 · found by QA search"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Detention/retention facilities shall have 1,000 acres or less area tributary to the facility.",
-      "page_or_section": "PDF p. 87 · found by QA search"
+      "excerpt": "The following methods of computations are allowed for the following drainage areas: TABLE 2.2.1 Computational Method 0-20 Acres 20-100 Acres More than 100 Acres Rational * X X NRCS Methodology * X X X * All Modeling requiring a hydrograph shall be done using NRCS Methodology.",
+      "page_or_section": "PDF p. 33 (printed Ch. 2 p. 29)"
     },
     {
       "field": "design_parameters.wqv_basis",

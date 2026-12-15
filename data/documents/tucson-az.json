@@ -22,8 +22,7 @@
     "peak_flow_calculation_method": [
       "City of Tucson Flood Peak Estimator Procedure (basins ≤10 sq mi)",
       "Tucson Stormwater Management Study (TSMS) hydrology (preferred where available)",
-      "HEC-1",
-      "Rational Formula"
+      "HEC-1"
     ],
     "required_hydrologic_hydraulic_software": [
       "Stormwater System Planner (HEC-1 / AutoCAD mapping component for TSMS)"
@@ -102,23 +101,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The City of Tucson Flood Peak Estimator Procedure shall be used to determine the design 100-year flood peak for drainage basins less than ten square miles in size.",
-      "page_or_section": "Chapter I, Design Policies — Chapter IV"
+      "excerpt": "it is the strong preference ofthe City ofTucson that TSMS peak discharges be used in lieu ofthe procedures presented herein, whenever and wherever it is practicable to do so.",
+      "page_or_section": "PDF p. 75 (printed 4.01)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "it is the strong preference of the City of Tucson that TSMS peak discharges be used in lieu of the procedures presented herein, whenever and wherever it is practicable to do so.",
-      "page_or_section": "Chapter IV, Section 4.1"
+      "excerpt": "watercourses whose contributing watershed areas are less than or equal to 10 square miles in size. The Flood Peak Estimator Procedure contained within this chapter is a simplification of, and is compatible with, the Pima County Flood Control District's \"Hydrology Manual\"",
+      "page_or_section": "PDF p. 75 (printed 4.01)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "a City-approved hydrologic methodology (e.g., HEC-1) should be used to properly model the effects of any such controls.",
-      "page_or_section": "Chapter IV, Section 4.2"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Using the Rational Formula, Q = CiA",
-      "page_or_section": "Chapter X, Storm Drains Example 10.2"
+      "excerpt": "TSMS hydrology should be used, if applicable, or a City-approved hydrologic methodology (e.g., HEC-l) should be used to properly model the effects of any such controls.",
+      "page_or_section": "PDF p. 76"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
@@ -127,8 +121,8 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "CHAPTER VIII. OPEN-CHANNEL DESIGN... CHAPTER IX: Channel Stabilization and Hydraulic Structures... CHAPTER X: Storm Drains... CHAPTER XI: Culverts... CHAPTER XII: Street and Parking Lot Drainage... CHAPTER XIV. DETENTION/RETENTION BASINS... 14.5 Stormwater-Infiltration Systems",
-      "page_or_section": "Table of Contents"
+      "excerpt": "CHAPTER XII. STREET AND PARKING LOT DRAINAGE ... CHAPTER XIV. DETENTION/RETENTION BASINS 14.1 Purpose ... 14.5 Stormwater-Infiltration Systems",
+      "page_or_section": "PDF p. 10-15 (Table of Contents); stormwater harvesting Design Policy #10, PDF p. 5 (Oct 24, 1997 letter); dry well definition PDF p. 25"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -176,11 +170,6 @@
       "page_or_section": "II. Report Formats, 2.3.1.6 (tucson-az-c0124)"
     },
     {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "DETENTION BASIN is a type of flood-control system which employs a reservoir as a means of delaying the downstream progress of floodwaters in a controlled manner.",
-      "page_or_section": "Glossary (tucson-az-c0090)"
-    },
-    {
       "field": "design_parameters.practice_mentions.infiltration_trench",
       "excerpt": "Detention/retention systems which utilize a method of subsurface disposal (i.e., dry wells, engineered basin floors, trenches, etc.)",
       "page_or_section": "XIV. 14.5 Stormwater-Infiltration Systems (tucson-az-c0287)"
@@ -216,7 +205,6 @@
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
-      "extended_detention",
       "infiltration_basin",
       "infiltration_trench",
       "swale"
@@ -247,7 +235,8 @@
       {
         "years": 2,
         "purposes": [
-          "flood"
+          "peak_control",
+          "conveyance"
         ],
         "quote": "The preceding evaluation procedure for the selection of 100-year basin factors should always be employed before classifying any channel within the City of Tucson as \"underfit.\" 4.4 Calculating Times of Concentration for Frequent Floods This procedure should only be applied to \"small watersheds,\" whi",
         "page": 90
@@ -264,7 +253,8 @@
         "years": 10,
         "purposes": [
           "flood",
-          "conveyance"
+          "conveyance",
+          "peak_control"
         ],
         "quote": "On arterial streets or multi-Ianed roadways, at least one travel lane in each direction shall be free from flooding during a 10-year flood.",
         "page": 49
@@ -289,7 +279,8 @@
         "years": 100,
         "purposes": [
           "flood",
-          "conveyance"
+          "conveyance",
+          "peak_control"
         ],
         "quote": "In addition, the elevation of the building pad must not be lower than the 100-year water-surface elevation.",
         "page": 166

@@ -12,6 +12,8 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
+      10,
+      25,
       100
     ],
     "water_quality_volume_method": "Water quality “first flush”: treat runoff from 1 inch of rain over the project site (≈90th percentile / first flush), achieving ≥80% TSS reduction or equivalent discharge concentration. Channel protection: match pre-development runoff volume and rate for storms up to the 2-year, 24-hour event (or detain 2-year, 24-hour for 24 hours). Flood control for 100-year as applicable by sewershed.",
@@ -23,10 +25,19 @@
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Infiltration BMPs",
-      "Detention / retention for channel protection",
-      "Structural BMPs (Green Book / Red Book specs)",
-      "Water quality treatment BMPs"
+      "Non-structural BMPs (minimal disturbance, protect natural flow pathways / sensitive areas, native revegetation, stormwater disconnect)",
+      "Detention basins (dry, wet, extended/wetland)",
+      "Retention basins",
+      "Infiltration practices",
+      "Bioretention / rain garden",
+      "Bioswale / water quality swale / vegetated swale",
+      "Constructed filter / planter box",
+      "Pervious pavement",
+      "Capture reuse",
+      "Vegetated roof",
+      "Water quality device",
+      "Vegetated filter strip",
+      "Sediment forebay / spill containment cell"
     ]
   },
   "evidence": [
@@ -52,8 +63,8 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "This storm is approximately equivalent to 1 inch of rain (1.00 inch for Michigan Climatic Zone 8 per DEQ memo",
-      "page_or_section": "Part 3, II. STANDARDS A. Water Quality, page 21"
+      "excerpt": "Capture and treatment of the runoff from the 90% annual nonexceedance storm is required for the project site. This storm is approximately equivalent to 1 inch of rain (1.00 inch for Michigan Climatic Zone 8 per DEQ memo",
+      "page_or_section": "PDF p. 21"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -63,12 +74,12 @@
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Extended detention is defined as holding the stormwater runoff volume and releasing it gradually over a period of 24 hours with a drawdown time no greater than 72 hours.",
-      "page_or_section": "Part 3, II. STANDARDS A. Water Quality, page 21"
+      "page_or_section": "PDF p. 21"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Extended Detention of the 2-year, 24-hour storm for a period of 24 hours resulting in a drawdown time no greater than 72 hours.",
-      "page_or_section": "Table 1 / Part 3 Channel Protection, page 20"
+      "page_or_section": "PDF p. 20 (Table 1, Channel Protection); repeated PDF p. 22"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -82,13 +93,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "(4) Flood storage must be between the 2-year flood elevation and the 100-year flood elevation.",
-      "page_or_section": "PDF p. 68 · found by QA search"
+      "excerpt": "Retain onsite the increase between the pre-development and post-development runoff volume and rate for all storms up to and including the 2-year, 24-hour rainfall event",
+      "page_or_section": "PDF p. 20 (printed 13), Table 1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Collection and Conveyance: Design storm sewers open channels and swales for the 10-year storm. Detention and Retention: Store runoff from the 25-year storm with a maximum release rate of 0.13 cfs/acre",
+      "page_or_section": "PDF p. 20 (printed 13), Table 1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Sites in sewersheds sensitive to flooding per Appendix 2, shall store runoff for the 100-year storm.",
+      "page_or_section": "PDF p. 20 (printed 13), Table 1"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Implement structural BMPs that control volume through infiltration.",
-      "page_or_section": "PDF p. 26 · found by QA search"
+      "excerpt": "Non-Structural BMPs Minimal Disturbance Area Protect Natural Flow Pathways X Protect Sensitive Areas Native Revegetation X Stormwater Disconnect ... Detention Basin (dry) X (49) Detention Basin (wet) X (80) Detention Basin (extended/wetland) X (72) Retention Basins X (89) Sediment Forebay (50) X Spill Containment Cell (50) X X",
+      "page_or_section": "PDF p. 29 (printed 22), Table 3 Stormwater BMP Matrix"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Structural BMPs – LID and Small Site Infiltration Practices X (89) Bioretention/Rain Garden* X (86) Bioswale* (86) X Constructed Filter X (86) X Planter Box* (59) Pervious Pavement* (84)",
+      "page_or_section": "PDF p. 29 (printed 22), Table 3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Capture Reuse X (*) X Vegetated Roof (*) X Water Quality Device (*) X X Water Quality Swale (86) X X Vegetated Swale (81/50) X Vegetated Filter Strip (81/50) X",
+      "page_or_section": "PDF p. 29 (printed 22), Table 3"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -186,6 +217,22 @@
         ],
         "quote": "The alternative approach shall consist of extended detention of the 2-year, 24-hour storm for a period of 24 hours resulting in a drawdown time no greater than 72 hours.",
         "page": 22
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

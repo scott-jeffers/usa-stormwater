@@ -11,7 +11,6 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2,
       10,
       25,
       100
@@ -72,17 +71,12 @@
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Generally, a 10- or 25-year return design storm is used to size storm drainage infrastructure and a 100-year return design storm is used to address upstream and downstream flooding",
-      "page_or_section": "Section 3.4 Flood Control, Page 3-4"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "P2 = 2-year, 24-hour rainfall (in) (refer to local jurisdiction for rainfall depths)",
-      "page_or_section": "Section 3.3, Equation 3-7, Page 3-3"
+      "page_or_section": "PDF p. 32 (printed 3-4)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "infiltrate, evapotranspire, and/or capture for reuse the post-construction runoff generated from the first 0.5 inches of rainfall from a 24-hour storm preceded by 48 hours of no measurable precipitation... remainder... remove 80 percent total suspended solids (TSS)",
-      "page_or_section": "Section 1.3.1, Pages 1-2 to 1-3"
+      "excerpt": "designed to infiltrate, evapotranspire, and/or capture for reuse the post- construction runoff generated from the first 0.5 inches of rainfall from a 24-hour storm preceded by 48 hours of no measurable precipitation. For projects that cannot meet 100% of the runoff reduction requirement, the remainder of the runoff from the first 0.5 inches of rainfall must be either: a. Treated onsite using post-construction storm water management control(s) expected to remove 80 percent total suspended solids (TSS)",
+      "page_or_section": "PDF p. 15 (printed 1-2/1-3); RRV equation with Rv = 0.05 + 0.9(I) at PDF p. 29 (printed 3-1)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -91,8 +85,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "This procedure relies on the volume of runoff computed using Equation 3-1 and uses an adaptation of the NRCS TR-55 Graphical Peak Discharge Method",
-      "page_or_section": "Section 3.3, Page 3-2"
+      "excerpt": "This procedure relies on the volume of runoff computed using Equation 3-1 and uses an adaptation of the NRCS TR-55 Graphical Peak Discharge Method (7). ... Determine the NRCS Runoff Curve Number (CN) using Equation 3-3, which is derived from the CN method described in Chapter 2 of TR-55",
+      "page_or_section": "PDF p. 30 (printed 3-2)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -101,33 +95,33 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Infiltration Basin ... Bioretention ... Permeable Pavement Systems ... Dispersion ... Biofiltration Swale ... Extended Detention Basin ... Wet Detention Basin ... Proprietary Treatment Devices",
-      "page_or_section": "Contents, Chapter 5"
+      "excerpt": "This chapter includes the following BMPs: Section 5.2 – Infiltration Basin Section 5.3 – Bioretention Section 5.4 – Permeable Pavement Systems Section 5.5 – Dispersion Section 5.6 – Biofiltration Swale Section 5.7 – Extended Detention Basin Section 5.8 – Wet Detention Basin Section 5.9 – Proprietary Treatment Devices",
+      "page_or_section": "PDF p. 47 (Chapter 5 intro); also Contents PDF p. 7"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The recommended maximum drawdown time for the design volume is 72 hours.",
-      "page_or_section": "5.2 Infiltration Basin, page 50"
+      "excerpt": "The recommended maximum drawdown time for the design volume is 72 hours. Storage in excess of 72 hours may result in both water quality and mosquito breeding issues.",
+      "page_or_section": "PDF p. 50 (printed 5.2-2)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "A minimum vertical distance of 3 feet is recommended between the bottom of the infiltration basin and the seasonal high water table or bedrock layer",
-      "page_or_section": "5.2 Infiltration Basin, page 51"
+      "excerpt": "A minimum vertical distance of 3 feet is recommended between the bottom of the infiltration basin and the seasonal high water table or bedrock layer (16).",
+      "page_or_section": "PDF p. 51 (printed 5.2-3)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "Soil media is typically composed of a mixture of sand and organic matter, and ranges in depth from 18 to 36 inches.",
-      "page_or_section": "5.3 Bioretention, page 68"
+      "page_or_section": "PDF p. 68 (Section 5.3 Bioretention)"
     },
     {
       "field": "design_parameters.permeable_pavement_storage_depth_inches",
-      "excerpt": "A minimum depth of 6 inches is recommended; however, the depth of this layer will vary depending on the expected traffic loading",
-      "page_or_section": "5.4 Permeable Pavement Systems – Open-Graded Subbase Reservoir, page 83"
+      "excerpt": "A minimum depth of 6 inches is recommended; however, the depth of this layer will vary depending on the expected traffic loading, infiltration rate of the underlying soils, and the design volume.",
+      "page_or_section": "PDF p. 83 (Section 5.4, open-graded subbase)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "An EDB has a minimum 48-hour drain time for the RTV, facilitating the removal of TSS",
-      "page_or_section": "5.7 Extended Detention Basin, page 116"
+      "excerpt": "An EDB has a minimum 48-hour drain time for the RTV, facilitating the removal of TSS (44).",
+      "page_or_section": "PDF p. 116 (printed 5.7-2)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -212,17 +206,9 @@
     },
     "design_storms": [
       {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
-          "other"
+          "conveyance"
         ],
         "quote": null,
         "page": null

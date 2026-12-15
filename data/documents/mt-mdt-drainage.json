@@ -19,11 +19,11 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
+      "Stochastic peak flow methods at gaged sites",
+      "USGS regression equations",
       "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)",
       "TR-20",
-      "HEC-HMS",
-      "USGS regression equations"
+      "HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS",
@@ -39,8 +39,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "ydrologic method for the site (e.g. the rational method is intended for small urban basins). Hydrology 9-5 Hydraulics Manual Jul",
-      "page_or_section": null
+      "excerpt": "9.5.1 Stochastic Peak Flow Methods at Gaged Sites The presence of a peak flow gage at or near a site is always a consideration when selecting design flows",
+      "page_or_section": "PDF p. 16"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "If the basin’s variables are within the allowable ranges for the most recently published USGS regression equations, use the equations as one of the three applicable methods for comparison in the hydrologic analysis. ... The Rational Method provides peak runoff rates for small urban and rural watersheds of less than 200 acres.",
+      "page_or_section": "PDF p. 5; PDF p. 21"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "WIN TR-55, despite its name, currently executes TR-20 methodology and is acceptable for MDT hydrologic calculations. Additionally, TR-20 methodology can be executed by many modern hydrologic programs, such as Autodesk Storm and Sanitary Analysis or HEC-HMS.",
+      "page_or_section": "PDF p. 22"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",

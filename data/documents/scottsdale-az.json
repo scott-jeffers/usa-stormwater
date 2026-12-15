@@ -18,10 +18,8 @@
     ],
     "water_quality_volume_method": "First Flush Volume V = CPA with P = 0.5 inches (converted to feet); retention of first flush encouraged if storage evacuated within 36 hours (Section 4-1.201). Broader stormwater storage requirements also referenced to SRC Chapter 37. Stormwater storage facilities designed primarily as detention facilities.",
     "peak_flow_calculation_method": [
-      "Grading & Drainage Chapter 4 standards",
-      "100-year storm flooding / channel capacity criteria",
-      "Street drainage design storm table (10-/25/50-/100-year)",
-      "Detention / stormwater storage basin design"
+      "Rational Method (< 160 acres)",
+      "HEC-1 rainfall-runoff model (> 160 acres)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -69,28 +67,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "10-YEAR 25/50-YEAR 100-YEAR",
-      "page_or_section": "Street drainage"
+      "excerpt": "HYDRAULIC DESIGN CRITERIA DRAINAGE FEATURE PEAK FREQUENCIES 10-YEAR 25/50-YEAR 100-YEAR Street with Curb & Gutter Contain runoff within street curbs.",
+      "page_or_section": "PDF p. 193 (printed 193)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "P = the required precipitation depth of 0.5 inches, converted to feet",
-      "page_or_section": "First Flush Volume"
+      "excerpt": "The first flush volume shall be calculated using the following formula: V = CPA, where: ... P = the required precipitation depth of 0.5 inches, converted to feet",
+      "page_or_section": "PDF p. 186 (printed 186)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Stormwater storage facilities shall be designed primarily as detention facilities",
-      "page_or_section": "4-1.201"
+      "excerpt": "Methods for Estimating Peak Discharge There are two methods to determine peak discharge: The Rational Method (generally used for watersheds less than 160 acres that are regularly shaped and uniformly contoured).",
+      "page_or_section": "PDF p. 201"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "A rainfall runoff model using the USACE's HEC 1 Flood Hydrograph Package (generally used for watersheds that are larger than 160 acres, irregular in shape and contour, or if routing of flows is necessary).",
+      "page_or_section": "PDF p. 202"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "P = the required precipitation depth of 0.5 inches, converted to feet",
-      "page_or_section": "GRADING & DRAINAGE 4-1.201, page 186"
+      "excerpt": "V = CPA, where: ... P = the required precipitation depth of 0.5 inches, converted to feet",
+      "page_or_section": "PDF p. 186 (printed 186)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "positive outflow pipe that can drain the facility within 36 hours",
-      "page_or_section": "STORMWATER STORAGE 4-1.201 Rating 1, page 184"
+      "excerpt": "Rating 1 – Detention Basins The stormwater storage facility shall be designed as a detention basin with a positive outflow pipe that can drain the facility within 36 hours.",
+      "page_or_section": "PDF p. 184 (printed 184)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",

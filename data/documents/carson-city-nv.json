@@ -13,6 +13,7 @@
     "design_storm_return_periods_years": [
       2,
       10,
+      25,
       100
     ],
     "water_quality_volume_method": "LID required for new development/redevelopment. Flow-based post-construction controls sized for the 2-year runoff event from the connected drainage area. Volume-based controls capture/treat 90% of annual runoff volume. WQV = [(P)(RV)(A)]/12 with P = 1.5 in west of Carson Street and 0.5 in east of Carson Street. Detention attenuates post-development 10-year (Q10) peaks to predevelopment; volume credit for WQ features 1:1. Minor/major conveyance: 10-year / 100-year 24-hour; arterials/collectors checked for 100-year.",
@@ -28,6 +29,16 @@
       "Volume-based water quality controls",
       "Detention basins",
       "Infiltration trenches / basins",
+      "Wet ponds",
+      "Extended detention basin",
+      "Stormwater treatment wetlands",
+      "Vegetated swales / filter strips",
+      "Sand filters",
+      "Oil and water separators",
+      "Pervious pavements",
+      "Dispersion (downspout / concentrated flow / sheet flow)",
+      "Manufactured / media filters, catch basin inserts, wet vaults",
+      "Source controls (SC-1 to SC-10)",
       "Storm drain / channel conveyance"
     ]
   },
@@ -39,13 +50,23 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "WQV = [(P)(RV)(A)]/12 ... P, use 1.5 inches for areas west of Carson Street and 0.5 inches for areas east",
-      "page_or_section": "Technical Criteria / WQV"
+      "excerpt": "Volume based post- construction water quality controls shall be designed to provide adequate storage to capture and treat 90 percent of the average annual stormwater runoff events.",
+      "page_or_section": "PDF p. 10 (printed 2), 1.5; WQV formula PDF p. 15 (printed 7), 2.1.1.3; Q10 detention PDF p. 12 (printed 4)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "minor storm event (10-year) and a major storm event (100-year)",
-      "page_or_section": "Design Storm Events"
+      "excerpt": "Drainage facilities shall be designed to convey the runoff from the 24-hour duration storm with a recurrence interval for a minor storm event (10-year) and a major storm event (100-year). Water quality facilities will be designed to treat either the peak flow rate produced by the 2-year storm event if the treatment facility is flow-based",
+      "page_or_section": "PDF p. 14 (printed 6)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Table 1 – Design Storm Events for Crossings Design Storm Criteria Design Storm Event (see Notes) 1. Local Streets 25-year return period, 24-hour duration 2. Arterial and Collector Streets 100-year return period, 24-hour duration",
+      "page_or_section": "PDF p. 16 (printed 8)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Onsite detention storage shall be sized to detain sufficient runoff to limit post-development flows from a 10-year storm (Q10) to the flows under the predevelopment condition.",
+      "page_or_section": "PDF p. 12 (printed 4)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -69,23 +90,43 @@
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Infiltration basins require a minimum soil infiltration rate of 0.5 inches/hour",
-      "page_or_section": "TC-2 limitations, pages 90-93"
+      "excerpt": "Infiltration basins require a minimum soil infiltration rate of 0.5 inches/hour, not appropriate at sites with Hydrologic Soil Types C and D.",
+      "page_or_section": "PDF p. 93 (printed 85) and PDF p. 100 (printed 92)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Outlet designed to discharge the capture volume over a period of 48 hours",
-      "page_or_section": "Extended detention design and sizing guidelines, page 117"
+      "excerpt": "Outlet designed to discharge the capture volume over a period of 48 hours. No more than 50 percent of the water quality volume should drain from the facility within the first 24 hours.",
+      "page_or_section": "PDF p. 117 (printed 109)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Length to width ratio of at least 1.5:1 where feasible",
-      "page_or_section": "Extended detention design and sizing guidelines, page 117"
+      "excerpt": "Length to width ratio of at least 1.5:1 where feasible.",
+      "page_or_section": "PDF p. 117 (printed 109), TC-4 Extended Detention Basin"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Flow based post-construction water quality controls shall be designed to capture and treat the flow rate for the 2-year runoff event from the drainage area connected to the BMP.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Storm drainage improvements shall incorporate water quality, erosion control, BMPs, and LID measures in accordance with the Nevada “Handbook of Best Management Practices,” Title 18 Appendix, Division 13, this Manual, and accepted engineering practice.",
+      "page_or_section": "PDF p. 10 (printed 2)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "SC-10 Outdoor Processing Areas 64 SM-1 Pervious Pavements 66 SM-2 Alternative Building Materials 71 SD-3 Downspout Dispersion 74 SD-4 Concentrated Flow Dispersion 79 SD-5 Sheet Flow Dispersion 81 TC-1 Infiltration Trench 84 TC-2 Infiltration Basin 92 TC-3 Wet Ponds 98 TC-4 Extended Detention Basin 108 TC-5 Stormwater Treatment Wetlands 112 TC-6 Vegetated Swales 120 TC-7 Vegetated Filter Strip 126",
+      "page_or_section": "PDF p. 5 (printed iii), contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "TC-8 Sand Filtration Treatment Facilities 130 TC-9 Sand Filter Vault 137 TC-10 Linear Sand Filter 142 TC-11 Oil and Water Separators 144 MC-1 Media Filters 154 MC-2 Catch Basin Inserts 157 MC-3 Manufactured Storm Drain Structures 159 MC-4 Wet Vaults 163",
+      "page_or_section": "PDF p. 5 (printed iii), contents"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Onsite detention storage shall be sized to detain sufficient runoff to limit post-development flows from a 10-year storm (Q10) to the flows under the predevelopment condition.",
+      "page_or_section": "PDF p. 12 (printed 4)"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "Table 10 – Treatment Control BMPs ... TC - 1 Infiltration Trench TC - 2 Infiltration Basin ... TC - 3 Wet Pond TC - 4 Extended Detention Basin TC - 5 Constructed Wetland ... TC - 6 Vegetated Swale ... TC - 8 Sand Filter ... MC – 3 Manufactured Storm Drain Structures",
+      "page_or_section": "PDF p. 42 (printed 34)"
     }
   ],
   "extraction_quality": {
@@ -160,7 +201,7 @@
       {
         "years": 2,
         "purposes": [
-          "peak_control"
+          "water_quality"
         ],
         "quote": "The water quality flow rate (WQF) for flow-based stormwater treatment controls should be determined by using the following methods to estimate the peak discharge produced by the 2-year storm event in the drainage area of the BMP.",
         "page": 14
@@ -168,17 +209,24 @@
       {
         "years": 10,
         "purposes": [
+          "conveyance",
           "peak_control"
         ],
         "quote": "Onsite detention storage shall be sized to detain sufficient runoff to limit post-development flows from a 10-year storm (Q10) to the flows under the predevelopment condition.",
         "page": 12
       },
       {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
           "conveyance",
-          "peak_control",
-          "channel_protection",
           "flood"
         ],
         "quote": "There are conditions, however, when the storm drain system design shall be governed by the 100-year return period, 24-hour duration storm flows.",

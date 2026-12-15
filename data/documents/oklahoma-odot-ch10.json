@@ -14,15 +14,13 @@
     "design_storm_return_periods_years": [
       5,
       10,
-      50,
-      100
+      50
     ],
     "water_quality_volume_method": "No statewide water quality volume sizing in Chapter 10; OPDES-regulated systems may require urban BMPs per local ordinances and HEC-22 Chapter 10 guidance when directed by ODOT Environmental Programs Division.",
     "peak_flow_calculation_method": [
       "Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-22",
       "FHWA Hydraulic Toolbox"
     ],
     "approved_bmp_categories": [
@@ -60,28 +58,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Freeways and Arterials on grade 10-year ... Freeways and Arterials at sag 50-year ... Local Road - 2 lanes on grade 5-year ... The review flood frequency is typically the 100-year return period.",
-      "page_or_section": "Figure 10.5-A and Section 10.8.3, Pages 10.5-1 and 10.8-1"
+      "excerpt": "Freeways and Arterials on grade 10-year Shoulder/gutter Freeways and Arterials at sag 50-year Outside driving lane",
+      "page_or_section": "PDF p. 19 (printed 10.5-1), Figure 10.5-A"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Local Road - 2 lanes on grade 5-year* 1/2 driving lane",
+      "page_or_section": "PDF p. 19 (printed 10.5-1), Figure 10.5-A"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
       "excerpt": "ODOTs Environmental Programs Division will inform the designer if water quality practices are required, depending on local ordinances and regulations in specific project locations. HEC-22 (2), Chapter 10 provides an introduction to the types of BMPs that have been historically used to provide water quality benefits.",
-      "page_or_section": "Section 10.6.2, Page 10.6-1"
+      "page_or_section": "PDF p. 21-22 (printed 10.6-1 to 10.6-2), 10.6.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "The Rational Method is the most common method used for the design of storm drains when the peak-flow rate is desired. Its use should be limited to systems with drainage areas of 640 acres or less.",
-      "page_or_section": "Section 10.8.4, Page 10.8-1"
+      "page_or_section": "PDF p. 27 (printed 10.8-1), 10.8.4"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The hydraulic methodology in HEC-22 (2) for the hydraulic analysis and design of a storm drainage system has been adopted.",
-      "page_or_section": "Section 10.13.3, Page 10.13-3"
+      "excerpt": "HEC-22 (2) or the FHWA Hydraulic Toolbox (see Chapter 16 “Hydraulic Software”) may be used to analyze the flow in gutters and the interception capacity of all types of inlets on continuous grades and sags.",
+      "page_or_section": "PDF p. 44"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "The reduction of peak flows can be achieved by the storage of runoff in detention basins, storm drainage pipes, swales and channels and other detention storage facilities.",
-      "page_or_section": "Section 10.4.9, Page 10.4-4"
+      "page_or_section": "PDF p. 18 (printed 10.4-4), 10.4.9; urban BMPs PDF p. 21-22 (printed 10.6-1 to 10.6-2), 10.6.2"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -182,14 +185,6 @@
         ],
         "quote": "10.13.7 Sag Point As discussed in Section 10.5.1, the storm drain that drains a Interstate, freeway and arterial highway sag point should be sized to accommodate the runoff from a 50-year frequency rainfall.",
         "page": 68
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       }
     ]
   }

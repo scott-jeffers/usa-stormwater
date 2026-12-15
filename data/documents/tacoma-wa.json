@@ -19,9 +19,7 @@
     ],
     "water_quality_volume_method": "Minimum Requirement #6: Water Quality Treatment. Onsite stormwater management, flow control, and water quality treatment volumes/facilities per SWMM Minimum Requirements for new development and redevelopment.",
     "peak_flow_calculation_method": [
-      "Minimum Requirements for New Development and Redevelopment (Chapter 3)",
-      "Flow control and conveyance design (Volume 3)",
-      "Infiltration facilities and detention for flow control"
+      "Ecology approved continuous simulation model (15-minute timestep)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -75,7 +73,12 @@
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "An Ecology approved continuous simulation model, assuming a 15- minute timestep, shall identify the 2-year return frequency flowrate discharged by a detention facility that is designed to meet the flow duration standard.",
-      "page_or_section": "PDF p. 306 (printed 4-23), 2.2.2"
+      "page_or_section": "PDF p. 306 (printed 4-23)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Using an Ecology approved continuous simulation model (assuming a 15-minute timestep) for design, stormwater discharges shall match developed discharge durations to predeveloped discharge durations",
+      "page_or_section": "PDF p. 57"
     },
     {
       "field": "design_parameters.max_drawdown_hours",

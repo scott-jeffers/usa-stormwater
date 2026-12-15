@@ -13,8 +13,8 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Volume control storage = first 1 inch of runoff from the impervious area of the development (Vc = Ai/12; green roofs, porous pavement, non-compacted gravel, ballast and synthetic turf excluded); required when development impervious area >= 0.10 acre. Onsite retention-based practices first, then offsite retention-based; with a documented site constraint: reduce Vc 5% per 1% impervious reduction, or provide equivalent detention volume (combined/District-tributary sewers), or flow-through pretreatment of Vc (tributary to a waterway). Retention-based credit may apply toward detention. Detention release limited to existing runoff rate where lower than the gross allowable release rate, which is now watershed-specific (0.20-0.30 cfs/acre, Table 5.8) instead of a uniform 0.30 cfs/acre.",
     "peak_flow_calculation_method": [
-      "Existing vs proposed runoff comparison (no increase)",
-      "Site detention with allowable release rate",
+      "Rational Method",
+      "Event hydrograph methods (HEC-HMS NRCS runoff method; TR-20)",
       "Curve number method (CN tables in TGM)"
     ],
     "required_hydrologic_hydraulic_software": [],
@@ -57,13 +57,23 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "For these developments, the Rational Method (5.6.3) may be used to calculate the design runoff rate provided the time-of-concentration is less than 60-minutes.",
+      "page_or_section": "PDF p. 13"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The design runoff rate can be calculated using one of the following event hydrograph methods: HEC-HMS (NRCS runoff method); or TR-20.",
+      "page_or_section": "PDF p. 132 (printed 5-129)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "The composite runoff curve number must be calculated using the runoff curve numbers shown in Table 5.12. This table is a modified version of Table 2-2a from the NRCS TR-55 Manual.",
       "page_or_section": "PDF p. 129 (printed 5-126)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The net allowable release rate is the maximum allowable release rate from the control structure of a detention facility.",
-      "page_or_section": "PDF p. 56 (printed 5-53)"
+      "excerpt": "Typical flow-through practices include: • Vegetated filter strips • Bio-swales • Constructed wetlands • Storm structure inserts (sumps, hoods, trash racks) • Mechanical structures (e.g., oil/grit separators, pollutant removal devices)",
+      "page_or_section": "PDF p. 34 (printed 5-31), 5.3.6; retention-based practices PDF p. 35 (printed 5-32), 5.3.7"
     },
     {
       "field": "design_parameters.practice_mentions.swale",

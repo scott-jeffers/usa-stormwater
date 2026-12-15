@@ -3,20 +3,19 @@
     "jurisdiction_name": "New York",
     "jurisdiction_level": "state",
     "state_code": "NY",
-    "document_title": "NYSDOT Highway Design Manual Chapter 8",
-    "version_or_edition": null,
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
+    "document_title": "NYSDOT Highway Design Manual Chapter 8 Highway Drainage",
+    "version_or_edition": "Revision 104 (Limited Revision), April 24, 2026",
+    "adoption_or_effective_date": "2026-04-24",
+    "last_revised_date": "2026-04-24",
     "relationship_to_state_manual": "independent",
     "issuing_agency_category": "dot"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2,
+      10,
       25,
       50,
-      100,
-      500
+      100
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
@@ -24,23 +23,45 @@
       "NRCS / SCS Curve Number (TR-55)",
       "TR-20",
       "HEC-HMS",
-      "USGS regression equations"
+      "USGS regression equations",
+      "Historical data (USGS maximum known stages and discharges)"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-HMS"
+      "HEC-HMS",
+      "WMS",
+      "TR-55",
+      "StreamStats",
+      "HY-8",
+      "Storm & Sanitary",
+      "HydroCAD"
     ],
     "approved_bmp_categories": []
   },
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "lustrates the flood hazard area and the 100 year flood plain. HIGHWAY DRAINAGE 8-13 Exhibit 8-2 Flood Hazard Area From FEMA 480",
-      "page_or_section": null
+      "excerpt": "A design flood frequency of 10 or 25 years should be used in the design of driveway culverts and similar structures. 7. Use a 25-year frequency at the following locations where no overflow relief is available",
+      "page_or_section": "PDF p. 24 (printed 8-24), Exhibit 8-3 notes"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "As per 23CFR650A, and Table 1-1 of HDS 2, a 50-year frequency shall be used for stormwater design at the following locations where no overflow relief is available",
+      "page_or_section": "PDF p. 24 (printed 8-24), Exhibit 8-3 notes"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The check flow, used to assess the performance of the facility, should be the 100 year storm event.",
+      "page_or_section": "PDF p. 24 (printed 8-24), Exhibit 8-3 notes"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "f Runoff Coefficient (C) for Use in the Rational Method ........................................ 26 Exhibit 8-5 k Values for Var",
-      "page_or_section": null
+      "excerpt": "Recommended methods, which are briefly explained in sections A through D, include: 1. Rational Method. Computes a peak discharge. 2. Modified Soil Cover Complex Method (\"Urban Hydrology for Small Watersheds\", NRCS TR-55, is the basis for this method).",
+      "page_or_section": "PDF p. 23 (printed 8-23), 8.3.2.3"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "3. Regression Equations. Computes a peak discharge. 4. Historical Data.",
+      "page_or_section": "PDF p. 23 (printed 8-23), 8.3.2.3"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -69,23 +90,18 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The drainage software shown in Exhibit 8-36 should be used for highway drainage design and analysis.",
+      "page_or_section": "PDF p. 130 (printed 8-130), 8.11"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Culvert Design & Analysis WMS 2, TR-55 3, StreamStats5 HY-8 4 Storm Drainage Systems Storm & Sanitary, TR-55 Storm & Sanitary Ditch Design & Analysis Storm & Sanitary Storm & Sanitary Stormwater Management Design & Analysis (Ponds, etc.) WMS, HydroCAD HydroCAD",
+      "page_or_section": "PDF p. 130 (printed 8-130), Exhibit 8-36"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "HEC-HMS \"Hydrologic Modeling System\", Hydrologic Engineering Center, U.",
-      "page_or_section": "PDF p. 132 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Use a 25-year frequency at the following locations where no overflow relief is available: a. sag vertical curves connecting negative and positive grades. b. other locations such as underpasses, depressed roadways, etc.",
-      "page_or_section": "PDF p. 24 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "As per 23CFR650A, and Table 1-1 of HDS 2, a 50-year frequency shall be used for stormwater design at the following locations where no overflow relief is available: a. sag vertical curves connecting negative and positive grades. b. other locations such as underpasses, depressed roadways, etc.",
-      "page_or_section": "PDF p. 24 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "To construct a set of IDF curves for a given location, HEC-12 uses six data points from HYDRO-35: the 2-year 5, 15 and 60 minute rainfalls and the 100-year 5, 15 and 60 minute rainfalls. the 60 minute rainfall for each intermediate return period is calculated from these points, and then the rainfall intensities for other durations are calculated.",
-      "page_or_section": "PDF p. 26 · found by QA search"
+      "page_or_section": "PDF p. 132"
     }
   ],
   "extraction_quality": {
@@ -99,9 +115,9 @@
     ]
   },
   "source": {
-    "document_url": "https://www.dot.ny.gov/divisions/engineering/design/dqab/hdm/hdm-repository/chapt_08.pdf",
+    "document_url": "https://dot.ny.gov/document/chapter-8-highway-drainage",
     "landing_page_url": "https://www.dot.ny.gov/divisions/engineering/design/dqab/hdm/chapter-8",
-    "retrieved_at": "2026-08-11T17:59:10.600Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "ny-nysdot-drainage.pdf"
   },
   "design_parameters": {
@@ -150,9 +166,9 @@
     ],
     "design_storms": [
       {
-        "years": 2,
+        "years": 10,
         "purposes": [
-          "other"
+          "conveyance"
         ],
         "quote": null,
         "page": null
@@ -160,7 +176,7 @@
       {
         "years": 25,
         "purposes": [
-          "other"
+          "conveyance"
         ],
         "quote": null,
         "page": null
@@ -168,7 +184,7 @@
       {
         "years": 50,
         "purposes": [
-          "flood"
+          "conveyance"
         ],
         "quote": "As per 23CFR650A, and Table 1-1 of HDS 2, a 50-year frequency shall be used for stormwater design at the following locations where no overflow relief is available: a. sag vertical curves connecting negative and positive grades. b. other locations such as underpasses, depressed roadways, etc.",
         "page": 24
@@ -176,19 +192,10 @@
       {
         "years": 100,
         "purposes": [
-          "flood",
-          "peak_control"
+          "flood"
         ],
         "quote": "Note: 100-year requirements must be checked if the proposed highway is in an established regulatory floodway or floodplain.",
         "page": 24
-      },
-      {
-        "years": 500,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       }
     ]
   }

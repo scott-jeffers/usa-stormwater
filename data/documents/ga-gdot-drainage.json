@@ -29,7 +29,12 @@
       "USGS regression equations"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-HMS"
+      "TR-20 / WinTR-20",
+      "WinTR-55",
+      "HEC-HMS",
+      "WMS",
+      "HY-8",
+      "HEC-RAS"
     ],
     "approved_bmp_categories": []
   },
@@ -62,7 +67,17 @@
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "If a higher degree of accuracy is warranted, or if the watershed is large and complex, use computer programs such as NRCS Technical Release 20 (TR-20), the USACE Hydrologic Engineering Center Hydraulic Modeling Software (HEC-HMS), or AQUAVEO Watershed Modeling System (WMS).",
-      "page_or_section": "PDF p. 53 · found by QA search"
+      "page_or_section": "PDF p. 53 (printed 3-7)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Other publicly available options include NRCS’s WinTR-20 and WinTR-55, and USACE’s HEC-HMS.",
+      "page_or_section": "PDF p. 54"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Specific design software is not mandated by the Department; however, culvert analysis programs should use HY-8 as the basis of their analysis and design of culverts and energy dissipators. ... performing a backwater analysis using a HEC-RAS water surface profile computer model.",
+      "page_or_section": "PDF p. 122 (printed 7-18)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

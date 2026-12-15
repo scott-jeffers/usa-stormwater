@@ -13,16 +13,15 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       10,
-      50
+      50,
+      100
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [],
-    "approved_bmp_categories": [
-      "Detention Basin"
-    ]
+    "approved_bmp_categories": []
   },
   "evidence": [
     {
@@ -31,24 +30,19 @@
       "page_or_section": "PDF p. 13 (printed 7-13)"
     },
     {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Table 7-2. Storm Sewer Minimum Design Criteria AEP (ARI) Roadway Classification Design Storm Harmful Interference MDOT: Interstate, Freeways (Urban/Rural) 10% (10-year) 1% (100-year) MDOT: Depressed Interstate, Freeway or Discharge to MDOT Pump Station 2% (50-year) 1% (100-year)",
+      "page_or_section": "PDF p. 14 (printed 7-14)"
+    },
+    {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "Design pavement drainage using the Rational Method (refer to Chapter 3, Hydrology).",
-      "page_or_section": "PDF p. 12 (printed 7-12)"
+      "page_or_section": "PDF p. 12 (printed 7-12), Sec. 7.3.2"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "It is preferable to slope median areas and inside shoulders to a center swale to prevent drainage from the median area from running across the pavement.",
-      "page_or_section": "7.4.3.2 Roadside and Median Channels, page 15"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Shallow swale sections at the edge of the roadway pavement or shoulder offer advantages over curbed sections where curbs are not needed for traffic control.",
-      "page_or_section": "7.4.3.5 Curb and Gutter, page 16"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Peak flows can be reduced by storing runoff in basins, oversized storm sewer pipes, swales with outlet control devices, or other storage facilities.",
-      "page_or_section": "PDF p. 15 (printed 7-15)"
+      "excerpt": "Shallow swale sections at the edge of the roadway pavement or shoulder offer advantages over curbed sections",
+      "page_or_section": "PDF p. 18 (printed 7-18)"
     }
   ],
   "extraction_quality": {
@@ -125,6 +119,14 @@
         ],
         "quote": "7.4.2 Depressed Roadways The method for designing storm sewers for depressed roadways is the same as for a roadway with enclosed drainage, except that runoff shall be computed using a 2 percent chance (50-year) frequency and the hydraulic grade line must be a minimum of 1 foot below the gutter grade",
         "page": 14
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": null,
+        "page": null
       }
     ]
   }

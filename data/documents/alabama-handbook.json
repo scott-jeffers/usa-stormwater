@@ -21,7 +21,6 @@
     "water_quality_volume_method": "First-flush capture: the first 1 inch of runoff carries 90% of the pollution load from a storm (USGS, 1984); detention storage volume can be tied to a first flush capture of the initial 0.1 to 1 inch of runoff, with basin drawdown times of 30–40 hours for pollutant removal.",
     "peak_flow_calculation_method": [
       "NRCS runoff curve number (RCN) method",
-      "Rational method",
       "TR-55, Urban Hydrology for Small Watersheds"
     ],
     "required_hydrologic_hydraulic_software": [
@@ -88,7 +87,7 @@
     {
       "field": "design_criteria.water_quality_volume_method",
       "excerpt": "It is believed that basin drawdown times between 30-40 hours will result in significant pollutant removal. The required storage volume of detention facilities can be tied to a first flush capture (i.e., the initial 0.1” to 1” of runoff).",
-      "page_or_section": "PDF p. 25 (printed 12); first-1-inch sentence at PDF p. 22 (printed 9)"
+      "page_or_section": "PDF p. 25 (printed 12); first-1-inch/90% sentence PDF p. 22 (printed 9)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -98,17 +97,12 @@
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "The peak rate of runoff should be determined using the Natural Resources Conservation Service runoff curve number (RCN) method or other equivalent methods.",
-      "page_or_section": "PDF p. 194 (printed 181), Diversion"
+      "page_or_section": "PDF p. 194 (printed 181)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Rational method - A means of computing storm drainage flow rates, Q, by use of the formula",
-      "page_or_section": "Glossary"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "TR-55, Urban Hydrology for Small Watersheds",
-      "page_or_section": "References"
+      "excerpt": "Some accepted methods are: ... Natural Resources Conservation Service, formerly Soil Conservation Service, Technical Release 55, Urban Hydrology for Small Watersheds.",
+      "page_or_section": "PDF p. 199 (printed 186)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
@@ -133,12 +127,12 @@
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "A distance of 2 feet between the bottom of the bioretention basin and the seasonal high-water table is recommended.",
-      "page_or_section": "PDF p. 311 (printed 298), Bioretention Area Design Criteria"
+      "page_or_section": "PDF p. 311 (printed 298)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "The planting soil layer should have a minimum depth of 2 feet.",
-      "page_or_section": "PDF p. 312 (printed 299), Bioretention Area Facility Specifications"
+      "page_or_section": "PDF p. 312 (printed 299)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
@@ -153,7 +147,7 @@
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
       "excerpt": "In-situ soils should have an infiltration rate greater than 1” per hour for a no- underdrain bioretention area design.",
-      "page_or_section": "PDF p. 311 (printed 298), Bioretention Area Design Criteria"
+      "page_or_section": "PDF p. 311 (printed 298)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",

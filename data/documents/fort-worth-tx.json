@@ -17,10 +17,11 @@
     ],
     "water_quality_volume_method": "Water Quality Protection Volume (WQV) Option 2: treat TSS for runoff from rainfalls up to 1.5 inches (85th percentile storm). Note: water quality protection is not currently required by the City but may be required by TRWD or other agencies. Manual incorporates NCTCOG iSWM Technical Manuals by reference.",
     "peak_flow_calculation_method": [
-      "Streambank Protection: on-site controlled release of 1-year, 24-hour storm over 24 hours (SPV) or downstream mitigation options",
-      "Flood Mitigation: detention to completely mitigate increase in peak discharge; Adverse Impact Assessment / Zone of Influence",
-      "Regulatory design storm: 1% annual chance (100-year) on ultimate development",
-      "NCTCOG iSWM Technical Manual hydrologic methods by reference"
+      "Rational Method",
+      "Modified Rational Method",
+      "SCS Unit Hydrograph Method",
+      "Snyder's Unit Hydrograph Method",
+      "USGS & TXDOT regression equations"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -63,23 +64,23 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "No increase greater than 0.1 feet in 1-, 5-, and 100-year flood elevations",
-      "page_or_section": "Flood criteria"
+      "excerpt": "No increase greater than 0.1 feet in 1-, 5-, and 100-year flood elevations over existing roadways.",
+      "page_or_section": "PDF p. 38, Table 3.1; design storms PDF p. 40, Table 3.3"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Treat the Water Quality Protection Volume (WQV) by reducing total suspended solids from the Development site for runoff resulting from rainfalls of up to 1.5 inches (85th percentile storm)",
-      "page_or_section": "Design Options / Water Quality"
+      "excerpt": "Water Quality Protection (Not currently required by the City) Please note, water quality protection may be required by TRWD or other agencies. ... Option 2: Treat the Water Quality Protection Volume (WQV) by reducing total suspended solids from the Development site for runoff resulting from rainfalls of up to 1.5 inches (85th percentile storm)",
+      "page_or_section": "PDF p. 39, Table 3.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Provide on-site controlled release of the 1- year, 24-hour storm event over a period of 24 hours (Streambank Protection Volume, SPV)",
-      "page_or_section": "Streambank Protection Option 3"
+      "excerpt": "the following methods are authorized by the City to be used to support hydrologic site analysis for the design methods and procedures included in this manual subject to the limitations on their use included in this Manual: Rational and Modified Rational Method SCS Unit Hydrograph Method Snyder’s Unit Hydrograph Method USGS & TXDOT Regression Equations",
+      "page_or_section": "PDF p. 42, Section 3.4.1"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "The Water Quality Protection Volume (WQv) is the runoff from the first 1.5 inches of rainfall.",
-      "page_or_section": "3.5.3.1 Water Quality Protection Volume, page 49"
+      "page_or_section": "PDF p. 49 (printed 49)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -89,12 +90,27 @@
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
       "excerpt": "Infiltration Trenches Infiltration rate > 0.5 inch/hr",
-      "page_or_section": "Table 3.29 Soils, pages 118-119"
+      "page_or_section": "PDF p. 118 (printed 118)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "The release rate for both the WQv and SPv shall discharge the ED volume in a period of 24 hours or longer.",
       "page_or_section": "3.8.3.3 Outlet Structures, page 99"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Underground detention is detention storage located in underground tanks or vaults designed to provide water quantity control through temporary storage of stormwater runoff.",
+      "page_or_section": "PDF p. 105 (printed 105)"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "“Water Quality” 1 Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency",
+      "page_or_section": "PDF p. 40 (printed 40), Table 3.3 Storm Events"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "• Bioretention • Enhanced swales (dry, wet, wetland) • Alum treatment • Detention • Filter strips • Sand filters, filter boxes, etc. • Infiltration wells and trenches • Ponds • Porous surfaces • Proprietary systems • Green roofs • Rainwater harvesting • Wetlands",
+      "page_or_section": "PDF p. 49 (printed 49)"
     }
   ],
   "extraction_quality": {

@@ -11,6 +11,10 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      5,
+      10,
+      15,
+      25,
       100
     ],
     "water_quality_volume_method": "C.3 stormwater quality measures referenced; primary document is drainage/hydraulics standards. Peak reduction into City system limited (up to 25%).",
@@ -50,7 +54,7 @@
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "The facility shall be designed such that the water surface returns to its original elevation within 48 hours, after the cessation of a 100-year, 24-hour rainstorm over the contributory watershed.",
-      "page_or_section": "3.5 Retention Facilities, page 8"
+      "page_or_section": "PDF p. 8"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
@@ -64,8 +68,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Be certain that the detention basin returns to the starting elevation within 24 hours of the end of the 100-year storm event.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "Size the discharge outlet using the 15-year baseline flow in a manner that at least two feet of freeboard is provided from the water level in the detention facility to the crest of the overflow spillway. Design an overflow spillway to pass the 100-year baseline flow",
+      "page_or_section": "PDF p. 10 (printed 7)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "5-year recurrence interval for peak discharge with starting water elevation at the 100-year tide levels in the bay*. 25-year recurrence interval for peak discharge with the Mean Higher High water (MHHW) elevation in the bay*.",
+      "page_or_section": "PDF p. 10 (printed 7)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For drainage areas outside the FEMA study zone, the design storm frequencies shall be 10-year for Secondary Facilities and 25-year for Primary Facilities.",
+      "page_or_section": "PDF p. 10 (printed 7)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -144,6 +158,39 @@
       "max_drawdown_hours": "max"
     },
     "design_storms": [
+      {
+        "years": 5,
+        "purposes": [
+          "flood"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 15,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance",
+          "flood"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 100,
         "purposes": [

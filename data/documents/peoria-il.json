@@ -16,7 +16,7 @@
       25,
       100
     ],
-    "water_quality_volume_method": "Volume control storage = first 1 inch of runoff from the impervious area of the development, captured and infiltrated by volume control practices (replaces 24-h detention of 100% of runoff from the 1-yr / 2-yr event)",
+    "water_quality_volume_method": "Volume control storage = first 1 inch of runoff from the impervious area of development, retained and/or infiltrated on site by volume control practices (required for projects disturbing more than 5,000 sq ft); storage in volume control practices may be credited against required site detention.",
     "peak_flow_calculation_method": [
       "Event hydrograph methods using NRCS runoff (software from NRCS, USACE or SWMM5) per City Hydrologic and Hydraulic Guidelines",
       "ISWS Bulletin 75 (2020) rainfall"
@@ -36,22 +36,32 @@
     {
       "field": "design_criteria.water_quality_volume_method",
       "excerpt": "Volume control storage means the first inch of runoff from the impervious area of development on the site.",
-      "page_or_section": "City Code Sec. 9.5-27 Definitions"
+      "page_or_section": "Ch. 9.5, Sec. 9.5-27 Definitions"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "At a minimum, volume control practices shall be installed for projects that have more than 5,000 square feet of disturbed area.",
+      "page_or_section": "Ch. 9.5, Sec. 9.5-29"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Section 9.5-29 (b)1 requires that volume control practices must be sized to retain and/or infiltrate the volume control storage. The volume control storage is equal to one (1) inch of runoff from the impervious surfaces of the development.",
+      "page_or_section": "Ch. 9.5, Sec. 9.5-303-4"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "Event hydrograph methods shall utilize Natural Resources Conservation Service (NRCS) runoff. Allowable software to generate event hydrographs must be from NRCS, US Army Corps of Engineers or Storm Water Management Model (SWMM5) engine methods.",
-      "page_or_section": "City Code Sec. 9.5-29(d)(1)"
+      "page_or_section": "Corpus p. 2 (Ch. 9.5 text), Sec. 9.5-29(d)(1); Bulletin 75 in H&H guidance in same text"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "volume control practices must incorporate an underdrain pipe that will allow the structure to be dewatered within 72 hours or less, if the structure becomes clogged.",
-      "page_or_section": "City Code Sec. 9.5-303-7"
+      "excerpt": "Where infiltration rates of the soil are less than 0.5 inches per hour, volume control practices must incorporate an underdrain pipe that will allow the structure to be dewatered within 72 hours or less, if the structure becomes clogged.",
+      "page_or_section": "Corpus p. 2 (Ch. 9.5 text), Sec. 9.5-303"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "In combined sewer areas, the seasonally-high groundwater table must be at a minimum of 3.5 feet below the bottom of the proposed volume control practice to allow for treatment of collected runoff prior to it entering the groundwater system (2 feet in separate sewer areas).",
-      "page_or_section": "City Code Sec. 9.5-303-3"
+      "page_or_section": "Corpus p. 2 (Ch. 9.5 text), Sec. 9.5-303"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
@@ -71,7 +81,7 @@
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "All stormwater controls shall be designed so that the peak discharge rate from the permitted area resulting from the 50 percent and four percent frequency storm events for the post-project condition do not exceed the corresponding storm event peak discharges for the pre-project condition",
-      "page_or_section": "City Code Sec. 9.5-29(b)(2)"
+      "page_or_section": "Corpus p. 2 (Ch. 9.5 text), Sec. 9.5-29(b)(2)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -81,7 +91,7 @@
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "Volume control storage means the first inch of runoff from the impervious area of development on the site.",
-      "page_or_section": "Peoria City Code corpus page 2, Sec. 9.5-27 Definitions"
+      "page_or_section": "Corpus p. 2 (Ch. 9.5 text), Sec. 9.5-27 Definitions"
     }
   ],
   "extraction_quality": {

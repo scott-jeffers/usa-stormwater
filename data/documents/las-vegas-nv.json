@@ -11,15 +11,14 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2,
       10,
       100
     ],
     "water_quality_volume_method": "Detention-basin water-quality capture volume by the WEF MOP 23 maximized detention volume with a 24-hour drain time and adjustment factor (Section 1207.1).",
     "peak_flow_calculation_method": [
-      "Minor storm: 10-year (§304.2)",
-      "Major storm: 100-year (§304.2)",
-      "Rainfall frequencies from 2-year through 100-year (§500)"
+      "Modified Rational Formula Method (A < 150 acres)",
+      "SCS TR-55 (A < 150 acres)",
+      "HEC-1 (SCS unit hydrograph or kinematic wave)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -52,8 +51,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "minor and major storm",
-      "page_or_section": "§304.2"
+      "excerpt": "CONTRIBUTING BASIN AREA COMPUTATION PROCEDURE A < 150 ACRES MODIFIED RATIONAL FORMULA METHOD, SCS TR-55, OR HEC-1 (SCS UNIT HYDROGRAPH OR KINEMATIC WAVE) A > 150 ACRES HEC-1 (SCS UNIT HYDROGRAPH OR KINEMATIC WAVE)",
+      "page_or_section": "PDF p. 52 (printed 316)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -72,8 +71,8 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The outflow structure should be sized to allow for complete drawdown of the water quality volume in 72 hours",
-      "page_or_section": "Section 1503.12.5 / page 575"
+      "excerpt": "The outflow structure should be sized to allow for complete drawdown of the water quality volume in 72 hours.",
+      "page_or_section": "PDF p. 575 (printed 1543)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -82,8 +81,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The water table should be at least 2 feet below the bottom of the trench",
-      "page_or_section": "Section 1503.13.5 / page 578"
+      "excerpt": "The water table should be at least 2 feet below the bottom of the trench.",
+      "page_or_section": "PDF p. 578 (printed 1546)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
@@ -92,8 +91,8 @@
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "Tributary Area (ac) Swale Slope ≤ 0.5 ≤ 1%",
-      "page_or_section": "Section 1503.4.5 Design Criteria / page 547"
+      "excerpt": "1503.4.5 Design Criteria Tributary Area (ac) Swale Slope Minimum Swale Length (ft) Size of Swale ≤ 0.5 ≤ 1% 30 ... 0.5 - 1.0 ≤ 1% 40",
+      "page_or_section": "PDF p. 547 (printed 1515), Section 1503.4.5 Landscape Swale"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -122,13 +121,13 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Therefore the 2-, 5-, 10-, 25-, 50-, and 100-year, 6-hour and 24-hour point precipitation values are read from Figures 501 through 512.",
-      "page_or_section": "PDF p. 94 · found by QA search"
+      "excerpt": "THE MINOR STORM EVENT SHALL HAVE A RECURRENCE INTERVAL OF 10 YEARS. THE MAJOR STORM EVENT SHALL HAVE A RECURRENCE INTERVAL OF 100 YEARS.",
+      "page_or_section": "PDF p. 52 (printed 316)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "The Regional Flood Control Facilities consist of channels, storm sewers, bridges, detention areas, and other facilities which carry runoff from on-site and off-site facilities to an ultimate outfall location.",
-      "page_or_section": "PDF p. 43 · found by QA search"
+      "page_or_section": "PDF p. 43 (printed 307), Section 303.4"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -209,17 +208,9 @@
     },
     "design_storms": [
       {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
-          "other"
+          "conveyance"
         ],
         "quote": null,
         "page": null

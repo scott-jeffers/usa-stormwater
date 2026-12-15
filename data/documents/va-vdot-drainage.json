@@ -12,6 +12,7 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
       2,
       10,
       100
@@ -42,13 +43,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "lated sediment removed about every 5 to 10 years or as necessary based upon a SWMF inspection. Chapter 11-11 of 158 11.4 Part V",
-      "page_or_section": null
+      "excerpt": "Unless otherwise specified, the prescribed design storms are the 1-year (yr), 2-yr, and 10-yr 24-hour storms using the site-specific rainfall precipitation frequency data recommended by the U.S. National Oceanic and Atmospheric Administration (NOAA) Atlas 14.",
+      "page_or_section": "PDF p. 8 (printed 11-4)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Control structure release rates are usually designed to approximate pre-developed peak runoff rates for the 2- and 10-yr design storms with an emergency spillway capable of handling the 100-yr peak discharge.",
+      "page_or_section": "PDF p. 122, Section 11.7.5"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "............. 11-80 11.5.7.1.1 Modified Rational Method, Simplified Triangular Hydrograph ................. 11-80 Routing ......",
-      "page_or_section": null
+      "excerpt": "The U.S. Department of Agriculture's Natural Resources Conservation Service (NRCS) synthetic 24-hour rainfall distribution and models, including, but not limited to NRCS Methods (including TR-55, TR-20, or EFH-2); hydrologic and hydraulic methods developed by the U.S. Army Corps of Engineers",
+      "page_or_section": "PDF p. 17 (printed 11-13)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -62,13 +68,13 @@
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "3:1 length-to-width ratio*; wedge shaped (wider at the outlet); permanent pool depth to 3' max, if possible",
-      "page_or_section": "Table 11-7 Summary of Design Criteria for Dry and Wet Basins / pages 116-117 (c0137)"
+      "excerpt": "3:1 length-to-width ratio*; wedge shaped (wider at the outlet); permanent pool depth to 3’ max, if possible",
+      "page_or_section": "PDF p. 116 (printed 11-112), Table 11-7 Summary of Design Criteria for Dry and Wet Basins"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Shape 3:1 length-to-width ratio; wedge shaped (wider at the outlet)",
-      "page_or_section": "Table 11-7 Summary of Design Criteria for Dry and Wet Basins / page 116 (c0137)"
+      "excerpt": "First, the basin shall be designed and graded so that the desirable length-to-width ratio is about 3:1 with a minimum ratio of 2:1.",
+      "page_or_section": "PDF p. 115 (printed 11-111), Section 11.6.5"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -97,18 +103,13 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Functional Goals of Stormwater BMPs Stormwater BMP Quality Stream Channel Erosion Quantity/ Flooding Vegetated filter strip +++ Grasses Swale (w/check dams) +++ + Constructed wetlands +++ + Extended detention ++ +++ + Extended detention enhanced +++ ++ + Bioretention +++ Retention basin +++ ++ +++ Sand filter +++ Infiltration +++ Infiltration Basin ++ + + Detention ++ +++ Manufactured BMPs (Water",
-      "page_or_section": "PDF p. 120 · found by QA search"
+      "excerpt": "The following BMPs are accepted by VDOT to effectively reduce pollutant loads and/or runoff volume: Â· Soil Amendments Â· Permeable Pavement Â· Grass Channel Â· Bioretention (and Bioretention Filter) Â· Infiltration ... Extended Detention Pond Â· Filtering Practice Â· Constructed Wetland Â· Wet Pond",
+      "page_or_section": "PDF pp. 15-16 (printed 11-11 to 11-12)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "· · · · · · · · · Dry Swale Wet Swale Sheet Flow to Vegetated Filter/Open Space Extended Detention Pond Filtering Practice Constructed Wetland Wet Pond Regenerative Stormwater Conveyance* Tree Planting 5) Manufactured Treatment Devices (MTDs) or proprietary BMPs accepted by DEQ may be utilized, when accepted by VDOT, in accordance with the design guidance and efficiencies approved by DEQ.",
       "page_or_section": "PDF p. 16 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "11.7.5 Release Rates Control structure release rates are usually designed to approximate pre-developed peak runoff rates for the 2- and 10-yr design storms with an emergency spillway capable of handling the 100-yr peak discharge.",
-      "page_or_section": "PDF p. 122 · found by QA search"
     },
     {
       "field": "design_parameters.wqv_basis",
@@ -140,7 +141,7 @@
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": 36,
     "ed_drain_time_hours": null,
-    "length_to_width_ratio": 3,
+    "length_to_width_ratio": 2,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
@@ -184,6 +185,14 @@
       "wqv_depth_inches": "design"
     },
     "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 2,
         "purposes": [

@@ -15,19 +15,16 @@
       10,
       100
     ],
-    "water_quality_volume_method": "Must meet SFWMD criteria for dry pre-treatment retention/detention plus District water quality and quantity requirements. Discharge limited by basin (e.g., inches of runoff per day per acre for SFWMD C-9 / C-11 basins). Structures protected against 100-year, 3-day storm; second-order drainage systems designed for 3-year rainfall (FDOT Zone 10).",
-    "peak_flow_calculation_method": [
-      "3-year design for second-order / internal drainage (FDOT Zone 10 IDF)",
-      "100-year, 3-day flood protection / stage criteria",
-      "Allowable discharge rates by SFWMD basin (C-9 / C-11)",
-      "Retention / detention with control structures"
-    ],
+    "water_quality_volume_method": "Meet SFWMD minimum stormwater quality requirements; commercial and industrial properties, roadway projects and projects over 60% impervious must also provide dry pretreatment equivalent to 1/2 inch over the total project area.",
+    "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Dry retention / detention",
       "Wet retention / detention",
       "Control structures / weirs",
-      "Swales and conveyance systems"
+      "Swales and conveyance systems",
+      "Exfiltration systems / trenches",
+      "Pollution retardant basins (PRBs) and baffles"
     ]
   },
   "evidence": [
@@ -58,23 +55,33 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "meet SFWMD criteria for dry, pre-treatment retention/detention",
-      "page_or_section": "Water Quality"
+      "excerpt": "All new development and redevelopment projects shall be required to meet the minimum requirements of SFWMD for stormwater quality. All commercial and industrial properties shall provide dry, pretreatment water quality equivalent to",
+      "page_or_section": "PDF p. 24 (printed 3-2), 3.3"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "inch of runoff per day per acre",
-      "page_or_section": "PDF p. 24"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "roadway projects and development/re-development projects with over 60% impervious area shall be required to provide",
+      "page_or_section": "PDF p. 25 (printed 3-3), 3.3"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "retention systems, detention systems",
-      "page_or_section": "Definitions / criteria"
+      "excerpt": "the requirements of SFWMD as it relates to wet and dry retention/detention areas. ... Discharge from detention areas shall be achieved through an appropriate discharge control structure.",
+      "page_or_section": "PDF p. 28 (printed 3-6), 3.7.3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Refer to Exhibit 28, Pollution Retardant Baffle Detail for additional information on PRBs and Baffles. ... All exfiltration trench systems shall be designed based on an actual field test that is performed on the specific site in question.",
+      "page_or_section": "PDF p. 31 (printed 3-9), 3.7.5-3.7.6"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The minimum longitudinal slope for roadways and roadway swales shall be 0.3% or 0.003 feet per foot.",
+      "page_or_section": "PDF p. 27 (printed 3-5), 3.7.1"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "The minimum longitudinal slope for roadways and roadway swales shall be 0.3% or 0.003 feet per foot.",
-      "page_or_section": "3.7.1 ROADWAY AND SWALE GRADING, page 27"
+      "excerpt": "3.7.1 ROADWAY AND SWALE GRADING The minimum longitudinal slope for roadways and roadway swales shall be 0.3% or 0.003 feet per foot.",
+      "page_or_section": "PDF p. 27"
     },
     {
       "field": "design_parameters.practice_mentions.swale",

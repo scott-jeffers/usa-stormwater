@@ -11,7 +11,10 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
       2,
+      15,
+      20,
       100
     ],
     "water_quality_volume_method": "WQv = (P)(Rv)(A)/12 with P = 1.25 in (90th percentile), Rv = 0.05 + 0.009(I); minimum 0.2 in per acre",
@@ -22,30 +25,30 @@
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
+      "Stormwater ponds / wetlands",
       "Bioretention",
       "Permeable pavement",
-      "Stormwater ponds / wetlands",
       "Infiltration BMPs",
-      "Filtering systems / sand filters",
       "Open channel systems",
-      "Green roof / rainwater harvesting (WQv reduction credits)"
+      "Green roof / rainwater harvesting (WQv reduction credits)",
+      "Proprietary practices"
     ]
   },
   "evidence": [
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "WQv = [(P)(Rv)(A)]/12 P = 1.25 inches of rainfall",
-      "page_or_section": "Laserfiche viewer p. 74 of 136 (printed 73), Section 2 'Water Quality Volume (WQv)'"
+      "excerpt": "A minimum WQv of 0.2 inches per acre shall be met at all sites where WQv is required.",
+      "page_or_section": "PDF p. 74 (printed 73), Sec. 4.060.02.2; Rv equation PDF p. 75 (printed 74)"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "MSD relies upon Chapters 3 and 4 of the Maryland Department of the Environment’s (MDE), April 2000, Stormwater Design Manual",
-      "page_or_section": "Site Design Guidance"
+      "excerpt": "METROPOLITAN ST. LOUIS SEWER DISTRICT RULES AND REGULATIONS AND ENGINEERING DESIGN REQUIREMENTS FOR SANITARY SEWER AND STORMWATER DRAINAGE FACILITIES",
+      "page_or_section": "PDF p. 1"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "In numerical terms, it is equivalent to 1.25 inches of rainfall multiplied by the volumetric runoff coefficient (Rv) and BMP tributary area.",
-      "page_or_section": "Laserfiche viewer p. 74 of 136 (printed 73), Section 2 'Water Quality Volume (WQv)'"
+      "page_or_section": "PDF p. 74 (printed 73), Sec. 4.060.02.2"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
@@ -59,8 +62,8 @@
     },
     {
       "field": "design_parameters.practice_mentions.green_roof",
-      "excerpt": "Green Roof",
-      "page_or_section": "page 14, Table 3 Alternative Surface Materials"
+      "excerpt": "evaporate, evapotranspire, or be reused, including: ... bioretention/raingardens ... permeable pavement ... amended soils ... rainwater harvesting systems ... green roofs",
+      "page_or_section": "PDF p. 84"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
@@ -69,29 +72,44 @@
     },
     {
       "field": "design_parameters.practice_mentions.manufactured_treatment",
-      "excerpt": "Hydrodynamic Separator Devices • MSD Approved Devices",
-      "page_or_section": "page 14, Table 3"
+      "excerpt": "BMP Group 1 stormwater ponds BMP Group 2 stormwater wetlands BMP Group 3 volume reduction practices BMP Group 4 open channel practices BMP Group 5 proprietary practices",
+      "page_or_section": "PDF p. 83"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "Micropool Extended-Detention (ED) Ponds ... Wet ED Ponds ... ED Shallow Wetland",
-      "page_or_section": "page 14, Table 3"
+      "excerpt": "Extended Detention for Water Quality Volume: The water quality requirements can be met by providing a 24-hour draw down of a portion of the water quality volume",
+      "page_or_section": "PDF p. 75"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The post-developed routed peak flow from the site may not exceed the existing routed peak flow for the 2-year and 100-year, 24-hour events",
-      "page_or_section": "Laserfiche viewer p. 74 (printed 73), sizing table, Flood Protection Volume"
+      "excerpt": "Cpv = 24 hour extended detention of post- developed one-year, 24 hour storm event Flood Protection Volume (Qp2 & Qp100) The post-developed routed peak flow from the site may not exceed the existing routed peak flow for the 2-year and 100-year, 24-hour events",
+      "page_or_section": "PDF p. 74 (printed 73), Sec. 4.060.02 summary table"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "A twenty (20) year rainfall frequency is to be used in the City of St. Louis and areas of St. Louis County where combined sewers are used. A fifteen (15) year rainfall frequency is to be used in areas of St. Louis County where storm sewers are separated from sanitary sewers.",
+      "page_or_section": "PDF p. 52 (printed 51)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Also, post-construction BMPs (such as filters, bioretention/rain gardens, dry swales, and infiltration areas) must be installed after contributing drainage areas are stabilized in order to prevent them from clogging with construction sediment.",
-      "page_or_section": "PDF p. 18 · found by QA search"
+      "excerpt": "The acceptable BMP designs are assigned into five general categories for stormwater quality control (WQv): BMP Group 1 stormwater ponds BMP Group 2 stormwater wetlands BMP Group 3 volume reduction practices BMP Group 4 open channel practices BMP Group 5 proprietary practices",
+      "page_or_section": "PDF p. 83 (printed 82), Sec. 4.060.05"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "including: • bioretention/raingardens • permeable pavement • amended soils • rainwater harvesting systems • green roofs • infiltration trench • infiltration basin",
+      "page_or_section": "PDF p. 84 (printed 83), BMP Group 3 Volume Reduction Practices"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The Water Quality Volume (denoted as the WQv) is the storage needed to capture and treat the runoff from 90% of the recorded daily rainfall events. In numerical terms, it is equivalent to 1.25 inches of rainfall multiplied by the volumetric runoff coefficient (Rv)",
+      "page_or_section": "PDF p. 74 (printed 73)"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Criteria from Phase II Site Design Guidance documenting MSD rules; prefer direct MSD Laserfiche design chapter when available. Source PDF removed 2026-11-18: the copy of MSD's Site Design Guidance hosted by the City of Rock Hill is gone. St. Louis uses MSD's Rules and Regulations and Engineering Design Requirements (February 2018); see the MSD landing page.",
+    "review_notes": "Checked Dec 2026 against MSD Rules and Regulations and Engineering Design Requirements effective January 1, 2027 (PDF from MSD Project Clear). In 2006 MSD adopted Chapters 3 and 5 of the 2000 Maryland Stormwater Design Manual for post-construction BMP design, adapted to local conditions through the MSD BMP toolbox (https://msdprojectclear.org/what-we-do/stormwater-management/bmp-toolbox/technology-matrix/). The 2027 rules name the Maryland Manual (Volumes I & II, October 2000) as a supplemental BMP design source (PDF p. 83) and do not use its flood protection criteria (PDF p. 79). BMP design values are checked against the MSD rules and, where the rules defer, the adopted Maryland Manual chapters.",
     "fields_not_found": []
   },
   "source": {
@@ -157,9 +175,34 @@
     },
     "design_storms": [
       {
+        "years": 1,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 2,
         "purposes": [
-          "other"
+          "peak_control",
+          "flood"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 15,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 20,
+        "purposes": [
+          "conveyance"
         ],
         "quote": null,
         "page": null
@@ -167,6 +210,7 @@
       {
         "years": 100,
         "purposes": [
+          "peak_control",
           "flood"
         ],
         "quote": "Floodway: the channel of a river or other watercourse and the adjacent land areas that must be reserved in order to discharge the 100-year flood without cumulatively increasing the water surface elevation. [See 44 CFR 59.1] Karst: areas where the dissolution of limestone or other soluble rocks has p",

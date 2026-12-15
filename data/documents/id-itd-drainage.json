@@ -20,9 +20,13 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Rational Method",
+      "USGS gaging station records",
+      "FEMA Flood Insurance Study discharges",
+      "StreamStats",
+      "USGS regression equations",
+      "Small Area Nomograph",
       "NRCS / SCS Curve Number (TR-55)",
-      "USGS regression equations"
+      "Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [
       "HY-8"
@@ -37,13 +41,23 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "10 square miles • NRCS TR-55 Method. • Rational Method. Is generally used for storm sewer design and is limited to small waters",
-      "page_or_section": null
+      "excerpt": "620.00 – HYDROLOGY METHODS The following hydrology methods are approved and listed in the order or reliability.",
+      "page_or_section": "PDF p. 3 (Section 620.00)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "If there is no gaging station nearby, determine if a FEMA Flood Insurance Study (FIS) has been prepared for the river reach of the project. ... If there is no gaging station or Flood Insurance Study available “StreamStats”, the USGS",
+      "page_or_section": "PDF p. 3 (Section 620.00)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Small Area Nomograph. Can be used for ungauged drainage basins of less than 10 square miles • NRCS TR-55 Method. • Rational Method. Is generally used for storm sewer design and is limited to small watersheds preferably no larger than 200 Acres.",
+      "page_or_section": "PDF p. 4 (Section 620.00)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Design Manual Hydraulics Section 600.00 640.00 – CULVERTS It is highly recommended the HY-8 computer program be used for culvert design.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "640.00 – CULVERTS It is highly recommended the HY-8 computer program be used for culvert design.",
+      "page_or_section": "PDF p. 10 (printed Page 10 of 44)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

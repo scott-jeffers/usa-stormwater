@@ -12,6 +12,7 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      10,
       25,
       50
     ],
@@ -27,7 +28,11 @@
       "HEC-RAS"
     ],
     "approved_bmp_categories": [
-      "Filter Strip"
+      "Swales",
+      "Filter Strip",
+      "Preformed scour holes (PSHs) and energy dissipators",
+      "Level spreaders and HSB",
+      "Other NCDOT BMP Toolbox BMPs"
     ]
   },
   "evidence": [
@@ -43,8 +48,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "the roadway shoulder of two feet for a 50-year impoundment level; • A means of draining the lake completely will be provided.",
-      "page_or_section": null
+      "excerpt": "Table 1. Design Frequency FREQUENCY (years) ... Major Arterials (e.g., Interstates, US, NC Routes) 50 * 10 50 10 Minor Arterials, Collectors, and Local Roads 25 10 25 10 Temporary / Detours 10",
+      "page_or_section": "PDF p. 108 (printed 7-4), Sec. 7.3 Table 1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -53,8 +58,8 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Filter Strip",
-      "page_or_section": null
+      "excerpt": "along with any applicable stormwater control measure tabs (swales, filter strip, PSHs and energy dissipators, level spreader and HSB, other toolbox BMPs, other non-toolbox BMPs).",
+      "page_or_section": "PDF p. 90"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
@@ -78,13 +83,8 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HEC-RAS can model many different culvert shapes.",
-      "page_or_section": "PDF p. 180 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For cross-drainage, design for the appropriate storm frequency for the functional classification of the highway facility (usually 25-year or 50-year) should be achieved.",
-      "page_or_section": "PDF p. 29 · found by QA search"
+      "excerpt": "HEC-RAS is the most commonly used and widely accepted hydraulic modeling software (USACE 2021), to perform this type of analysis, and is the preferred software for most NCDOT bridge hydraulic design applications.",
+      "page_or_section": "PDF p. 130 (bridges); PDF p. 180 (culverts)"
     }
   ],
   "extraction_quality": {
@@ -145,9 +145,17 @@
     ],
     "design_storms": [
       {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 25,
         "purposes": [
-          "other"
+          "conveyance"
         ],
         "quote": null,
         "page": null
@@ -155,7 +163,7 @@
       {
         "years": 50,
         "purposes": [
-          "flood"
+          "conveyance"
         ],
         "quote": "The spillway will be designed to provide a minimum freeboard at the roadway shoulder of two feet for a 50-year impoundment level;",
         "page": 28

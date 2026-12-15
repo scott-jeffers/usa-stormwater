@@ -13,10 +13,8 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Adopts the October 2012 MARC/KC-APWA Manual of Best Management Practices for Stormwater Quality by reference as the City design criteria; water-quality volume is sized per that manual.",
     "peak_flow_calculation_method": [
-      "KC-APWA Section 5600 as amended by Overland Park",
-      "Detention basin sizing / release rates (Section 5608 amendments)",
-      "Stormwater management studies per ES Policy 3-01",
-      "Stream corridor / conveyance rules (OPMC 15.10 / 18.365)"
+      "SCS Type II hydrograph method (watersheds < 160 acres)",
+      "HEC-HMS (watersheds ≥ 160 acres)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -49,18 +47,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Section 5600 - Storm Drainage Systems and Facilities ... adopted by reference",
-      "page_or_section": "B.1"
+      "excerpt": "Section 5602.2.A: Change the first sentence to “Watersheds less than 160 acres:” Section 5602.2.B: Add to the end of the first sentence, \"SCS Type II may be used for watersheds less than 160 acres. HEC-HMS shall be used to evaluate watersheds 160 acres and greater using storm distributions and precipitation estimates as directed by the City.\"",
+      "page_or_section": "PDF p. 18, amendment e (5602.2)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "WQv = P x Rv where P = 1.37 inches and Rv = 0.05 + 0.09(I)",
-      "page_or_section": "Page 67 / Appendix B.2.12 example (c0074)"
+      "page_or_section": "PDF p. 72 (printed Page 67)"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
       "excerpt": "Natural conveyance swales shall have an average minimum longitudinal slope of 2% measured from the beginning of the swale to the discharge point",
-      "page_or_section": "Section II.B.2.c.v, Page 10 (c0030)"
+      "page_or_section": "PDF p. 15 (printed Page 10), Section II.B.2.c.v"
     },
     {
       "field": "design_criteria.water_quality_volume_method",

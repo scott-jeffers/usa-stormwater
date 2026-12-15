@@ -11,21 +11,28 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2
+      2,
+      100
     ],
     "water_quality_volume_method": "Post-construction BMPs sized to meet Lincoln Drainage Criteria Manual Chapter 8 / Municipal Code Ch.28.03 post-construction water quality rainfall event (percentile-based depth). Guidance notes most surface pollutants are collected during the first one-half inch of runoff; BMPs (bioretention, native plantings, filters, etc.) selected via matrices for rate, volume, and water quality treatment. Not a substitute for street/stormwater design standards in the Drainage Criteria Manual.",
-    "peak_flow_calculation_method": [
-      "Lincoln Drainage Criteria Manual hydrology / detention",
-      "BMP selection for rate, volume, and water quality"
-    ],
+    "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Bioretention",
+      "Retention Pond",
+      "Extended detention / settling practices",
       "Native prairie / vegetation BMPs",
       "Filter strips / swales",
       "Permeable pavement / infiltration",
-      "Extended detention / settling practices",
-      "Other Chapter 8 Drainage Criteria Manual BMPs"
+      "Green Roof",
+      "Infiltration Planter",
+      "Rain Barrels and Cisterns",
+      "Rain Garden",
+      "Soil Conditioning",
+      "Underground BMPs",
+      "Urban Forest",
+      "Constructed Wetland",
+      "Hydrodynamic Separators"
     ]
   },
   "evidence": [
@@ -36,8 +43,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Most surface pollutants are collected during the first one-half",
-      "page_or_section": "BMP guidance narrative"
+      "excerpt": "Most surface pollutants are collected during the first one-half inch of rainfall in any \"storm event\".",
+      "page_or_section": "PDF p. 113 (Section 4.2 LID Practices)"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
@@ -47,7 +54,7 @@
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Water should remain on site for less than 48 hours to prevent mosquito breeding.",
-      "page_or_section": "3.1 Bioretention, page 22"
+      "page_or_section": "PDF p. 21 (printed 22)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -57,7 +64,7 @@
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "Allow 3 ft buffer between bed bottom and seasonal high groundwater table and 2 ft buffer for rock.",
-      "page_or_section": "3.7 Infiltration Basin, page 54"
+      "page_or_section": "PDF p. 53 (printed 54)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -71,13 +78,28 @@
     },
     {
       "field": "design_parameters.green_roof_slope_percent",
-      "excerpt": "The maximum slope for a green roof is about 25 percent.",
-      "page_or_section": "3.6 Green Roof, page 48"
+      "excerpt": "Flat roofs are easiest to design and install. The maximum slope for a green roof is about 25 percent.",
+      "page_or_section": "PDF p. 47 (printed 48), 3.6 Green Roof"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Design to hold/infiltrate volume difference in 2-yr storm.",
-      "page_or_section": "PDF p. 53 · found by QA search"
+      "page_or_section": "PDF p. 53"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Typically, storm volumes ranging from the 2- to the 100-year events are required.",
+      "page_or_section": "PDF p. 32"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bioretention Permeable Pavement Retention Pond Rain Barrels and Cisterns Extended Detention Basin Rain Garden Vegetated Buffer Soil Conditioning Grassed Swale Stormwater Treatment Train Green Roof Underground BMPs Infiltration Basin Urban Forest Infiltration Planter Vegetated Bioswale Infiltration Trench Native Vegetation Constructed Wetland Hydrodynamic Separators",
+      "page_or_section": "PDF p. 8"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "Bioretention X X X X X X Retention Pond X X X X X Extended Detention Basin X X X X X Vegetated Buffer X X X X X X Grassed Swale X X X X X X Green Roof X X Infiltration Basin X X X X X Infiltration Planter X X Infiltration Trench X X X X",
+      "page_or_section": "PDF p. 6 (Table 1)"
     }
   ],
   "extraction_quality": {
@@ -151,6 +173,14 @@
         "years": 2,
         "purposes": [
           "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control"
         ],
         "quote": null,
         "page": null

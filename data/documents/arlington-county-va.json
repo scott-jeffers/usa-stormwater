@@ -13,18 +13,20 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Water quality technical criteria aligned with VADEQ Stormwater Management Handbook / Virginia Runoff Reduction Method (VRRM) and Virginia BMP Clearinghouse. County clarifications for BMPs, underdrains, setbacks, waterproofing, and soil/infiltration testing. Energy-balance detention used for water quantity / flood control where applicable.",
     "peak_flow_calculation_method": [
-      "Virginia Runoff Reduction Method (VRRM)",
-      "Energy balance detention / water quantity worksheet",
-      "Virginia Stormwater BMP Clearinghouse design specs"
+      "Energy balance detention (Water Quantity Energy Balance Worksheet)"
     ],
     "required_hydrologic_hydraulic_software": [
       "VRRM spreadsheet"
     ],
     "approved_bmp_categories": [
-      "Virginia BMP Clearinghouse SCMs",
+      "Virginia Stormwater Management Handbook BMPs",
       "Sheetflow to vegetated filter strip / conserved open space",
-      "Detention tanks / energy-balance facilities",
-      "Stormwater planters / urban BMPs"
+      "Vegetated roof",
+      "Bioretention",
+      "Urban bioretention (planter box)",
+      "Infiltration practices (trenches)",
+      "Permeable pavement",
+      "Dry wells"
     ]
   },
   "evidence": [
@@ -50,23 +52,33 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "2.2.4 Water Quality Technical Criteria • Updated for consistency with new VADEQ Stormwater Management Handbook",
-      "page_or_section": "PDF p. 2 (highlights page, unnumbered)"
+      "excerpt": "All Stormwater Management Plans should be prepared in conjunction with the Virginia Stormwater Management Handbook (Handbook) and this Stormwater Manual (Manual).",
+      "page_or_section": "PDF p. 20 (printed 18), Section 2.2.4"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "If this cannot be demonstrated, energy balance detention design may be used to achieve compliance. A Water Quantity Energy Balance Worksheet is provided on the County's webpage to assist with this",
-      "page_or_section": "PDF p. 12 (printed 10)"
+      "page_or_section": "PDF p. 12 (printed 10), Section 2.2.3"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "2.9.5.4 Modified VRRM spreadsheet",
-      "page_or_section": "PDF p. 3 (Table of Contents)"
+      "excerpt": "A copy of the most recent Runoff Reduction spreadsheet (downloaded from Arlington County’s website) including a completed ‘SWMF’ tab in the spreadsheet for the proposed SWMFs.",
+      "page_or_section": "PDF p. 20 (printed 18), Section 2.2.4"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Stormwater management facilities must comply with the minimum setback requirements established by the Virginia Stormwater BMP Clearinghouse.",
-      "page_or_section": "PDF p. 20 (printed 18)"
+      "excerpt": "Sheetflow to Vegetated Filter Strip/Conserved Open Space All of the design specifications are taken from the Handbook 8.3.3 P-FIL-07 with the following clarifications: ... Vegetated Roof All of the design specifications are taken from the Handbook 8.31. P-FIL-02 with the following clarification:",
+      "page_or_section": "PDF p. 21 (printed 19)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Designs that rely substantially on infiltration (using infiltration trenches or bioretention that relies solely on infiltration) on marginal soils require the submission of an alternate design",
+      "page_or_section": "PDF p. 26 (printed 24), Infiltration Practices"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Drawing No. SWM #7 of Standard Details for Permeable Pavement and Urban Bioretention. An executed Stormwater Facility Monitoring and Maintenance Agreement (MMA) is required for projects with dry wells only.",
+      "page_or_section": "PDF p. 15 (printed 13)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -80,7 +92,7 @@
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "in soils that do not percolate at a rate >0.5 inch hour, provided they are designed to drawdown within 24 hours.",
+      "excerpt": "Obtain Level I permeable pavement credit for pavement designs with the twelve (12) inches of stone storage and no underdrain in soils that do not percolate at a rate >0.5 inch hour, provided they are designed to drawdown within 24 hours.",
       "page_or_section": "PDF p. 38 (printed 36), Section 2.9"
     },
     {
@@ -117,11 +129,6 @@
       "field": "design_parameters.practice_mentions.infiltration_trench",
       "excerpt": "The maximum length or width of an infiltration trench is 16 feet or less for SFD infill project",
       "page_or_section": "Infiltration Practices, page 25"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "2.9.5.3 Detention tanks",
-      "page_or_section": "Alternative Compliance Option, page 44"
     },
     {
       "field": "design_parameters.practice_mentions",
@@ -166,7 +173,6 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "extended_detention",
       "green_roof",
       "infiltration_trench",
       "permeable_pavement"

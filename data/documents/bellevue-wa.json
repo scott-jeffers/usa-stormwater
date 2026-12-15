@@ -11,19 +11,20 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Implements Ecology DOE Manual-aligned Minimum Requirements #1–#9 for new/redevelopment (site plans, construction SWPPP, source control, natural drainage, on-site stormwater management, runoff treatment, flow control, wetlands protection, O&M). Flow control and infiltration/detention facility standards in Chapters D6–D7; LID infeasibility criteria in appendices.",
+    "water_quality_volume_method": "Using an approved continuous runoff model, the water quality design storm volume is the simulated daily volume that is the upper limit of daily volumes accounting for 91% of the total runoff volume over a multi-decade record; treatment facilities upstream of detention are sized for the flow rate at or below which 91% of runoff volume is treated.",
     "peak_flow_calculation_method": [
-      "Minimum Requirement #7 Flow Control (duration matching per DOE Manual)",
-      "Detention facility design standards",
-      "Infiltration system design / feasibility checklist",
-      "Flow control exemptions for Ecology-approved receiving waters"
+      "Rational Method",
+      "Single Event Hydrograph Method (SBUH / NRCS TR-55)",
+      "Ecology-approved continuous simulation (WWHM, KCRTS, MGS Flood)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "On-site stormwater management / LID BMPs",
       "Runoff treatment BMPs",
       "Flow control detention facilities",
-      "Infiltration systems"
+      "Infiltration systems",
+      "Dispersion systems",
+      "Source control BMPs"
     ]
   },
   "evidence": [
@@ -69,18 +70,33 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "There are several levels of runoff treatment, depending on the type of land use activities. Volume V of the DOE Manual includes performance goals for Basic, Enhanced, Phosphorus, and Oil Control treatment, and a menu of facility options for each treatment type.",
-      "page_or_section": "PDF p. 32 (printed D1-26)"
+      "excerpt": "When using an approved continuous runoff model, the water quality design storm volume shall be equal to the simulated daily volume that represents the upper limit of the range of daily volumes that accounts for 91% of the entire runoff volume over a multi-decade period of record.",
+      "page_or_section": "PDF p. 31 (printed D1-25)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Preceding Detention Facilities or when Detention Facilities are not required: The flow rate at or below which 91% of the runoff volume, as estimated by an approved continuous runoff model, will be treated.",
+      "page_or_section": "PDF p. 31 (printed D1-25)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "D1-04.2(g) Minimum Requirement #7 - Flow Control Projects must provide flow control to reduce the impacts of stormwater runoff from hard surfaces and land cover conversions.",
-      "page_or_section": "PDF p. 33 (printed D1-27)"
+      "excerpt": "Three methods are allowed, including rational method, single hydrograph method, and Ecology- approved continuous simulation method. At this writing, the Ecology-approved continuous simulation models include the Western Washington Hydrology Model (WWHM), King County Runoff Time Series (KCRTS), and MGS Flood",
+      "page_or_section": "PDF p. 62 (printed D3-1)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Single Event Hydrograph Method (SBUH, NRSC or TR-55) is presented in Volume III Chapter 2 of the DOE Manual.",
+      "page_or_section": "PDF p. 64 (printed D3-3)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "D7-06 FLOW CONTROL - DETENTION FACILITIES D7-07 INFILTRATION SYSTEMS",
-      "page_or_section": "PDF p. 3 (table of contents)"
+      "excerpt": "Projects shall employ On-site Stormwater Management BMPs in accordance with the following projects thresholds, standards, and lists to infiltrate, disperse, and retain stormwater runoff on-site to the extent feasible",
+      "page_or_section": "PDF p. 26 (printed D1-20)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "D5-04.4.5 PONDS D5-04.4.6 UNDERGROUND DETENTION SYSTEMS D5-04.4.7 INFILTRATION SYSTEMS D5-04.4.8 DISPERSION SYSTEMS D5-04.5 WATER QUALITY TREATMENT BMPS D5-04.5.1 GENERAL D5-04.5.2 SOURCE CONTROL BMPS D5-04.5.3 WATER QUALITY TREATMENT BMPS",
+      "page_or_section": "PDF p. 172 (printed D5-2)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",

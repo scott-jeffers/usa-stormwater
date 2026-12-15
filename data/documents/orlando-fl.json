@@ -11,13 +11,18 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      3,
+      5,
+      10,
+      25,
       100
     ],
     "water_quality_volume_method": "Stormwater system must conform to the design requirements of the water management district (SJRWMD or SFWMD) where the site lies, with City exceptions (e.g., 25-yr/24-hr flow attenuation on SJRWMD-permitted projects; littoral zones not waived) (Sec. 7.04.01). City also accepts the ERP Applicant's Handbook Vol. 1, the SJRWMD (printed 'SSRWMD' in the manual) and SFWMD Permit Information Manuals, and FDOT erosion manuals.",
     "peak_flow_calculation_method": [
-      "Hydraulic design criteria for roadway drainage, storm sewers, culverts, open channels (Section 7.05)",
-      "Pollution abatement and flow attenuation facilities",
-      "Primary/secondary/tertiary/roadway conveyance facilities"
+      "Rational Method",
+      "Santa Barbara Urban Hydrograph Method",
+      "SCS Unit Hydrograph Method",
+      "Flow gage data (frequency analysis)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -55,8 +60,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "shall not increase the existing 100-year flood elevation",
-      "page_or_section": "Chapter 7 / related standards"
+      "excerpt": "A 25-year, 24-hour storm event (rainfall depth 8.60 inches) shall be used for primary conveyance facilities design. In addition, a check of the system using a 100-year, 3-day event shall be made to determine the flood stage resulting from the system's design.",
+      "page_or_section": "PDF p. 86"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "A 10-year; 6-hour storm event (rainfall 5.2 inches) shall be used for secondary conveyance facilities, with a 25-year, 6-hour storm event (5.7 inches) used as a check.",
+      "page_or_section": "PDF p. 87"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Arterial Streets - 10-year occurrence or 10-year, 6-hour storm event. 2. Collector Streets - 5-year occurrence or 5-year, 6-hour storm event. 3. Minor Streets - 3-year occurrence or 3-year, 6-hour storm.",
+      "page_or_section": "PDF p. 89"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -65,13 +80,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Hydraulic Design Criteria",
-      "page_or_section": "Section 7.05"
+      "excerpt": "Flow Determination Design flows may be determined in any of the following ways: 1. Flow Gage Data - Actual recorded flows may be used for design discharge. An accepted frequency statistical analysis must be performed on the data to determine the 25-year, 24-hour occurrence. 2. Santa Barbara Urban Hydrograph Method. 3. SCS Unit Hydrograph Method. 4. Other recognized hydrograph methods.",
+      "page_or_section": "PDF p. 86"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Flow Determination 1. The Rational Method 2. Santa Barbara Urban Hydrograph Method 3. Other recognized hydrograph methods",
+      "page_or_section": "PDF p. 88"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Retention/Detention Facilities",
-      "page_or_section": "Chapter 7"
+      "excerpt": "Section 7.04.01 Pollution Abatement & Flow Attenuation ... Dry detention is not allowed. Wet detention shall be constructed in accordance with the",
+      "page_or_section": "PDF pp. 84-85 (Section 7.04); storm sewers Section 7.05 PDF pp. 89-93"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -156,6 +176,39 @@
       "max_drawdown_hours": "max"
     },
     "design_storms": [
+      {
+        "years": 3,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 100,
         "purposes": [

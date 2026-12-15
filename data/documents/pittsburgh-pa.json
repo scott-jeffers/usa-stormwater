@@ -13,16 +13,20 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Volume Control (Section 2.2.a): stormwater facilities shall capture at least the first two (2) inches of runoff; volume control tied to managing runoff from the 95th percentile storm (§1303.03). Includes water quality treatment, volume control offsets/incentives. Rate Control (Section 2.2.b) uses NOAA Atlas 14 climate-change design rain events.",
     "peak_flow_calculation_method": [
-      "Rate control modeling requirements (Section 2.2.b)",
-      "NOAA Atlas 14 and climate change design rain events",
-      "Rate control points of interest"
+      "Hydrologic modeling with 24-hour NRCS Type II rainfall distribution (NOAA Atlas 14 present-day and climate-change depths)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Green roofs / rain gardens",
-      "Volume control BMPs",
-      "Rate control facilities",
-      "Stormwater BMP design standards (Section 4)"
+      "Bioinfiltration / bioretention",
+      "Constructed wetland / wet pond",
+      "Green roofs",
+      "Porous pavement",
+      "Subsurface infiltration",
+      "Sand filter / media filtration",
+      "Subsurface detention with media filtration",
+      "Dry extended detention basin",
+      "Rooftop disconnection",
+      "Cisterns"
     ]
   },
   "evidence": [
@@ -48,18 +52,33 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Stormwater facilities shall capture at least the first two (2) inches of runoff",
-      "page_or_section": "Section 2.2.a Volume Control"
+      "excerpt": "The Simplified Method consists of the following requirements: 1. Stormwater facilities shall capture at least the first two (2) inches of runoff from impervious surfaces. 2. Runoff from at least the 95th percentile rainfall event using future climate change rainfall projections ... shall be permanently removed",
+      "page_or_section": "PDF p. 27 (printed 19), 2.2.a Simplified Method"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "For modeling purposes, the 24-hour duration shall be used for both present-day and future climate change hydrologic modeling. Natural Resources Conservation Service (NRCS) Type-II distribution shall be applied to both present-day and future climate change rainfall depths in the development of the modeling rainfall hyetograph.",
+      "page_or_section": "PDF p. 35, Section 2.2.b.vi"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "NOAA Atlas 14 and Climate Change Design Rain Events",
-      "page_or_section": "Section 2.2.b.i"
+      "page_or_section": "PDF p. 33, Section 2.2.b.i"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "green roofs and rain gardens",
-      "page_or_section": "Section 2.2.a"
+      "excerpt": "TABLE 3.10. LIST OF PREFERRED BMPS BY SEWER TYPE Infiltration Condition Sewer Type MS4/Separate Sewer Combined Sewer Infiltrating • Bioinfiltration • Bioinfiltration Non- Infiltrating • Bioretention • Constructed wetland/wet pond • Green roof",
+      "page_or_section": "PDF p. 75 (printed 67), Section 3.7.b.i Table 3.10"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Infiltrating • Porous pavement • Subsurface infiltration • Porous pavement • Subsurface infiltration Non- Infiltrating • Porous pavement with slow release and media filtration • Sand filter • Subsurface detention with media filtration • Dry extended detention basin with media filtration",
+      "page_or_section": "PDF p. 75 (printed 67), Section 3.7.b.ii Table 3.11"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "4.1.a. Rooftop Disconnection ... 4.2.i. Cisterns",
+      "page_or_section": "PDF p. 4 (printed ii), Section 4 contents"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -68,8 +87,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "must show at least 2 ft. of separation (measured from the bottom of the basin, or underdrain, if present) from the seasonal high groundwater level table",
-      "page_or_section": "page 62 — Groundwater"
+      "excerpt": "Infiltration BMPs as well as most surface and subsurface retention/detention BMPs (except for constructed wetlands and wet ponds) must show at least 2 ft. of separation (measured from the bottom of the basin, or underdrain, if present) from the seasonal high groundwater level table",
+      "page_or_section": "PDF p. 62 (printed 54)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -79,7 +98,7 @@
     {
       "field": "design_parameters.length_to_width_ratio",
       "excerpt": "Basins must have a length-to-width ratio of at least 2:1 to the extent possible.",
-      "page_or_section": "page 125 — Ponds and Wet Basins, General B"
+      "page_or_section": "PDF p. 125 (printed 117), Section 4 Ponds and Wet Basins, item B"
     },
     {
       "field": "design_parameters.mtd_verification_program",

@@ -16,7 +16,7 @@
       25,
       100
     ],
-    "water_quality_volume_method": "WQv = (1.11\") (Rv) (A) / 12 with Rv = 0.05 + 0.009(I). Chapter 9 covers post-construction stormwater quality, runoff reduction credits, bioretention, water quality swales, and related BMPs. Water quality buffers in Chapters 5/10.",
+    "water_quality_volume_method": "Treat the water quality volume WQv = (P)(Rv)(A)/12, with P = 85% rainfall event = 1.1 inches and Rv = 0.05 + 0.009(I); approved BMPs are sized for 80 percent TSS reduction from the 85th percentile storm.",
     "peak_flow_calculation_method": [
       "SCS / TR-20 / HEC-HMS procedures",
       "Mandatory storm water dry detention (Ch. 7)",
@@ -50,23 +50,28 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "WQv = (1.11”) (Rv) (A) ... Rv = 0.05 + (I) (0.009)",
-      "page_or_section": "Ch. 9 example / WQv calc"
+      "excerpt": "Approved BMPs listed in Table 9.2 are based upon meeting an 80 percent total suspended solids reduction from typical urban runoff for the 85th percentile storm event",
+      "page_or_section": "PDF p. 286 (printed 9-5), 9.3"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Water Quality Volume (WQv) (P)(Rv)(A)/12 Where: WQv =Water Quality volume, cubic feet P = 85% rainfall event, 1.1 inches Rv = runoff coefficient A = site area, acres and Rv = 0.05 + 0.009(I)",
+      "page_or_section": "PDF p. 286 (printed 9-5), 9.3"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "WQv = (1.11\") (Rv) (A) / 12",
-      "page_or_section": "Appendix J, page 129"
+      "excerpt": "P = 85% rainfall event, 1.1 inches",
+      "page_or_section": "PDF p. 286 (printed 9-5)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "The planting soil bed must be at least 4 feet deep.",
-      "page_or_section": "Chapter 9.7.2, page 320"
+      "page_or_section": "PDF p. 320"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
       "excerpt": "The maximum ponding depth in bioretention areas is 6 inches.",
-      "page_or_section": "Chapter 9.7.2, page 320"
+      "page_or_section": "PDF p. 320"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -125,8 +130,8 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Compute WQv WQv = (1.11”) (Rv) (A) = (1.11”) (0.38) (38.0 ac) (1ft/12in) = 1.34 ac-ft Develop Site Hydrologic and Hydrologic Input Parameters Note that any hydrologic models using SCS procedures, such as TR-20, HEC-HMS, or HEC-1, can be used to perform preliminary hydrologic calculations.",
-      "page_or_section": "PDF p. 116 · found by QA search"
+      "excerpt": "Note that any hydrologic models using SCS procedures, such as TR-20, HEC-HMS, or HEC-1, can be used to perform preliminary hydrologic calculations.",
+      "page_or_section": "PDF p. 116 (Appendix J, printed Page 2)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -157,7 +162,7 @@
     "original_filename": "clarksville-tn.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.11,
+    "wqv_depth_inches": 1.1,
     "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": 48,

@@ -12,20 +12,30 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       10,
+      25,
       100
     ],
     "water_quality_volume_method": "NWFWMD ERP AH Vol II stormwater quality criteria (Parts II/IV/V) including retention system treatment volume and additional quality standards. Quantity/flood criteria include 10-year floodplain storage and 100-year floodway conveyance limits.",
     "peak_flow_calculation_method": [
-      "Stormwater quantity rate and volume controls (Part III)",
-      "Retention / detention routing",
-      "Floodplain / floodway conveyance checks"
+      "NRCS / SCS method (TR-55 / TR-20)",
+      "Santa Barbara Urban Hydrograph Method",
+      "HEC-HMS",
+      "SWMM",
+      "ICPR",
+      "PONDS"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Retention systems",
       "Detention systems",
       "On-line and off-line stormwater systems",
-      "Stormwater quantity / flood control facilities"
+      "Stormwater quantity / flood control facilities",
+      "Exfiltration trenches",
+      "Wet detention",
+      "Swale systems",
+      "Wetlands stormwater management systems",
+      "Vegetated natural buffers",
+      "Stormwater harvesting"
     ]
   },
   "evidence": [
@@ -46,13 +56,13 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The exfiltration trench system shall be designed so that the invert elevation of the trench is at least two feet above the seasonal high ground water table elevation",
-      "page_or_section": "5.1.8 Ground Water Table, page 42"
+      "excerpt": "The exfiltration trench system shall be designed so that the invert elevation of the trench is at least two feet above the seasonal high ground water table elevation unless the applicant affirmatively demonstrates ... that an alternative design is appropriate",
+      "page_or_section": "PDF p. 42 (printed Vol II 5-9)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
       "excerpt": "The average length to width ratio of the pond must be at least 2:1.",
-      "page_or_section": "5.2.8 Pond Configuration, page 50"
+      "page_or_section": "PDF p. 50 (printed 5-17)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -61,18 +71,43 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Significant 25-year, 24-hour 100-year, 24-hour High 100-year, 24-hour Probable Maximum FloodJune 28, 2024",
-      "page_or_section": "PDF p. 16 · found by QA search"
+      "excerpt": "detention systems must be installed such that the peak rate of post-development runoff will not exceed the pre-development peak-rate of runoff for the 25-year, 24-hour design storm event",
+      "page_or_section": "PDF p. 18 (printed 3-2), 3.3"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "(a) A system shall not cause a net reduction in flood storage within a 10-year floodplain except for structures elevated on pilings or traversing works.",
-      "page_or_section": "PDF p. 23 · found by QA search"
+      "excerpt": "A system shall not cause a net reduction in flood storage within a 10-year floodplain except for structures elevated on pilings or traversing works.",
+      "page_or_section": "PDF p. 23, 3.4"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For the purposes of this section, the design storm for determining the 100-year flood elevations shall be the 100-year, 24-hour event.",
+      "page_or_section": "PDF p. 24, 3.6"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "Stormwater retention and detention systems are classified as moderate sanitary hazards with respect to public and private drinking water wells.",
-      "page_or_section": "PDF p. 27 · found by QA search"
+      "page_or_section": "PDF p. 27 (Part IV)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Vegetated swales with swale blocks or raised inlets; Exfiltration systems or underground vaults; and Pervious concrete or pavement with continuous curb.",
+      "page_or_section": "PDF p. 34 (printed 5-1), 5.0.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "A stormwater harvesting pond is similar to a wet detention system described in Section 85.2 of this Volume except for the drawdown of the treatment volume storage.",
+      "page_or_section": "PDF p. 62 (printed 5-29), 5.6.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Examples of accepted methodologies for computing runoff are: (a) Soil Conservation Service Method [see U.S. Department of Agriculture, Soil Conservation Service “National Engineering Handbook, Section 4, Hydrology,” TR-55 (\"Urban Hydrology for Small Watershed\") or TR-20 User’s Manuals]. (b) Santa Barbara Urban Hydrograph Method.",
+      "page_or_section": "PDF p. 21 (printed 3-5), 3.3.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "(c) U.S. Army Corps of Engineers HEC-HMS Computer Programs. (d) Storm Water Management Model (SWMM) 5 or higher (e) Interconnected Channel and Pond Routing Model (ICPR) (f) PONDS",
+      "page_or_section": "PDF p. 21 (printed 3-5), 3.3.2"
     }
   ],
   "extraction_quality": {
@@ -145,6 +180,14 @@
         ],
         "quote": "(a) A system shall not cause a net reduction in flood storage within a 10-year floodplain except for structures elevated on pilings or traversing works.",
         "page": 23
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

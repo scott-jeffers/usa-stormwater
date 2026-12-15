@@ -12,8 +12,6 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
-      5,
-      25,
       100
     ],
     "water_quality_volume_method": "Volume-based BMPs sized using WQV = (P × RV × A) / 12, where P = 0.60 inches (90th percentile precipitation depth from Reno-Tahoe International Airport data) and RV = 0.05 + 0.009I (percent impervious). Flow-based BMPs sized using WQF = peak discharge from the 2-year storm via the Rational Method (Q = CIA).",
@@ -41,6 +39,7 @@
       "Catch Basin Inserts",
       "Modular Wetlands",
       "Media Filtration Systems",
+      "Landscape Filtration Systems",
       "Rainwater Catchment",
       "Green Roofs",
       "Source Controls"
@@ -79,33 +78,48 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "structures designed to detain runoff volumes for the 5, 25 or 100-year storm",
-      "page_or_section": "Section 3.3, Page 3-7"
+      "excerpt": "upstream diversion structures that limit flows through flow-based BMPs to the 2-year peak flow rate may be required.",
+      "page_or_section": "PDF p. 94 (printed 6-4)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The emergency spillway should be consistent with local flood control design standards [100-year peak flow, probable maximum flood (PMF), or standard project flood (SPF)].",
+      "page_or_section": "PDF p. 155 (printed 6-65)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "WQV = (P*RV*A)/12 ... P = 90th percentile precipitation depth (0.60 inches) ... When 'I' equals the rainfall intensity for the 2-year storm event, Q2 = WQF.",
-      "page_or_section": "Section 6.3.1–6.3.2, Pages 6-3 to 6-5"
+      "excerpt": "WQV = (P*RV*A)/12 ... RV = 0.05 + 0.009I ... P = 90th percentile precipitation depth (0.60 inches) ... When 'I' equals the rainfall intensity for the 2-year storm event, Q2 = WQF.",
+      "page_or_section": "PDF p. 93-95 (printed 6-3 to 6-5), Sections 6.3.1-6.3.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "For drainage areas greater than 100 acres, peak flow rates should be estimated using the NRCS TR-55 Method or HEC-1.",
-      "page_or_section": "Section 6.3.1, Page 6-4"
+      "excerpt": "The Rational Method should be used to determine peak flow rates for drainage areas of 100 acres or less ... For drainage areas greater than 100 acres, peak flow rates should be estimated using the NRCS TR-55 Method or HEC-1.",
+      "page_or_section": "PDF p. 93-94 (printed 6-3 to 6-4), Section 6.3.1"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "TC-10 Vegetated Swales ... TC-20 Infiltration Trenches ... TC-40 Sedimentation Basins ... TC-50 Stormwater Ponds ... TC-62 Porous Pavements ... MTC-10 Hydrodynamic Separators",
-      "page_or_section": "Section 6.8–6.9 Table of Contents, Pages ii–iii"
+      "excerpt": "TC-10 Vegetated Swales 6-19 TC-11 Vegetated Buffer Strips 6-25 6.8.2 Infiltration Systems 6-32 TC-20 Infiltration Trenches 6-32 TC-21 Infiltration Basins 6-39 6.8.3 Bioretention Systems 6-45 TC-30 Landscape Detention 6-44 6.8.4 Extended Detention Basins 6-52 TC-40 Sedimentation Basins 6-51 TC-41 Sand Filter Basins 6-60",
+      "page_or_section": "PDF p. 7 (TOC p. iii)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "TC-50 Stormwater Ponds 6-64 TC-51 Stormwater Wetlands 6-68 6.8.6 Media Filtration Systems 6-71 TC-60 Surface Sand Filter 6-72 TC-61 Underground Sand Filter 6-78 TC-62 Porous Pavements ... MTC-10 Hydrodynamic Separators 6-117 MTC-20 Wet Vaults 6-120 MTC-30 Catch Basin Inserts 6-122 MTC-40 Modular Wetlands 6-125 MTC-50 Media Filtration Systems 6-127 MTC-60 Landscape Filtration Systems 6-129",
+      "page_or_section": "PDF p. 7 (TOC p. iii)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "4.5 Rainwater Catchment and Green Roofs 4-18 4.6 LID Design Considerations 4-21 5.0 SOURCE CONTROLS",
+      "page_or_section": "PDF p. 6 (TOC p. ii)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "P = 90th percentile precipitation depth (0.60 inches)",
-      "page_or_section": "Section 6.3.2, page 6-4"
+      "page_or_section": "PDF p. 94 (printed 6-4)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "To avoid mosquito breeding, t should not exceed 168 hours, or 7 days.",
-      "page_or_section": "TC-21 Infiltration Basin, page 6-42"
+      "excerpt": "t = maximum drain time (hours) â€¢ To avoid mosquito breeding, t should not exceed 168 hours, or 7 days.",
+      "page_or_section": "PDF p. 132 (printed 6-42)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -114,8 +128,8 @@
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "18\" min depth well mixed combination of Clean Sand (50-65%), Certified Compost or Peat Moss (5-20%), and Topsoil (20-30%)",
-      "page_or_section": "Design Guidance Worksheet TC-30, page 315"
+      "excerpt": "5. Engineered Soil Mixture and Liner Requirements a) 18\" min depth well mixed combination of Clean Sand (50-65%), ... Certified Compost or Peat Moss (5-20%), and Topsoil (20-30%)",
+      "page_or_section": "PDF p. 315 (Design-aid worksheet TC-30)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
@@ -125,7 +139,7 @@
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
       "excerpt": "Minimum acceptable hydraulic conductivity is 0.5 in/hr (120 min/in) as tested with a minimum of three in-hole conductivity tests.",
-      "page_or_section": "Infiltration Basin design criteria, page 6-42"
+      "page_or_section": "PDF p. 132 (printed 6-42)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -134,23 +148,13 @@
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Detention basin length to width ratio (minimum L:W = 2:1)",
-      "page_or_section": "Design Guidance Worksheet TC-40, page 316"
+      "excerpt": "3. Detention Basin length to width ratio (minimum L:W = 2:1)",
+      "page_or_section": "PDF p. 316, TC-40 Design Guidance Worksheet"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
       "excerpt": "Low flow channels should be designed with a minimum continuous grade of 0.5 percent.",
       "page_or_section": "Section 4.7 / vector control, page 4-24"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "When ‘I’ equals the rainfall intensity for the 2-year storm event, Q2 = WQF.",
-      "page_or_section": "PDF p. 93 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Since conventional storm drainage systems are typically constructed to convey flows from the larger storm events (the 5-year up to the 100-year peak flow) without regard for treatment, the design engineer must ensure there is sufficient capacity in the diversion structure to accommodate overflows.",
-      "page_or_section": "PDF p. 98 · found by QA search"
     },
     {
       "field": "design_parameters.wqv_basis",
@@ -236,22 +240,6 @@
         ],
         "quote": "To ensure that flooding of critical areas and structures will not occur during larger storm events, upstream diversion structures that limit flows through flow-based BMPs to the 2-year peak flow rate may be required.",
         "page": 94
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "conveyance"
-        ],
-        "quote": "Truckee Meadows Section 6 – Treatment Controls Regional Storm Water Quality Management Program Structural Controls and Low Impact Development Handbook, 2015 Update Page 6 - 8 Since conventional storm drainage systems are typically constructed to convey flows from the larger storm events (the 5-year ",
-        "page": 98
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       },
       {
         "years": 100,

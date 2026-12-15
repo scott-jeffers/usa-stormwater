@@ -12,6 +12,8 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       1,
+      10,
+      20,
       25,
       50,
       100
@@ -47,8 +49,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Major waterways ... 100 years ... Secondary ... 50 years ... Minor ... 25 years",
-      "page_or_section": "§5.1 A"
+      "excerpt": "Such major waterways shall be designed for an average recurrence interval of 100 years. ... Such secondary waterways shall be designed for an average recurrence interval of 50 years.",
+      "page_or_section": "PDF p. 1 (printed 15), Sec. 5.1 A"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Such minor waterways shall be designed for an average recurrence interval of 25 years for open channels. ... 4) Closed Systems: For all developments, the design storm shall have an average recurrence interval of 10 years and pipe design shall be based on full flow. In the central business district (CBD) the average recurrence interval shall be 20 years.",
+      "page_or_section": "PDF pp. 1-2 (printed 15-16), Sec. 5.1 A"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Control the post-development storms of a frequency between one-year and the critical storm determined in (b), so as to be equal to, or less than, the predevelopment peak runoff rate for a 24-hour, 1-year frequency storm.",
+      "page_or_section": "PDF p. 3 (printed 17)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -57,13 +69,13 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Section 5.4 Detention/Retention Basins ... post construction BMPs",
-      "page_or_section": "§5.4 / §5.6"
+      "excerpt": "Section 5.4 Detention/Retention Basins ... Dry wells, in general, shall not be permitted. However, in certain circumstances within the City of Dayton limits, the Department of Water will approve the use of dry wells if the following requirements are met.",
+      "page_or_section": "PDF p. 6 (printed 20) Sec. 5.4; PDF pp. 10-11 dry wells; PDF p. 11 Sec. 5.6; PDF pp. 1-2 open channels/closed conduits"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
       "excerpt": "The lake area should be an average depth of at least approximately 4 feet to inhibit weed and insect growth",
-      "page_or_section": "Section 5.4 C.1 Recommendations for Basins Containing Permanent Water, page 7"
+      "page_or_section": "PDF p. 7"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -74,16 +86,6 @@
       "field": "design_parameters.practice_mentions.wet_pond",
       "excerpt": "retention basins containing permanent lakes should have a water area of at least one-half acre",
       "page_or_section": "Section 5.4 C.1, page 7"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The hydraulic grade line for culverts shall be 12” below pavement elevation for a 25-year storm and shall not exceed the pavement elevation for a 100-year storm.",
-      "page_or_section": "PDF p. 2 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Control the post-development storms of a frequency between one-year and the critical storm determined in (b), so as to be equal to, or less than, the predevelopment peak runoff rate for a 24-hour, 1-year frequency storm. d.",
-      "page_or_section": "PDF p. 3 · found by QA search"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -156,6 +158,22 @@
         "years": 1,
         "purposes": [
           "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 20,
+        "purposes": [
+          "conveyance"
         ],
         "quote": null,
         "page": null

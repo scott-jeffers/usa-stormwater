@@ -22,7 +22,6 @@
     "peak_flow_calculation_method": [
       "Continuous Simulation Models",
       "Single Event Hydrograph Method",
-      "Rational method",
       "SBUH",
       "SCS method",
       "NRCS Method",
@@ -30,7 +29,9 @@
     ],
     "required_hydrologic_hydraulic_software": [
       "WWHM",
-      "HSPF"
+      "HSPF",
+      "MGSFlood",
+      "KCRTS"
     ],
     "approved_bmp_categories": [
       "Flow Control BMPs",
@@ -83,18 +84,33 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Rational method",
-      "page_or_section": "Glossary, page 1303"
+      "excerpt": "A continuous simulation model has considerable advantages over the single event-based methods such as the SCSUH, SBUH, or the Rational Method. HSPF is a continuous simulation model",
+      "page_or_section": "PDF p. 484 (Volume III, III-2.1)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "a single event design storm may be used for determining the Water Quality Design Storm Volume as an alternative to using an approved continuous simulation model.",
+      "page_or_section": "PDF p. 497 (Volume III, III-2.3)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "NRCS has developed “curve number” (CN) values based on soil type and land use.",
+      "page_or_section": "PDF p. 497 (Volume III, III-2.3)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Precipitation Stations Used in WWHM Creation",
-      "page_or_section": "Table of Contents, page 30"
+      "excerpt": "Western Washington Hydrology Model (WWHM) l MGSFlood l King County Runoff Time Series (KCRTS) The approval status is specific to whether the program may be used to gain compliance with the 2024 – 2029 Municipal Stormwater General Permit requirements.",
+      "page_or_section": "PDF p. 485 (Volume III, III-2.2)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "an Ecology approved continuous simulation hydrologic model based on the EPA’s HSPF (Hydrologic Simulation Program-Fortran) program, or an approved equivalent model, must be used",
+      "page_or_section": "PDF p. 483 (Volume III, III-2.1)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The types of BMPs that this manual refers to are: Flow Control BMPs, Runoff Treatment BMPs, LID BMPs, Source Control BMPs, Construction BMPs.",
-      "page_or_section": "Volume I - Chapter 1 - Page 71"
+      "excerpt": "The types of BMPs that this manual refers to are: Flow Control BMPs Runoff Treatment BMPs LID BMPs Source Control BMPs Construction BMPs ... Ecology further classifies Runoff Treatment BMPs into the following categories: Pretreatment BMPs Oil Control BMPs Phosphorus Treatment BMPs Metals Treatment BMPs Basic Treatment BMPs",
+      "page_or_section": "PDF p. 71-72 (Volume I, Chapter 1, pages 71-72)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -103,8 +119,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The base of BMP T7.10: Infiltration Ponds or BMP T7.20: Infiltration Trenches shall be ≥ 5 feet above the seasonal high-water mark, bedrock (or hardpan) or other low permeability layer. A separation down to 3 feet may be considered",
-      "page_or_section": "Volume V - Chapter 5 - Page 823 (SSC-5)"
+      "excerpt": "SSC-5 Depth to Bedrock, Water Table, or Impermeable Layer The base of BMP T7.10: Infiltration Ponds or BMP T7.20: Infiltration Trenches shall be ≥ 5 feet above the seasonal high-water mark, bedrock (or hardpan) or other low permeability layer. A sep- aration down to 3 feet may be considered",
+      "page_or_section": "PDF p. 823 (Volume V, Chapter 5, SSC-5)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -113,8 +129,8 @@
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "The \"Default\" and \"Custom\" BSM depth must be 18 inches to provide Runoff Treatment and good growing conditions for selected plants.",
-      "page_or_section": "Volume V - Chapter 5 - Page 921"
+      "excerpt": "Soil Depth The \"Default\" and \"Custom\" BSM depth must be 18 inches to provide Runoff Treatment and good growing conditions for selected plants.",
+      "page_or_section": "PDF p. 921 (Volume V, Chapter 5)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",

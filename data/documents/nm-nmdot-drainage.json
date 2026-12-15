@@ -20,10 +20,11 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "NRCS / SCS Curve Number (TR-55)",
-      "HEC-HMS",
-      "HEC-RAS",
-      "USGS regression equations"
+      "Rational Formula Method (≤160 acres)",
+      "NRCS Simplified Peak Discharge Method (TR-55)",
+      "NRCS (SCS) Unit Hydrograph Method (HEC-HMS)",
+      "USGS regression equations",
+      "Stream gage data analysis (Bulletin 17C)"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS",
@@ -39,13 +40,23 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": ".............................. 4—79 404 NRCS Simplified Peak Discharge Method ..............................................",
-      "page_or_section": null
+      "excerpt": "Hydrologic analyses performed on small (<160 acre) watersheds will normally be performed using the Rational Formula Method.",
+      "page_or_section": "PDF p. 113 (printed 4-65), Section 403"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "the NRCS Simplified Peak Discharge Method and the NRCS Unit Hydrograph Method in HEC-HMS, these methods should be used to develop the primary hydrology on basins exceeding the 160 acre Rational Formula Method limit. The USGS Regression Equations should generally be limited to confirming order of magnitude validations",
+      "page_or_section": "PDF p. 53 (printed 4-5), Section 401.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "For flows determined by regression equations or a USGS Bulletin 17C analysis of stream gage data, no additional bulking factor should be applied.",
+      "page_or_section": "PDF p. 33"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Drain Time Rural and Urban - must drain in less than 96 hours (a)",
-      "page_or_section": "Table 207-1 Criteria for Detention and Retention Ponds, page 2-14"
+      "page_or_section": "PDF p. 38 (printed 2-14)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -55,7 +66,7 @@
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Drain Time Rural and Urban - must drain in less than 96 hours (a)",
-      "page_or_section": "Table 207-1 DETENTION PONDS, page 2-14"
+      "page_or_section": "PDF p. 38 (printed 2-14)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -79,8 +90,8 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Figure 13 HEC-HMS Basin Model",
-      "page_or_section": "PDF p. 533 · found by QA search"
+      "excerpt": "405 NRCS (SCS) Unit Hydrograph Method within HEC-HMS While there are multiple computer programs that can be used to develop a hydrograph, the NRCS Synthetic Unit Hydrograph Method has been selected for use on NMDOT projects ... The HEC-RAS River Analysis System program (USACE, current download)",
+      "page_or_section": "PDF p. 140 (printed 4-92), Section 405; HEC-RAS e.g. PDF p. 172; HEC-HMS example PDF p. 533 (Appendix 6.46)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",

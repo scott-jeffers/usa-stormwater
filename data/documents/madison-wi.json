@@ -11,24 +11,25 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
+      2,
+      5,
       10,
+      25,
       100,
+      200,
       500
     ],
     "water_quality_volume_method": "Chapter 37 stormwater management plan requirements include peak detention, infiltration, and TSS control (with enumerated exemptions). Promote infiltration and groundwater recharge. TSS load reduction to maximum extent practicable. Green infrastructure definitions updated.",
     "peak_flow_calculation_method": [
-      "Public stormwater system additions generally convey upstream runoff for the 10-year storm event",
-      "Culvert crossings in greenways: 100-year without road overtopping",
-      "Enclosed depressions: convey 100-year (and 25/100-year increases where specified)",
-      "500-year conveyance/overflow route requirements"
+      "NRCS TR-55 (TR-55 curve numbers; 24-hour storms with MSE4 NRCS rainfall distribution)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Green infrastructure",
       "Green roofs",
       "Infiltration basins / underground infiltration fields",
-      "Detention",
-      "TSS control practices"
+      "Detention"
     ]
   },
   "evidence": [
@@ -69,8 +70,13 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "convey the runoff that would drain from upstream lands during the 10-year storm event",
-      "page_or_section": "Design standards"
+      "excerpt": "Hydrologic calculations for event driven analysis shall be completed according to the methodology described in the Natural Resources Conservation Service's Technical Release 55, \"Urban Hydrology for Small Watersheds\" (commonly known as TR-55)",
+      "page_or_section": "PDF p. 16 (ordinance page 14)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The TR-55-specified curve numbers for other land uses shall be used. ... Maintain predevelopment peak runoff rates for the 1-year, 24-hour storm event (2.49 inches over 24 hours duration using the MSE4 NRCS Rainfall Distribution).",
+      "page_or_section": "PDF p. 16 (ordinance page 14)"
     },
     {
       "field": "design_parameters.practice_mentions.green_roof",
@@ -109,23 +115,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Design the detention device(s) to fill during the post development 100-year event.",
-      "page_or_section": "PDF p. 16 · found by QA search"
+      "excerpt": "a. Maintain predevelopment peak runoff rates for the 1-year, 24-hour storm event ... b. Maintain predevelopment peak runoff rates for the 2-year, 24-hour storm event",
+      "page_or_section": "PDF p. 16 (ordinance page 14)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Further the 500-year event flood elevation shall be routed through the development to determine flood elevations.",
-      "page_or_section": "PDF p. 17 · found by QA search"
+      "excerpt": "c. Maintain predevelopment peak runoff rates for the 5-year, 24-hour storm event ... d. Maintain predevelopment peak runoff rates for the 10-year, 24-hour storm event ... e. Maintain predevelopment peak runoff rates for the 100-year, 24-hour storm event ... f. Maintain predevelopment peak runoff rates for the 200-year, 24-hour storm event ... g. Safely pass the 500-year, 24-hour storm event",
+      "page_or_section": "PDF p. 17 (ordinance page 15)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Reduce runoff volumes from the site by 5% compared to existing conditions during a 10-year design storm.",
-      "page_or_section": "PDF p. 18 · found by QA search"
+      "excerpt": "If the proposed discharge is to an area that is an enclosed depression, this requirement shall be increased to include the 25 and 100-year storm events.",
+      "page_or_section": "PDF p. 9"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Green infrastructure includes, but is not limited to, the following practices: rainwater harvesting/reuse, rain gardens, bioretention systems, infiltration basins, underground infiltration fields (note these may be Class V injection",
-      "page_or_section": "PDF p. 4 · found by QA search"
+      "excerpt": "Green infrastructure includes, but is not limited to, the following practices: rainwater harvesting/reuse, rain gardens, bioretention systems, infiltration basins, underground infiltration fields",
+      "page_or_section": "PDF p. 4 (ordinance page 2)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "planters that are connected to roof drainage, bioswales, permeable pavement, green roofs, and rain barrels.",
+      "page_or_section": "PDF p. 5 (ordinance page 3)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Design the detention device(s) to fill during the post development 100-year event.",
+      "page_or_section": "PDF p. 16 (ordinance page 14)"
     },
     {
       "field": "design_parameters.wqv_basis",
@@ -198,20 +214,62 @@
     "value_qualifiers": {},
     "design_storms": [
       {
+        "years": 1,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 10,
         "purposes": [
-          "conveyance"
+          "conveyance",
+          "peak_control"
         ],
         "quote": "General storm design shall convey the runoff that would drain from upstream lands during the 10-year storm event. b.",
         "page": 7
       },
       {
+        "years": 25,
+        "purposes": [
+          "flood"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
-          "conveyance"
+          "conveyance",
+          "peak_control"
         ],
         "quote": "Culvert crossings in greenway drainage systems shall be designed to convey runoff created during a 100-year storm event that uniformly impacts the watershed draining to said road crossing, without road overtopping. c.",
         "page": 7
+      },
+      {
+        "years": 200,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 500,

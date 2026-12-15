@@ -19,9 +19,8 @@
     ],
     "water_quality_volume_method": "Detention and water quality policies (Section 3.13). Incorporates Mile High Flood District (MHFD) Urban Storm Drainage Criteria Manual for criteria not in this Manual. Water quality SCMs and MEP facility certification requirements.",
     "peak_flow_calculation_method": [
-      "Rational Method runoff coefficients (Section 5.3.2)",
-      "Detention sizing and variance criteria (Section 3.13)",
-      "Hierarchy: Aurora Manual first, then MHFD Volumes 1–3"
+      "Rational Method",
+      "CUHP (Colorado Urban Hydrograph Procedure)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -73,23 +72,28 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "When Detention and/or Water Quality is Required",
-      "page_or_section": "Section 3.13.1"
+      "excerpt": "3.13.1 When Detention and/or Water Quality is Required The CoA requires detention in accordance with Colorado drainage law and water quality treatment in accordance with the CoA's MS4 permit.",
+      "page_or_section": "PDF p. 96 (printed 3-16)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Runoff Coefficients for Rational Method",
-      "page_or_section": "Section 5.3.2"
+      "excerpt": "The Rational Method may be used for drainage areas up to 90 acres with relatively uniform land use and soil characteristics.",
+      "page_or_section": "PDF p. 142"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "CUHP must be used for watersheds with areas 90 acres or larger, or for smaller watersheds where detention and/or hydrologic routing must be evaluated.",
+      "page_or_section": "PDF p. 142"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Water Quality SCMs",
-      "page_or_section": "Section 2.7 / 3.13"
+      "excerpt": "Table 11-3 lists SCMs that may be used in the CoA, along with the design basis and tools, notes on site suitability and design, and comments regarding the use of a SCM.",
+      "page_or_section": "PDF p. 241 (printed 11-6)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "The design storm depth corresponding to the WQE is 0.60 inches for the Denver metropolitan region.",
-      "page_or_section": "§3 definitions (page 89, aurora-co-c0125)"
+      "page_or_section": "PDF p. 89 (also repeated p. 237)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -103,8 +107,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The bottom of the detention facility storage area must be at least 2 feet above the seasonal high groundwater elevation.",
-      "page_or_section": "§10.9.1 Grading Requirements (page 222, aurora-co-c0243)"
+      "excerpt": "Groundwater inflow to detention facilities must be avoided. The bottom of the detention facility storage area must be at least 2 feet above the seasonal high groundwater elevation.",
+      "page_or_section": "PDF p. 222"
     },
     {
       "field": "design_parameters.mtd_verification_program",

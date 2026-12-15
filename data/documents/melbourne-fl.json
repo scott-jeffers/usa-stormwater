@@ -11,15 +11,13 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      5,
       10,
       25,
       100
     ],
     "water_quality_volume_method": "Minimum state water quality treatment and performance standards are those in statewide ERP Applicant's Handbook Volume I; SJRWMD Volume II provides District-specific design/performance standards for water quality and quantity, erosion/sediment control, and BMP criteria within SJRWMD geographic limits (Part IV Stormwater Quality).",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)",
+      "NRCS / SCS Curve Number",
       "Modified Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [],
@@ -33,23 +31,38 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "ting centerline road grade is above the 10-year flood elevation, and provided that no increase in upstream flooding is caused.",
-      "page_or_section": null
+      "excerpt": "The post-development peak rate of discharge must not exceed the pre-development peak rate of discharge for the 25-year frequency, 24-hour duration storm for all areas of the District except:",
+      "page_or_section": "PDF p. 28 (printed 3-2)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "A system will not cause a net reduction in flood storage within a 10-year floodplain if compensating storage is provided outside the 10-year floodplain.",
+      "page_or_section": "PDF p. 32"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Apopka or its tributaries for the 100-year, 24-hour storm event.",
+      "page_or_section": "PDF p. 96"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "e in 40C-4.091(1)(e)). (b) The modified rational method (see Appendix C of this Volume, incorporated by reference in 40C-4.091(1",
-      "page_or_section": null
+      "excerpt": "The Natural Resources Conservation Service (NRCS) Curve Number Method is an example of an accepted methodology",
+      "page_or_section": "PDF p. 29 (printed 3-3)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "(b) The modified rational method (see Appendix C of this Volume, incorporated by reference in 40C-4.091(1)(a)) is a popular method for estimating peak runoff rates for small urban areas.",
+      "page_or_section": "PDF p. 30 (printed 3-4)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Design and performance standards and criteria for water quality and quantity ... Part IV - Stormwater Quality",
-      "page_or_section": "Introduction / Part IV"
+      "excerpt": "A showing by the applicant that a project complies with the applicable criteria in Part II and subsections 13.3.1, 13.3.3, and 13.5.3 and sections 13.6 through 13.7 of this Volume and in Parts II and IV of Volume I shall create a rebuttable presumption that the applicant has provided reasonable assurance",
+      "page_or_section": "PDF p. 36 (printed 4-1), 4.1.3; Introduction PDF p. 2-3 (printed 1-1 to 1-2)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The retention system must provide the capacity for the appropriate treatment volume of stormwater specified in section 5.2 within 72 hours following a storm event",
-      "page_or_section": "5.3 Recovery Time, page 40"
+      "excerpt": "The retention system must provide the capacity for the appropriate treatment volume of stormwater specified in section 5.2 within 72 hours following a storm event assuming average antecedent moisture conditions.",
+      "page_or_section": "PDF p. 40 (printed 5-3)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -63,8 +76,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The exfiltration trench system must be designed so that the invert elevation of the trench is at least two feet above the seasonal high ground water table elevation",
-      "page_or_section": "7.8 Ground Water Table, page 51"
+      "excerpt": "The exfiltration trench system must be designed so that the invert elevation of the trench is at least two feet above the seasonal high ground water table elevation unless the applicant affirmatively demonstrates based on plans, test results, calculations or other information that an alternative design is appropriate",
+      "page_or_section": "PDF p. 51"
     },
     {
       "field": "design_parameters.practice_mentions",
@@ -85,21 +98,6 @@
       "field": "design_parameters.practice_mentions",
       "excerpt": "8.0 Wet Detention Design and Performance Criteria ... permanently wet ponds",
       "page_or_section": "8.1 Description, page 52"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "(b) 25-year return period.",
-      "page_or_section": "PDF p. 78 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Apopka or its tributaries for the 100-year, 24-hour storm event.",
-      "page_or_section": "PDF p. 96 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "When conservation storage is at the average dry season design stage, the discharge will be the average 5 year, 30-day low flow.",
-      "page_or_section": "PDF p. 35 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -165,14 +163,6 @@
       "shwt_separation_inches": "min"
     },
     "design_storms": [
-      {
-        "years": 5,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "When the conservation storage is at the average dry season design stage, the low flow discharge should equal the average pre-development surface water discharge which occurred from the project site to receiving waters during the 5-year, 30-day drought.",
-        "page": 35
-      },
       {
         "years": 10,
         "purposes": [

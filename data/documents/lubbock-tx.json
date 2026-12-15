@@ -11,21 +11,31 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      100
+      2,
+      5,
+      25,
+      50,
+      100,
+      500
     ],
     "water_quality_volume_method": "Chapter 9 Stormwater Quality covers post-construction BMPs and structural controls. Primary drainage design emphasizes playa lakes, street/alley conveyance for the 100-year event, and detention/retention (Chapter 7, Modified Rational Method).",
     "peak_flow_calculation_method": [
-      "Rational Method (Chapter 3)",
-      "Street hydraulic design / 100-year street capacity analysis",
-      "Playa hydrologic routing and volumetric mitigation (Chapter 5)",
-      "Detention/retention Modified Rational Method (Chapter 7)",
-      "TxDOT IDF coefficients"
+      "Rational Method",
+      "Unit Hydrograph Method",
+      "Modified Rational Method (detention/retention)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Post-construction structural BMPs",
       "Detention / retention basins",
-      "Playas (overflow and non-overflow)",
+      "Filter Strips",
+      "Grass Channels",
+      "Enhanced Swales",
+      "Infiltration Trenches",
+      "Rain Harvesting",
+      "Disconnected Downspout",
+      "Bioretention Areas",
+      "Sand Filters",
       "Sediment and erosion control BMPs"
     ]
   },
@@ -67,23 +77,28 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100-Year Stormwater Capacity Analysis",
-      "page_or_section": "Figure 4.1"
+      "excerpt": "Table 3-1: Required Design Frequencies by Design Type Design Type Minimum Design Frequency Requirements* Unpaved Alley 100-year Paved Alley 100-year Storm Drains (Inlets on Grade) 5-year Storm Drains (Inlets in Sump) 25-year** Channels 100-year Playa Lake (Overflow) 100-year Playa Lake (Non-Overflow) 500-year",
+      "page_or_section": "PDF p. 24 (printed 3-2), Table 3-1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Type R-1A Residential 25-year 50-year 100-year",
+      "page_or_section": "PDF p. 24 (printed 3-2), Table 3-1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Detention shall be provided for the 2-, 25-, and 100- year design storms based on the results of the Downstream Assessment completed in accordance with Section 2.4.",
+      "page_or_section": "PDF p. 103 (printed 7-3)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "9.0 STORMWATER QUALITY / Post-Construction Best Management Practices",
-      "page_or_section": "Chapter 9"
+      "excerpt": "Post-Construction Best Management Practices (BMPs) are currently required by the City of Lubbock’s MS4 Permit. The items in this section are acceptable BMPs within the City of Lubbock. ... Per Section 22.11.032(f) of the City’s Code of Ordinances, the Developer shall incorporate these BMPs to the maximum extent practicable.",
+      "page_or_section": "PDF p. 113 (printed 9-1), Chapter 9"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
       "excerpt": "Bioretention Areas — Shallow stormwater basins or landscaped areas which utilize engineered soils and vegetation to capture and treat stormwater runoff.",
       "page_or_section": "Table 9-1, page 9-2 (lubbock-tx-c0119)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "Detention — May include Dry Detention Basins or Multi-Purpose Detention Areas. Dry Detention Basins are surface facilities intended to provide for the temporary storage of stormwater runoff",
-      "page_or_section": "Table 9-1, page 9-2"
     },
     {
       "field": "design_parameters.practice_mentions.infiltration_trench",
@@ -102,8 +117,38 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "An example table for submittal of Modified Rational Method calculations in an acceptable format is provided in the appendix.",
-      "page_or_section": "PDF p. 103 · found by QA search"
+      "excerpt": "The Rational Method may be used to determine the runoff generated from a property when the contributing drainage area at the outfall from the proposed development (and any contributing areas upstream of the proposed development) is less than 160 acres.",
+      "page_or_section": "PDF p. 30 (printed 3-8)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "A unit hydrograph method shall be used to determine the runoff generated from a property with a contributing drainage area greater than 160 acres.",
+      "page_or_section": "PDF p. 30 (printed 3-8)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Modified Rational Method is allowed for watersheds of 25 acres and less; however, this method is not acceptable for basins in series.",
+      "page_or_section": "PDF p. 102 (printed 7-2)"
+    },
+    {
+      "field": "design_parameters.practice_mentions.wet_pond",
+      "excerpt": "Retention Constructed stormwater retention basins that have an outlet elevation above the flowline of the basin.",
+      "page_or_section": "PDF p. 114 (printed 9-2), Table 9-1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Post-Construction Best Management Practices (BMPs) are currently required by the City of Lubbock’s MS4 Permit. The items in this section are acceptable BMPs within the City of Lubbock.",
+      "page_or_section": "PDF p. 113 (printed 9-1)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Table 9-1: Sediment and Erosion Controls Control Description/Purpose Detention May include Dry Detention Basins or Multi-Purpose Detention Areas. ... Retention Constructed stormwater retention basins that have an outlet elevation above the flowline of the basin.",
+      "page_or_section": "PDF p. 114 (printed 9-2), Table 9-1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Filter Strips Provide “biofiltering” ... Grass Channels Provide “biofiltering” ... Enhanced Swales Vegetated open channels ... Infiltration Trenches Excavated trenches ... Rain Harvesting A container or system ... Disconnected Downspout A roof downspout ... Bioretention Areas Shallow stormwater basins ... Sand Filters Multi-chamber structures",
+      "page_or_section": "PDF p. 114 (printed 9-2), Table 9-1"
     }
   ],
   "extraction_quality": {
@@ -140,10 +185,10 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "extended_detention",
       "infiltration_trench",
       "sand_filter",
-      "swale"
+      "swale",
+      "wet_pond"
     ],
     "enriched_at": "2026-08-13T09:01:11.731Z",
     "enrich_model": "composer-2.5:run-3edf844e-259a-4796-a304-579e4e10df06",
@@ -169,6 +214,39 @@
     ],
     "design_storms": [
       {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
           "flood",
@@ -177,6 +255,14 @@
         ],
         "quote": "Freeboard: Channel freeboard of six (6) inches shall be provided for the 100-year storm.",
         "page": 70
+      },
+      {
+        "years": 500,
+        "purposes": [
+          "flood"
+        ],
+        "quote": null,
+        "page": null
       }
     ]
   }

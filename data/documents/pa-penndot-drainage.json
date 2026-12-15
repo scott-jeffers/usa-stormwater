@@ -12,16 +12,26 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      10
+      10,
+      25,
+      50,
+      100
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
+      "Stream gage record analysis",
       "Rational Method",
+      "USGS regression equations",
+      "HEC-HMS",
       "NRCS / SCS Curve Number (TR-55)",
-      "HEC-HMS"
+      "EFH-2"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-HMS"
+      "HEC-HMS",
+      "WinTR-55",
+      "EFH-2",
+      "HEC-RAS",
+      "HY-8"
     ],
     "approved_bmp_categories": [
       "Vegetated Swale",
@@ -42,28 +52,38 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "............. 7A - 6 7A.7(a) Composite 10-year storm in Region 5 (Metric). ...................................................",
-      "page_or_section": null
+      "excerpt": "Interstate and Limited Access Highways 2 50 Principal Arterial System 2 50 Minor Arterial System 4 25 Rural Collector System, Major 4 25 Other Collector System 10 10 Local Road and Street 10 10",
+      "page_or_section": "PDF p. 142 (printed 7-11)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The 100-year flood for evaluation of impacts on FEMA's floodplain mapping.",
+      "page_or_section": "PDF p. 142 (printed 7-11)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "............................. 7 - 16 I. Rational Method ........................................................................",
-      "page_or_section": null
+      "excerpt": "H. Analysis of Stream Gage Records 7 - 16 I. Rational Method 7 - 17 J. Regression Methods 7 - 17 K. HEC-1 & HEC-HMS 7 - 23 L. WinTR-55 and TR-55 7 - 23 M. EFH-2 7 - 23",
+      "page_or_section": "PDF p. 9 (TOC)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Regression Methods. Regional regression equations provide estimates of peak flows at ungaged sites.",
+      "page_or_section": "PDF p. 148 (printed 7-17)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "The outlet structure should be designed to convey the appropriate design flow and dewater the basin completely within 48 hours after the end of each event.",
-      "page_or_section": "Chapter 14, §14.15 / page 799"
+      "page_or_section": "PDF p. 799 (printed 14-47)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "The outlet structure should be designed to convey the appropriate design flow and dewater the basin completely within 48 hours after the end of each event.",
-      "page_or_section": "Chapter 14, §14.15 / page 799"
+      "page_or_section": "PDF p. 799 (printed 14-47)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "Min. 24 in. between bottom and bedrock/seasonal high groundwater table if designed as infiltration system",
-      "page_or_section": "Figure 14.2 Vegetated Swale Summary / page 760"
+      "page_or_section": "PDF p. 760 (printed 14-8)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
@@ -73,7 +93,7 @@
     {
       "field": "design_parameters.swale_bottom_width_inches",
       "excerpt": "Bottom width 2-8 ft",
-      "page_or_section": "Figure 14.2 Vegetated Swale Summary / page 760"
+      "page_or_section": "PDF p. 760 (printed 14-8), Figure 14.2 Vegetated Swale Summary"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -88,7 +108,17 @@
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "HEC-1 & HEC-HMS are generalized hydrologic simulation models that can be used with basins of almost any size and complexity.",
-      "page_or_section": "PDF p. 154 · found by QA search"
+      "page_or_section": "PDF p. 154 (printed 7-23)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "L. WinTR-55 and TR-55. Technical Release 55 (TR-55), Urban Hydrology for Small Watersheds ... EFH-2. EFH-2 determines peak discharge by procedures discussed in Engineering Field Handbook, Chapter 2",
+      "page_or_section": "PDF p. 154 (printed 7-23)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "computer modeling using HY-8 (FHWA, 1997) or HEC-RAS should be used for the analysis.",
+      "page_or_section": "PDF p. 371"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -180,6 +210,30 @@
         ],
         "quote": "All permanent channels are to be designed to convey the 10-year storm peak discharge.",
         "page": 299
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": null,
+        "page": null
       }
     ]
   }

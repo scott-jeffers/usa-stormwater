@@ -12,7 +12,8 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2
+      2,
+      15
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
@@ -21,10 +22,9 @@
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Bioretention",
-      "Infiltration Basin",
-      "Filter Strip",
+      "Bioswale",
       "Permeable Pavement",
-      "Retention Basin"
+      "Tree Space"
     ]
   },
   "evidence": [
@@ -45,8 +45,8 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The reservoir layer is an open graded stone, typically #2, #3, or #57 stone, under the choker layer, for meeting the 1.2 inch retention volume requirement",
-      "page_or_section": "33.14.4.3 Permeable Pavement Base Design"
+      "excerpt": "The reservoir layer is an open graded stone, typically #2, #3, or #57 stone, under the choker layer, for meeting the 1.2 inch retention volume requirement (to the maximum extent practicable, where applicable).",
+      "page_or_section": "PDF p. 25 (printed D-12)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -55,8 +55,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Bottom of permeable pavement system must be located at least two feet above the seasonally high water table",
-      "page_or_section": "33.14.4.6 Limitations"
+      "excerpt": "Bottom of permeable pavement system must be located at least two feet above the seasonally high water table.",
+      "page_or_section": "PDF p. 28 (printed D-15)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -65,8 +65,8 @@
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "The soil profile within Basins, Curb Extensions, Planters and Bioswales shall consist of 18 to 36 inches of Bioretention Soil",
-      "page_or_section": "33.14.5.2 Bioretention Cross Section"
+      "excerpt": "The soil profile within Basins, Curb Extensions, Planters and Bioswales shall consist of 18 to 36 inches of Bioretention Soil, sized to meet the retention volume requirements",
+      "page_or_section": "PDF p. 30 (printed D-17)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
@@ -75,8 +75,8 @@
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "The maximum allowed ponding depth in bioretention is 18 inches",
-      "page_or_section": "33.14.5.4 Allowable Ponding Depths"
+      "excerpt": "The maximum allowed ponding depth in bioretention is 18 inches.",
+      "page_or_section": "PDF p. 30 (printed D-17)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -96,12 +96,27 @@
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "The reservoir will be sized so that the runoff associated with the 2 year, 24 hour frequency storm does not surcharge the wearing surface at the low end of the facility.",
-      "page_or_section": "PDF p. 27 · found by QA search"
+      "page_or_section": "PDF p. 27 (printed D-14)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Use the methodology of HEC-12 to size the curb opening to achieve 100% interception, while meeting spread requirements of 33.4 for the 15 year storm.",
+      "page_or_section": "PDF p. 32 (printed D-19)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention in Open Area: diaphragm, or grass filter strip.",
-      "page_or_section": "PDF p. 32 · found by QA search"
+      "excerpt": "33.14.4 Permeable Pavement Permeable pavement is being demonstrated for suitability and durability in the District public ROW.",
+      "page_or_section": "PDF p. 24 (printed D-11)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bioswale: This facility type is consistent with DDOE's Dry Swale/ Bio-swale, and includes drainage channel or linear infiltration basin adjacent to either the roadway or the sidewalk",
+      "page_or_section": "PDF p. 29 (printed D-16)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Tree space with expanded soil volume will serve as a method of capturing and retaining the required 1.2 inches of stormwater in accordance with DDOE requirements.",
+      "page_or_section": "PDF p. 39 (printed D-26)"
     }
   ],
   "extraction_quality": {
@@ -171,6 +186,14 @@
         "years": 2,
         "purposes": [
           "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 15,
+        "purposes": [
+          "conveyance"
         ],
         "quote": null,
         "page": null

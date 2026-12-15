@@ -16,7 +16,7 @@
       10,
       100
     ],
-    "water_quality_volume_method": "WQV is the first 1/2 inch of runoff from the Treatment Drainage Area (new pavement), WQV = 0.5 in × area (ft²) / 12. Target is ≥80% average annual TSS load reduction. Alternatively size to the WQV Discharge Rate: peak from a 0.75-inch, 24-hour rainfall using the NRCS Curve Number procedure (CN=98 pavement, Tc=5 min; Weighted Q preferred for mixed cover).",
+    "water_quality_volume_method": "WQV is the first 1/2 inch of runoff from the Treatment Drainage Area (new pavement), WQV = 0.5 in × area (ft²) / 12. Target is ≥80% average annual TSS load reduction. Alternatively size to the WQV Discharge Rate: peak from a 0.75-inch, 24-hour rainfall using the NRCS Curve Number procedure (CN=98 pavement, Tc=5 min; for drainage areas over 5 acres either assume all pavement or use the weighted Q method).",
     "peak_flow_calculation_method": [
       "NRCS Curve Number (CN) procedure",
       "Weighted Q method of the CN procedure"
@@ -81,7 +81,7 @@
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "A wet detention pond can be used to reduce the post-development discharge to that of the pre-development rate under the 2-year, 10-year and 100-year event storms",
-      "page_or_section": "PDF p. 38 (printed 3-36), 7.C.8"
+      "page_or_section": "PDF p. 38 (printed 3-36), 7.C.8 Wet Detention Pond"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -96,7 +96,12 @@
     {
       "field": "design_criteria.water_quality_volume_method",
       "excerpt": "This document recommends reducing the post development loadings of Total Suspended Solids (TSS) by a minimum of 80% of the average annual TSS loadings.",
-      "page_or_section": "Page 3-17, Section 6.A.2"
+      "page_or_section": "PDF p. 21 (printed 3-19), 6.A.2"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The water quality volume rainfall event is the ¾ inch 24-hour rainfall, assuming a CN value of 98 (pavement) and a Time of Concentration (Tc) of 5 minutes. ... The roadway designer can either assume the entire area is pavement, with a CN value of 98, or use the weighted Q method of the CN procedure.",
+      "page_or_section": "PDF p. 22 (printed 3-20), 6.B"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -106,7 +111,7 @@
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "7.C.12 Other Reasonable Practices",
-      "page_or_section": "PDF p. 40 (printed 3-38), 7.C.12"
+      "page_or_section": "PDF p. 34-40 (printed 3-32 to 3-38), Sections 7.C.1-7.C.12"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -120,7 +125,7 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "WQV = ½ in. x Treatment Drainage Area (ft2) ÷ 12 = cu ft of Runoff Requiring Treatment",
+      "excerpt": "NDOT has determined that the WQV is the first ½ inch of runoff from the Treatment Drainage Area",
       "page_or_section": "PDF p. 20 (printed 3-18), 6.A"
     },
     {

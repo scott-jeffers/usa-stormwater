@@ -19,9 +19,8 @@
     ],
     "water_quality_volume_method": "Adopts Ecology Stormwater Management Manual for Western Washington (SWMMWW) Minimum Requirements by reference (MR #1–#9 including runoff treatment and flow control). Local Section 4 General Requirements supplement/clarify SWMMWW for Vancouver conditions, including bioretention, flow control & infiltration systems, and UIC program alignment.",
     "peak_flow_calculation_method": [
-      "Ecology SWMMWW continuous simulation / flow control",
-      "WWHM / HSPF (per SWMMWW)",
-      "City General Requirements Section 4"
+      "Ecology SWMMWW continuous simulation / flow control (WWHM or MGS Flood)",
+      "Santa Barbara Urban Hydrograph (SBUH) for conveyance"
     ],
     "required_hydrologic_hydraulic_software": [
       "WWHM2012 (approved continuous runoff simulation model)",
@@ -80,13 +79,18 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Minimum Requirements ... Flow Control ... Ecology's Stormwater Manual",
-      "page_or_section": "§4-1.01"
+      "excerpt": "Minimum Requirements that may apply to a new development or redevelopment activity: 1. Preparation of Stormwater Site Plans 2. Construction Stormwater Pollution Prevention Plan 3. Source Control of Pollution 4. Preservation of Natural Drainage Systems & Outfalls 5. On-site Stormwater Management 6. Runoff Treatment 7. Flow Control 8. Wetlands Protection 9. Operation and Maintenance",
+      "page_or_section": "PDF p. 4 (printed 4-4), Section 4-1.01"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Flow Control & Infiltration Systems",
-      "page_or_section": "§4-5"
+      "excerpt": "The Western Washington Hydrology Model (WWHM) and MGS Flood are currently the only continuous simulation hydrologic models approved for use by the City of Vancouver.",
+      "page_or_section": "PDF p. 31 (printed 4-28)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Santa Barbara Urban Hydrograph (SBUH) method shall be used to determine peak flow rates for sizing conveyance systems.",
+      "page_or_section": "PDF p. 26 (printed 4-26)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
@@ -95,13 +99,13 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Areas",
-      "page_or_section": "§4-7.01"
+      "excerpt": "4-5 FLOW CONTROL & INFILTRATION SYSTEMS ... 4-6 RUNOFF TREATMENT ... 4-7 ON-SITE STORMWATER MANAGEMENT (Low Impact Development) 4-7.01 Bioretention Areas 4-37 4-7.02 Permeable Pavements",
+      "page_or_section": "PDF p. 1-2 (Table of Contents); MR#2/#3 construction SWPPP and source control BMPs PDF p. 4, 10"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "The base of infiltration facilities shall be a minimum of five (5) feet above seasonal high water or an impermeable layer",
-      "page_or_section": "Section 4-5.10 Infiltration Facility Setbacks (4-35)"
+      "page_or_section": "PDF p. 35 (printed 4-35)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -111,12 +115,12 @@
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
       "excerpt": "Maximum ponding level in all facilities is 1 foot.",
-      "page_or_section": "Section 4-7.01 Bioretention Areas (4-42)"
+      "page_or_section": "PDF p. 42 (printed 4-42)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The design must assure that flows delivered to Type 5 stream reaches will approximate, but in no case exceed, durations ranging from 50% of the 2-year to the 50-year peak flow.",
-      "page_or_section": "PDF p. 97 · found by QA search"
+      "excerpt": "The peak runoff rate from the design storms to be used for design of stormwater conveyance systems shall be as follows: 1. The 10-year, 24-hour storm: Contributing drainage areas less than 40 acres. 2. The 25-year, 24-hour storm: Contributing drainage areas of 40 acres or more. 3. The 100-year, 24-hour storm: a. Culverts with contributing drainage areas greater than 200 acres.",
+      "page_or_section": "PDF p. 26 (printed 4-26), Section 4-3.03; flow control 50% of 2-year to 50-year at PDF p. 99"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

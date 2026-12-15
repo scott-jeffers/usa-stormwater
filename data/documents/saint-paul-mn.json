@@ -13,15 +13,15 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Volume control and water quality requirements for sites discharging to the City MS4. Water Quality Volume for construction activity: 1.1 inches of runoff from new impervious surfaces (definition). Prefers green infrastructure / LID; BMP design standards in Section 7 and Minnesota Stormwater Manual.",
     "peak_flow_calculation_method": [
-      "Volume control and water quality thresholds (Section 3.1.1)",
-      "Rate control aligned with water quality standards",
-      "References Minnesota Stormwater Manual for BMP design details"
+      "Hydrograph method of analysis (Atlas 14 24-hour depths, MSE 3 distribution)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Green infrastructure / LID practices",
-      "Underground retention and infiltration/filtration systems",
+      "Ponds",
+      "Infiltration practices",
       "Filtration BMPs",
+      "Underground retention and infiltration/filtration systems",
       "Minnesota Stormwater Manual BMPs"
     ]
   },
@@ -53,23 +53,33 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume means for Construction Activity, one and one-tenth (1.1) inches of runoff",
-      "page_or_section": "Definitions"
+      "excerpt": "Water Quality Volume means for Construction Activity, one and one-tenth (1.1) inches of runoff from the sum of the new and Fully Reconstructed Impervious Surfaces created by the project (calculated as an instantaneous volume).",
+      "page_or_section": "PDF p. 9 (printed 6), Definitions; Sec. 5.3 PDF p. 18 (printed 15)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Volume Control and Water Quality Threshold",
-      "page_or_section": "Section 3.1.1"
+      "excerpt": "Proposed runoff rates for each discharge point shall not exceed existing runoff rates for the 2- year, 5-year, 10-year, and 100-year 24-hour storm events using Atlas 14 precipitation depths and MSE 3 storm distributions. ... In all cases, a hydrograph method of analysis should be used.",
+      "page_or_section": "PDF p. 21 (printed 18), Sec. 5.5"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Underground Retention and Infiltration/Filtration Systems",
-      "page_or_section": "Section 7.8"
+      "excerpt": "Volume reduction can be met with any combination of BMPs with the highest preference given to green infrastructure techniques and practices. Low Impact Design (LID) practices are encouraged when they can be functionally incorporated into the design. Specific design standards for BMPs can be found in Section 7 of this document and in the Minnesota Stormwater Manual.",
+      "page_or_section": "PDF p. 18 (printed 15), Sec. 5.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "7.5. Ponds The size and design considerations will be dependent on the receiving water body's water quality category ... 7.6. Infiltration Practices 1. Infiltration options include, but are not limited to: infiltration basins, infiltration trench",
+      "page_or_section": "PDF pp. 33-34, Sec. 7.5-7.6"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "7.7. Filtration Practices 1. Filtration options include, but are not limited to: sand filters with underdrains, biofiltration ... 7.8. Underground Retention and Infiltration/Filtration Systems",
+      "page_or_section": "PDF p. 35, Sec. 7.7-7.8"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Water Quality Volume means for Construction Activity, one and one-tenth (1.1) inches of runoff from the sum of the new and Fully Reconstructed Impervious Surfaces",
-      "page_or_section": "SECTION 2 Definitions, page 6"
+      "excerpt": "Water Quality Volume means for Construction Activity, one and one-tenth (1.1) inches of runoff from the sum of the new and Fully Reconstructed Impervious Surfaces created by the project",
+      "page_or_section": "PDF p. 9 (printed 9)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -78,8 +88,8 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Applicants must design the infiltration system to discharge all Stormwater ... through the uppermost soil surface or engineered media surface within 48 hours.",
-      "page_or_section": "SECTION 7.6 Infiltration Practices, page 31"
+      "excerpt": "Applicants must design the infiltration system to discharge all Stormwater (including Stormwater in excess of the Water Quality Volume) routed to the system through the uppermost soil surface or engineered media surface within 48 hours.",
+      "page_or_section": "PDF p. 34 (printed Page 31)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -89,7 +99,7 @@
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "With less than three (3) feet of separation distance from the bottom of the infiltration system to the elevation of the seasonally saturated soils or the top of bedrock.",
-      "page_or_section": "SECTION 5.3.3 Volume Control, page 16"
+      "page_or_section": "PDF p. 19 (printed Page 16)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -99,7 +109,7 @@
     {
       "field": "design_parameters.permanent_pool_depth_inches",
       "excerpt": "Permanent pool: 3-10', Minimum average: 4'",
-      "page_or_section": "APPENDIX C Stormwater Management Plan Checklist, Ponds, page 49"
+      "page_or_section": "PDF p. 49 (printed 49)"
     },
     {
       "field": "design_parameters.wqv_basis",
