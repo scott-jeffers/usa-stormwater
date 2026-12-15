@@ -13,10 +13,14 @@
   "kind": "manual",
   "id": "columbus-oh",
   "cited": "Stormwater Drainage Manual | June 2025",
-  "status": "unclear",
-  "newer": null,
-  "evidence_url": "https://www.columbus.gov/Services/Columbus-Water-Power/Information-for-Customers/Public-Utility-Contractors/Stormwater-Drainage-Manual",
-  "note": "columbus.gov returns 'Access Denied' (Akamai) to scripted requests, so the landing page could not be read. Cited June 2025 edition is recent; likely current but unverified.",
+  "status": "superseded",
+  "newer": {
+   "title": "City of Columbus Stormwater Drainage Manual (2026)",
+   "date": "2026 (required for designs submitted after 2026-09-08)",
+   "url": "https://www.columbus.gov/files/sharedassets/city/v/1/utilities/documents/sewer-publications/2026-sdm/2026_sections_stormwater_drainage_manual.pdf"
+  },
+  "evidence_url": "https://www.columbus.gov/Services/Columbus-Water-Power/Information-for-Customers/Water-Power-Contractors/Stormwater-Drainage-Manual",
+  "note": "City page: 'The 2026 Manual shall be used for designs submitted after September 8, 2026.' It links the 2026 cover, sections and Appendices A-H; past manuals are only by email request. The cited June 2025 edition is superseded. (Read 2026-12-15 in the Claude app's browser; the site blocks scripted requests.)",
   "region": "midwest"
  },
  {
@@ -315,10 +319,10 @@
   "kind": "manual",
   "id": "wayne-county-mi",
   "cited": "Wayne County Stormwater Control Program — Standards Manual | Effective September 3, 2021",
-  "status": "unclear",
+  "status": "current",
   "newer": null,
   "evidence_url": "https://www.waynecountymi.gov/Government/Departments/Environmental-Services/Water-Quality-Management/Storm-Water-Management/Standards-Manual",
-  "note": "waynecountymi.gov returns 'Access Denied' (Akamai) for both the landing page and the cited PDF; could not check for a newer edition than the Sept 3, 2021 manual.",
+  "note": "County page lists 'Wayne County Stormwater Control Program - effective September 3, 2021' as the standards manual; older Version 3.0 links apply only to projects submitted on or before Sept 2, 2021. No newer edition. (Read 2026-12-15 in the Claude app's browser; the site blocks scripted requests.)",
   "region": "midwest"
  },
  {
@@ -558,6 +562,398 @@
   "evidence_url": "https://deq.wyoming.gov/water-quality/wypdes/discharge-permitting/storm-water-permitting/large-and-small-construction-general-permit/",
   "note": "WDEQ LCGP/SCGP page (rendered in a browser) describes both CGPs, but its document lists stay 'Loading…' and the 'Updates' popup only has 2020 fee and 2023 WYIMS notes. No issue/expiry date or reissued permit could be seen.",
   "region": "mountain"
+ },
+ {
+  "kind": "manual",
+  "id": "baltimore-md",
+  "cited": "Stormwater Management Minimum Requirements, October 2019",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.baltimorecity.gov/publicworks/water-system-in-the-city/stormwater/stormwater-management-requirements",
+  "note": "DPW Stormwater Management Requirements page still links the 'SWM Minimum Requirement Document' at the cited pdf_url (/media/document/swm-min-reqpdf) and says plans must comply with the 2000 Maryland Stormwater Design Manual (Revised); no newer edition listed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "boston-ma",
+  "cited": "BWSC 2024 Stormwater Management Report (2024)",
+  "status": "superseded",
+  "newer": {
+   "title": "BWSC 2025 Stormwater Management Report",
+   "date": "2026-02",
+   "url": "https://www.bwsc.org/sites/default/files/2026-02/BWSC%20Stormwater%20Management%20Report%202025.pdf"
+  },
+  "evidence_url": "https://www.bwsc.org/sites/default/files/2026-02/BWSC%20Stormwater%20Management%20Report%202025.pdf",
+  "note": "The 2025 report (posted 2026-02, found via search and opened) repeats the same on-site retention rule (1 in x impervious area; 1.25 in at >=100,000 sf floor area). The BWSC storm-drain-requirements page states the same rule directly and is a better primary source than an annual report.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "buffalo-ny",
+  "cited": "Plan Review Guidance for Stormwater Management Design, 2019-10-15",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://buffalosewer.org/how-we-can-help-you/apply-for-a-sewer-connection-or-permit/",
+  "note": "Buffalo Sewer permit page still links '191015-Plan-Review-SW-Guidance-Final.pdf' as 'Stormwater Management (SWPPP) Review Guidance & Fees' (file Last-Modified Jan 30 2020); no newer guidance listed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "ct-ctdot-drainage",
+  "cited": "CTDOT Drainage Manual (edition blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://portal.ct.gov/dot/bureaus/engineering-and-construction/engineering/facilities-and-transit/soils-foundation-hydraulics-and-drainage",
+  "note": "CTDOT Hydraulics and Drainage page lists the cited PDF as '2000 CTDOT Drainage Manual and Revisions'; edition = 2000 with revisions. Newer companion items (Hydrodynamic Separator Guidelines Oct 2025) do not replace the manual.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "dc-ddot-stormwater",
+  "cited": "DDOT Green Infrastructure Standards (2014, edition blank)",
+  "status": "unclear",
+  "newer": null,
+  "evidence_url": "https://www.google.com/search?q=DDOT+Green+Infrastructure+Standards (ddot.dc.gov returned 403 to curl and WebFetch)",
+  "note": "Could not open ddot.dc.gov (403). Search results show the 2014 Green Infrastructure Standards (released Earth Day 2014, required for permits after May 1 2014) are written as a supplement to DDOT Design & Engineering Manual Ch. 33 Roadway Drainage (section 33.14), which explains the 33.14.x page refs. Whether a newer DEM/GI edition replaced it could not be confirmed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "dc-guidebook",
+  "cited": "DC Stormwater Management Guidebook, changes accepted July 29, 2013",
+  "status": "superseded",
+  "newer": {
+   "title": "2020 Stormwater Management Guidebook",
+   "date": "2020-01",
+   "url": "https://doee.dc.gov/page/stormwater-management-guidebook"
+  },
+  "evidence_url": "https://doee.dc.gov/page/stormwater-management-guidebook",
+  "note": "DOEE page lists the '2020 Stormwater Management Guidebook' (calculators dated 01-31-2020) and a newer 'Stormwater Management Guidebook (coming soon)'; the 2013 edition is not listed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "de-deldot-drainage",
+  "cited": "DelDOT Road Design Manual Ch. 6 (edition blank)",
+  "status": "superseded",
+  "newer": {
+   "title": "DelDOT Road Design Manual, 2022 Edition (Section 6.2 Roadway Drainage)",
+   "date": "2022",
+   "url": "https://roaddesignmanual.deldot.gov/images/6/6f/DelDOT_RDM_-_Manual_-_2022_Edition.pdf"
+  },
+  "evidence_url": "https://roaddesignmanual.deldot.gov/index.php/Manual",
+  "note": "The RDM website says it hosts 'the updated DelDOT Road Design Manual (RDM) - 2022 Edition'; the cited PDF is the July 2008 Chapter 6. The 2022 RDM is a 45-page manual whose drainage content is a short Section 6.2 referencing AASHTO/HEC-22, so the 2008 Ch. 6 detail (pond/outlet guidance) has no direct successor; treat Atlas values as from a superseded edition.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "de-wet-ponds-draft",
+  "cited": "BMP Standards and Specifications 13.0 Wet Ponds, DRAFT strikethrough (public notice WSS20260001)",
+  "status": "cited_draft_now_final",
+  "newer": {
+   "title": "Delaware Post Construction Stormwater BMP Standards & Specifications, 13.0 Wet Ponds (Updated 2026.01.01; compilation Revised January 2026)",
+   "date": "2026-01-01",
+   "url": "https://documents.dnrec.delaware.gov/Watershed/Sediment-Stormwater/Regulatory-Guidance/BMP-Standards-and-Specifications.pdf"
+  },
+  "evidence_url": "https://dnrec.delaware.gov/watershed-stewardship/sediment-stormwater/",
+  "note": "DNREC Sediment & Stormwater page links the Post Construction Stormwater BMP Standards and Specifications; that PDF's cover reads 'Revised January 2026' and Section 13.0 Wet Ponds pages carry 'Updated 2026.01.01'. Cite the final section instead of the public-notice strikethrough draft (affects dover-de, wilmington-de).",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "jersey-city-nj",
+  "cited": "Jersey City Stormwater Management Plan (edition blank; PDF posted 2025-04)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://jcmua.com/stormwater/jersey-city-stormwater-management-plan/",
+  "note": "JCMUA post dated April 16 2025 links the cited PDF as the Jersey City Stormwater Management Plan. The PDF cover itself reads June 2005, amended Aug 2006, updated Oct 2007, amended Aug 2008; record that as the edition.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "lancaster-pa-swmf",
+  "cited": "SWMF Policies and Procedures Manual, amended Feb 2023",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.cityoflancasterpa.gov/stormwater-information/stormwater-management-fee-credit-program/",
+  "note": "Fee & Credit Program page links the cited PDF as 'Stormwater Management Fee Policies & Procedures Manual'; PDF cover: Feb 27 2014, amended through February 2023. No newer amendment listed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "ma-state-draft",
+  "cited": "Massachusetts Stormwater Management Handbook, Third Edition DRAFT (Dec 2023)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.mass.gov/guides/massachusetts-stormwater-handbook-and-stormwater-standards (403 to curl/WebFetch; status from search-indexed MassDEP pages)",
+  "note": "Could not open mass.gov directly (403). Search-indexed MassDEP pages (July 2026) say the draft Wetlands/Waterways rules and Stormwater Handbook are still moving forward/under internal review with promulgation expected in 2026; the 2008 Handbook remains in force. No final or newer draft found, so the Dec 2023 draft is still the latest draft; label values as unadopted draft.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "maine-manual",
+  "cited": "Maine Stormwater Management Design Manual Vol. III, May 2016",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.maine.gov/dep/land/stormwater/stormwaterbmps/",
+  "note": "BMP page still lists 'Volume III. BMP Technical Design Manual' = volume III May 2016.pdf (chapter PDFs alongside). The manualupdate.html page shows a CEI/UNHSC manual update tied to Chapter 500 rulemaking (started March 2025, anticipated end October 2026) but no draft or final new manual is posted.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "md-sha-drainage",
+  "cited": "MDOT SHA Drainage Manual (edition blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://roads.maryland.gov/mdotsha/pages/Index.aspx?PageId=38",
+  "note": "SHA page lists 'Highway Drainage Manual (Revised March, 2026)' at the cited URL; PDF cover: Published September 2023, Revised March 2026. Set edition to that (Atlas retrieved Aug 2026, after the March 2026 revision).",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "md-state",
+  "cited": "Maryland Stormwater Design Manual, Volume One (edition blank)",
+  "status": "newer_draft",
+  "newer": {
+   "title": "Maryland's Stormwater Design Manual, December 2026 Draft (Chapters 1-4)",
+   "date": "2026-12-11",
+   "url": "https://mde.maryland.gov/programs/water/stormwatermanagementprogram/pages/stormwater_design.aspx"
+  },
+  "evidence_url": "https://mde.maryland.gov/programs/water/stormwatermanagementprogram/pages/stormwater_design.aspx",
+  "note": "MDE page lists 'Maryland's Stormwater Design Manual (December 11, 2026) NEW!' with chapter files named '..._December 2026 Draft.pdf', and still describes the 2000 manual (revised May 2009) as the official guide. Set cited edition = October 2000, revised May 2009.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "me-dot-drainage",
+  "cited": "MaineDOT Highway Program Sec. 7 Drainage Design Practices & Procedures (edition blank)",
+  "status": "superseded",
+  "newer": {
+   "title": "MaineDOT 7. Drainage Design Practices and Procedures (Sept. 2026)",
+   "date": "2026-09",
+   "url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/inline-files/Drainage%20Design%20Practices%20and%20Procedures_0.pdf"
+  },
+  "evidence_url": "https://www.maine.gov/dot/programs-services/highway/highway-engineering",
+  "note": "Highway Engineering page now links '7. Drainage Design ... Practices and Procedures (PDF)' to a new file whose header reads 'Practices and Procedures Sept. 2026' (PDF created 2026-10-01); the cited attach.php?id=816916 file is the April 2025 version without a date line.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "nh-nhdot-drainage",
+  "cited": "NHDOT Manual on Drainage Design for Highways (edition blank)",
+  "status": "unclear",
+  "newer": null,
+  "evidence_url": "https://www.dot.nh.gov/doing-business-nhdot/engineers-consultants/highway-design-manual (403 to curl/WebFetch; PDF also 403)",
+  "note": "NHDOT site and PDF blocked (Akamai 403). Search snippets of the cited PDF describe it as the 2023 edition dated January 27 2023, revising the April 1998 manual; no newer edition found in search, but the agency page could not be read to confirm. Set edition = 2023 (Jan 27 2023) if confirmed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "nh-state",
+  "cited": "Model Stormwater Standards, 2025 update, Draft May 2025",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://extension.unh.edu/stormwater-center/nh-stormwater-manual",
+  "note": "UNHSC page still links the cited 'Stormwater Management Standards' PDF (cover: 'Model Stormwater Standards, 2025 update ... Draft: May, 2025'); no final posted. The same page links the separate 'NH Stormwater Manual 2025' (UNHSC, CEI and NHDES, published 2-2025), which is the better source for nh-state.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "nj-njdot-drainage",
+  "cited": "NJDOT Drainage Design Manual (PDF filename 2006; edition blank)",
+  "status": "superseded",
+  "newer": {
+   "title": "NJDOT Roadway Design Manual (Section 10 - Drainage), 2015 edition, file dated 2023-12-26",
+   "date": "2023-12-26",
+   "url": "https://dot.nj.gov/transportation/eng/documents/RDM/documents/2015RoadwayDesignManual_20231226.pdf"
+  },
+  "evidence_url": "https://dot.nj.gov/transportation/eng/documents/SEM/",
+  "note": "The cited 'Drainage Design Manual 2006' is listed on NJDOT's 'Superseded Engineering Documents' page, which says these documents are 'now obsolete' and for historical use only. Current drainage guidance is Section 10 - Drainage of the Roadway Design Manual on the RDM page.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "ny-bluebook",
+  "cited": "NY Standards and Specifications for Erosion and Sediment Control, November 2016",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://dec.ny.gov/environmental-protection/water/water-quality/stormwater/construction-stormwater-toolbox (read via WebFetch; curl 403)",
+  "note": "Construction Stormwater Toolbox lists 'New York State Standards and Specifications for Erosion and Sediment Control (Blue Book)', November 2016 version; no newer version listed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "nyc-ny",
+  "cited": "NYC Stormwater Manual (Unified Stormwater Rule), final Feb 1 2024",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.nyc.gov/site/dep/water/unified-stormwater-rule.page",
+  "note": "DEP Unified Stormwater Rule page links the cited uswr_nyc_stormwater_manual.pdf as the New York City Stormwater Manual (file Last-Modified March 14 2025, so it may include a 2025 revision of the Feb 2024 text); no other edition listed.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "pa-state",
+  "cited": "PA Post-Construction Stormwater Management Manual, DRAFT Jan 28 2023",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/stormwater-management/construction-stormwater/eands-resources",
+  "note": "DEP E&S resources page still lists 'Draft Post-Construction Stormwater Management (PCSM) Manual (PDF)' (comments due April 28 2023) alongside the 2006 'Pennsylvania Stormwater Best Management Practices Manual'; no final PCSM Manual. Values remain from an unadopted draft; better to link DEP's greenport copy than the Franklin CCD mirror.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "pittsburgh-pa",
+  "cited": "Pittsburgh Stormwater Design Manual (edition blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.pittsburghpa.gov/Business-Development/Zoning/Plan-Reviews-and-Notices/Environmental-Review/Stormwater (read via WebFetch)",
+  "note": "City stormwater page links CITY_OF_PITTSBURGH_STORMWATER_DESIGN_MANUAL_v1_MARCH_2022.pdf; the cited engage.pittsburghpa.gov/download_file/2830/541 redirects to that same file (cover 'MARCH 2022'). Edition = v1, March 2022.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "ri-ridot-drainage",
+  "cited": "RIDOT Linear Stormwater Manual (edition blank)",
+  "status": "superseded",
+  "newer": {
+   "title": "RIDOT Linear Stormwater Manual, September 2026",
+   "date": "2026-09",
+   "url": "https://www.dot.ri.gov/EnvironmentalDivision/docs/Stormwater/Linearstormwatermanual.pdf"
+  },
+  "evidence_url": "https://www.dot.ri.gov/EnvironmentalDivision/Office_of_Stormwater.php",
+  "note": "Office of Stormwater page links the Linear Stormwater Manual at the same URL; the PDF now downloaded has cover 'SEPTEMBER 2026', i.e. replaced in place after the Atlas retrieval (Aug 2026). Re-check extracted values against the Sept 2026 text (V2474 minimum 0.5 in/hr still present).",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "ri-state",
+  "cited": "RI Stormwater Design and Installation Standards Manual, amended March 2015",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater-permitting/stormwater-rules",
+  "note": "RIDEM page lists 'Stormwater Design and Installation Standards Manual (amended 2015)' and states the regulatory parts were recodified as 250-RICR-150-10-8 (2018 Rules); the Manual 'will be maintained as guidance'. Use RIDEM's swmanual15.pdf instead of the StateScape copy; CRMC landing URL returns 404.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "vt-state",
+  "cited": "Vermont Stormwater Management Manual Vol. I, DRAFT March 1 2016",
+  "status": "cited_draft_now_final",
+  "newer": {
+   "title": "2017 Vermont Stormwater Management Manual Rule and Design Guidance (Env. Protection Rule Ch. 36, effective July 1 2017)",
+   "date": "2017-07-01",
+   "url": "https://dec.vermont.gov/sites/dec/files/wsm/stormwater/docs/Permitinformation/2017%20VSMM_Rule_and_Design_Guidance_04172017.pdf"
+  },
+  "evidence_url": "https://dec.vermont.gov/sites/dec/files/wsm/stormwater/docs/Permitinformation/2017%20VSMM_Rule_and_Design_Guidance_04172017.pdf",
+  "note": "Opened the DEC PDF: it 'combines the duly adopted 2017 Vermont Stormwater Management Manual Rule (Environmental Protection Rule, Chapter 36, effective July 1, 2017)' with design guidance. The old landing URL in the input now 404s. Wet pond L:W in the final is 'Minimum length to width ration of 3:1' (supports V3038).",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "ny-nysdot-drainage",
+  "cited": "NYSDOT Highway Design Manual Chapter 8 (edition blank)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://dot.ny.gov/document/chapter-8-highway-drainage (read via WebFetch; curl 403)",
+  "note": "Current Chapter 8 is 'Revision 104 (Limited Revision) April 24, 2026', issued by EB 26-015, effective with design approval on/after Aug 1 2026 or lettings on/after Jan 1 2027. The cited old hdm-repository URL now returns a JS/cookie wall, so the revision the Atlas extracted cannot be confirmed; record Rev 104 and switch to the new URL.",
+  "region": "northeast"
+ },
+ {
+  "kind": "manual",
+  "id": "pa-penndot-drainage",
+  "cited": "PennDOT Pub 584, March 2015 Edition, Change No. 1 (June 2022)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/pubsforms/publications/pub-584/pub%20584%20title%20page.pdf",
+  "note": "Linked from the PennDOT hydrology & hydraulics page as 'PennDOT Drainage Manual'; the Pub 584 title page lists 'June 2022 Change No.1 (CURRENT)' and 'March 2015 Edition (archive)'.",
+  "region": "northeast"
+ },
+ {
+  "kind": "permit",
+  "id": "CT",
+  "cited": "General Permit for Stormwater and Dewatering Wastewaters from Construction Activities",
+  "status": "superseded",
+  "newer": {
+   "title": "Construction Stormwater General Permit (issued January 1, 2026; expires December 31, 2030)",
+   "date": "2026-01-01",
+   "url": "https://portal.ct.gov/-/media/deep/water_regulating_and_discharges/stormwater/construction/december-2025-reissuance-docs/2026-01-01-construction-stormwater-general-permit-final.pdf"
+  },
+  "evidence_url": "https://portal.ct.gov/DEEP/Water-Regulating-and-Discharges/Stormwater/Construction-Stormwater-GP",
+  "note": "DEEP page: 'The Construction Stormwater General Permit was issued on January 1, 2026'. The 2026 permit's 'Qualified Inspector' definition changed: license/certification issued by EPA (CGP inspector training) or a recognized organization plus two years' experience, or CTDOT certification; the 'five years' experience alone' route quoted by the Atlas is gone. Update headline/quote.",
+  "region": "northeast"
+ },
+ {
+  "kind": "permit",
+  "id": "DE",
+  "cited": "Delaware Sediment and Stormwater Regulations (DNREC training page)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://dnrec.delaware.gov/watershed-stewardship/sediment-stormwater/training/",
+  "note": "Training page still says each active site must have a CTP-certified 'responsible person' and defines the Certified Construction Reviewer exactly as quoted. The main program page lists the Delaware Construction General Permit (Effective March 11, 2026) and 7 DE Admin. Code 5101 as the governing documents; cite those as the permit edition.",
+  "region": "northeast"
+ },
+ {
+  "kind": "permit",
+  "id": "MD",
+  "cited": "Environment Article 4-104 and COMAR 26.17.01",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://mde.maryland.gov/programs/water/StormwaterManagementProgram/Pages/Responsible-Personnel-FAQ.aspx",
+  "note": "MDE Responsible Personnel FAQ still states 'At least one individual on any active grading permit site must have the certification'; RPC/green card valid 3 years and 'automatically renews unless a significant change is made' to the MD ESC Standards.",
+  "region": "northeast"
+ },
+ {
+  "kind": "permit",
+  "id": "NJ",
+  "cited": "NJPDES 5G3 (effective March 1 2022)",
+  "status": "unclear",
+  "newer": {
+   "title": "Draft 2027 Construction Activity Stormwater GP (NJ0088323)",
+   "date": "draft",
+   "url": "https://dep.nj.gov/stormwater/industrial-stormwater/general-permits/construction-activities-5g3/"
+  },
+  "evidence_url": "https://dep.nj.gov/stormwater/industrial-stormwater/general-permits/construction-activities-5g3/ (Incapsula bot wall; not readable)",
+  "note": "dep.nj.gov returns only an Incapsula challenge to curl and WebFetch. Search snippets show the 5G3 page listing the final permit effective 3/1/2022 and a draft fact sheet link, but no dated 2027 draft was found; could not verify the Atlas note's draft.",
+  "region": "northeast"
+ },
+ {
+  "kind": "permit",
+  "id": "PA",
+  "cited": "PAG-02 and Chapter 102 (Alternative Qualifications List rev. Apr 15 2026)",
+  "status": "current",
+  "newer": null,
+  "evidence_url": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/stormwater-management/construction-stormwater/eands-resources",
+  "note": "DEP page links the PAG-02 permit package and the Alternative Qualifications List (file Last-Modified April 15 2026, matching the Atlas citation). DEP's PAG-02 Document Summary shows the 2024 PAG-02 forms required from December 8, 2024 (2024 reissuance, expires 12/7/2029 per DEP). Record PAG-02 = 2024 edition, effective Dec 8 2024.",
+  "region": "northeast"
+ },
+ {
+  "kind": "permit",
+  "id": "RI",
+  "cited": "RIPDES CGP (quoted: one-year permit effective Sept 26 2025)",
+  "status": "superseded",
+  "newer": {
+   "title": "2026 RIPDES Construction General Permit (effective Sept 27 2026, expires Sept 27 2031)",
+   "date": "2026-09-27",
+   "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-09/cgp-092726_0.pdf"
+  },
+  "evidence_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater-permitting/construction",
+  "note": "RIDEM page: CGP reissued 'effective September 27, 2026, and extending coverage until midnight on September 27, 2031'; 2025 CGP shown as former. The 2026 CGP keeps the SESC plan stamp rule (PE, CPESC, CPSWQ or Registered Landscape Architect) word for word; update source URL/label only.",
+  "region": "northeast"
+ },
+ {
+  "kind": "permit",
+  "id": "VT",
+  "cited": "Construction General Permit 3-9020 (2020)",
+  "status": "superseded",
+  "newer": {
+   "title": "2025 Construction General Permit (CGP) 3-9020",
+   "date": "2025-06-20",
+   "url": "https://dec.vermont.gov/watershed/stormwater/construction/2025-CGP"
+  },
+  "evidence_url": "https://dec.vermont.gov/watershed/stormwater/permit-information-applications-fees/stormwater-construction-discharge-permits",
+  "note": "DEC construction permits page: 'June 20, 2025 - 2025 Construction General Permit (CGP) 3-9020 Issuance ... ANR hereby issues the NPDES 2025 CGP 3-9020'. On-Site Plan Coordinator wording should be rechecked in the 2025 CGP.",
+  "region": "northeast"
  },
  {
   "kind": "manual",
@@ -1279,10 +1675,10 @@
   "kind": "program",
   "id": "atlanta-historic-fourth-ward-park",
   "cited": "Atlanta: Historic Fourth Ward Park as a flood detention basin | primary source: Historic Fourth Ward Park, Phase 1: Landscape Performance Series case study brief (University of Georgia with HDR) (Landscape Architecture Foundation, 2018-08-10)",
-  "status": "unclear",
+  "status": "current",
   "newer": null,
-  "evidence_url": "https://www.landscapeperformance.org/case-study-briefs/fourth-ward-park",
-  "note": "LAF case study brief; landscapeperformance.org returned HTTP 403 to scripted requests on 2026-12-15, so the page could not be re-read. LAF briefs are one-time and are not normally re-issued.",
+  "evidence_url": "https://www.landscapeperformance.org/case-study-briefs/historic-fourth-ward-park-phase-1",
+  "note": "LAF brief is live but moved to /case-study-briefs/historic-fourth-ward-park-phase-1 (old URL redirects). Benefits include 9.6% peak-flow reduction (44 MGD) for a 10-year storm and figures through 2018; update the link. (Read 2026-12-15 in the Claude app's browser; the site blocks scripted requests.)",
   "region": "programs-a"
  },
  {
@@ -1725,10 +2121,10 @@
   "kind": "program",
   "id": "ma-czm-bmp-performance-review",
   "cited": "Massachusetts: how grant-funded stormwater BMPs held up after a few years | sources: ma-czm-2006 (2006-06-27)",
-  "status": "unclear",
+  "status": "current",
   "newer": null,
   "evidence_url": "https://www.mass.gov/files/documents/2016/08/rz/cpr-bmp-report.pdf",
-  "note": "mass.gov returns 403 to curl and WebFetch, so I could not confirm the 2006 MA CZM BMP performance report is still posted. It is a fixed 2006 study, so a newer edition is unlikely.",
+  "note": "The cited PDF still loads in a browser (title 'Coastal Pollutant Remediation Program Stormwater BMP Operation, Maintenance, and Performance Evaluation'). Fixed one-time study; no newer edition. (Read 2026-12-15 in the Claude app's browser; the site blocks scripted requests.)",
   "region": "programs-b"
  },
  {
@@ -2405,10 +2801,10 @@
   "kind": "permit",
   "id": "va-rld",
   "cited": "Responsible Land Disturber (RLD) certificate (Virginia DEQ)",
-  "status": "unclear",
+  "status": "current",
   "newer": null,
-  "evidence_url": "https://www.deq.virginia.gov/our-programs/training-certification/responsible-land-disturber",
-  "note": "The DEQ RLD page returns 403 to curl and WebFetch, so I could not check it. 9VAC25-875 (effective July 1, 2024) is the current regulation framework (see va-deq-esc-swm), and I found no sign the RLD certificate ended, but nothing was confirmed from a DEQ page.",
+  "evidence_url": "https://www.deq.virginia.gov/news-info/shortcuts/training-certification/responsible-land-disturber",
+  "note": "DEQ RLD page is live: RLD is 'an individual holding a certificate issued by DEQ'; online course in CATS takes about 90 minutes and costs $120. Certificate still in force. (Read 2026-12-15 in the Claude app's browser; the site blocks scripted requests.)",
   "region": "programs-b"
  },
  {
@@ -3344,10 +3740,10 @@
  {
   "kind": "manual",
   "id": "santa-rosa-ca",
-  "status": "unclear",
+  "status": "current",
   "newer": null,
   "evidence_url": "https://www.srcity.org/1255/Low-Impact-Development",
-  "note": "srcity.org returns HTTP 403 to both curl and WebFetch, so the LID page and the cited PDF could not be read. A web search found only 2011 and 2017 editions of the Santa Rosa/Sonoma LID Technical Design Manual (Healdsburg also lists the 2017 manual); no evidence of a '2020' edition, and the Atlas pdf_url is the 2017 narrative (revised). Likely the Atlas title year is wrong (should be 2017), not that a newer edition exists.",
+  "note": "City LID page: for projects approved 5/3/2017-present the manual is the '2017 Storm Water Technical Design Manual Narrative (revised 1/6/21)', '2017 Appendices (revised 4/11/22)', 'LID Design Details (revised 4/11/22)', plus '2026 Appendix F - Approved Plant List (rev. 8-13-26)'. No 2020 edition exists; label the Atlas edition '2017 (narrative rev. 1/6/2021)'. (Read 2026-12-15 in the Claude app's browser; the site blocks scripted requests.)",
   "cited": "2020 Storm Water Low Impact Development Technical Design Manual (2020)",
   "region": "southwest"
  },

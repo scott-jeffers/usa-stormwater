@@ -241,7 +241,7 @@
   "correct_field": null,
   "quote": null,
   "page": null,
-  "note": "NJDEP chapter 9.7 PDF (dep.nj.gov, January 2026) is behind Incapsula bot protection: curl with browser UA and WebFetch both return only the Incapsula challenge page; old njstormwater.org/nj.gov URLs also blocked (403/HTML). Could not verify whether 9.7 gives 1 ft below gravel layer or 2 ft elsewhere.",
+  "note": "NJDEP chapter 9.7 PDF (dep.nj.gov, January 2026) is behind Incapsula bot protection: curl with browser UA and WebFetch both return only the Incapsula challenge page; old njstormwater.org/nj.gov URLs also blocked (403/HTML). Could not verify whether 9.7 gives 1 ft below gravel layer or 2 ft elsewhere. Search snippet of the N.J.A.C. 7:8 Table 5-1 (municipal-code copy) lists small-scale bioretention SHWT separation as both 2 ft and 1 ft under different footnotes, so 24 in vs 12 in likely depends on the variant (e.g. with/without underdrain); needs the PDF or rule footnotes to settle.",
   "paper": true,
   "severity": "high",
   "slug": "nj-state"
@@ -254,7 +254,7 @@
   "correct_field": null,
   "quote": "Minimum soil infiltration rate of 0.5 inches per hour",
   "page": "PDF p. 100 (printed B-4, Appendix B2 Infiltration Basin and Swale Key Considerations); same text p. 104, 109, 113",
-  "note": "Atlas 0.5 in/hr min is right as RIDOT's minimum soil infiltration rate, but the cited quote/page is wrong: the 0.52 in/hr text is 'Use an infiltration rate of 0.52 inches per hour if a loam surface is used.' (PDF p. 102/106, Appendix B2, not 'Section 2.3.5 Bioretention Curb Inlet Planter'). Replace quote/page with the minimum-rate text. Also: 'Construct in locations where in-situ infiltration rates of underlying soils exceed 0.5 inches per hour' (p. 102).",
+  "note": "Atlas 0.5 in/hr min is right as RIDOT's minimum soil infiltration rate, but the cited quote/page is wrong: the 0.52 in/hr text is 'Use an infiltration rate of 0.52 inches per hour if a loam surface is used.' (PDF p. 102/106, Appendix B2, not 'Section 2.3.5 Bioretention Curb Inlet Planter'). Replace quote/page with the minimum-rate text. Also: 'Construct in locations where in-situ infiltration rates of underlying soils exceed 0.5 inches per hour' (p. 102). Checked against the PDF now at the cited URL, whose cover reads SEPTEMBER 2026.",
   "paper": true,
   "severity": "high",
   "slug": "ri-ridot-drainage"
@@ -1242,7 +1242,7 @@
   "correct_field": null,
   "quote": "Geometry (length to width ratio) 3:1 or more",
   "page": "PDF p. 159 (printed 4-116, 4.3.6.1 Design Summary, Wet Ponds)",
-  "note": "Wet pond L:W is 3:1 or more; Atlas 2 is wrong (2:1 is shallow treatment wetland flowpath, p. 147/150).",
+  "note": "Wet pond L:W is 3:1 or more; Atlas 2 is wrong (2:1 is shallow treatment wetland flowpath, p. 147/150). The adopted 2017 VSMM keeps it: 'Minimum length to width ration of 3:1' (2017 VSMM Rule and Design Guidance, PDF p. 127). Note the cited source is the March 2016 draft; the 2017 rule is final.",
   "paper": false,
   "severity": "medium",
   "slug": "vt-state"
