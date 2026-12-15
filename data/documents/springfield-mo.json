@@ -99,16 +99,6 @@
       "page_or_section": "Chapter 10, Section 10.3, page 319"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "underdrains shall be provided if the existing subgrade infiltration rate is less than 0.5 inches/hour",
-      "page_or_section": "Chapter 10, Section 10.4, page 319"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "In-service pervious pavement shall have a minimum infiltration rate of 10 inches/hour",
-      "page_or_section": "Chapter 10, Section 10.3, page 319"
-    },
-    {
       "field": "design_parameters.permanent_pool_depth_inches",
       "excerpt": "To minimize the potential of algae growth, a minimum permanent pool depth of 6 feet must be provided.",
       "page_or_section": "Chapter 10, Section 15.3, page 350"
@@ -161,10 +151,10 @@
     "wqv_depth_inches": 1,
     "max_drawdown_hours": 72,
     "shwt_separation_inches": 24,
-    "bioretention_media_depth_min_inches": 12,
+    "bioretention_media_depth_min_inches": 24,
     "bioretention_ponding_depth_inches": 18,
     "permeable_pavement_storage_depth_inches": 6,
-    "design_infiltration_rate_in_per_hr": 0.5,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": 72,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": 1,
@@ -198,7 +188,6 @@
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
       "bioretention_ponding_depth_inches": "max",
-      "design_infiltration_rate_in_per_hr": "min",
       "length_to_width_ratio": "min",
       "max_drawdown_hours": "max",
       "permanent_pool_depth_inches": "min",

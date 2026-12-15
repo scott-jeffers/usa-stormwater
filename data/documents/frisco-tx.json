@@ -84,13 +84,8 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Outfall shall include a pond drain with headwall and gate valve allowing for fully drained pond within a 24-hour period",
-      "page_or_section": "Section 4.18.C.1.e / Page 4-34"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Drain time shall not exceed forty-eight (48) hours.",
-      "page_or_section": "Section 4.18.C.2.e / Page 4-36"
+      "excerpt": "Orifice sized for 24-48 hours of detention",
+      "page_or_section": "PDF p. 143 (printed 4-35)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
@@ -104,13 +99,8 @@
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "t = Drain time (seconds) Orifice sized for 24-48 hours of detention",
-      "page_or_section": "Section 4.18.C.1.h / Page 4-35"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "tf = Design filter bed drain time (days) 2 days maximum",
-      "page_or_section": "Section 4.18.C.2.j / Page 4-37"
+      "excerpt": "Orifice sized for 24-48 hours of detention",
+      "page_or_section": "PDF p. 143 (printed 4-35)"
     }
   ],
   "extraction_quality": {
@@ -171,7 +161,7 @@
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
       "bioretention_ponding_depth_inches": "max",
-      "ed_drain_time_hours": "max",
+      "ed_drain_time_hours": "range",
       "max_drawdown_hours": "max",
       "wqv_depth_inches": "design"
     },

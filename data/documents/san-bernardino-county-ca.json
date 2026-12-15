@@ -67,16 +67,6 @@
       "page_or_section": "5.4.2.3 Bioretention with no Underdrain, page 66"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Pdesign = design percolation rate into amended soil layer (in/hr), default 2.5 in/hr",
-      "page_or_section": "Table 5-6 Bioretention with underdrain, pages 75-75"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Amended soil design percolation = 2.5 in/hr",
-      "page_or_section": "Case Study 2 Application of Bioretention with Underdrains, page 73"
-    },
-    {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Tdrawdown = drawdown time for stored runoff (hrs), default is 48 hours",
       "page_or_section": "Table 5-6 Constructed wetland / Extended wet detention / Dry extended detention, pages 75-75"
@@ -122,7 +112,7 @@
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": 18,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 2.5,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": 48,
     "length_to_width_ratio": null,
@@ -164,7 +154,6 @@
     ],
     "value_qualifiers": {
       "bioretention_ponding_depth_inches": "max",
-      "design_infiltration_rate_in_per_hr": "design",
       "ed_drain_time_hours": "design",
       "max_drawdown_hours": "max",
       "wetland_detention_hours": "min"
