@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { answersCsv, handleReview, REVIEWERS, reviewerForKey, SAMPLE, type Answer, type ReviewStore } from "../lib/review/core";
+import { answersCsv, handleReview, REVIEWERS, reviewerForKey, SAMPLE, SAMPLE2, type Answer, type ReviewStore } from "../lib/review/core";
 
 const KEY = "test-key-for-review";
 const KEY2 = "second-test-key";
@@ -35,6 +35,19 @@ test("sample is 100 blinded items with unique ids", () => {
   assert.equal(SAMPLE.items.length, 100);
   assert.equal(new Set(SAMPLE.items.map((i) => i.id)).size, 100);
   for (const i of SAMPLE.items) {
+    assert.ok(!("ai_review" in i) && !("quote_check" in i), `${i.id} leaks the AI verdict`);
+    assert.match(i.pdf_url, /^https?:\/\//);
+  }
+});
+
+test("second sample is 100 new items that do not repeat the first", () => {
+  assert.equal(SAMPLE2.items.length, 100);
+  assert.equal(new Set(SAMPLE2.items.map((i) => i.id)).size, 100);
+  const firstIds = new Set(SAMPLE.items.map((i) => i.id));
+  const firstKeys = new Set(SAMPLE.items.map((i) => `${i.slug}|${i.param}`));
+  for (const i of SAMPLE2.items) {
+    assert.ok(!firstIds.has(i.id), `${i.id} clashes with a first-check id`);
+    assert.ok(!firstKeys.has(`${i.slug}|${i.param}`), `${i.slug} ${i.param} was already in the first check`);
     assert.ok(!("ai_review" in i) && !("quote_check" in i), `${i.id} leaks the AI verdict`);
     assert.match(i.pdf_url, /^https?:\/\//);
   }
