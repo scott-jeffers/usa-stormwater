@@ -81,7 +81,7 @@
   "correct_qualifier": null,
   "quote": "",
   "page": "",
-  "note": "https://stormwater.pca.state.mn.us/Summary_of_annual_street_sweeping_costs_for_Minnesota_case_studies : curl gets a Radware CAPTCHA page; WebFetch is redirected (302) to validate.perfdrive.com bot check. Not retried. $46,000 still unverified; on the record's own cost.figures the lowest is $80,000, so the flag stands pending a browser read."
+  "note": "No new source text for this program record; stormwater.pca.state.mn.us blocked curl earlier (Radware CAPTCHA). $46,000 spring-sweep figure still unchecked."
  },
  {
   "id": "fema-loss-avoidance-buyouts-drainage:cost",
@@ -105,7 +105,7 @@
   "correct_qualifier": null,
   "quote": "",
   "page": "",
-  "note": "Cited 2017 PDF https://yorktownshippa.gov/wp-content/uploads/York-County-Regional-Chesapeake-Bay-Pollutant-Reduction-Plan-2018-to-2023-PDF-for-website.pdf returns 404 (earlier pass); Wayback copy not reachable (WebFetch: 'unable to fetch from web.archive.org'; curl earlier got 429). MOST Center page (second source) gives only 'the Consortium completed 11 BMP projects and is reducing nearly 200,000 pounds of sediment from streams annually' (through 2017), not the 45-project figures. On the record's own cited values (required 2,443,984 lb/yr Table 5; projected 2,753,718 lb/yr Table 6) the flag's reasoning holds: ~2.4 million is the requirement, not the projected cut."
+  "note": "No new source: cited 2017 PDF (yorktownshippa.gov) is 404 and Wayback returned 429. Earlier note stands: on the record's own cited values the flag's wording fix (projected ~2.75M lb/yr vs required 2.44M) looks right, but the 2017 tables could not be re-read."
  },
  {
   "id": "south-burlington-salt-reduction:metric",
@@ -124,24 +124,24 @@
   "kind": "unsure_flag",
   "slug": "wv-wvdoh-drainage",
   "field": "design_criteria.peak_flow_calculation_method",
-  "verdict": "could_not_open",
-  "correct_value": null,
+  "verdict": "confirmed",
+  "correct_value": "Analysis of stream gage data (Bulletin 17B); Rational Method; NRCS TR-55 Graphical Peak Discharge; Regional Regression Equations; TR-55 Tabular Hydrograph; Modified Rational Method; SCS (NRCS) Unit Hydrograph; watershed models TR-20 and HEC-HMS",
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "https://transportation.wv.gov/highways/engineering/Manuals/Drainage/WVDOH%202007%20Drainage%20Manual%20with%20Addendum%201%20and%202.pdf returns HTTP 404 (WebFetch, Dec 2026); landing page transportation.wv.gov/highways/engineering/Pages/Manuals.aspx also 404. Web search still indexes the same URL only. The stored quote ('3.4 RESPONSIBILITY The designer is responsible') is plainly not a method list, so the citation is wrong at minimum; the methods themselves cannot be checked. A WVDOH Standards Committee packet (2023-09-06) mentions a pending update of the 2007 manual."
+  "quote": "Hydrograph Methods - The SCS Tabular Hydrograph Method (TR-55) is one of the most commonly used methods to produce a single event hydrograph. Other hydrograph methods include the Modified Rational Method and the Unit Hydrograph Method developed by the SCS (NRCS).",
+  "page": "PDF pp. 59-60 (printed 4-10 to 4-11), Section 4.2.14 Hydrologic Methods",
+  "note": "Flag is right: the stored quote ('3.4 RESPONSIBILITY ...') is not a methods list. Section 4.2.14 lists stream gage analysis, Rational Method, TR-55 graphical, regional regression equations, TR-55 tabular, Modified Rational, SCS unit hydrograph, and watershed models TR-20 / HEC-HMS (p. 4-11). Rational, CN/TR-55, TR-20, HEC-HMS, Modified Rational are supported; HEC-RAS is a hydraulic program (Table 1-1), not a hydrologic method; regional regression equations are omitted. Source: WVDOH 2007 Drainage Manual with Addenda 1 and 2 (webapps.transportation.wv.gov document store)."
  },
  {
   "id": "V3158",
   "kind": "unsure_flag",
   "slug": "wv-wvdoh-drainage",
   "field": "design_criteria.required_hydrologic_hydraulic_software",
-  "verdict": "could_not_open",
+  "verdict": "rejected",
   "correct_value": null,
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "Same WVDOH 2007 Drainage Manual URL, HTTP 404 (WebFetch); no other copy found. HydroCAD as a WVDOH-required program remains unverified; no quote exists in the Atlas. Recommend dropping HydroCAD unless a quote is found."
+  "quote": "Table 1-1 List of Acceptable Computer Programs Program Name Supplier HEC-RAS, HEC-HMS US Army Corps of Engineers Hydrologic Engineering Center TR-20, WinTR-55 Natural Resources Conservation Service HY-8, Visual Urban (HY-22), Hydraulic Toolbox, WMS, HMS Federal Highway Administration ... HydroCAD Applied Microcomputer Systems",
+  "page": "PDF p. 15 (printed 1-2, Addendum 2 6/2015)",
+  "note": "HydroCAD is in Table 1-1 'List of Acceptable Computer Programs' (Addendum 2, 6/2015), as are HEC-HMS, HEC-RAS and HY-8, so HydroCAD should not be dropped. The citation was missing, so add this quote. These are acceptable programs, not required ones; the table also lists TR-20, WinTR-55, Visual Urban (HY-22), Hydraulic Toolbox, WMS, Culvertmaster, Flowmaster, Civilstorm, RIVERMorph."
  },
  {
   "id": "V0138",
@@ -412,36 +412,36 @@
   "kind": "quote_not_found",
   "slug": "detroit-mi",
   "field": "design_parameters.wqv_basis",
-  "verdict": "could_not_open",
+  "verdict": "found",
   "correct_value": null,
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-08/2025%20DWSD%20SW%20Design%20Manual.pdf : HTTP 403 to WebFetch; curl gets an HTML page; landing page detroitmi.gov/document/stormwater-management-design-manual also 403. Needs a browser read."
+  "quote": "Retention volume based on 1 inch of rainfall on the Regulated Area",
+  "page": "PDF p. 57 (printed 2-43)",
+  "note": "2025 DWSD Stormwater Design Manual (July 2025). Also Table 2-1, PDF p. 19 (printed 2-5): 'Retain* the runoff volume generated by 1.0 inch over the Regulated Area'."
  },
  {
   "id": "V0815",
   "kind": "quote_not_found",
   "slug": "detroit-mi",
   "field": "design_parameters.design_storms",
-  "verdict": "could_not_open",
-  "correct_value": null,
+  "verdict": "value_wrong",
+  "correct_value": "1-yr: water_quality (MTD treatment flow); 2-yr: peak_control+channel_protection+water_quality; 5-yr: other; 10-yr: flood+conveyance; 25-yr: other; 50-yr: conveyance; 100-yr: flood",
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "Detroit DWSD 2025 Stormwater Design Manual PDF: HTTP 403 (WebFetch and curl). Needs a browser read."
+  "quote": "Post-construction peak flow rate shall not exceed 0.15 cfs/acre for the 10-year, 24-hour storm, as calculated for the Regulated Area ... Post-construction peak flow rate shall not exceed 0.15 cfs/acre for the 100-year, 24-hour storm",
+  "page": "PDF p. 20 (printed 2-6)",
+  "note": "Mostly right: 2-yr/24-hr infrastructure protection peak control (Table 2-2, p. 2-5) and MS4 channel protection (Table 2-4, p. 2-6); 10/100-yr flood control at 0.15 cfs/ac (Table 2-3); 10-yr conveyance and 50-yr special-case conveyance (pp. 5-4, 5-21); 5-yr low-ADT street spread (Table 5-4, p. 5-10); 25-yr only as tailwater coincidence (Table 5-1). Wrong: 1-yr is used only to size MTDs (treatment flow, PDF p. 434, printed 14-3), not peak control; no 10-yr channel-protection criterion (channel protection is the 2-yr storm). 2-yr water_quality is loose: WQ storm is 1.0 inch; 2-yr volume enters through MS4 volume control."
  },
  {
   "id": "V0816",
   "kind": "quote_not_found",
   "slug": "detroit-mi",
   "field": "design_parameters.practice_mentions",
-  "verdict": "could_not_open",
+  "verdict": "found",
   "correct_value": null,
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "Detroit DWSD 2025 Stormwater Design Manual PDF: HTTP 403 (WebFetch and curl). Needs a browser read."
+  "quote": "Chapter 7 Detention Practices Chapter 8 Bioretention Chapter 9 Infiltration Practices Chapter 10 Permeable Pavement Chapter 11 Rainwater Harvesting Chapter 12 Living Roofs and Walls Chapter 13 Stormwater Wetlands Chapter 14 Manufactured Treatment Devices Chapter 15 Trees for Stormwater Management",
+  "page": "PDF p. 5 (Table of Contents)",
+  "note": "All nine items are in the manual (constructed wetland p. 7-10/Ch. 13; wet ponds p. 7-3; swales/bioswales Ch. 8; infiltration basins and trenches Ch. 9). The list omits rainwater harvesting (cisterns), living roofs/walls and stormwater trees, which have their own chapters."
  },
  {
   "id": "V1040",
@@ -724,24 +724,24 @@
   "kind": "quote_not_found",
   "slug": "nh-nhdot-drainage",
   "field": "design_parameters.design_storms",
-  "verdict": "could_not_open",
+  "verdict": "found",
   "correct_value": null,
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "https://www.dot.nh.gov/sites/g/files/ehbemt811/files/inline-documents/manual-drainage-design.pdf : HTTP 403 to WebFetch (curl gets 'Access Denied' HTML); landing page dot.nh.gov/doing-business-nhdot/engineers-consultants/highway-design-manual also 403. Needs a browser read."
+  "quote": "Culverts 4 Min. 50 yr. Check for 100 yr. Min. 50 yr. Check for 100 yr. Min. 25 yr. 1 Check for 50 yr. Storm sewers for depressed sections & underpasses Check for 50 yr. Check for 50 yr. Check for 25 yr. Curbed Roadway & Roadside Ditches 10 yr. 10 yr. 10 yr. Storm Sewers 2 10 yr. 10 yr. 10 yr.",
+  "page": "PDF p. 19 (printed 1-3), Table 0.a Design Frequencies for New Construction",
+  "note": "All five return periods found (NHDOT Manual on Drainage Design for Highways, 2023). Purpose labels understate: 50-yr is the minimum culvert design frequency for Interstate/Primary highways and 25-yr for Minor State Aid highways (conveyance); both also 'check' frequencies for flood hazard. 2-yr used for Tc flow depth and AOP (~25% of 2-yr)."
  },
  {
   "id": "V2016",
   "kind": "quote_not_found",
   "slug": "nh-nhdot-drainage",
   "field": "design_parameters.practice_mentions",
-  "verdict": "could_not_open",
-  "correct_value": null,
+  "verdict": "value_wrong",
+  "correct_value": "permeable_pavement; swale",
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "NHDOT Drainage Design manual PDF: HTTP 403 (WebFetch and curl). Needs a browser read."
+  "quote": "Porous Pavement – Porous pavement consists of pervious asphalt or concrete surfacing with several feet of free draining granular soil installed below the pavement to provide treatment to the infiltrating surface water.",
+  "page": "PDF p. 132 (printed 4-53)",
+  "note": "Swale: 4.0.3 Water Quality Treatment Swales (PDF p. 85, printed 4-6). 'Bioretention' does not occur (only 'LID rain gardens' in passing, p. 4-33). 'Wet pond' does not occur; only generic 'Stormwater Ponds ... Refer to DES Stormwater Manuals' (Table 0.a, p. 1-3). BMP sizing is deferred to the NHDES manuals."
  },
  {
   "id": "V2075",
@@ -976,11 +976,11 @@
   "kind": "quote_not_found",
   "slug": "wv-wvdoh-drainage",
   "field": "design_criteria.required_hydrologic_hydraulic_software",
-  "verdict": "could_not_open",
+  "verdict": "found",
   "correct_value": null,
   "correct_qualifier": null,
-  "quote": "",
-  "page": "",
-  "note": "https://transportation.wv.gov/highways/engineering/Manuals/Drainage/WVDOH%202007%20Drainage%20Manual%20with%20Addendum%201%20and%202.pdf returns HTTP 404 (WebFetch); earlier curl got a 'Site Under Construction' page. No text available."
+  "quote": "Table 1-1 List of Acceptable Computer Programs Program Name Supplier HEC-RAS, HEC-HMS US Army Corps of Engineers Hydrologic Engineering Center TR-20, WinTR-55 Natural Resources Conservation Service HY-8, Visual Urban (HY-22), Hydraulic Toolbox, WMS, HMS Federal Highway Administration ... HydroCAD Applied Microcomputer Systems",
+  "page": "PDF p. 15 (printed 1-2, Addendum 2 6/2015)",
+  "note": "All four (HydroCAD, HEC-HMS, HEC-RAS, HY-8) are in Table 1-1 List of Acceptable Computer Programs (acceptable, not required). Source: WVDOH 2007 Drainage Manual with Addenda 1 and 2."
  }
 ]
