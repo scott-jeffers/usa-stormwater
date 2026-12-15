@@ -36,6 +36,7 @@ const FILES = [
   { href: "/data/details-sources.json", name: "details-sources.json", what: "The details sources registry: each publisher's terms, the license level the site applies, when the terms were checked and whether the files can be collected automatically." },
   { href: "/data/fp-checks.csv", name: "fp-checks.csv", what: "Floodplain and bridge values reviewed by AI against state and local manuals (8.8–8.9 of the model manual): lowest-floor freeboard above the base flood and above stormwater ponding, compensatory storage ratio, allowable rise, bridge design flood and low-chord freeboard, with page and quote." },
   { href: "/data/conv-checks.csv", name: "conv-checks.csv", what: "Conveyance values reviewed by AI against state, local and federal manuals (Section 8 of the model manual): storm drain, inlet, culvert and channel design storms, pipe size, velocity, cover and access spacing, HGL clearance, culvert headwater and channel freeboard, with page and quote." },
+  { href: "/data/criteria.json", name: "criteria.json", what: "Every criterion key used in the *-checks.csv files, with its label, unit, group and the model manual clause it supports." },
   { href: "/data/dictionary.json", name: "dictionary.json", what: "Every field, its meaning, unit and fill rate." },
   { href: "/data/manuals.json", name: "manuals.json", what: "Index of all records (JSON API). Full records at /data/manuals/{slug}.json." },
   { href: "/data/schema.json", name: "schema.json", what: "Record shape and API endpoints." },

@@ -138,6 +138,12 @@ function matchesAll(haystack: string, words: string[]): boolean {
   return words.every((w) => h.includes(w));
 }
 
+/** How many of `words` appear in `haystack`. */
+function wordsFound(haystack: string, words: string[]): number {
+  const h = haystack.toLowerCase();
+  return words.filter((w) => h.includes(w)).length;
+}
+
 function page<T>(items: T[], limit: number) {
   return { total_matches: items.length, returned: Math.min(items.length, limit), results: items.slice(0, limit) };
 }
@@ -205,6 +211,68 @@ export function parseModelManual(md: string): { front: Record<string, string>; s
     sections.push({ heading, provisions, intro });
   }
   return { front, sections };
+}
+
+// ---------------------------------------------------------------------------
+// Reviewed criterion tables (the *-checks.csv files behind the model manual)
+
+const REVIEWED_TABLES = ["det", "conv", "hyd", "sd", "pt", "fp", "esc"] as const;
+
+type CriterionInfo = { key: string; label: string; short?: string; unit?: string; clause?: string | null; group?: string };
+
+type ReviewedValue = {
+  source: string;
+  slug: string;
+  state: string;
+  level: string;
+  coverage_basis: string;
+  requirement: string;
+  field: string;
+  value: string;
+  unit?: string;
+  review: string;
+  quote: string;
+  page_or_section?: string;
+  model_manual_clause?: string;
+  atlas_page: string;
+  text: string;
+};
+
+/** Rows of every reviewed criterion table, labelled from criteria.json and joined to each record's coverage basis. */
+async function reviewedValues(data: AtlasData): Promise<ReviewedValue[]> {
+  const [criteria, index, ...tables] = await Promise.all([
+    data.json<{ criteria: CriterionInfo[] }>("/data/criteria.json").catch(() => ({ criteria: [] as CriterionInfo[] })),
+    data.json<{ manuals: ManualIndexRow[] }>("/data/manuals.json"),
+    ...REVIEWED_TABLES.map((t) => data.csv(`/data/${t}-checks.csv`).catch(() => [] as Record<string, string>[])),
+  ]);
+  const byKey = new Map(criteria.criteria.map((c) => [c.key, c]));
+  const basis = new Map(index.manuals.map((m) => [m.slug, m.coverage_basis ?? ""]));
+  const out: ReviewedValue[] = [];
+  tables.forEach((rows, i) => {
+    for (const r of rows) {
+      if (!r.slug || r.verdict === "excluded") continue;
+      const c = byKey.get(r.criterion);
+      const requirement = c?.label ?? r.criterion;
+      out.push({
+        source: `reviewed:${REVIEWED_TABLES[i]}-checks`,
+        slug: r.slug,
+        state: r.state,
+        level: r.level ?? "",
+        coverage_basis: basis.get(r.slug) ?? "",
+        requirement,
+        field: r.criterion,
+        value: r.value,
+        unit: c?.unit || undefined,
+        review: r.verdict,
+        quote: r.quote,
+        page_or_section: r.page ? `PDF p. ${r.page}` : undefined,
+        model_manual_clause: c?.clause ?? undefined,
+        atlas_page: `https://www.stormwateratlas.com/${r.slug}/`,
+        text: `${requirement} ${c?.short ?? ""} ${c?.group ?? ""} ${r.criterion} ${r.quote}`,
+      });
+    }
+  });
+  return out;
 }
 
 // ---------------------------------------------------------------------------
@@ -292,7 +360,7 @@ export const TOOLS: ToolDef[] = [
     name: "search_requirements",
     title: "Search design requirement values",
     description:
-      "Search the extracted numeric design requirements (design storms, water-quality volume, drawdown time, infiltration rates, freeboard, pipe sizes and more). Each result has the value, unit, the source quote, page or section, and whether the quote was found in the source PDF. Stand-in records are left out unless include_stand_ins is true.",
+      "Search the extracted numeric design requirements (design storms, water-quality volume, drawdown time, infiltration rates, freeboard, pipe sizes and more). Searches both the values extracted from each record (values.csv) and the criterion tables reviewed against the source manuals for the model manual (detention and spillways, conveyance, hydrology, site design and credits, treatment and media, floodplains and bridges, construction erosion control: the *-checks.csv files). Each result has the value, unit, the source quote and page; 'source' says which table it came from. Stand-in records are left out unless include_stand_ins is true.",
     inputSchema: {
       type: "object",
       properties: {
@@ -300,7 +368,7 @@ export const TOOLS: ToolDef[] = [
         state: stateProp,
         slug: { type: "string", description: "Limit to one record." },
         level: levelProp,
-        hand_checked_only: { type: "boolean", description: "Only values a second AI review pass re-read against the quote." },
+        hand_checked_only: { type: "boolean", description: "Only values a second AI review pass re-read against the quote (every row from the reviewed criterion tables counts)." },
         include_stand_ins: { type: "boolean", description: "Include placeholder records (default false)." },
         limit: limitProp,
       },
@@ -312,38 +380,43 @@ export const TOOLS: ToolDef[] = [
       const level = levelOf(args);
       const handOnly = bool(args, "hand_checked_only");
       const standIns = bool(args, "include_stand_ins");
-      const rows = await data.csv("/data/values.csv");
-      const hits = rows.filter(
-        (r) =>
-          (standIns || r.coverage_basis !== "stand_in") &&
-          (!state || r.state === state) &&
-          (!slug || r.slug === slug) &&
-          (!level || r.level === level) &&
-          (!handOnly || r.hand_review !== "") &&
-          matchesAll(`${r.label} ${r.field} ${r.quote}`, words)
-      );
+      const [rows, reviewed] = await Promise.all([data.csv("/data/values.csv"), reviewedValues(data)]);
+      const keep = (r: Partial<Record<"coverage_basis" | "state" | "slug" | "level", string>>) =>
+        (standIns || r.coverage_basis !== "stand_in") && (!state || r.state === state) && (!slug || r.slug === slug) && (!level || r.level === level);
+      const fromRecords = rows
+        .filter((r) => keep(r) && (!handOnly || r.hand_review !== "") && matchesAll(`${r.label} ${r.field} ${r.quote}`, words))
+        .map((r) => ({
+          source: "record",
+          slug: r.slug,
+          state: r.state,
+          level: r.level,
+          coverage_basis: r.coverage_basis,
+          requirement: r.label,
+          field: r.field,
+          value: r.value,
+          unit: r.unit || undefined,
+          qualifier: r.qualifier || undefined,
+          basis: r.basis || undefined,
+          quote: r.quote,
+          page_or_section: r.page_or_section || undefined,
+          check: r.check || undefined,
+          check_page: r.check_page || undefined,
+          hand_review: r.hand_review || undefined,
+          atlas_page: r.atlas_url,
+        }));
+      const fromReviewed = reviewed
+        .filter((r) => keep(r) && matchesAll(r.text, words))
+        .map(({ text: _text, ...r }) => r);
       return {
+        // Values whose requirement name matches come before values that only mention the words in their quote.
         ...page(
-          hits.map((r) => ({
-            slug: r.slug,
-            state: r.state,
-            level: r.level,
-            coverage_basis: r.coverage_basis,
-            requirement: r.label,
-            field: r.field,
-            value: r.value,
-            unit: r.unit || undefined,
-            qualifier: r.qualifier || undefined,
-            basis: r.basis || undefined,
-            quote: r.quote,
-            page_or_section: r.page_or_section || undefined,
-            check: r.check || undefined,
-            check_page: r.check_page || undefined,
-            hand_review: r.hand_review || undefined,
-            atlas_page: r.atlas_url,
-          })),
+          [...fromRecords, ...fromReviewed]
+            .map((r, i) => ({ r, i, named: words.length > 0 && matchesAll(`${r.requirement} ${r.field}`, words) }))
+            .sort((a, b) => Number(b.named) - Number(a.named) || a.i - b.i)
+            .map((x) => x.r),
           limitOf(args)
         ),
+        note: "source 'record': value extracted from the record, with an automated citation check. source 'reviewed:<table>': value read against the manual for the model manual; review 'ok' means stated as a requirement, 'typical' means stated as a recommendation.",
         verify: VERIFY,
       };
     },
@@ -520,8 +593,20 @@ export const TOOLS: ToolDef[] = [
         if (!/^\d+(\.\d+)*[a-z]?$/.test(clause)) throw new ToolError("'clause' must look like '3.2' or '6'");
         hits = hits.filter((p) => p.id === clause || p.id.startsWith(`${clause}.`));
       }
-      if (words.length) hits = hits.filter((p) => matchesAll(p.text, words));
-      return { ...header, ...page(hits.map((p) => ({ clause: p.id, title: p.title, section: p.section, text: p.text })), limit) };
+      let partial = false;
+      if (words.length) {
+        // Provisions with every word first, then those with the most words, so a
+        // query like 'drawdown bioretention' still finds the provisions on each.
+        const scored = hits.map((p, i) => ({ p, i, n: wordsFound(p.text, words) })).filter((x) => x.n > 0);
+        scored.sort((a, b) => b.n - a.n || a.i - b.i);
+        partial = scored.length > 0 && scored[0].n < words.length;
+        hits = scored.map((x) => x.p);
+      }
+      return {
+        ...header,
+        ...(partial ? { note: "No provision contains every word; results are ranked by how many of the words they contain." } : {}),
+        ...page(hits.map((p) => ({ clause: p.id, title: p.title, section: p.section, text: p.text })), limit),
+      };
     },
   },
   {
@@ -578,7 +663,10 @@ const HELP = {
   license: "Data CC BY 4.0; code MIT",
 };
 
-async function handleOne(msg: JsonRpcRequest, data: AtlasData): Promise<object | null> {
+/** Called once per tools/call with the tool name, the argument names (not their values) and whether it succeeded. */
+export type ToolCallLog = (entry: { tool: string; args: string[]; ok: boolean }) => void;
+
+async function handleOne(msg: JsonRpcRequest, data: AtlasData, onToolCall?: ToolCallLog): Promise<object | null> {
   if (!msg || typeof msg !== "object" || msg.jsonrpc !== "2.0" || typeof msg.method !== "string") {
     return rpcError(msg?.id, -32600, "Invalid request");
   }
@@ -619,14 +707,20 @@ async function handleOne(msg: JsonRpcRequest, data: AtlasData): Promise<object |
     case "tools/call": {
       const name = params.name;
       const tool = TOOLS.find((t) => t.name === name);
-      if (!tool) return rpcError(msg.id, -32602, `Unknown tool: ${String(name)}`);
+      if (!tool) {
+        onToolCall?.({ tool: "unknown", args: [], ok: false });
+        return rpcError(msg.id, -32602, `Unknown tool: ${String(name)}`);
+      }
       const args = (params.arguments && typeof params.arguments === "object" ? params.arguments : {}) as Args;
+      const logCall = (ok: boolean) => onToolCall?.({ tool: tool.name, args: Object.keys(args).sort(), ok });
       try {
         const out = await tool.run(args, data);
+        logCall(true);
         return { jsonrpc: "2.0", id: msg.id, result: { content: [{ type: "text", text: JSON.stringify(out, null, 1) }] } };
       } catch (err) {
         const message = err instanceof ToolError ? err.message : "The atlas data could not be read right now. Try again shortly.";
         if (!(err instanceof ToolError)) console.error(`mcp tool ${tool.name} failed`, err);
+        logCall(false);
         return { jsonrpc: "2.0", id: msg.id, result: { isError: true, content: [{ type: "text", text: message }] } };
       }
     }
@@ -641,7 +735,7 @@ async function handleOne(msg: JsonRpcRequest, data: AtlasData): Promise<object |
 }
 
 /** Handles one HTTP request to /mcp. Stateless: no sessions, no server-to-client stream. */
-export async function handleMcpHttp(req: Request, data: AtlasData): Promise<Response> {
+export async function handleMcpHttp(req: Request, data: AtlasData, onToolCall?: ToolCallLog): Promise<Response> {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
   if (req.method === "GET") {
     // Browsers get a short description; MCP clients asking for an SSE stream get 405 (none is offered).
@@ -661,9 +755,9 @@ export async function handleMcpHttp(req: Request, data: AtlasData): Promise<Resp
 
   if (Array.isArray(body)) {
     if (body.length === 0) return json(rpcError(null, -32600, "Invalid request"), 400);
-    const replies = (await Promise.all(body.map((m) => handleOne(m as JsonRpcRequest, data)))).filter((r) => r !== null);
+    const replies = (await Promise.all(body.map((m) => handleOne(m as JsonRpcRequest, data, onToolCall)))).filter((r) => r !== null);
     return replies.length ? json(replies) : new Response(null, { status: 202, headers: CORS });
   }
-  const reply = await handleOne(body as JsonRpcRequest, data);
+  const reply = await handleOne(body as JsonRpcRequest, data, onToolCall);
   return reply ? json(reply) : new Response(null, { status: 202, headers: CORS });
 }

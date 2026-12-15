@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## Site, 2026-12-15: MCP search covers the reviewed tables; tool-call logging
+
+- The MCP tool `search_requirements` now also searches the criterion tables reviewed against the source manuals for the model manual (det, conv, hyd, sd, pt, fp and esc checks, about 1,400 values), not only values.csv. Each result says which table it came from, its model-manual clause and whether the manual states it as a requirement (`ok`) or a recommendation (`typical`); excluded rows and stand-in records are left out as before. Values whose requirement name matches the query come first. A search for "freeboard" now finds 152 values instead of 2.
+- `search_model_manual` no longer returns nothing when no provision contains every word: it falls back to the provisions with the most of the words and says so. Its own example, "drawdown bioretention", now returns results.
+- New file /data/criteria.json: label, unit, group and model-manual clause for every criterion key used in the *-checks.csv files.
+- The Worker logs one line per MCP tool call with the tool name, the argument names (not their values) and whether it succeeded, so Workers Logs show which tools are used.
+
 ## Data, 2026-12-15: Vermont construction permit updated to 2025
 
 - Vermont's credential entry (/data/training/requirements.json) now cites Construction General Permit 3-9020 effective June 20, 2025, which replaced the 2020 permit. The On-Site Plan Coordinator rule moved from Subpart 4.2.A to 3.3.1.A and still names no credential, so Vermont stays "No credential named". A note records the 2025 permit's new line that a moderate-risk EPSC Plan is to be prepared by a certified engineer.

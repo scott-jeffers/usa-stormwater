@@ -4,6 +4,7 @@
  *   public/data/manuals.csv       one row per manual record
  *   public/data/values.csv        long format: one row per extracted value, with quote, page, check
  *   public/data/hand-checks.csv   values reviewed by AI for the model manual
+ *   public/data/criteria.json     criterion keys used in the *-checks.csv files: label, unit, model-manual clause
  *   public/data/dictionary.json   every field: meaning, unit, type, fill rate
  *   public/data/dataset.json      dataset version, counts, citation
  *   public/data/model-manual.md   the model manual source (public/manual/ would clash with the /manual/ route)
@@ -16,6 +17,7 @@ import path from "node:path";
 import { DATASET_VERSION, FIELDS } from "../lib/dataset";
 import { METRICS, type MetricKey } from "../lib/programs";
 import { CPI_BASE_YEAR, toBaseDollars } from "../lib/cpi";
+import { CRITERIA } from "../lib/requirements";
 
 const ROOT = process.cwd();
 const PUB = path.join(ROOT, "public/data");
@@ -149,6 +151,10 @@ function main() {
     writeFileSync(path.join(PUB, "fp-checks.csv"), h.join("\n") + "\n");
   }
 
+  // Labels for the criterion keys in the *-checks.csv files (read by the MCP server).
+  const criteria = CRITERIA.map(({ key, label, short, unit, group, clause, source, means }) => ({ key, label, short, unit, group, clause: clause ?? null, source, means }));
+  writeFileSync(path.join(PUB, "criteria.json"), JSON.stringify({ criteria }, null, 2) + "\n");
+
   // design archive: JSON as built, plus flat CSVs
   const arch = path.join(ROOT, "data/archive");
   if (existsSync(arch)) {
@@ -227,7 +233,7 @@ function main() {
     license_spdx: "CC-BY-4.0",
     citation: `Stormwater Atlas (${DATASET_VERSION}). U.S. stormwater design manual database. https://www.stormwateratlas.com/data/`,
     changelog: "https://github.com/scott-jeffers/usa-stormwater/blob/main/CHANGELOG.md",
-    files: ["/data/manuals.csv", "/data/values.csv", "/data/design-storms.csv", "/data/hand-checks.csv", "/data/esc-checks.csv", "/data/det-checks.csv", "/data/conv-checks.csv", "/data/hyd-checks.csv", "/data/sd-checks.csv", "/data/pt-checks.csv", "/data/fp-checks.csv", "/data/details-catalog.csv", "/data/details-sources.json", "/data/dictionary.json", "/data/manuals.json", "/data/schema.json"],
+    files: ["/data/manuals.csv", "/data/values.csv", "/data/design-storms.csv", "/data/hand-checks.csv", "/data/esc-checks.csv", "/data/det-checks.csv", "/data/conv-checks.csv", "/data/hyd-checks.csv", "/data/sd-checks.csv", "/data/pt-checks.csv", "/data/fp-checks.csv", "/data/criteria.json", "/data/details-catalog.csv", "/data/details-sources.json", "/data/dictionary.json", "/data/manuals.json", "/data/schema.json"],
   };
   writeFileSync(path.join(PUB, "dataset.json"), JSON.stringify(dataset, null, 2) + "\n");
 
