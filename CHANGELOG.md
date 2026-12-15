@@ -2,6 +2,17 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## Data, 2026-12-15: Full review, batch 1 (values outside the paper's analysis)
+
+A full review read each value against its stored quote, then reread every flagged value against the source PDF. This batch fixes the flags the PDF confirmed, limited to fields the paper does not analyze. The paper's 436 analyzed values are unchanged; this was checked against values.csv before and after.
+
+- Numbers corrected: Chattanooga green roof media minimum 2.5 in (was 2); Lexington and Vermont wet-pond length-to-width 3:1 (was 2:1, the wetland or sand-filter rule); MARC/KC BMP manual wet-pond permanent pool max 12 ft (18 in was the wetland pool; Independence follows); Louisville green roof media minimum 3 in (was 6); Arlington TX swale slope is a 2% minimum, not a maximum.
+- Removed as the wrong requirement: Lancaster SWMF length-to-width (downspout disconnection area), Lexington green roof 12 in (a credit cap), Oakland and Phoenix 4 ft swale widths (conveyance ditches), Fort Worth 4 ft pool depth (low-relief note; also on Dallas, Grand Prairie, College Station and Waco).
+- Water-quality method text rewritten from the PDF for Albuquerque, Overland Park, Jersey City, MassDOT, Louisville and Las Vegas; Ohio's runoff-coefficient formula is now cubic as printed; cleared where the manual has no water-quality volume method (MDOT SHA, Rockford, Shreveport, FL inspector manual, Anaheim, Bakersfield).
+- Design storms: MassDOT 2, 10, 100 (no 5- or 25-year); Salem 2, 10, 25, 100; Broward adds the 10-year; South Carolina BMP field manual and West Virginia manual cleared (no design storms set).
+- Methods and software: Georgia (and its 7 adopting places) lists Rational, NRCS TR-55 and USGS regression; Caltrans construction uses the Rational formula (RUSLE2 is a soil-loss equation); Anchorage and KYTC list models as examples, not required software, so they are cleared.
+- Programs: Tulsa is CRS Class 1 (45%) since 2021; Washington behavior-change synthesis notes the source's 57% does not match 18 of 35; Charlotte buyouts scale and caveat match the county page; Seattle sweeping scale no longer says citywide; Prince George's Clean Water Partnership adds the 2022 figures.
+
 ## Site, 2026-12-15: MCP search covers the reviewed tables; tool-call logging
 
 - The MCP tool `search_requirements` now also searches the criterion tables reviewed against the source manuals for the model manual (det, conv, hyd, sd, pt, fp and esc checks, about 1,400 values), not only values.csv. Each result says which table it came from, its model-manual clause and whether the manual states it as a requirement (`ok`) or a recommendation (`typical`); excluded rows and stand-in records are left out as before. Values whose requirement name matches the query come first. A search for "freeboard" now finds 152 values instead of 2.

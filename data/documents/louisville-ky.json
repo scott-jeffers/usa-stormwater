@@ -14,7 +14,7 @@
       10,
       100
     ],
-    "water_quality_volume_method": "Stormwater quality and quantity criteria are addressed in MSD Design Manual Chapter 10 (stormwater). Prepared text extract is truncated; confirm WQv / water quality BMP sizing from full PDF Chapter 10.",
+    "water_quality_volume_method": "Water Quality Rain Event RE = 0.60 in (80th percentile storm); VR (cu ft) = (1/12)(RE)(A)(0.05 + 0.009 I), Design Manual Chapter 18.",
     "peak_flow_calculation_method": [
       "10-year and 100-year conveyance/detention design storms referenced in Chapter 10",
       "MSD stormwater design criteria for drainage systems and detention"
@@ -48,8 +48,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "stormwater quality",
-      "page_or_section": "Chapter 10"
+      "excerpt": "STEP 1: Determine Required Water Quality Rain Event (RE)* RE = 0.60 inch (80th percentile storm)* * RE requirements may be greater than 0.60 inch for projects applying for MSD financial incentives STEP 2: Calculate Water Quality Volume Required (VR) VR (cubic feet) = (1/12)(RE)(A)(0.05+(0.009)(I))",
+      "page_or_section": "PDF p. 736 (printed 18-14)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -103,18 +103,13 @@
     },
     {
       "field": "design_parameters.green_roof_media_depth_inches",
-      "excerpt": "Extensive roofs have soil depths of six inches or less that is designed to support dense, low growing, drought tolerant vegetation.",
-      "page_or_section": "18 Definitions"
+      "excerpt": "Soils for extensive green roofs should be between 3 and 6 inches thick. Soils for intensive green roofs should be greater than 6 inches thick.",
+      "page_or_section": "PDF p. 770 (printed 18-48), Section 18.4.5.3.5"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "Temporary detention of stormwater",
       "page_or_section": "PDF p. 764 · found by QA search"
-    },
-    {
-      "field": "design_parameters.green_roof_media_depth_inches",
-      "excerpt": "Intensive Green Roof – Soil depth greater than 6 inches.",
-      "page_or_section": "PDF p. 771 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -151,7 +146,7 @@
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": 1,
-    "green_roof_media_depth_inches": 6,
+    "green_roof_media_depth_inches": 3,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [

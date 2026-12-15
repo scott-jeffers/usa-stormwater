@@ -11,6 +11,9 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
+      10,
+      25,
       100
     ],
     "water_quality_volume_method": "Green Stormwater Infrastructure (GSI) to the Maximum Extent Feasible (MEF) per SRC 71.100; water quality design storm represents 80% of average annual runoff volume (NSRR — Numeric Stormwater Retention Requirement). Flow control per SRC 71.095(c). Infiltration facilities sized with design infiltration rate = measured rate / 2 safety factor.",
@@ -62,8 +65,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100-year floodway",
-      "page_or_section": "Easements"
+      "excerpt": "A. The post-development peak runoff rate from one-half of the 2-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from one-half of the 2-year, 24-hour storm design storm event; and B. The post-development peak runoff rate from the 10-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from the 10-year, 24-hour storm event; and C. The post-development peak runoff rate from the 25-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 25-year, 24-hour storm event; and D. The post-development peak runoff rate from the 100-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 100-year, 24-hour storm event.",
+      "page_or_section": "Div. 004, §4.2(p) Stormwater Treatment and Flow Control Design Storm Events (flow control); page number not determined"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -155,12 +158,36 @@
     },
     "design_storms": [
       {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "A. The post-development peak runoff rate from one-half of the 2-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from one-half of the 2-year, 24-hour storm design storm event; and B. The post-development peak runoff rate from the 10-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from the 10-year, 24-hour storm event; and C. The post-development peak runoff rate from the 25-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 25-year, 24-hour storm event; and D. The post-development peak runoff rate from the 100-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 100-year, 24-hour storm event.",
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "A. The post-development peak runoff rate from one-half of the 2-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from one-half of the 2-year, 24-hour storm design storm event; and B. The post-development peak runoff rate from the 10-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from the 10-year, 24-hour storm event; and C. The post-development peak runoff rate from the 25-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 25-year, 24-hour storm event; and D. The post-development peak runoff rate from the 100-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 100-year, 24-hour storm event.",
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "A. The post-development peak runoff rate from one-half of the 2-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from one-half of the 2-year, 24-hour storm design storm event; and B. The post-development peak runoff rate from the 10-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from the 10-year, 24-hour storm event; and C. The post-development peak runoff rate from the 25-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 25-year, 24-hour storm event; and D. The post-development peak runoff rate from the 100-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 100-year, 24-hour storm event.",
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
-          "flood"
+          "peak_control"
         ],
-        "quote": "Pervious pavement shall not be used in areas within the 100-year floodplain.",
-        "page": 121
+        "quote": "A. The post-development peak runoff rate from one-half of the 2-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from one-half of the 2-year, 24-hour storm design storm event; and B. The post-development peak runoff rate from the 10-year, 24-hour design storm event must be equal to or less than the predevelopment peak runoff rate from the 10-year, 24-hour storm event; and C. The post-development peak runoff rate from the 25-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 25-year, 24-hour storm event; and D. The post-development peak runoff rate from the 100-year, 24-hour storm event must be equal to or less than the predevelopment peak runoff rate from the 100-year, 24-hour storm event.",
+        "page": null
       }
     ]
   }
