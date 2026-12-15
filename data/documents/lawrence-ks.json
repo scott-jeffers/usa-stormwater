@@ -13,18 +13,15 @@
     "design_storm_return_periods_years": [
       1,
       2,
-      5,
       10,
-      25,
       50,
       100
     ],
-    "water_quality_volume_method": "Post-construction BMPs per City's adopted Mid-America Regional Council (MARC) and APWA Manual of Best Management Practices for Stormwater Quality (Sept. 2003 and updates) / Value Rating method. Quantity: detention when required by drainage study; Lake Alvamar watershed example release caps 2-yr 2.4 cfs/acre, 10-yr 3.2 cfs/acre, 100-yr 4.5 cfs/acre. Enclosed minor systems sized for 10-year; major/overflow checked for 100-year.",
+    "water_quality_volume_method": "No WQv formula of its own: post-construction BMPs must be applied per the Mid-America Regional Council / APWA Manual for Best Management Practices for Stormwater Quality (Sept. 2003 and updates) for all sites requiring detention or disturbing one acre or more.",
     "peak_flow_calculation_method": [
-      "Rational Method (≤300 acres / small detention)",
-      "Hydrograph methods for larger basins / detention",
-      "Allowable release rates (Section 9.3)",
-      "MARC/APWA BMP Manual for post-construction quality"
+      "Rational Method (<300 acres conveyance; <10 acres detention)",
+      "Hydrograph methods (>300 acres conveyance; >10 acres detention)",
+      "SCS curve number method (TR-55, TR-20, HEC-HMS, SWMM)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -42,13 +39,23 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "City's adopted BMP manual. [Mid-America Regional Council and APWA Manual of Best Management Practices for Stormwater Quality - Sept. 2003 and subsequent updates]",
-      "page_or_section": "Post-construction BMP section"
+      "excerpt": "the application of BMPs using the Mid-America Regional Council and American Public Works Association Manual for Best Management Practices for Stormwater Quality – Sept. 2003 and subsequent updates shall be required for all sites requiring detention, or all sites that meet the MS4 requirement for disturbing greater than or equal to one acre",
+      "page_or_section": "PDF p. 45 (printed 37)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "2 yr storm 2.4 cfs/acre 10 yr storm 3.2 cfs/acre 100 yr storm 4.5 cfs/acre",
-      "page_or_section": "Section 9.3 / Lake Alvamar criteria"
+      "excerpt": "The Rational Method may be used to calculate peak rates of runoff to elements of enclosed and open channel systems, including inlets, when the total upstream area tributary to the point of",
+      "page_or_section": "PDF p. 17 (printed 9)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Hydrograph Methods: The application of hydrograph methods is required for all conveyance systems having greater than 300 tributary acres and for all detention facilities having greater than 10 tributary acres. ... Acceptable computer models include the following or others as approved by the City Engineer: a. SCS Technical Release No. 55 (TR-55)",
+      "page_or_section": "PDF p. 18 (printed 10)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Runoff Computation: Runoff shall be computed by the SCS curve number method.",
+      "page_or_section": "PDF p. 35 (printed 27)"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -72,18 +79,28 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Peak discharges from the property shall not exceed the following release rates: 2 yr storm 2.4 cfs/acre 10 yr storm 3.2 cfs/acre 100 yr storm 4.5 cfs/acre b.",
-      "page_or_section": "PDF p. 16 · found by QA search"
+      "excerpt": "Peak discharges from the property shall not exceed the following release rates: 2 yr storm 2.4 cfs/acre 10 yr storm 3.2 cfs/acre 100 yr storm 4.5 cfs/acre",
+      "page_or_section": "PDF p. 16 (printed 8)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "A 50-year storm has a probability of 0.02 (2%) of occurring in any given year.",
-      "page_or_section": "PDF p. 11 · found by QA search"
+      "excerpt": "Bridges, pipes and culverts crossing arterial streets shall be designed for the 50-year peak flow",
+      "page_or_section": "PDF p. 13 (printed 5)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Wall Height: The minimum wall height shall be the greater of 1.5 feet or the depth of the 1-year peak water surface plus 0.5 ft.",
-      "page_or_section": "PDF p. 33 · found by QA search"
+      "excerpt": "The minimum wall height shall be the greater of 1.5 feet or the depth of the 1-year peak water surface plus 0.5 ft.",
+      "page_or_section": "PDF p. 33 (printed 25)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "the application of BMPs using the Mid-America Regional Council and American Public Works Association Manual for Best Management Practices for Stormwater Quality – Sept. 2003 and subsequent updates shall be required for all sites requiring detention, or all sites that meet the MS4 requirement for disturbing greater than or equal to one acre",
+      "page_or_section": "PDF p. 45 (printed 37), Section 12.0 Post Construction Best Management Practices"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "Wet Detention Facility: A detention facility that is designed to include permanent storage of water in addition to the temporary storage used to control discharge rates",
+      "page_or_section": "PDF p. 12 (printed 4)"
     }
   ],
   "extraction_quality": {
@@ -93,9 +110,9 @@
     "fields_not_found": []
   },
   "source": {
-    "document_url": "https://lawrenceks.gov/wp-content/uploads/2025/03/Stormwater-Management-Criteria-2025-1.pdf",
+    "document_url": "https://www.lawrenceks.gov/files/assets/public/v/1/mso/documents/development/stormwater-management-criteria-2025-1.pdf",
     "landing_page_url": "https://lawrenceks.gov/mso/technical-resources/",
-    "retrieved_at": "2026-08-10T10:10:49.504Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "lawrence-ks.pdf"
   },
   "design_parameters": {
@@ -146,7 +163,7 @@
       {
         "years": 1,
         "purposes": [
-          "other"
+          "conveyance"
         ],
         "quote": null,
         "page": null
@@ -160,14 +177,6 @@
         "page": 16
       },
       {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
           "conveyance",
@@ -176,14 +185,6 @@
         ],
         "quote": "Location Requirements: Inlets shall be located along streets as required to limit the width of flow in the gutters at the 10-year peak discharge to the following limits: Street Width, Ft.",
         "page": 26
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       },
       {
         "years": 50,

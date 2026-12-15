@@ -15,14 +15,14 @@
       2,
       10,
       25,
-      50
+      50,
+      100
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
       "NRCS / SCS Curve Number (TR-55)",
-      "TR-20",
-      "HEC-RAS"
+      "TR-20"
     ],
     "required_hydrologic_hydraulic_software": [
       "HydroCAD",
@@ -34,13 +34,23 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "ame 4% storm would be referred to as a “25-year storm”. With this nomenclature, the meaning is still the same: Maryland Departm",
-      "page_or_section": null
+      "excerpt": "Table 4-1: Design Storm Frequencies FUNCTIONAL CLASSIFICATION1 ANNUAL EXCEEDANCE PROBABILITY (%) RETURN PERIOD (YEAR) Interstates and Principal Arterials 1% 100 Minor Arterials 2% 50 Collectors 4% 25 Local Roads 10% 10",
+      "page_or_section": "PDF p. 76 (printed 4-4), Table 4-1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Temporary roadside and median ditches or swales 2-year",
+      "page_or_section": "PDF p. 57 (printed 3-5), Table 3-1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": ".............................. 2-11 2.7 Rational Method ........................................................................",
-      "page_or_section": null
+      "excerpt": "Rational Method for storm drain analysis and design. • Rational Method or NRCS methodologies are acceptable for roadside channels / ditches. • NRCS Methodologies for natural (e.g., stream) channels.",
+      "page_or_section": "PDF p. 26 (printed 2-5), Sec. 2.3.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "WinTR- 55 is actually an input/output interface which runs WinTR-20 in the background to generate, route, and add hydrographs.",
+      "page_or_section": "PDF p. 35"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
@@ -66,16 +76,6 @@
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "HY-8: Software that automates the design methods described in HDS No.",
       "page_or_section": "PDF p. 101 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Projected rainfall ratios are storm event dependent, ratios for the 10-year storm should not be applied to rainfalls from the 50-year storm.",
-      "page_or_section": "PDF p. 40 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The land use culvert shall be sized to ensure it can serve its intended land use function up to and including a 2-year flood.",
-      "page_or_section": "PDF p. 84 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -155,7 +155,7 @@
       {
         "years": 25,
         "purposes": [
-          "other"
+          "conveyance"
         ],
         "quote": null,
         "page": null
@@ -167,6 +167,14 @@
         ],
         "quote": "If a storm drain system provides conveyance for a sag inlet requiring a 50-year design storm for spread restrictions, as described in Table 5-1, then the hydraulic gradient for the 50-year storm must remain below finished grade for the portions of the storm drain system within the sag.",
         "page": 147
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
       }
     ]
   }

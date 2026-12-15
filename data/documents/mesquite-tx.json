@@ -11,17 +11,20 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      5,
       25,
       100
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method (≤200 acres)",
-      "NCTCOG iSWM Hydrology Technical Manual / unit hydrograph methods",
-      "Detention and retention facility design (§3.9)",
-      "Downstream assessments (§3.10)"
+      "SCS / NRCS time of concentration and travel time method",
+      "Snyder's Unit Hydrograph Method (iSWM)",
+      "SCS Dimensionless Unit Hydrograph Method (iSWM)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-RAS"
+    ],
     "approved_bmp_categories": [
       "Enclosed storm drain systems",
       "Open channels",
@@ -43,13 +46,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 3-1 ... Enclosed Storm Drain Systems and Inlets 100-year ... Detention and Retention Basins 100-year",
-      "page_or_section": "Table 3-1"
+      "excerpt": "3.9.5.C. Stage-Storage Requirements – Detention/retention facilities shall be designed for the ultimate 5-year and ultimate 100-year design floods",
+      "page_or_section": "PDF p. 131, Section 3.9.5.C"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Pedestrian bridges must be sized to contain the 25-year storm event.",
+      "page_or_section": "PDF p. 79 (printed 3-6)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Storm drain systems shall be designed for 100-year storm event.",
+      "page_or_section": "PDF p. 74"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "current edition of the NCTCOG Integrated Stormwater Management (iSWM™) Hydrology Technical Manual",
-      "page_or_section": "§3.2"
+      "excerpt": "The Rational Method may be used for watersheds with drainage areas of 200 acres or less.",
+      "page_or_section": "PDF p. 77 (printed 3-4), 3.2.1.B"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Time of Concentration and Travel Time Method, commonly referred to as the Soil Conservation Service (SCS) or the National Resource Conservation Service (NRCS) Method, may be used for watersheds of any size.",
+      "page_or_section": "PDF p. 77 (printed 3-4), 3.2.1.B"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Snyder’s Unit Hydrograph Method or SCS Dimensionless Unit Hydrograph Method may be used for watersheds of any size, in accordance with the current edition of the NCTCOG Integrated Stormwater Management",
+      "page_or_section": "PDF p. 77 (printed 3-4), 3.2.1.B"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
@@ -73,13 +96,13 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "These criteria apply to all open channels (including roadside ditches) and detention/retention facilities.",
-      "page_or_section": "PDF p. 120 · found by QA search"
+      "excerpt": "Maintenance plans for detention ponds and Best Management Practices (BMPs) are required and shall be in accordance with this section and the Drainage and Flood Hazard Area Regulations in Chapter 11 of the Mesquite City Code",
+      "page_or_section": "PDF p. 75 (printed 3-2); ESC PDF p. 138-140 (Section 3.11)"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Pedestrian bridges must be sized to contain the 25-year storm event.",
-      "page_or_section": "PDF p. 79 · found by QA search"
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The USACE’s HEC-RAS modeling program shall be used for watersheds with drainage areas of 200 acres or more.",
+      "page_or_section": "PDF p. 77 (printed 3-4), 3.2.1.B"
     }
   ],
   "extraction_quality": {
@@ -142,6 +165,14 @@
       "mtd_verification_program"
     ],
     "design_storms": [
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 25,
         "purposes": [

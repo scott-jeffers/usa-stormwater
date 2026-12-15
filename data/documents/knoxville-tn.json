@@ -13,9 +13,8 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "First flush volume = 0.5 inch of direct runoff over the entire contributing drainage area (min 4,500 cf), released over a minimum of 24 hours (Knoxville Stormwater and Street Ordinance Ch. 22.5). Structural ST BMPs include dry/wet detention, infiltration, wetlands, filter strips/swales, water quality inlets, oil/water separators.",
     "peak_flow_calculation_method": [
-      "Detention computations (ST-10)",
-      "HEC-1 / HEC-HMS examples (ST-12)",
-      "Ordinance-defined detention storms (Ch. 22.5)"
+      "NRCS TR-55 drainage computations (NRCS Type II storms)",
+      "HEC-1 / HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -68,18 +67,28 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "ST-10 Detention Computations ST-11 Detention Example for Spreadsheet ST-12 Detention Example for HEC-1 and HEC-HMS ST-13 Other Hydrologic Computations",
-      "page_or_section": "PDF p. 12 (Table of Contents)"
+      "excerpt": "TR-55 is the basic document for defining NRCS drainage computations as required by Knoxville Stormwater and Street Ordinance.",
+      "page_or_section": "PDF p. 73"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The City of Knoxville requires detention for the 1-year, 2-year, 5-year, 10-year, 25-year and 100-year NRCS Type II rainfall storm design events.",
+      "page_or_section": "PDF p. 395 (ST-01)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "ST-10 Detention Computations ST-11 Detention Example for Spreadsheet ST-12 Detention Example for HEC-1 and HEC-HMS",
+      "page_or_section": "PDF p. 12 (printed xi)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "ST-01 Dry Detention Basin ST-02 Wet Detention Basin ST-03 Infiltration System ST-04 Constructed Wetlands ST-05 Filter Strips and Swales ST-06 Water Quality Inlets and Media Filtration Inlets ST-07 Oil / Water Separator ST-08 Underground Detention",
-      "page_or_section": "PDF p. 12 (Table of Contents)"
+      "page_or_section": "PDF p. 12 (printed xi); ES list PDF p. 10 (printed ix)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "The first flush is defined as a volume equaling the first one-half inch of direct runoff from the entire contributing on-site drainage basin.",
-      "page_or_section": "PDF p. 77 (printed 9-2, Chapter 9, July 2020)"
+      "page_or_section": "PDF p. 77"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -109,7 +118,7 @@
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
       "excerpt": "The recommended minimum infiltration rate is at least 0.5 inches per hour, but may depend on type of infiltration system and the desired water quality treatment involved.",
-      "page_or_section": "PDF p. 417 (printed ST-03 - 2); also PDF p. 418 (printed ST-03 - 3) 'The allowable infiltration rate is 0.5 inches per hour'"
+      "page_or_section": "PDF p. 417 (printed ST-03 - 2)"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -119,7 +128,7 @@
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "The first flush volume shall be released slowly over a minimum period of 24 hours, with a maximum drain time of 72 hours to allow the detention volume to be recovered prior to the next rainfall.",
-      "page_or_section": "PDF p. 479 (printed ST-10 - 9, July 2020); glossary 'Extended detention' at PDF p. 77 (printed 9-2)"
+      "page_or_section": "PDF p. 479 (printed ST-10 - 9)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",

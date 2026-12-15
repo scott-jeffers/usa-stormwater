@@ -20,12 +20,12 @@
       "PC-Hydro",
       "Pima County Technical Policy TECH-015 (Acceptable Methods for Determining Peak Discharges)",
       "Pima County Technical Policy TECH-018 (Acceptable Model Parameterization)",
-      "City of Tucson Standards Manual for Drainage Design and Floodplain Management (where applicable)",
       "HEC-HMS (basin routing)"
     ],
     "required_hydrologic_hydraulic_software": [
       "PC-Hydro",
       "PC-LID spreadsheet",
+      "PC-ROUTE spreadsheet",
       "HEC-HMS (Version 3.3 or higher acceptable for basin routing)"
     ],
     "approved_bmp_categories": [
@@ -82,8 +82,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "New development located within a Balanced Basin must provide sufficient detention to reduce the post-developed 2-, 10- and 100-year peak discharge rates to the pre-developed rates.",
-      "page_or_section": "Section 1.2"
+      "excerpt": "New development located within a Balanced Basin must provide sufficient detention to reduce the post-developed 2-, 10- and 100-year peak discharge rates to the pre- developed rates.",
+      "page_or_section": "PDF p. 15 (Section 1.2); also PDF p. 33 (printed 21), Section 3.1"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -93,7 +93,7 @@
     {
       "field": "design_criteria.water_quality_volume_method",
       "excerpt": "First-flush retention is defined as the capturing and retaining of the stormwater runoff volume from 0.5 inch of rainfall on all newly disturbed or impervious areas for new development or redevelopment",
-      "page_or_section": "Section 1.5, Page 5"
+      "page_or_section": "PDF p. 17 (Section 1.5); 85th percentile PDF p. 20; Table 2.1 PDF p. 21"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -107,38 +107,38 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The pre-developed conditions peak discharge rates for each return period shall be established using the modeling methods described in the District's Technical Policy, TECH-015, Acceptable Methods for Determining Peak Discharges, and Technical Policy, TECH-018",
-      "page_or_section": "Section 3.2.1, Page 21"
+      "excerpt": "The pre-developed conditions peak discharge rates for each return period shall be established using the modeling methods described in the District's Technical Policy, TECH- 015, Acceptable Methods for Determining Peak Discharges, and Technical Policy, TECH- 018, Acceptable Model Parameterization for Determining Peak Discharges",
+      "page_or_section": "PDF p. 33 (printed 21), Section 3.2.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "The solution to Equation 3.1 is the runoff volume reported in the PC-Hydro hydrograph report.",
-      "page_or_section": "Section 3.3"
+      "page_or_section": "PDF p. 34, Section 3.3"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "HEC-HMS is also acceptable software for basin routing.",
-      "page_or_section": "Section 3.4"
+      "page_or_section": "PDF p. 36, Section 3.4"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The following storage-indication methods can be used to determine the peak discharge rate reduction: a. The PC-ROUTE spreadsheet with supporting documentation. b. HEC-HMS Version 3.3, or higher, with supporting documentation",
+      "page_or_section": "PDF p. 99 (printed 87)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "Volumes of each basin were calculated using the PC-LID spreadsheet.",
-      "page_or_section": "Section 2.2 Example, Page 12"
+      "page_or_section": "PDF p. 24, Section 2.2 Example"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "PC-Hydro – A semi-empirical rainfall-runoff model accepted in Pima County for predicting flood peaks",
-      "page_or_section": "Glossary"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HEC-HMS Version 3.3, or higher, with supporting documentation",
-      "page_or_section": "Documentation requirements"
+      "page_or_section": "PDF p. 115 (Glossary)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Design Standards for Stormwater Detention and Retention for Pima County 53 6. To allow for inspection and maintenance, LID practices shall be legally and physically accessible. 7. Upon completion of construction of all LID practices, an As-built Certification s",
-      "page_or_section": "p. 65"
+      "excerpt": "2.4.1 Stormwater Harvesting Basins ... 2.4.2 Roadside Stormwater Harvesting Basins ... 2.4.4 Bioretention Basins ... 2.5 Retention within Detention Basins",
+      "page_or_section": "PDF p. 3-5 (TOC); pervious pavements 5.9.1-5.9.4, dry wells 4.19, LID 1.5"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -147,8 +147,8 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "First-flush retention is defined as the capturing and retaining of the stormwater runoff volume from 0.5 inch of rainfall on all newly disturbed or impervious areas",
-      "page_or_section": "Section 1.5 / page 17"
+      "excerpt": "First-flush retention is defined as the capturing and retaining of the stormwater runoff volume from 0.5 inch of rainfall on all newly disturbed or impervious areas for new development or redevelopment as defined in Section 2.1.",
+      "page_or_section": "PDF p. 17 (printed 5)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -158,12 +158,22 @@
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "The constructed soil medium shall be 16 inches to 36 inches deep.",
-      "page_or_section": "Section 5.7 Bioretention Basin / page 71"
+      "page_or_section": "PDF p. 71 (printed 59)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
       "excerpt": "The bioretention basin shall have a flat-topped surface that is depressed a minimum of 6 inches and a maximum of 12 inches below adjacent finished grade.",
       "page_or_section": "Section 5.7 / page 71"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The first-flush runoff volume is the volume of stormwater runoff from 0.5 inch of rainfall that is expected to discharge from impervious and disturbed areas. The 0.5-inch rainfall event is the 85th percentile storm event",
+      "page_or_section": "PDF p. 20 (printed 8), Section 2.2"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "2.4.4 Bioretention Basins Bioretention is the practice of constructing a depressed area specifically to capture and infiltrate water using a constru",
+      "page_or_section": "PDF p. 31 (printed 19)"
     }
   ],
   "extraction_quality": {

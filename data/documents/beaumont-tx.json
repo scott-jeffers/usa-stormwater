@@ -18,10 +18,9 @@
     ],
     "water_quality_volume_method": "DD6 Drainage Criteria Manual focuses on peak-flow conveyance and on-site detention/retention using Atlas 14 rainfall (10-/25-/50-/100-year 24-hour distributions). Explicit post-construction WQv depth is not a primary DD6 criterion; City of Beaumont MS4 SWMP is separate. Where City of Beaumont criteria conflict with DD6, the more restrictive applies.",
     "peak_flow_calculation_method": [
-      "NOAA Atlas 14 precipitation-frequency (Texas Vol.11)",
-      "Rational Method intensity coefficients (Table 4-3)",
-      "On-site detention/retention routing (Ch.10)",
-      "10-/25-/50-/100-year peak flow conveyance within and from developments"
+      "Rational Method (Atlas 14 intensity coefficients, Table 4-3)",
+      "HEC-HMS",
+      "HEC-RAS"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -44,8 +43,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "hypothetical 24-hr, 10-year, 25-year, 50-year, and 100-year storm rainfall distribution based on the Atlas 14 report",
-      "page_or_section": "Hydrologic Design Criteria"
+      "excerpt": "The following hydrologic methods and models are accepted by the District: A. HEC-RAS: developed by the U.S. Army Corps of Engineers’ Hydrologic Engineering Center. ... B. HEC-HMS, Hydrologic Modeling System: developed by the U.S. Army Corps of Engineers’ Hydrologic Engineering Center.",
+      "page_or_section": "PDF p. 11 (printed 7), Section 4.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "C. Rational Method: used for peak flow discharge estimation for small rural drainage basins and is the most widely used method for urban drainage design for small drainage areas.",
+      "page_or_section": "PDF p. 11 (printed 7), Section 4.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Intensity values shall be determined by the following formula, using the coefficient values shown in Table 4-3.",
+      "page_or_section": "PDF p. 14 (printed 10)"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",

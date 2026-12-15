@@ -11,8 +11,8 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
       10,
-      25,
       100
     ],
     "water_quality_volume_method": "Minimum State water quality treatment requirements are those in statewide ERP Applicant's Handbook Volume I; Volume II requires all systems to recover treatment volumes within 72 hours (retention may use only percolation and evaporation; detention with filtration needs a safety factor of two). Quantity retention in closed basins is post- minus pre-development runoff for the 100-year critical event (max one-day duration). Flood storage recovery: one-half of total volume within seven days and total volume within 30 days after each design storm.",
@@ -80,23 +80,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For projects which serve exclusively agricultural, forest, conservation, or recreational land uses, a design storm with a 10-year, 24-hour rainfall depth with SCS type II distribution ... shall be used. For projects which serve all other land uses, a design storm with 100-year critical duration rainfall depth with SCS type II distribution ... shall be used.",
-      "page_or_section": "Section 3.2 Design Storms"
+      "excerpt": "For projects which serve exclusively agricultural, forest, conservation, or recreational land uses, a design storm with a 10-year, 24-hour rainfall depth with SCS type II distribution falling on average antecedent moisture conditions shall be used. For projects which serve all other land uses, a design storm with 100-year critical duration rainfall depth with SCS type II distribution",
+      "page_or_section": "PDF p. 15 (printed 15), Section 3.2"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The applicant shall analyze the 100-year frequency (one percent annual chance) analysis of the 1-, 2-, 4-, 8-, and 24-hour durations for all stormwater systems.",
-      "page_or_section": "Section 3.2 Design Storms"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For Alachua, Bradford, Dixie, Gilchrist, Lafayette, Levy, and Taylor counties: Frequency (years) ... 10 ... 25 ... 100",
-      "page_or_section": "Appendix B – Design Storms"
+      "excerpt": "the VNB must be designed to provide at least 200 seconds of travel time by overland flow through the buffer for the 2-year, 24-hour storm event.",
+      "page_or_section": "PDF p. 27"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "All stormwater management systems must be designed to provide minimum State water quality treatment requirements as set forth in Applicant's Handbook Volume I.",
-      "page_or_section": "Section 4.3 State Water Quality Standards"
+      "excerpt": "All stormwater management systems shall be designed to recover treatment volumes within 72 hours. For retention systems, only percolation and evaporation may be used to reduce storage and treatment volumes in the system. If detention with filtration is proposed, the design must accommodate a safety factor of two",
+      "page_or_section": "PDF p. 21 (printed 21), 4.4"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -115,8 +110,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "There are several equations available for calculating discharge including, but not limited to, the Rational Method, Natural Resources Conservation Service (NRCS) method, and USGS regression equations.",
-      "page_or_section": "Section 3.3.1 Methodologies for Calculating Discharge"
+      "excerpt": "There are several equations available for calculating discharge including, but not limited to, the Rational Method, Natural Resources Conservation Service (NRCS) method, and USGS regression equations. A peak discharge analysis typically consists of generating pre-development and post-development runoff hydrographs, routing the post-development hydrograph through a detention or retention basin",
+      "page_or_section": "PDF p. 16 (printed 16), 3.3.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -136,7 +131,7 @@
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "The Best Management Practices (BMP)s below are the most frequently used BMPs in this District.",
-      "page_or_section": "Part V – Best Management Practices"
+      "page_or_section": "PDF p. 24 (printed 24), Part V"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -230,20 +225,20 @@
     ],
     "design_storms": [
       {
+        "years": 2,
+        "purposes": [
+          "water_quality"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 10,
         "purposes": [
           "peak_control"
         ],
         "quote": "Culverts shall be used to maintain pre-development drainage patterns up to the 10-year, 24-hour storm event.",
         "page": 11
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       },
       {
         "years": 100,

@@ -13,16 +13,16 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Chapter 8 Storm Water Drainage & Retention: on-site stormwater management and retention basin requirements. LID landscape guidance in Section 1112. Mesa LID Toolkit referenced as guideline.",
     "peak_flow_calculation_method": [
-      "On-site storm water management per Section 806",
-      "Street drainage and off-site storm water management per Section 807",
-      "Developed-condition runoff C coefficients by storm frequency (Table 8.1)",
-      "Public and private retention basins (Sections 808–809)"
+      "FCDMC Drainage Design Manual methodology",
+      "Rational Method (Table 8.1 runoff coefficients)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Retention basins",
       "Storm drains",
-      "Low Impact Development (LID) landscape features"
+      "Low Impact Development (LID) landscape features",
+      "Drywells",
+      "Underground storage (tanks, vaults)"
     ]
   },
   "evidence": [
@@ -53,13 +53,18 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "806.3.1 Retention Volume: Citywide (including all areas within Mesa’s planning area) shall provide storm water retention for events up to and including the 100-year frequency, 2-hour duration storm event, except for areas within the Downtown Redevelopment Area, which are discussed in the next paragraph.",
-      "page_or_section": "PDF p. 144 (printed 139)"
+      "excerpt": "806.3.1 Retention Volume: Citywide (including all areas within Mesa’s planning area) shall provide storm water retention for events up to and including the 100-year frequency, 2-hour duration storm event,",
+      "page_or_section": "PDF p. 144 (printed 139), Section 806.3.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Table 8.1 - Developed Condition Runoff (C) Coefficients by Storm Frequency",
-      "page_or_section": "Chapter 8"
+      "excerpt": "801.2 The engineer shall utilize the FCDMC Drainage Design Manual methodology for storm runoff calculations except as noted herein.",
+      "page_or_section": "PDF p. 141 (printed 136), Section 801.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "806.7 Runoff Coefficients: The City of Mesa uses the following runoff coefficients for the rational method: Table 8.1 - Developed Condition Runoff (C) Coefficients by Storm Frequency",
+      "page_or_section": "PDF p. 144, Section 806.7"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
@@ -80,6 +85,26 @@
       "field": "design_parameters.enrich_notes",
       "excerpt": "If the infiltrometer tests and associated calculations do not demonstrate that direct percolation can drain the storage system within the required time, other means of disposal shall be installed",
       "page_or_section": "806.21.2.5, page 152"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "808.1 The following types of developments shall utilize private retention basins to handle the storm water retention requirements",
+      "page_or_section": "PDF p. 163 (printed 158), Section 808"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "806.17 Underground Storage: Using storage tanks, vaults, etc. to place all or part of the required storm water retention volume underground is permissible subject to the following requirements and restrictions",
+      "page_or_section": "PDF p. 146, Section 806.17"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "a minimum of one dual chamber drywell shall be connected to all underground storm water retention systems that otherwise rely solely upon direct percolation.",
+      "page_or_section": "PDF p. 153 (printed 148), Section 806.21"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "Suggested “tools” highlighted in the toolkit include: Green Streets, Vegetated Swales, Bioretention, Permeable Paving, Constructed Wetlands, Infiltration & Underdrains, Green Roofs, Rainwater Harvesting.",
+      "page_or_section": "PDF p. 211 (printed 206), Section 1112.2"
     }
   ],
   "extraction_quality": {

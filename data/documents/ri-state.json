@@ -13,11 +13,7 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       1,
-      2,
-      5,
       10,
-      25,
-      50,
       100
     ],
     "water_quality_volume_method": "Equivalent to the runoff associated with the first 1.2 inches of rainfall over the impervious surface (i.e., 1 inch of runoff), calculated as WQv = (1\") (I) / 12",
@@ -81,78 +77,83 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "1-Year 2-Year 5-Year 10-Year 25-Year 50-Year 100-Year",
-      "page_or_section": "Table 3-1, Page 3-1"
+      "excerpt": "The channel protection volume (CPv) is the 24-hour extended detention of the post- development runoff volume from the 1-year, 24-hour Type III design storm event.",
+      "page_or_section": "PDF p. 58 (printed 3-17)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Peak flow attenuation is required for the 10-year and 100-year, 24-hour Type III design storm events.",
+      "page_or_section": "PDF p. 59 (printed 3-18)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "The required WQv, which results in the capture and treatment of the entire runoff volume for 90 percent of the average annual storm events, is equivalent to the runoff associated with the first 1.2 inches of rainfall over the impervious surface (i.e., 1 inch of runoff).",
-      "page_or_section": "Section 3.3.3, Page 3-13 to 3-14"
+      "excerpt": "The required WQv, which results in the capture and treatment of the entire runoff volume for 90 percent of the average annual storm events, is equivalent to the runoff associated with the first 1.2 inches of rainfall over the impervious ... WQv = (1”) (I) / 12",
+      "page_or_section": "PDF p. 54-55 (printed 3-13 to 3-14), Section 3.3.3"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The models TR-55 or TR-20 (or approved equivalent) shall be used for determining the CPv. ... The Rational Method may be used for sizing the conveyance system.",
-      "page_or_section": "Section 3.3.4, Page 3-17"
+      "excerpt": "The models TR-55 or TR-20 (or approved equivalent) shall be used for determining the CPv. • The Rational Method may be used for sizing the conveyance system.",
+      "page_or_section": "PDF p. 58 (printed 3-17), Section 3.3.4"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The models TR-55 and TR-20 (or approved equivalent) will be used for determining the required storage and outlet structures",
-      "page_or_section": "Section 3.3.5, Page 3-19"
+      "excerpt": "The models TR-55 and TR-20 (or approved equivalent) will be used for determining the required storage and outlet structures for attenuating the peak flows from the 10-year and 100-year, 24-hour Type III design storms.",
+      "page_or_section": "PDF p. 60 (printed 3-19), Section 3.3.5"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "The five groups of structural BMPs include (1) Wet Vegetated Treatment Systems (WVTS), (2) Infiltration Practices, (3) Filtering Systems, (4) Green Roofs, and (5) Open Channel Practices.",
-      "page_or_section": "Section 1.3, Page 1-5"
+      "page_or_section": "PDF p. 12 (printed 1-5); repeated Chapter 5 PDF p. 85"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "WQv = (1\")(I) / 12 ... use 1.2 inches for the Water Quality Storm that produces 1 inch of runoff from impervious surfaces",
-      "page_or_section": "Appendix D / Atlas context"
+      "excerpt": "WQv = (1”) (I) / 12 Where: WQv = water quality volume (in acre-feet) I = impervious area (acres)",
+      "page_or_section": "PDF p. 55 (printed 3-14), Section 3.3.3; also PDF p. 58 (printed 3-17)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Maximum dewatering time of 48 hours",
-      "page_or_section": "5.3 STORMWATER INFILTRATION PRACTICES, page 103"
+      "excerpt": "Maximum dewatering time of 48 hours.",
+      "page_or_section": "PDF p. 103"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Separation from seasonal high groundwater table and bedrock of at least 3 feet except for strictly residential land uses, for which it may be reduced to 2 feet",
-      "page_or_section": "5.3, page 103"
+      "excerpt": "Separation from seasonal high groundwater table and bedrock of at least 3 feet except for strictly residential land uses, for which it may be reduced to 2 feet.",
+      "page_or_section": "PDF p. 103"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "A 24\" to 48\" deep planting soil bed (depending on requirements of proposed vegetation)",
-      "page_or_section": "5.5.4 Treatment, page 132"
+      "excerpt": "Bioretention systems shall consist of the following treatment components: A 24” to 48” deep planting soil bed (depending on requirements of proposed vegetation), a surface mulch layer, and a 6” to 9” deep surface ponding area.",
+      "page_or_section": "PDF p. 132"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "a 6\" to 9\" deep surface ponding area",
-      "page_or_section": "5.5.4 Treatment, page 132"
+      "excerpt": "A 24” to 48” deep planting soil bed (depending on requirements of proposed vegetation), a surface mulch layer, and a 6” to 9” deep surface ponding area.",
+      "page_or_section": "PDF p. 132"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Minimum soil infiltration rate of 0.5 inches per hour",
-      "page_or_section": "5.3 FEASIBILITY, page 103"
+      "excerpt": "FEASIBILITY • Minimum soil infiltration rate of 0.5 inches per hour.",
+      "page_or_section": "PDF p. 103"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "ED storage volume shall not exceed 50% of the WQv and shall drain over 24 hours",
-      "page_or_section": "5.2 WVTS, page 87"
+      "excerpt": "ED storage volume shall not exceed 50% of the WQv and shall drain over 24 hours.",
+      "page_or_section": "PDF p. 96"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "For a Shallow WVTS: Minimum flowpath of 2:1 (length to width)",
-      "page_or_section": "5.2 GEOMETRY, page 88"
+      "excerpt": "For a Shallow WVTS: Minimum flowpath of 2:1 (length to width).",
+      "page_or_section": "PDF p. 88 (printed 5-4), Wet Vegetated Treatment Systems Geometry"
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "Swales shall be designed with a bottom width no greater than 8 ft ... but no less than 2 ft",
-      "page_or_section": "5.7.4 Treatment, page 148"
+      "excerpt": "Swales shall be designed with a bottom width no greater than 8 ft to avoid potential gullying and channel braiding, but no less than 2 ft.",
+      "page_or_section": "PDF p. 148 (printed 5-64), Section 5.7 Open Channel Systems"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "Open channels shall have a maximum longitudinal slope of 4%, without check dams",
-      "page_or_section": "5.7.1, page 147"
+      "excerpt": "Open channels shall have a maximum longitudinal slope of 4%, without check dams.",
+      "page_or_section": "PDF p. 147 (printed 5-63), Section 5.7"
     },
     {
       "field": "design_parameters.wqv_basis",
@@ -234,22 +235,6 @@
         "page": 147
       },
       {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
           "peak_control",
@@ -258,22 +243,6 @@
         ],
         "quote": "Calculate the 10-year release rate and required storage.",
         "page": 278
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 50,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       },
       {
         "years": 100,

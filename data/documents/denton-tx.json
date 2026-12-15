@@ -11,9 +11,11 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
+      25,
       100
     ],
-    "water_quality_volume_method": "Section 4 Stormwater Design Criteria covers system design, detention facilities, and Water Quality Protection Volume (4.13). City criteria incorporate NCTCOG iSWM Technical Manuals (Planning, Water Quality, Hydrology, Hydraulics, Site Development Controls) with Denton-specific superseding provisions.",
+    "water_quality_volume_method": "Water Quality Protection Volume (WQV) based on 1.5 inches of rainfall; developments with one acre or more of disturbed land are recommended (not required) to provide site controls that remove 80% of TSS from the WQV (or infiltrate it), designed per the iSWM Water Quality Protection Technical Manual.",
     "peak_flow_calculation_method": [
       "iSWM Hydrology / Hydraulics technical manuals",
       "Detention facility design (above-grade, underground, parking lot, pumped)",
@@ -56,23 +58,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100-year water surface elevation based on fully developed conditions",
-      "page_or_section": "Section 4"
+      "excerpt": "Design is typically based on four (4) storm events, as detailed in Table 4.3-A. Table 4.3-A: Design Storm Events Storm Event Name Storm Event Description \"Water Quality\" Criteria based on a volume of 1.5 inches of rainfall, not storm frequency \"Streambank Protection\" 1-year, 24-hour storm event \"Conveyance\" 25-year, 24-hour storm event \"Flood Mitigation\" 100-year, 24-hour storm event",
+      "page_or_section": "PDF p. 34 (printed 28)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "4.13.1 Water Quality Protection Volume",
-      "page_or_section": "Section 4.13"
+      "excerpt": "It is recommended that all developments with one (1) acre or more of disturbed land include site development controls necessary to remove 80% of the total suspended solids (TSS) from the water quality protection volume (WQV). See the iSWM™ Water Quality Protection Technical Manual for information regarding the design of this WQV",
+      "page_or_section": "PDF p. 77 (printed 71)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Water Quality - Reduce pollutants from stormwater by either infiltrating the water quality volume, or removing 80% of TSS from any \"Water Quality\" storm event discharge.",
+      "page_or_section": "PDF p. 34 (printed 28)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "\"Water Quality\" Criteria based on a volume of 1.5 inches of rainfall, not storm frequency",
+      "page_or_section": "PDF p. 34 (printed 28)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Detention Facilities / Post-Construction Water Quality Control",
-      "page_or_section": "4.9 / 4.13"
+      "excerpt": "4.12.5 Post-Construction Water Quality Control Structure Easements A. All post-construction structural stormwater control structures must be located within an inspection access easement.",
+      "page_or_section": "PDF p. 77 (printed 71); Detention Facilities Section 4.9 PDF pp. 62-68; iSWM Site Development Controls PDF p. 33 (printed 27), p. 78"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "\"Water Quality\" Criteria based on a volume of 1.5 inches of rainfall, not storm frequency",
-      "page_or_section": "Table 4.3-A, Section 4.3 Design Storms, page 34"
+      "excerpt": "“Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not storm frequency",
+      "page_or_section": "PDF p. 34 (Table 4.3-A)"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -157,6 +169,22 @@
       "wqv_depth_inches": "design"
     },
     "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 100,
         "purposes": [

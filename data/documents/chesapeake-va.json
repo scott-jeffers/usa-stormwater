@@ -31,13 +31,19 @@
       "TR-20",
       "Pond Pack",
       "WMS / Watershed Modeling",
+      "HEC-GeoRAS",
       "HEC-RAS",
+      "WSPRO",
       "EPA SWMM",
       "FHWA HY-8",
       "CulvertMaster",
       "FlowMaster",
       "Virginia Runoff Reduction Method (VRRM) Compliance Spreadsheet",
-      "HSPF"
+      "HSPF",
+      "BASINS",
+      "Qual2e",
+      "WASP5",
+      "SLAMM"
     ],
     "approved_bmp_categories": [
       "Rooftop Disconnection",
@@ -97,8 +103,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "24 Hour Rainfall Depths (NOAA's NWS)... 2-yr. 3.7\" 5-yr. 5.0\" 10-yr. 6.0\" 25-yr. 7.0\" 50-yr. 8.17\" 100 9.44\"",
-      "page_or_section": "Section 5.2 HYDROLOGY B, Page 5-5"
+      "excerpt": "24 Hour Rainfall Depths (NOAA's NWS) ... 2-yr. 3.7\" 5-yr. 5.0\" 10-yr. 6.0\" 25-yr. 7.0\" 50-yr. 8.17\" 100 9.44\"",
+      "page_or_section": "PDF p. 5 (printed 5-5), Section 5.2.B"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -117,8 +123,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Virginia's proposed Stormwater Management Program (VSMP) Permit Regulations (4 VAC 50-60 et seq.) include water quality and quantity requirements based, in part, on the \"Virginia Runoff Reduction Method\" (VRRM).",
-      "page_or_section": "Section 5.4 B. Water Quality"
+      "excerpt": "prevent a net increase in nonpoint source pollution Citywide from new development ... and achieve either a 10% or 20% reduction ... A 10% reduction is required is when land disturbance is limited to less than one acre and a 20% reduction is required when land disturbance is one acre or greater.",
+      "page_or_section": "PDF p. 16 (printed 5-16), 5.4.C.1.b; VRRM spreadsheets PDF p. 19; Table 4.1 '(based upon 1 inch of rainfall)' PDF p. 18"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -132,8 +138,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Storm drainage systems including Hydraulic Grade Line, etc. shall be designed using the rational method, for the recurrence frequency as follows",
-      "page_or_section": "Section 5.3 HYDRAULICS A.1"
+      "excerpt": "Storm drainage systems including Hydraulic Grade Line, etc. shall be designed using the rational method, for the recurrence frequency as follows: 0 < 200 Acres = 10-year (07/01) > 200 Acres = 50-year",
+      "page_or_section": "PDF p. 7 (printed 5-7), Section 5.3.A.1; hydrographs PDF pp. 4-5 (printed 5-4/5-5), 5.2.B; C/CN PDF p. 6"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -147,18 +153,23 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "25-yr. 7.0” 50-yr. 8.17” 100 9.44” C. Acceptable methods for runoff analysis are tabulated below: Model Major Sys. Minor Sys. Hydrologic Hydraulic Water Quality Hydrology Software HEC-GeoHMS X X HEC-HMS X X TR-55 X TR-20 X Pond Pack X X X WMS X X Watershed Modeling X X Hydrauli",
-      "page_or_section": "p. 5"
+      "excerpt": "Acceptable methods for runoff analysis are tabulated below: Model Major Sys. Minor Sys. Hydrologic Hydraulic Water Quality Hydrology Software HEC-GeoHMS X X HEC-HMS X X TR-55 X TR-20 X Pond Pack X X X WMS X X Watershed Modeling X X Hydraulic Software HEC-GoeRAS X X HEC-RAS X X WSPRO X X EPA SWMM X X X X X",
+      "page_or_section": "PDF p. 5 (printed 5-5), Section 5.2.C"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The storwmwater design is based off of DEQ's (Virginia Runoff Reduction Method\" (VRRM). The VRRM is accompanied by two compliance spreadsheets.",
-      "page_or_section": "Section 5.4 Design Calculations 5.a, Page 5-19"
+      "excerpt": "FHWA HY-8 (Culvert Analysis) X X CulvertMaster X X FlowMaster X X Water Quality Software VA Runoff Reduction Method X X X HSPF X X X",
+      "page_or_section": "PDF p. 5 (printed 5-5), Section 5.2.C"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Basins X X X X Qual2e X X X WASP5 X X X SLAMM X X X Other methods are subject to approval by the Director of Development & Permits or designee.",
+      "page_or_section": "PDF p. 6 (printed 5-6), Section 5.2.C"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "and/or maintenance. 4. Acceptable BMP Facilities: Post construction BMPs can be either Non-Proprietary BMPs or Proprietary/Manufactured BMPs. DEQ is currently evaluating Proprietary/Manufactured BMP’s for recommended efficiencies; there are no approved Proprietary/Man",
-      "page_or_section": "p. 18"
+      "excerpt": "The following table is a list of approved types of Non-Proprietary BMPs and their associated removal efficiencies. Table 4.1. BMP Pollutant Removal Efficiencies (March 1, 2011) ... 1 Rooftop Disconnection ... 2 Sheetflow to",
+      "page_or_section": "PDF pp. 18-19 (printed 5-18 to 5-19), Table 4.1; Dry/Wet Detention clearinghouse at PDF pp. 14-15 (printed 5-14, 5-15)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -182,13 +193,13 @@
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "Minimum normal water depth for public facilities shall be 8 feet",
-      "page_or_section": "5.4 Wet Detention Requirements b., page 5-15"
+      "excerpt": "b. Minimum normal water depth for public facilities shall be 8 feet. The maximum depth of the facility shall be 20 feet as measured from the bottom of the excavation to the top of the bank.",
+      "page_or_section": "PDF p. 15 (printed 5-15)"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "minimum grade of .5%",
-      "page_or_section": "5.3 C. Ditches, Channels, & Swales item 3, page 5-11"
+      "excerpt": "Swales are defined as being no more than 18” deep (24” for private swales), no steeper than 4:1 side slopes with a minimum grade of .5% and carrying no more than (3.5 cfs) during the 10 year design event.",
+      "page_or_section": "PDF p. 11 (printed 5-11)"
     },
     {
       "field": "design_parameters.wqv_basis",

@@ -23,7 +23,10 @@
       "Rational Method",
       "Modified Rational Method",
       "WinTR-55 / TR-55",
-      "HEC-HMS"
+      "TR-20",
+      "HEC-1 / HEC-HMS",
+      "EFH2",
+      "EPA SWMM (other City-approved methods)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -54,43 +57,53 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "At least the first one and a quarter inch (1.25\") of runoff from new impervious surfaces shall be permanently removed from the runoff flow, that is, it shall not be released into the surface Waters of the Commonwealth or Combined Sewer System. Removal options include reuse, evaporation, transpiration and infiltration.",
-      "page_or_section": "Section 2.3.1 Volume Control"
+      "excerpt": "At least the first one and a quarter inch (1.25\") of runoff from new impervious surfaces shall be permanently removed from the runoff flow, that is, it shall not be released into the surface Waters of the Commonwealth or Combined Sewe[r System].",
+      "page_or_section": "PDF p. 18 (printed 11), 2.3.1.B; VRT definition PDF p. 40 (printed 33)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For the 2, 10, 25, 50, and 100-year storm events, the post-development peak discharge rates will follow the applicable release rate map. (SWM Ordinance §260-304.B).",
-      "page_or_section": "Section 2.3.2 Rate Control"
+      "excerpt": "For the 2, 10, 25, 50, and 100 -year storm events, the post-development peak discharge rates will follow the applicable release rate map. (SWM Ordinance §260-304.B).",
+      "page_or_section": "PDF p. 19 (printed 12), 2.3.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The NRCS Curve Number Method is the preferred method used to estimate site stormwater runoff from a given storm. ... project sites less than 25 acres may be sized for capacity using the Rational Method.",
-      "page_or_section": "Chapter 4 Methodology"
+      "excerpt": "TR-20 (or commercial computer package based on TR-20) USDA NRCS Applicable where use of full hydrology computer model is desirable or necessary. WinTR-55 (or commercial computer package based on TR-55) USDA NRCS Applicable for land development plans within limitations described in TR-55. HEC-1 / HEC-HMS ... Modified Rational Method (or commercial computer package based on Rational Method)",
+      "page_or_section": "PDF p. 65 (printed 58), Table 4.2-2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "EFH2 USDA NRCS Applicable in rural and undeveloped areas subject to the Program Limits. Other Methods Varies Other methodologies approved by the City of Lancaster such as US EPA’s Stormwater Management Model (SWMM).",
+      "page_or_section": "PDF p. 65 (printed 58), Table 4.2-2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "project sites less than 25 acres may be sized for capacity using the Rational Method. ... When the NRCS Curve Number Method is being used for calculations,",
+      "page_or_section": "PDF p. 68; PDF p. 54"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "This includes bioretention, porous pavement, green roofs, cisterns for reuse, naturalized basins and stormwater wetlands.",
-      "page_or_section": "Chapter 3 / Chapter 5 BMP guidance"
+      "excerpt": "GI System Type GI Design Manual Reference1 Volume Control Bioinfiltration and Bioretention Section 5.2 Applicable Porous Pavement Section 5.3 Applicable Green Roofs Section 5.4 Applicable Subsurface Infiltration and Detention Section 5.5 Applicable (Infiltration) Cisterns Section 5.6 Applicable (Reuse) Naturalized Basins and Stormwater Wetlands Section 5.7",
+      "page_or_section": "PDF p. 36 (printed 29); stored quote at PDF p. 41 (printed 34)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "18\" MIN. STORMWATER SOIL",
-      "page_or_section": "Appendix B, BB-2 Typical Stormwater Bumpout"
+      "excerpt": "F. Bioretention/bioinfiltration BMPs shall have a minimum stormwater soil depth of 18 inches for herbaceous plants, 24 inches for shrubs and 36 inches for trees.",
+      "page_or_section": "PDF p. 90 (printed 83)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "12\" MAX. PONDING DEPTH",
-      "page_or_section": "Appendix B, BB-2 Typical Stormwater Bumpout"
+      "excerpt": "R. Maximum allowable surface ponding depth for BMPs is 12 inches unless otherwise approved by the City Engineer.",
+      "page_or_section": "PDF p. 78 (printed 71)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Wet basin systems shall be designed with a length-to-width ratio of at least 2:1",
-      "page_or_section": "Section 5.7.1 Components and Design Standards"
+      "excerpt": "Wet basin systems shall be designed with a length-to-width ratio of at least 2:1 to the extent possible.",
+      "page_or_section": "PDF p. 116 (printed 109), Section 5.7.1 A"
     },
     {
       "field": "design_parameters.green_roof_media_depth_inches",
-      "excerpt": "Green Roof Area can be considered Disconnected IA with a minimum media depth of 3\" (extensive green roof)",
-      "page_or_section": "Chapter 4, Step 3-E Calculate Green Roof Disconnection (page 55)"
+      "excerpt": "For extensive roofs: 1. The growing media shall have a minimum allowable thickness of 3 inches.",
+      "page_or_section": "PDF p. 104 (printed 97), Section 5.4.1 H; also PDF p. 55 (printed 48)"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",

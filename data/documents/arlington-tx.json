@@ -11,19 +11,31 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
+      25,
       100
     ],
     "water_quality_volume_method": "Section 5.10 Post Construction Stormwater Quality. Detention/retention ponds must be in public drainage easements where required.",
     "peak_flow_calculation_method": [
-      "100-year fully developed floodplain easement criteria for natural streams",
-      "Flood study and detention technical review",
-      "Detention/retention pond design criteria within DCM drainage sections"
+      "NRCS Unit Hydrograph Method",
+      "Rational Method",
+      "Modified Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Detention ponds",
-      "Retention ponds",
-      "Post-construction stormwater quality measures"
+      "Bioretention pond",
+      "Rain garden",
+      "Enhanced swale",
+      "Vegetated swale",
+      "Filter strip",
+      "Dry detention with forebay",
+      "Retention pond",
+      "Permeable pavers",
+      "Infiltration (infiltration trench, soakage trench, planter box)",
+      "Rainwater harvesting",
+      "Floatables exclusion system",
+      "Subsurface treatment devices",
+      "Natural area preservation"
     ]
   },
   "evidence": [
@@ -59,33 +71,53 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100-year fully developed floodplain",
-      "page_or_section": "Drainage easements"
+      "excerpt": "Storm Drains 25-year Street right-of-way 100-year3 Channels and streams 100-year Stream culverts and bridges 25-year Roadside ditch and associated culverts 25-year Stormwater Storage Facilities 2-, 25-, and 100-year",
+      "page_or_section": "PDF p. 87 (printed 5-7)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The storage and release rates from a post-construction land use shall be evaluated for the 2-, 25-, and 100-year storm events for the critical duration of the 3-, 6- and 24-hour durations",
+      "page_or_section": "PDF p. 112 (printed 5-32)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Post Construction Stormwater Quality",
-      "page_or_section": "Section 5.10"
+      "excerpt": "The goal of the BMPs shall be to treat the first flush of runoff from all impervious areas onsite.",
+      "page_or_section": "PDF p. 116 (printed 5-36), Section 5.10.2.B.3; also PDF p. 114 (printed 5-34), 5.9.1.B.10"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Detention/Retention Ponds",
-      "page_or_section": "Drainage criteria"
+      "excerpt": "Table 5-3 Allowable Hydrologic Methods Method Size Limitations1 Comments Unit Hydrograph (NRCS Method) Any Size For estimating peak flows and hydrographs for all design applications. Rational2 0 – 20 acres",
+      "page_or_section": "PDF p. 88 (printed 5-8)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Modified Rational Method3 0-20 acres For detention pond planning and conceptual design.",
+      "page_or_section": "PDF p. 88 (printed 5-8)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Detention/Retention Ponds",
-      "page_or_section": "Drainage criteria"
+      "excerpt": "D. Allowable Post-Construction BMPs: The following post-construction BMPs may be used. ... Bioretention Pond; Rain Garden; Enhanced Swale; Vegetated swale - maximum grade is 2%; Filter Strip - at least 20 ft wide with flow spreaders to ensure sheet flow; Dry Detention with Forebay (see Stormwater Storage Facility design guidance); Retention Pond",
+      "page_or_section": "PDF p. 117 (printed 5-37)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Permeable pavers - designed with an underdrain system and engineered. ... Infiltration - discharge of roof drains or impervious area to an infiltration trench, soakage trench or planter box;",
+      "page_or_section": "PDF p. 117 (printed 5-37)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Rainwater Harvesting – holding tank for irrigation. ... Floatables exclusion system - inlet inserts, trash racks, grates on curb inlets ... Subsurface Treatment Devices - oil/water separators, centrifugal treatment devices ... Natural Area Preservation – can reduce impervious area",
+      "page_or_section": "PDF p. 118 (printed 5-38)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "detain the first 1-inch of runoff from the drainage area to be released over at least 24 hours but not more than 48 hours",
-      "page_or_section": "Section 5.9 Stormwater Storage Facility, page 5-34 (114)"
+      "excerpt": "To receive credit for stormwater quality benefits, storage facilities shall be designed with a forebay and detain the first 1-inch of runoff from the drainage area to be released over at least 24 hours but not more than 48 hours.",
+      "page_or_section": "PDF p. 114 (printed 5-34), Section 5.9.1.B.10"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Dry storage facilities must be designed to release their full capacity over at least 24 hours but not more than 48 hours",
-      "page_or_section": "Section 5.9 Stormwater Storage Facility, page 5-34 (114)"
+      "excerpt": "Dry storage facilities must be designed to release their full capacity over at least 24 hours but not more than 48 hours.",
+      "page_or_section": "PDF p. 114 (printed 5-34)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -99,13 +131,23 @@
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "The pond shall be a minimum of 4 feet deep",
-      "page_or_section": "Section 5.9.C Retention ponds and amenity ponds, page 5-34 (114)"
+      "excerpt": "The pond shall be a minimum of 4 feet deep, have a 10:1 slope for areas that are 1 foot or less deep, and be designed to prevent short-circuiting.",
+      "page_or_section": "PDF p. 114 (printed 5-34), Section 5.9.1.C.2"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
       "excerpt": "Minimum flume slope is 0.5% and the minimum vegetated swale slope is 2%.",
       "page_or_section": "PDF p. 106 (Section 5.7.5)"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "To receive credit for stormwater quality benefits, storage facilities shall be designed with a forebay and detain the first 1-inch of runoff from the drainage area to be released over at least 24 hours but not more than 48 hours.",
+      "page_or_section": "PDF p. 114 (printed 5-34)"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "The following post-construction BMPs may be used. ... Bioretention Pond; Rain Garden; Enhanced Swale; Vegetated swale - maximum grade is 2%; Filter Strip ... Dry Detention with Forebay ... Retention Pond ... Permeable pavers ... Infiltration - discharge of roof drains or impervious area to an infiltration trench, soakage trench or planter box;",
+      "page_or_section": "PDF p. 117 (printed 5-37), Section 5.10.3 D Allowable Post-Construction BMPs"
     }
   ],
   "extraction_quality": {
@@ -175,9 +217,28 @@
     },
     "design_storms": [
       {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
-          "flood"
+          "flood",
+          "conveyance",
+          "peak_control"
         ],
         "quote": "A positive structural overflow is required to provide for the remainder of the 100-year storm.",
         "page": 96

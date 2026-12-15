@@ -13,10 +13,10 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Stormwater quantity / conveyance design criteria",
-      "Post-construction BMP / WQV requirements",
-      "Roadway drainage design criteria",
-      "Pre-construction through post-construction review process"
+      "(Modified) Rational Method",
+      "NRCS Method (TR-55)",
+      "USGS regression equations (South Carolina)",
+      "Hydrograph methods (24-hour NRCS Type III distribution)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -64,13 +64,23 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "conveyance design criteria and design criteria for roadway drainage",
-      "page_or_section": "Design criteria"
+      "excerpt": "Table 3-2. Recommended methodologies based on land disturbance area Method Size Limitationsa Comments (Modified) Rational Method 0 – 2 acres Acceptable for sizing individual culverts or storm drains that are not part of a pipe network or system.",
+      "page_or_section": "PDF p. 70 (printed 3-4), Sec. 3.4.4.1, Table 3-2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "NRCS Method (TR-55) 0 – 2,000 acres Used for estimating peak flows from urban areas. ... The United States Geological Survey (USGS) regression equations for South Carolina can be obtained from the USGS website",
+      "page_or_section": "PDF p. 71 (printed 3-5), Table 3-2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Hydrologic computations shall be completed using volume/peak/duration-based hydrograph methods acceptable to the Department of Stormwater Management. The design storm duration for these computations shall be the 24-hour storm event based on a NRCS Type III distribution",
+      "page_or_section": "PDF p. 69 (printed 3-3), Sec. 3.4.1"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "The infiltration device shall be designed to completely drain of water within 72 hours.",
-      "page_or_section": "Section 3.10.4 / page 97"
+      "page_or_section": "PDF p. 97 (printed 3-31)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -79,8 +89,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The bottom of the infiltration practice shall be at least 0.5 feet above the seasonal high water table",
-      "page_or_section": "Section 3.10.4 / page 97"
+      "excerpt": "The bottom of the infiltration practice shall be at least 0.5 feet above the seasonal high water table, whether perched or regional",
+      "page_or_section": "PDF p. 97 (printed 3-31)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",

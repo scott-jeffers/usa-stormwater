@@ -15,10 +15,7 @@
     ],
     "water_quality_volume_method": "Water Quality Volume (WQv) captures 90% of average annual runoff using the 1.37-inch Water Quality Storm for the Kansas City metropolitan area; WQv = P × Rv (Short-Cut Method) or P × weighted Rv (Small Storm Hydrology Method).",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "SCS Curve Number Approach (TR-55)",
-      "Short-Cut Method",
-      "Small Storm Hydrology Method"
+      "Rational Method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -75,13 +72,13 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Detention basins detain and manage releases from larger rainfall events―usually up to and including the 100-year return interval event",
-      "page_or_section": "Section 3.3"
+      "excerpt": "Detention basins detain and manage releases from larger rainfall events―usually up to and including the 100-year return interval event ― and should include a treatment component sized for the WQv.",
+      "page_or_section": "PDF p. 31"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "The Water Quality Storm for the Kansas City Metropolitan Area is 1.37 inches",
-      "page_or_section": "Section 6.1"
+      "excerpt": "The Water Quality Storm is defined as the storm event that produces less than or equal to 90 percent volume of all 24-hour storms on an annual basis. The Water Quality Storm for the Kansas City Metropolitan Area is 1.37 inches (Young and McEnroe 2002). Two methods can be used to estimate the WQv for a proposed development—the Short-Cut Method and the Small-Storm Hydrology Method.",
+      "page_or_section": "PDF p. 83 (printed 6-1), Section 6.1-6.2"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -91,17 +88,12 @@
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "To size a conveyance BMP correctly, calculate the peak discharge for the Water Quality Storm using the Rational Method.",
-      "page_or_section": "Section 6.4"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "weighted curve number (CN) for predevelopment conditions using Technical Reference No. 55 (TR-55)",
-      "page_or_section": "Section 4.2"
+      "page_or_section": "PDF p. 84 (printed 6-2), Section 6.4"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "8.1 RAIN GARDENS ... 8.2 FILTRATION BASINS ... 8.3 INFILTRATION TRENCHES ... 8.4 BIORETENTION ... 8.5 PERMEABLE PAVEMENT ... 8.6 EXTENDED DETENTION WETLAND ... 8.7 SAND FILTER ... 8.8 EXTENDED WET DETENTION ... 8.9 NATIVE VEGETATION SWALE ... 8.10 EXTENDED DRY DETENTION BASIN",
-      "page_or_section": "Table of Contents, Section 8"
+      "excerpt": "BMPs that promote infiltration include, but are not limited to; bioretention, pervious pavement, rain gardens, and sand filters. ... Extended wet and dry detention as well as extended detention wetlands are examples of detention practices. ... manufactured devices such as catch basin inserts, baffle boxes and hydrodynamic separators provide water quality treatment without providing any storage.",
+      "page_or_section": "PDF p. 105 (printed 8-1); full list in Table of Contents PDF p. 5-6"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -110,8 +102,8 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "In the greater Kansas City Metropolitian area, the Water Quality Storm is the 1.37' rain event.",
-      "page_or_section": "Section 3.3 / page 29"
+      "excerpt": "The Water Quality Storm for the Kansas City Metropolitan Area is 1.37 inches (Young and McEnroe 2002).",
+      "page_or_section": "PDF p. 83 (also p. 29, p. 24)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -120,18 +112,18 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "A cap with an orifice or an in-line orifice fitting shall be provided at or near the discharge point of the underdrain system to permit a 40-hr drawdown time for the WQv.",
-      "page_or_section": "Section 8.4 / page 124"
+      "excerpt": "Adjust the depth of the trench so that maximum drain time based on soil permeability is 72 hours for the total design infiltration volume.",
+      "page_or_section": "PDF p. 117"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Extended Dry Detention Basin: Any detention facility, vegetated with native plants, designed to permit no permanent impoundment of water but designed to detain the water quality volume for forty (40) hours.",
-      "page_or_section": "Section 2.0 Definitions / page 21"
+      "page_or_section": "PDF p. 21"
     },
     {
       "field": "design_parameters.wetland_detention_hours",
-      "excerpt": "An extended detention wetland (EDW) is a constructed basin that has a permanent pool of water throughout the growing season and captures the water quality volume (WQv) and releases it over a 40-hour period.",
-      "page_or_section": "Section 8.6.1 / page 147"
+      "excerpt": "Extended Detention Wetland ... A land area that is permanently wet with hydric soils sized to detain the WQv for a minimum of 40 hours.",
+      "page_or_section": "PDF p. 48 (printed 4-10)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -141,7 +133,7 @@
     {
       "field": "design_parameters.permeable_pavement_storage_depth_inches",
       "excerpt": "A minimum thickness of 12 inches should be used for the aggregate base.",
-      "page_or_section": "Section 8.5.7.4 / page 145"
+      "page_or_section": "PDF p. 145 (printed 8-41)"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
@@ -226,7 +218,7 @@
   },
   "design_parameters": {
     "wqv_depth_inches": 1.37,
-    "max_drawdown_hours": 40,
+    "max_drawdown_hours": 72,
     "shwt_separation_inches": 36,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,

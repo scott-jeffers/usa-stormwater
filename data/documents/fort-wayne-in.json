@@ -17,10 +17,9 @@
     ],
     "water_quality_volume_method": "SW11 Stormwater Management: Water Quality Volume (WQv) sized via Reduced Runoff Method and/or Volume Based Method (SW11.06–SW11.07); documentation includes 2-year impacts. Acceptable stormwater quality BMPs include wet/dry extended detention, bioretention, constructed wetlands, proprietary water quality units, and treatment trains.",
     "peak_flow_calculation_method": [
-      "SW6.02 Design Storms — minor (10-year) and major (100-year) for storm sewers",
-      "SW5 Hydrology methods (Rational / SCS / hydrographs)",
-      "SW11.09 Stormwater Detention Calculations",
-      "Compensatory storage and floodplain criteria (SW11.04)"
+      "Rational Method",
+      "Graphical Peak Discharge Method (TR-55)",
+      "Hydrograph Method (SCS / TR-20; TR-55 Tabular Hydrograph Method)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -30,7 +29,11 @@
       "Constructed wetlands",
       "Underground detention",
       "Water quality swales",
-      "Proprietary water quality units"
+      "Proprietary water quality units",
+      "Permeable pavement",
+      "Non-residential rainwater harvesting",
+      "Green roofs",
+      "Retention basins"
     ]
   },
   "evidence": [
@@ -56,28 +59,43 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "minor (10-year) storm and the major (100-year) storm",
-      "page_or_section": "SW6.02"
+      "excerpt": "Two design storms shall be considered for sizing storm sewers: the minor (10-year) storm and the major (100-year) storm.",
+      "page_or_section": "PDF p. 168 (SW6.02); 2-yr PDF p. 142"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Stormwater Quality Volume The volume of runoff to be retained in a green infrastructure",
-      "page_or_section": "Definitions / SW11"
+      "excerpt": "Volume based stormwater quality calculations can be utilized for sites to treat and release the water quality volume (WQv), sometimes referred to as the conventional stormwater quality volume. It is defined as the volume needed to capture 80% of the rainfall events at a site.",
+      "page_or_section": "PDF p. 219-220 (printed 199-200), SW11.06-SW11.07; 2-yr documentation PDF p. 142"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "SW11.09 Stormwater Detention Calculations",
-      "page_or_section": "SW11 TOC"
+      "excerpt": "As indicated in Figure SW5.6, the Rational and Graphical Peak Discharge Methods are approved peak flow calculation methods for use in Fort Wayne.",
+      "page_or_section": "PDF p. 157 (printed 137), SW5.03"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Hydrologic modeling software or the Tabular Hydrograph Method listed in Figure SW5.5 are approved methods for hydrograph generation.",
+      "page_or_section": "PDF p. 159 (printed 139)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Hydrograph Method A method of calculating runoff and discharges based on a mathematical simulation, also referred to as the SCS or TR20 method.",
+      "page_or_section": "PDF p. 133"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Wet Extended Detention Basins / Bioretention Basins / Constructed Wetlands",
-      "page_or_section": "SW11.14–SW11.17"
+      "excerpt": "SW11.11 Design Standards for Proprietary Water Quality Units 203 SW11.12 Design Standards for Inlet Controls, Outlet Controls, and Pretreatment 205 SW11.13 Design Standards for Water Quality Swales 211 SW11.14 Design Standards for Wet Extended Detention Basins 214 SW11.15 Design Standards for Dry Extended Detention Basins 217 SW11.16 Design Standards for Bioretention Basins 222",
+      "page_or_section": "PDF p. 9 (printed viii), contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "SW11.17 Design Standards for Constructed Wetlands 225 SW11.18 Design Standards for Underground Detention 228 SW11.19 Design Standards for Permeable Pavement 230 SW11.20 Design Standards for Non-Residential Rainwater Harvesting 233 SW11.21 Design Standards for Green Roofs 236 SW11.22 Design Standards for Retention Basins",
+      "page_or_section": "PDF p. 9 (printed viii), contents"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "P = Water quality storm, 1-inch rainfall",
-      "page_or_section": "SW11.07 / page 200"
+      "page_or_section": "PDF p. 220 (printed 200)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -87,7 +105,7 @@
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "The draw-down time for the WQv must be 12 to 48 hours to meet the required stormwater quality imperative.",
-      "page_or_section": "SW11.07 / page 200"
+      "page_or_section": "PDF p. 220 (printed 200)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
@@ -96,8 +114,8 @@
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Max water quality pool depth: 6 inches. Typical ponding depth: 6-18 inches.",
-      "page_or_section": "Figure SW11.23 / page 223"
+      "excerpt": "Surface Storage: Storage volume ≥ water quality volume. Max water quality pool depth: 6 inches. Typical ponding depth: 6-18 inches.",
+      "page_or_section": "PDF p. 243 (printed 223)"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -107,7 +125,7 @@
     {
       "field": "design_parameters.permanent_pool_depth_inches",
       "excerpt": "Average Permanent Pool Depth: ≥ 4 ft",
-      "page_or_section": "Figure SW11.18 Wet Extended Detention Basin / page 215"
+      "page_or_section": "PDF p. 235 (printed 215), Figure SW11.18 Wet Extended Detention Basin Design Table"
     },
     {
       "field": "design_parameters.wetland_detention_hours",
@@ -117,12 +135,12 @@
     {
       "field": "design_parameters.swale_bottom_width_inches",
       "excerpt": "Dimensions: Flat bottom (not V-bottom) 2' - 8' wide",
-      "page_or_section": "Figure SW11.16 Water Quality Swale / page 212"
+      "page_or_section": "PDF p. 232 (printed 212), Figure SW11.16 Water Quality Swale Design Table"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
       "excerpt": "Longitudinal Slope: Max. 4%, 0% slope less than 25'",
-      "page_or_section": "Figure SW11.16 / page 212"
+      "page_or_section": "PDF p. 232 (printed 212), Figure SW11.16 Water Quality Swale Design Table"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

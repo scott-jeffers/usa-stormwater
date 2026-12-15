@@ -12,14 +12,14 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       5,
+      10,
       100
     ],
     "water_quality_volume_method": "Section 4 Stormwater Design Requirements cover detention basins and fully developed 100-year criteria. Section 8 Environmental Design Requirements include Post Construction Stormwater Quality Plan permanent controls and reference iSWM Technical Manual structural control screening.",
     "peak_flow_calculation_method": [
-      "Fully developed 100-year design storm / water surface elevation",
-      "5-year and 100-year open-channel flows",
-      "Modified Rational Method detention pond design",
-      "iSWM Technical Manuals referenced for BMPs"
+      "Rational Method",
+      "Unit hydrograph method (NRCS Dimensionless Unit Hydrograph / Snyder's)",
+      "Modified Rational Method (detention pond sizing)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -71,14 +71,29 @@
       "page_or_section": "PDF p. 94 (printed 4-3)"
     },
     {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Table 4-3 – Design Frequency and Freeboard Requirements Storm Drainage Facility Frequency Freeboard Freeboard Reference Point Enclosed Pipe Systems (non-sump areas) 10-year 1 foot From Gutter Elevation Roadside Ditches 10-year None From Lowest Point of Containment Enclosed Pipe Systems Draining Sump Areas 100-year",
+      "page_or_section": "PDF p. 108 (printed 4-17), Table 4-3"
+    },
+    {
       "field": "design_criteria.water_quality_volume_method",
       "excerpt": "8.4.A. General Requirements – A Post Construction Stormwater Quality Plan (PCSQP) shall be prepared for all developments with plans that disturb a surface area of 1 acre or greater.",
-      "page_or_section": "PDF p. 244 (printed 8-6)"
+      "page_or_section": "PDF p. 244 (printed 8-6), Section 8.4"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Modified Rational Method Detention Pond Design",
-      "page_or_section": "Section 4.10 / figures"
+      "excerpt": "To design drainage facilities, the Rational Method may be used to determine the runoff generated when the contributing drainage area is less than 50 acres. A unit hydrograph method shall be used to determine the runoff generated from contributing drainage areas greater than 50 acres",
+      "page_or_section": "PDF p. 109 (printed 4-18), Section 4.4.B"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Modified Rational Method – The Modified Rational Method is used for detention pond sizing only.",
+      "page_or_section": "PDF p. 113"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Acceptable methods include the NRCS Dimensionless Unit Hydrograph Method (see TR-55), Synder’s Unit Hydrograph (see iSWM™ manual), or any other method approved in advanced by the Director of Engineering.",
+      "page_or_section": "PDF p. 113, Section 4.4.E"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -99,6 +114,11 @@
       "field": "design_parameters.practice_mentions.swale",
       "excerpt": "Drainage System – Includes streets, alleys, storm drains, drainage channels, culverts, bridges, overflow swales, and any other facility",
       "page_or_section": "Appendix A A-4, page 254"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "Post-Construction BMPs maintenance requirements 1. Bioretention Area- maintenance as listed in iSWM ... 2. Enhanced Swale- maintenance as listed iSWM",
+      "page_or_section": "PDF p. 249 (printed 8-11), Subsection 8.4"
     }
   ],
   "extraction_quality": {
@@ -165,10 +185,18 @@
       {
         "years": 5,
         "purposes": [
-          "flood"
+          "other"
         ],
         "quote": "When constructing a swale parallel to the main channel where the swale also ties to the main channel, the lowest elevation of excavated areas shall not be lower than one-third of the depth of the main channel, as measured down from the top of bank of the main channel, or the water surface elevation ",
         "page": 101
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

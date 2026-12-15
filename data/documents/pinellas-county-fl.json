@@ -13,9 +13,8 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "Presumptive treatment criteria include 0.5 inch for dry retention and 1 inch for wet detention over the contributing area (small-site provisions). Manual Parts A–B cover water quality/quantity performance standards, BMP criteria (bioswales, wet detention, green infrastructure), and attenuation/storage requirements.",
     "peak_flow_calculation_method": [
-      "Water quantity attenuation and storage criteria (Chapters 1–2)",
-      "Off-site compensating treatment / regional facilities",
-      "BMP-specific hydraulic design (Part B)"
+      "Rational Method (total drainage areas of one acre or less)",
+      "NRCS TR-55 or other more precise method acceptable to the County Engineer (drainage areas greater than one acre)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -58,13 +57,18 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Presumptive treatment criteria of 0.5\" for dry retention and 1\" for wet detention",
-      "page_or_section": "Small sites"
+      "excerpt": "Small Sites, parcels that are one acre or less, will qualify for water quality exemptions when: i. The existing impervious area is reduced by at least 10%, and ii. Presumptive treatment criteria of 0.5” for dry retention and 1” for wet detention over the entire parcel area is met",
+      "page_or_section": "PDF p. 10 (Sec. 1.4); PDF p. 46 (Sec. 4.1.2 Required Treatment Volume)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "attenuation, storage and treatment required",
-      "page_or_section": "Performance standards"
+      "excerpt": "Acceptable methods of computation of run-off are: 1. Sites one-acres or less. Rational method may be used to determine peak runoff rates for projects with total drainage areas of one acre or less.",
+      "page_or_section": "PDF p. 31, Sec. 2.2.5"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Other more precise methods acceptable to the county engineer will be employed for developments with drainage areas greater than one acre. See, for example, U.S. Department of Agriculture Natural Resource Conservation Services Urban Hydrology for Small Watersheds (TR-55).",
+      "page_or_section": "PDF p. 31, Sec. 2.2.5"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -73,8 +77,8 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The retention basin must recover the required treatment volume of stormwater within 72 hours, with a safety factor of two",
-      "page_or_section": "4.1.4 Design Criteria, page 47"
+      "excerpt": "2. The retention basin must recover the required treatment volume of stormwater within 72 hours, with a safety factor of two, assuming average Antecedent Runoff Condition (ARC 2).",
+      "page_or_section": "PDF p. 47 (printed Page 47 of 260)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -108,8 +112,8 @@
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "It is recommended that the bottom of the swale be at least two feet wide to facilitate mowing",
-      "page_or_section": "4.4 Treatment Swales, page 68"
+      "excerpt": "It is recommended that the bottom of the swale be at least two feet wide to facilitate mowing.",
+      "page_or_section": "PDF p. 68 (Section 4.4 Treatment Swales)"
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",

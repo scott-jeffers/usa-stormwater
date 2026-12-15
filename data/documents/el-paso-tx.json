@@ -12,13 +12,13 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       50,
-      100
+      100,
+      500
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
-      "HEC-HMS for larger watersheds",
-      "Streets / storm drains / channels / culverts commonly designed for 100-year (also 50-year street criteria)"
+      "HEC-HMS for larger watersheds"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS"
@@ -26,9 +26,7 @@
     "approved_bmp_categories": [
       "Bioretention",
       "Detention",
-      "Storm drains",
-      "Channels",
-      "Culverts"
+      "Retention basins"
     ]
   },
   "evidence": [
@@ -54,8 +52,18 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention",
-      "page_or_section": "Section 14"
+      "excerpt": "14.2.1 Bioretention Basins Bioretention basins are one of the GI techniques most suitable for El Paso streets.",
+      "page_or_section": "PDF p. 61 (printed 52), Section 14.2.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Retention Basins (no outlet) 100-year-24 Contain 100% of the runoff volume with 1 foot of freeboard and sedimentation calculations.",
+      "page_or_section": "PDF p. 12 (printed 3), Table 2-1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Detention Basins 100-year-24 Basins to be designed utilizing good engineering practices and accepted methods (HEC-HMS)",
+      "page_or_section": "PDF p. 12 (printed 3), Table 2-1"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -64,28 +72,38 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The lowest elevation of a basin cannot be less than 2 feet above the highest elevation of the ground water table.",
-      "page_or_section": "General Design Notes item 18, page 14-15"
+      "excerpt": "18. The lowest elevation of a basin cannot be less than 2 feet above the highest elevation of the ground water table.",
+      "page_or_section": "PDF p. 14"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "The pond must drain down within 72 hours, either by infiltration or by means of an outlet.",
-      "page_or_section": "9.6 DRAIN TIME, page 45"
+      "excerpt": "9.6 DRAIN TIME The pond must drain down within 72 hours, either by infiltration or by means of an outlet.",
+      "page_or_section": "PDF p. 45"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "surface Runoff Velocity less than six (6) feet per second Ensure runoff will flow into drainage easement Storm Drain 100-year Hydraulic Grade Line (50-year, if vested).",
-      "page_or_section": "PDF p. 157 · found by QA search"
+      "page_or_section": "PDF p. 157"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Bridges 100-year WSEL plus 2-foot freeboard below the low chord 500-year Withstand the structural forces",
+      "page_or_section": "PDF p. 12 (printed 3), Table 2-1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "Urban Conditions Drainage Area less than 200 Acres Rational Method Drainage Area between 200 Acres & 5 Square Miles Unit Hydrograph Method Drainage Area Greater than 200 Acres Unit Hydrograph Method",
-      "page_or_section": "PDF p. 15 · found by QA search"
+      "page_or_section": "PDF p. 15 (printed 6), Figure 3-1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "HEC-HMS shall be used for Unit Hydrograph based watershed modeling for areas greater than 200 acres.",
+      "page_or_section": "PDF p. 22 (printed 13)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HEC-HMS Tutorial City of El Paso May 2022 5.3.1 Basin Model 1.",
-      "page_or_section": "PDF p. 168 · found by QA search"
+      "excerpt": "3.4 UNIT HYDROGRAPH HEC-HMS shall be used for Unit Hydrograph based watershed modeling for areas greater than 200 acres.",
+      "page_or_section": "PDF p. 22 (printed 13), Section 3.4; tutorial Appendix I PDF p. 168"
     }
   ],
   "extraction_quality": {
@@ -171,6 +189,14 @@
         ],
         "quote": "A minimum freeboard of two (2) feet for the 100-year event is required.",
         "page": 36
+      },
+      {
+        "years": 500,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
       }
     ]
   }

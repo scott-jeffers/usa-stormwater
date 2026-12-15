@@ -21,16 +21,16 @@
     ],
     "water_quality_volume_method": "Sites disturbing >1 acre: treat runoff from a 1.2-inch rainfall event (WQv via Unified Stormwater Sizing Criteria / GSMM methods), released over ≥24 hours for detention ponds. Also treat Channel Protection Volume (CPv) for the 1-year storm (≥24-hour release). Overbank flood protection Q25 and extreme flooding addressed. Pretreatment required; commercial/parking >2,000 sf need hydrocarbon capture.",
     "peak_flow_calculation_method": [
-      "Unified Stormwater Sizing Criteria (WQv / CPv)",
-      "GSMM Sections 3.2–3.4 for structural BMPs",
-      "Overbank Flood Protection (Q25)"
+      "SCS TR-55 hydrograph method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Water quality BMPs (GSMM structural controls)",
-      "Detention ponds",
-      "Pretreatment (forebay, micro-pool, filter strips, vault)",
-      "Better site design practices"
+      "Stormwater ponds (wet, wet extended detention, micropool extended detention, multiple pond systems)",
+      "Bioretention areas",
+      "Infiltration trench/basin",
+      "Enhanced swales (dry swale, wet swale)",
+      "Limited application controls (biofilters: filter strip, grass channel)",
+      "Detention structural controls"
     ]
   },
   "evidence": [
@@ -61,23 +61,33 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "treat at least the runoff from the entire site for a 1.2-inch rainfall event",
-      "page_or_section": "§1 Water Quality"
+      "excerpt": "All sites which disturb greater than one acre shall have a permanent water quality BMP in place to treat at least the runoff from the entire site for a 1.2-inch rainfall event.",
+      "page_or_section": "PDF p. 8-9 (printed 7-8), Section 1.2.3 Critical Water Bodies; citywide 1.2 in criterion PDF p. 20; WQv = 1.2 Rv A/12 PDF p. 23"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "permanent water quality BMP ... pretreatment device such as a forebay",
-      "page_or_section": "§1 Water Quality"
+      "excerpt": "The recommended controls are divided into three categories: general application, limited application, and detention structural controls. ... Infiltration Trench/Basin An infiltration trench is an excavated trench filled with stone aggregate",
+      "page_or_section": "PDF p. 39 (printed 38), Sec. 3.2, Table 3.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Table 3.2 General Application Structural Controls Structural Control Description Stormwater Ponds • Wet • Wet Extended Detention • Micropool Extended Detention • Multiple Pond Systems ... Bioretention Areas Bioretention areas are shallow stormwater basins",
+      "page_or_section": "PDF p. 39 (printed 38), Table 3.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Enhanced Swales • Dry Swale • Wet Swale/Wetland Channel ... Biofilters • Filter Strip • Grass Channel",
+      "page_or_section": "PDF p. 40 (printed 39), Tables 3.2-3.3"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Provide extended detention of the 1-year storm event released over a period of 24 hours to reduce bank-full flows and protect downstream channels from erosive velocities and unstable conditions. Overbank Flood Protection Provide peak discharge control of the 25-year storm e",
-      "page_or_section": "pp. 20–21"
+      "excerpt": "Provide extended detention of the 1-year storm event released over a period of 24 hours to reduce bank-full flows and protect downstream channels from erosive velocities and unstable conditions. Overbank Flood Protection Provide peak discharge control of the 25-year storm event",
+      "page_or_section": "PDF p. 20-21 (printed 19-20)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Permanent water quality structures not having a permanent pool elevation shall be designed to store the runoff from the contributing area of the site from a 1.2-inch rainfall event",
-      "page_or_section": "1.4.1 Design Requirements, page 14"
+      "excerpt": "Permanent water quality structures not having a permanent pool elevation shall be designed to store the runoff from the contributing area of the site from a 1.2-inch rainfall event, and release the accumulated WQv over a minimum period of 24-hours.",
+      "page_or_section": "PDF p. 14"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -91,23 +101,18 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "These structures are designed to completely drain to a dry condition within 72 hours.",
-      "page_or_section": "Table 3.1 Accepted quantity controls, page 35"
+      "excerpt": "Dry detention basins and dry extended detention basins are surface storage facilities ... These structures are designed to completely drain to a dry condition within 72 hours.",
+      "page_or_section": "PDF p. 35"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
       "excerpt": "Permanent pool depths must be ≥ 4 feet to reduce mosquito breeding.",
-      "page_or_section": "Table 3.1 / Table 3.2, pages 35 and 38"
+      "page_or_section": "PDF p. 35 (Table 3.1) and PDF p. 39 (Table 3.2)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Determining the Overbank Flood Protection Volume (QFP)",
-      "page_or_section": "PDF p. 29 · found by QA search"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The Unified Stormwater Sizing Criteria method shall be used to determine the 7",
-      "page_or_section": "PDF p. 8 · found by QA search"
+      "excerpt": "Peak-Discharge and Hydrograph Generation: The SCS TR-55 hydrograph method will be used to compute the peak discharge rates and runoff volumes for the all analyzed storm events.",
+      "page_or_section": "PDF p. 29 (printed 28)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

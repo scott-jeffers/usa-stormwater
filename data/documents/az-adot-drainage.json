@@ -15,15 +15,14 @@
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)",
-      "HEC-HMS"
+      "HEC-HMS rainfall-runoff modeling",
+      "Flood frequency analysis (gaged streams)",
+      "Regional regression equations"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS"
     ],
-    "approved_bmp_categories": [
-      "Retention Basin"
-    ]
+    "approved_bmp_categories": []
   },
   "evidence": [
     {
@@ -38,13 +37,23 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "s. The two analytic methods are: 1. The Rational Method. Used for uniform drainage areas that are less than 160 acres in size. 2",
-      "page_or_section": null
+      "excerpt": "The two analytic methods are: 1. The Rational Method. Used for uniform drainage areas that are less than 160 acres in size. 2. Rainfall-Runoff Modeling. Used for any size drainage area. The rainfall-runoff modeling guidance is structured to be compatible with the U.S. Army Corps of Engineers’ HEC-HMS Flood Hydrology program",
+      "page_or_section": "PDF p. 4"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "A flood frequency analysis procedure is also provided for computing flood magnitude-frequency relations where systematic stream gage records of sufficient length are available.",
+      "page_or_section": "PDF p. 4"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Procedures and instructions to calculate peak discharges using regional regression equations.",
+      "page_or_section": "PDF p. 159 (printed 11-1)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "Execute the HEC-HMS model.",
-      "page_or_section": "PDF p. 98 · found by QA search"
+      "page_or_section": "PDF p. 98"
     }
   ],
   "extraction_quality": {

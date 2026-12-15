@@ -13,9 +13,8 @@
     "design_storm_return_periods_years": [],
     "water_quality_volume_method": "MRP Provision C.3 LID treatment: volume-based sizing (WEF/ASCE 80% capture / related methods) or flow-based sizing using 85th percentile rainfall intensity; biotreatment/bioretention preferred. Hydromodification management (Provision C.3.g) via flow duration control / BAHM where applicable.",
     "peak_flow_calculation_method": [
-      "Volume-based BMP sizing (Section 7.1.1 / Appendix C worksheet)",
-      "Flow-based treatment sizing (85th percentile intensity)",
-      "Hydromodification management / BAHM flow duration control (Chapter 9)"
+      "Rational Method",
+      "Bay Area Hydrology Model (BAHM) continuous simulation"
     ],
     "required_hydrologic_hydraulic_software": [
       "BAHM (Bay Area Hydrology Model)"
@@ -25,7 +24,18 @@
       "Biotreatment measures",
       "Treatment trains",
       "Hydromodification management measures",
-      "LID site design / source controls"
+      "LID site design / source controls",
+      "Flow-Through Planter",
+      "Tree Well Filter",
+      "Infiltration Trench",
+      "Extended Detention Basin",
+      "Pervious Pavement",
+      "Grid Pavements",
+      "Green Roofs",
+      "Rainwater Harvesting and Use",
+      "Media Filter",
+      "Extended Detention (Subsurface)",
+      "Suspended Pavement Systems"
     ]
   },
   "evidence": [
@@ -61,8 +71,18 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Table 8-1 Stormwater Measures Treatment Measures Section Bioretention Area 8.1 Flow-Through Planter 8.2 Tree Well Filter 8.3 Infiltration Trench 8.4 Extended Detention Basin 8.5 Pervious Pavement 8.6 Grid Pavements 8.7 Green Roofs 8.8 Rainwater Harvesting And Use 8.9 Media Filter 8.10 Extended Detention (Subsurface) 8.11 Suspended Pavement Systems 8.12",
+      "page_or_section": "PDF p. 90 (printed 72), Table 8-1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "source control measures, stormwater treatment measures, and hydromodification management measures",
+      "page_or_section": "PDF p. 16"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
       "excerpt": "Bioretention/BioInfiltration Area",
-      "page_or_section": "Section 8.1"
+      "page_or_section": "PDF p. 3 (TOC), Section 8.1"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -77,12 +97,12 @@
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "The BSM layer should be at least 18 inches deep.",
-      "page_or_section": "Section 8.1 / page 96"
+      "page_or_section": "PDF p. 96 (printed 78)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "detain the stormwater runoff from a water quality design storm for a minimum of 48 hours",
-      "page_or_section": "Glossary / page 9"
+      "excerpt": "Extended detention basins are basins whose outlets have been designed to detain the stormwater runoff from a water quality design storm for a minimum of 48 hours to allow particles and associated pollutants to settle.",
+      "page_or_section": "PDF p. 116 (printed 98)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -91,13 +111,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "7.1.1 Volume-Based Sizing Criteria The MRP specifies two alternative methods for hydraulically sizing volume-based stormwater treatment measure.",
-      "page_or_section": "PDF p. 66 · found by QA search"
+      "excerpt": "For sizing other flow-based stormwater treatment measures, such as media filters (where allowed on a project), the Rational Method can be used, which computes the runoff resulting from the design rainfall intensity.",
+      "page_or_section": "PDF p. 70 (printed 52), 7.1.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Please make sure to use the current version of the BAHM (BAHM2023).",
+      "page_or_section": "PDF p. 162"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "Please make sure to use the current version of the BAHM (BAHM2023).",
-      "page_or_section": "PDF p. 162 · found by QA search"
+      "page_or_section": "PDF p. 162 (Section 9.4)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",

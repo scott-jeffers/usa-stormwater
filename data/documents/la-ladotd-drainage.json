@@ -22,7 +22,8 @@
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)"
+      "NRCS / SCS Curve Number (TR-55)",
+      "USGS regression method (Region of Influence Regression Model)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": []
@@ -40,8 +41,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "--------------------------- 3 – 2 3.4.3 Rational Method ------------------------------------------------------------------- 3 –",
-      "page_or_section": null
+      "excerpt": "Figure 3.4-1 is used to determine annual rainfall such as in the USGS Method. See Part A of this chapter for more information about the USGS Method. 3.4.2 NRCS Method Table 3.4-2 gives rainfall depths for various return intervals to be used in the NRCS method.",
+      "page_or_section": "PDF p. 35 (printed 3-2)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "3.4.3 Rational Method Graphs of rainfall intensity vs. duration",
+      "page_or_section": "PDF p. 35 (printed 3-2)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The 1998 USGS computer modeling program uses what is called the Region of Influence Regression Model (RIRM).",
+      "page_or_section": "PDF p. 42"
     },
     {
       "field": "design_parameters.practice_mentions.swale",

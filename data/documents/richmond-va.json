@@ -11,16 +11,12 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
       10,
       100
     ],
     "water_quality_volume_method": "City is VSMP/VESMP authority. Stormwater plans must meet Virginia water quality and quantity criteria using the Runoff Reduction Method / spreadsheet, Virginia Stormwater Management Handbook, and City of Richmond Stormwater Management Design and Construction Standards Manual for drainage design. Chesapeake Bay / RPA water quality impact assessment requirements apply where designated.",
-    "peak_flow_calculation_method": [
-      "COR Stormwater Management Design and Construction Standards Manual (storm drain system)",
-      "Virginia Stormwater Management Handbook quantity criteria",
-      "Runoff Reduction Method",
-      "100-year floodplain / floodway requirements"
-    ],
+    "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Virginia BMP Clearinghouse / Handbook practices",
@@ -51,24 +47,24 @@
       "page_or_section": "Cover"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Stormwater Management Design and Construction Manual that shall be used to prepare stormwater design",
-      "page_or_section": "Guidance"
-    },
-    {
       "field": "design_parameters.practice_mentions.swale",
       "excerpt": "Storm drainage facility: any kind of natural or man-made structure, such as a sewer, ditch, creek, river, lake, swale, or any other facility that stormwater or runoff may flow through",
       "page_or_section": "Glossary, page 6"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100-year Floodplain and Floodway",
-      "page_or_section": "PDF p. 8 · found by QA search"
+      "excerpt": "Floodplain: an area of land near a river or stream that can be partially or completely covered by water during a 100-year flood.",
+      "page_or_section": "PDF p. 4 (printed 3)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Existing peak flows for 2- and 10-year storms 2.",
-      "page_or_section": "PDF p. 55 · found by QA search"
+      "excerpt": "Demonstrate the 10-year design flow less than pipe capacity",
+      "page_or_section": "PDF p. 52"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Existing peak flows for 2- and 10-year storms 2. Proposed peak flows for 2- and 10-year storms",
+      "page_or_section": "PDF p. 55"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -142,9 +138,18 @@
     ],
     "design_storms": [
       {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 10,
         "purposes": [
-          "other"
+          "conveyance",
+          "peak_control"
         ],
         "quote": null,
         "page": null

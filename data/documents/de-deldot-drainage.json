@@ -13,20 +13,18 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
-      5,
       10,
       25,
       50,
-      100,
-      500
+      100
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
       "NRCS / SCS Curve Number (TR-55)",
       "TR-20",
-      "HEC-HMS",
-      "HEC-RAS"
+      "USGS regression equations (Delaware)",
+      "HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS",
@@ -35,24 +33,41 @@
     ],
     "approved_bmp_categories": [
       "Bioretention",
-      "Filter Strip"
+      "Filter Strip",
+      "Biofiltration swales",
+      "Infiltration ditches"
     ]
   },
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "http://msc.fema.gov), if available, for 100-year flood plain location and elevation; • Existing drainage facilities with design",
-      "page_or_section": null
+      "excerpt": "2 Use a 50-yr frequency at sag points, i.e. underpasses or depressed roadways, where ponded water can be removed only through the storm drain system. 3 Use a 25-yr frequency for rural collectors. 4 Use a 10-yr frequency for rural collectors.",
+      "page_or_section": "PDF p. 4 (printed 6-4), Figure 6-1 notes"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Drainage calculations provide pre- and post-development velocities, peak rates of discharge, and inflow and outflow hydrographs of stormwater runoff at all existing and proposed points of discharge from the site for the 2-yr and 10-yr and 100-yr frequency storm.",
+      "page_or_section": "PDF p. 62 (printed 6-62)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "ds of hydrological analysis include the Rational Method; TR-20 Project Formulation Hydrology Program System; TR- 55 Urban Hydrol",
-      "page_or_section": null
+      "excerpt": "Available methods of hydrological analysis include the Rational Method; TR-20 Project Formulation Hydrology Program System; TR- 55 Urban Hydrology for Small Watersheds and its Windows version WINTR-55; and the U.S. Geological Survey (USGS) Method which has developed regression equations for Delaware.",
+      "page_or_section": "PDF p. 6 (printed 6-6)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Computer Software • TR-20 • TR-55 • WINTR-55 • PondPack • WMS (Watershed Modeling System) • HEC-HMS",
+      "page_or_section": "PDF p. 13 (printed 6-13)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "program HEC-RAS is recommended. iii. Filter strips, biofiltration swales, bioretention areas and infiltration ditches are designed using DURMM, DNREC’s green technology computer model based on a combination of computer routines from TR-22 and TR-55. b. Pavement (Storm) Drainag",
-      "page_or_section": "p. 7"
+      "excerpt": "Filter strips, biofiltration swales, bioretention areas and infiltration ditches are designed using DURMM, DNREC’s green technology computer model",
+      "page_or_section": "PDF p. 7 (printed 6-7)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Pollutions are reduced using Green Technology BMP’s including biofiltration grass swales, biorentention areas, infiltration ditches and area filter strips, forebays at pipe outfalls",
+      "page_or_section": "PDF p. 9 (printed 6-9)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
@@ -61,8 +76,8 @@
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "assume a trapezoidal shape with a length (in the direction of flow) to width ratio of 2:1 or greater",
-      "page_or_section": "Attachment B Example Problem, page 108"
+      "excerpt": "The estimating procedure for sizing a pond is (1) assume a trapezoidal shape with a length (in the direction of flow) to width ratio of 2:1 or greater",
+      "page_or_section": "PDF p. 108 (printed 108), Attachment B example"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
@@ -88,21 +103,6 @@
       "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "Computer programs such as HEC-RAS, NFF and HY-8 automate the design methods.",
       "page_or_section": "PDF p. 57 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Normally, the analysis will include the 2-, 10-, and 100- year storms are evaluated.",
-      "page_or_section": "PDF p. 111 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The design frequency is 25-yr.",
-      "page_or_section": "PDF p. 80 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "18 remarks such as sump condition, 50-yr frequency, etc One of the final checks is to determine the interception efficiency, E, of the inlet.",
-      "page_or_section": "PDF p. 95 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -179,14 +179,6 @@
         "page": 62
       },
       {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
           "other"
@@ -217,14 +209,6 @@
         ],
         "quote": "Post-development peak rates of discharge for the 2-yr and 10-yr (and the 100-yr frequency storm events for projects north of the C&D Canal) and in some cases postdevelopment volumetric rate shall not exceed the pre-development peak rates of discharge based on the same storm frequency criteria.",
         "page": 62
-      },
-      {
-        "years": 500,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       }
     ]
   }

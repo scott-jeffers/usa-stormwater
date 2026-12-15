@@ -11,9 +11,14 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
+      2,
+      10,
+      25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Stormwater quality and quantity facility design per Sections 8.x. SCM design standards in Section 8.3 plus City addendum to NC DEQ archived Stormwater BMP/Design Manual. BMPs include bioretention, vegetated water quality swales, sand filters with underground detention.",
+    "water_quality_volume_method": "In Watershed Protection Overlays, engineered stormwater controls must control the runoff from the first inch of rainfall, captured and routed to an SCM that achieves runoff treatment or runoff volume match (15A NCAC 02B .0624). SCMs are designed per the archived NC DEQ Stormwater BMP Manual (2009-2016) and the City of Durham Addendum.",
     "peak_flow_calculation_method": [
       "Drainage criteria Section 8.1 / storm drainage, culverts, open channels, gutter spread",
       "100-year storm flooding check for habitable structures",
@@ -21,10 +26,20 @@
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Bioretention",
-      "Vegetated water quality swales",
+      "Dry ponds",
+      "Wet ponds",
+      "Constructed wetlands",
+      "Open sand filters",
+      "Closed sand filters",
       "Underground detention",
       "Closed sand filter with underground detention",
+      "Bioretention",
+      "Level spreader-vegetated filter strip systems",
+      "Vegetated water quality swales",
+      "Rainwater harvesting systems",
+      "Permeable pavement",
+      "Filterra units",
+      "StormFilter (Contech)",
       "Silva Cell suspended pavement with bioretention"
     ]
   },
@@ -56,28 +71,58 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "habitable structure will be flooded or have water impounded against it during the 100-year storm event",
-      "page_or_section": "Drainage criteria"
+      "excerpt": "Calculations for the pre- and post-development peak discharge rates for the 1-, 2-, 10- and 100-year (if required) 24-hour storm shall be conducted",
+      "page_or_section": "PDF p. 127"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Conveyance systems, such as culverts and through-drainage storm systems, shall be designed to pass the 25-year storm for residential streets and 50-year storm for collectors",
+      "page_or_section": "PDF p. 99"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "no building or habitable structure will be flooded or have water impounded against it during the 100-year storm event.",
+      "page_or_section": "PDF p. 15"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "design of stormwater quality and/or quantity facilities",
-      "page_or_section": "Stormwater Services role"
+      "excerpt": "engineered stormwater controls must be used to control stormwater runoff from the first inch of rainfall in order to meet water quality concerns.",
+      "page_or_section": "PDF p. 137"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "controlling the runoff from the first inch of rainfall means that the runoff from the first inch of rainfall is captured and routed to a stormwater control measure that achieves either “runoff treatment” or “runoff volume match”.",
+      "page_or_section": "PDF p. 138"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The archived North Carolina Division of Environmental Quality Stormwater Best Management Practices Manual 2009-2016 and its associated SCM Manual Errata Sheet.",
+      "page_or_section": "PDF p. 158"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Areas / Vegetated Water Quality Swales",
-      "page_or_section": "SCM list"
+      "excerpt": "Field Checklist for Dry Ponds, Wet Ponds, Constructed Wetlands ii. Field Checklist for Open Sand Filters iii. Field Checklist for Closed Sand Filters iv. Field Checklist for Underground Detention Systems v. Field Checklist for Closed Sand Filter with Underground Detention vi. Field Checklist for Bioretention Areas",
+      "page_or_section": "PDF p. 170"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "vii. Field Checklist for Level Spreader-Vegetated Filter Strip Systems viii. Field Checklist for Vegetated Water Quality Swales ix. Field Checklist for Rainwater Harvesting Systems x. Field Checklist for Permeable Pavement",
+      "page_or_section": "PDF p. 170"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "xi. Field Checklist for Filterra® Units xii. Field Checklist for StormFilter® by Contech xiii. Field Checklist for Silva Cell Suspended Pavement with Bioretention",
+      "page_or_section": "PDF p. 171"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "draw down the runoff from the first inch of rainfall (minimum) in a manner consistent with that specified in the approved construction drawings",
-      "page_or_section": "Field Checklist Open/Closed Sand Filters, pages 186-187 / 193"
+      "excerpt": "must drain to an SCM that is designed to provide a minimum of 85% TSS removal and is sized to capture runoff from the first 1 inch of rainfall from all surfaces that drain to the SCM.",
+      "page_or_section": "PDF p. 138 (printed Page 138)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "The bottom of the structure is located at least one foot above the seasonal high water table.",
-      "page_or_section": "Field Checklist for Open Sand Filters, page 186 (also Closed Sand Filter, page 193)"
+      "page_or_section": "PDF p. 187 (printed Page 187), Open Sand Filter checklist; also PDF p. 194 (Closed Sand Filter)"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
@@ -177,10 +222,51 @@
     },
     "design_storms": [
       {
+        "years": 1,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
           "flood",
-          "conveyance"
+          "conveyance",
+          "peak_control"
         ],
         "quote": "The effective and/or future FEMA 100-year floodplain, with base flood elevations (if applicable), shall be shown on the plans.",
         "page": 112

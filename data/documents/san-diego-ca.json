@@ -18,8 +18,7 @@
     "water_quality_volume_method": "Design Capture Volume (DCV): retain onsite pollutants in runoff from the 24-hour, 85th percentile storm event (Figure B.1-1 or approved site-specific analysis). If full retention is not technically feasible, biofiltration for remaining volume (treat 1.5× DCV not retained, or flow-thru biofiltration holding ≥0.75× DCV not retained); otherwise flow-thru treatment (0.2 in/hr or 85th percentile hourly intensity × 2) plus alternative compliance.",
     "peak_flow_calculation_method": [
       "Continuous simulation hydrologic modeling",
-      "Approved Q2/Q10 regression equations",
-      "Rational method (runoff to BMPs)"
+      "Approved Q2/Q10 regression equations"
     ],
     "required_hydrologic_hydraulic_software": [
       "San Diego Hydrology Model (SDHM)",
@@ -85,8 +84,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For flow rates ranging from 10 percent, 30 percent or 50 percent of the pre-development 2-year runoff event (0.1Q2, 0.3Q2, or 0.5Q2) to the pre-development 10-year runoff event (Q10), the post-project discharge rates and durations must not exceed the pre-development rates and durations by more than 10 percent",
-      "page_or_section": "Section 6.3, Page 6-4"
+      "excerpt": "Q2 and Q10 refer to flow rates determined based on either continuous simulation hydrologic modeling or the following approved regression equations",
+      "page_or_section": "PDF p. 115 (printed 6-4), 6.3"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -95,8 +94,8 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Each PDP shall implement BMPs that are designed to retain (i.e. intercept, store, infiltrate, evaporate, and evapotranspire) onsite the pollutants contained in the volume of stormwater runoff produced from a 24-hour, 85th percentile storm event (Design Capture Volume (DCV))",
-      "page_or_section": "Section 2.2.1, Page 2-5"
+      "excerpt": "Each PDP shall implement BMPs that are designed to retain (i.e. intercept, store, infiltrate, evaporate, and evapotranspire) onsite the pollutants contained in the volume of stormwater runoff produced from a 24-hour, 85th percentile storm event (Design Capture Volume (DCV)).",
+      "page_or_section": "PDF p. 56 (printed 2-5), 2.2.1"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
@@ -105,18 +104,13 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Q2 and Q10 refer to flow rates determined based on either continuous simulation hydrologic modeling or the following approved regression equations",
-      "page_or_section": "Section 6.3, Page 6-4"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "used in the rational method) should be used to estimate the runoff draining to the BMP",
-      "page_or_section": "Chapter 5 / DMA sizing guidance"
+      "excerpt": "In this context, Q2 and Q10 refer to flow rates determined based on either continuous simulation hydrologic modeling or the following approved regression equations",
+      "page_or_section": "PDF p. 115 (printed 6-4), 6.3"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "through reporting of output from the San Diego Hydrology Model, or through other continuous simulation modeling meeting the criteria in Appendix G, as acceptable to the City Engineer",
-      "page_or_section": "Appendix B.4, Page B-28"
+      "excerpt": "For SDHM users, the approved rainfall data sets are pre-loaded into the software package. ... HSPF or SWMM users shall download the appropriate rainfall record from the Project Clean Water website and load it into the software program.",
+      "page_or_section": "PDF p. 474 (Appendix G)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
@@ -125,8 +119,8 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Retention Harvest and Use (HU) HU-1: Cistern; Retention Infiltration (INF) INF-1: Infiltration basin INF-2: Bioretention INF-3: Permeable pavement INF-4: Dry Wells; Partial Retention (PR) PR-1: Biofiltration with partial retention; Biofiltration (BF) BF-1: Biofiltration BF-2: Nutrient Sensitive Media Design BF-3: Proprietary Biofiltration; Flow-thru treatment control (FT) FT-1: Vegetated swales FT-2: Media filters FT-3: Sand filters FT-4: Dry extended detention basins FT-5: Proprietary flow-thru treatment control",
-      "page_or_section": "Section 5.5 / Table, Page 5-13"
+      "excerpt": "Table 5-1. Permanent Structural BMPs for PDPs ... Retention Harvest and Use (HU) HU-1: Cistern Retention Infiltration (INF) INF-1: Infiltration basin INF-2: Bioretention INF-3: Permeable pavement INF-4: Dry Wells ... PR-1: Biofiltration with partial retention ... FT-5: Proprietary flow-thru treatment control",
+      "page_or_section": "PDF p. 103 (printed 5-13), Table 5-1"
     },
     {
       "field": "extraction_quality.fields_not_found",
@@ -136,12 +130,12 @@
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "The depth to seasonally high groundwater tables (normal high depth during the wet season) beneath the base of any infiltration BMP must be greater than 10 feet for full infiltration BMPs to be allowed.",
-      "page_or_section": "Appendix C.2.2.2, page C-9"
+      "page_or_section": "PDF p. 272 (printed C-9)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Basin length to width ratio is ≥ 2:1 (L:W).",
-      "page_or_section": "Appendix E FT-4 Dry Extended Detention, page E-112"
+      "excerpt": "Basin length to width ratio is ≥ 2:1 (L:W). A larger length to width ratio provides a longer flow path to promote settling.",
+      "page_or_section": "PDF p. 439 (printed E-112), Appendix E FT-4 Dry Extended Detention Basin"
     },
     {
       "field": "design_parameters.mtd_verification_program",

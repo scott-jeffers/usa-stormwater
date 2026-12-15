@@ -15,9 +15,8 @@
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
-      "HEC-HMS",
-      "HEC-RAS",
-      "USGS regression equations"
+      "USGS regression equations",
+      "Gage-based flood frequency analysis (USGS Bulletin 17B / PeakFQ)"
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS",
@@ -34,8 +33,18 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Drainage Systems Section 3: Appendix A: Rational Method Runoff Coefficients Section 3: Appendix B: Time of Concentration of Smal",
-      "page_or_section": null
+      "excerpt": "Rural: For all sizes of drainage areas on the rural roadway system, design discharge shall be calculated using USGS Regression Equations",
+      "page_or_section": "PDF p. 4 (V-01.04)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Urban: For urban drainage areas, the method used to determine design discharge shall be the Rational Method. This method is limited to drainage areas of less than 200 acres.",
+      "page_or_section": "PDF p. 4 (V-01.04)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The 2, 5, 10, 25, 50, 100, 200, and 500-year discharges can be determined from gage data and the methodology provided in USGS Bulletin 17B where bridges are located adjacent to a USGS stream gauge.",
+      "page_or_section": "PDF p. 5"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -44,8 +53,8 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HY- 8 FHWA Hydraulic Design of Highway Culverts HEC-HMS USACE Hydrologic Modeling System HEC-RAS USACE Hydrologic Engineering Center River Analysis System FHWA Hydraulic Toolbox Aquaveo Surface-water Modeling System (SMS/SRH-2D) PeakFQ Annual Flood Frequency Analysis Using Bulletin 17C and Bulletin 17B Guidelines",
-      "page_or_section": "PDF p. 12 · found by QA search"
+      "excerpt": "V–02.10.3 Software 1. HY- 8 FHWA Hydraulic Design of Highway Culverts 2. HEC-HMS USACE Hydrologic Modeling System 3. HEC-RAS USACE Hydrologic Engineering Center River Analysis System 4. FHWA Hydraulic Toolbox 5. Aquaveo Surface-water Modeling System (SMS/SRH-2D) 6. PeakFQ",
+      "page_or_section": "PDF p. 12, V-02.10.3"
     }
   ],
   "extraction_quality": {

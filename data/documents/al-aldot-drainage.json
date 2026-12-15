@@ -25,7 +25,8 @@
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-RAS",
-      "HY-8"
+      "HY-8",
+      "WSPRO"
     ],
     "approved_bmp_categories": []
   },
@@ -67,7 +68,7 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "In turn, for stormwater runoff calculation, the design storm to be used in the analysis will be the 95th percentile rainfall event.",
+      "excerpt": "Runoff volume (in inches) is calculated using the 95th-percentile rainfall event and a volumetric runoff coefficient. Peak discharge is calculated using the rainfall, basin area, modified curve number, and time of concentration.",
       "page_or_section": "PDF p. 258 (printed 9-2)"
     }
   ],

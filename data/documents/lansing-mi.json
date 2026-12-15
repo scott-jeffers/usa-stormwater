@@ -11,7 +11,6 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
       2,
       10,
       50,
@@ -19,10 +18,8 @@
     ],
     "water_quality_volume_method": "EGLE-designated Lansing-area water quality treatment volume from 0.9 inches of rainfall (producing storms). Treat by retaining the WQ volume, capturing it in an SCM then filtering/releasing, or filtering continuously. Channel protection applies up to the 2-year 24-hour storm (post ≤ pre volume and peak). Collection system: 10-year 24-hour (non-sag) / 50-year 24-hour (sag).",
     "peak_flow_calculation_method": [
-      "Water quality treatment volume (0.9 in)",
-      "Channel protection (2-year 24-hour post ≤ pre)",
-      "Collection system peak (10-/50-year)",
-      "SDST User's Manual example methods"
+      "NRCS Curve Number approach (NRCS Type II distribution)",
+      "EPA SWMM hydrology"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -41,13 +38,23 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "producing storms, which for the Lansing area has been designated by EGLE to be 0.9 inches of rainfall",
-      "page_or_section": "Water Quality Treatment Volume"
+      "excerpt": "the SCMs must be designed to treat or capture the runoff from 90 percent of all runoff- producing storms, which for the Lansing area has been designated by EGLE to be 0.9 inches of rainfall",
+      "page_or_section": "PDF p. 15 (printed 7); Table 1 PDF p. 14 (printed 6)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Channel Protection Up to and including the 2-year 24-hour; Collection System 10-year / 50-year 24-hour",
-      "page_or_section": "Performance criteria table"
+      "excerpt": "Channel Protection Up to and including the 2-year 24-hour",
+      "page_or_section": "PDF p. 14 (printed 6), Table 1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Collection System 10-year 24-hour (non-sag points) 50-year 24-hour (sag points)",
+      "page_or_section": "PDF p. 14 (printed 6), Table 1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The full build-out 100-year, 24-hour design storm shall be routed through the on-site storm sewer system and stormwater controls to determine the effects on the on-site system, adjacent property, and downstream areas.",
+      "page_or_section": "PDF p. 16"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -56,8 +63,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Depth from bottom of facility to groundwater table … 2 foot minimum",
-      "page_or_section": "Table 4 Infiltration Facility Design Criteria, page 19"
+      "excerpt": "Table 4 Infiltration Facility Design Criteria ... Depth from bottom of facility to groundwater table 2 foot minimum 2 foot minimum",
+      "page_or_section": "PDF p. 19 (printed 11)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -66,8 +73,8 @@
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Soil Permeability/Infiltration Rate … 0.5 inches/hr. minimum",
-      "page_or_section": "Table 4 Infiltration Facility Design Criteria, page 19"
+      "excerpt": "Table 4 Infiltration Facility Design Criteria ... Soil Permeability/Infiltration Rate 0.5 inches/hr. minimum 0.5 inches/hr. minimum",
+      "page_or_section": "PDF p. 19 (printed 11)"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
@@ -76,13 +83,8 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Water quality treatment volume Channel protection Flood control Stormwater conveyance Groundwater recharge Operation and maintenance requirements Enforcement mechanism with recordkeeping procedures These minimum design requirements apply to all sites of new development and/or redevelopment that result in a discharge of stormwater runoff from the site to the City of Lansing’s separate storm sewer",
-      "page_or_section": "PDF p. 13 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The City is located in Zone 9 of Michigan, the 24-hour event data for which are as follows: Zone Table 2: Rainfall frequencies, 24-hour duration (rainfall in inches) 1-year 2-year 5-year 10-year 25-year 50-year 100-year 9 2.03 2.42 2.98 3.43 4.09 4.63 5.20 ENGINEERING STANDARDS Storm Sewers The following minimum standards apply to the design of storm sewers.",
-      "page_or_section": "PDF p. 16 · found by QA search"
+      "excerpt": "Table 6 Approved Calculation Methodologies Process Description Approved Methodologies* Rainfall Hyetograph NRCS Type II Distribution Surface Runoff Generation NRCS Curve Number approach EPA SWMM hydrology Routing Flow on site through SCMs and stormwater controls Lansing Site Development Spreadsheet EPA SWMM",
+      "page_or_section": "PDF p. 22 (printed 14), Table 6"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -208,14 +210,6 @@
       "shwt_separation_inches": "min"
     },
     "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
       {
         "years": 2,
         "purposes": [

@@ -16,18 +16,29 @@
     ],
     "water_quality_volume_method": "Chapter 6 Storm Drainage includes Policy on Detention of Stormwaters (6-0300), Stormwater Runoff Quality Control Criteria (6-0400), and Retention/Detention/BMP facilities (6-1300) including bioretention/rain gardens, pervious pavement, and trenches.",
     "peak_flow_calculation_method": [
-      "Chapter 6 Storm Drainage — adequate drainage policy",
-      "Detention of stormwaters policy",
-      "Storm sewer / culvert / channel design",
-      "VDOT Drainage Manual references where applicable"
+      "NRCS hydrology (TR-20, TR-55, NEH Part 630; HEC-1 / HEC-HMS) - recommended",
+      "Rational Formula (drainage areas 200 acres and under)",
+      "Modified Rational Method (detention/retention facilities 20 acres and less)",
+      "Anderson Formula (over 200 acres)",
+      "Other hydrology with Director approval"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Detention ponds",
-      "Extended detention",
-      "Retention facilities",
+      "Retention and detention ponds",
+      "Extended detention ponds",
+      "Wet ponds",
+      "Constructed wetlands",
       "Bioretention / rain gardens",
-      "Pervious pavement"
+      "Infiltration practices",
+      "Vegetated swales",
+      "Wet swales (linear wetland)",
+      "Filtering practices",
+      "Pervious pavement",
+      "Vegetated roofs",
+      "Rainwater harvesting",
+      "Rooftop disconnection",
+      "Sheet flow to vegetated filter strip / conserved open space",
+      "Manufactured (proprietary) BMPs"
     ]
   },
   "evidence": [
@@ -58,13 +69,23 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Chapter 124.1 ( Erosion and Stormwater Management Ordinance ) of the Code establishes requirements for managing stormwater and procedures to administer and enforce those requirements. ... Requirements for water quality controls are included in the Erosion and Stormwater Management Ordinance .",
-      "page_or_section": "online PFM § 6-0401.1 (doc-view.aspx?pid=99&secid=152, Chapter 6; HTML, no page numbers)"
+      "excerpt": "Requirements for water quality controls are included in the Erosion and Stormwater Management Ordinance.",
+      "page_or_section": "PDF p. 106-107, § 6-0401.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "6-0300 POLICY ON DETENTION OF STORMWATERS",
-      "page_or_section": "Chapter 6"
+      "excerpt": "Table 6.4 Acceptable Hydrologies – Applications Name of Hydrology 200 Acres and Under Over 200 Acres Retention/Detention Facilities NRCS* X X X Rational Formula X O X*** Anderson Formula O X O Other** X X X",
+      "page_or_section": "PDF p. 115, § 6-0801 Table 6.4"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "NRCS Hydrology consists of Technical Release Number 20 (TR‑20), Technical Release Number 55 (TR‑55), NRCS National Engineering Handbook (NEH) Part 630, and associated software applications including the USACE HEC‑1 and HEC‑HMS software.",
+      "page_or_section": "PDF p. 115, § 6-0802"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational Formula, Q = CfCIA, is acceptable for the determination of peak flows for drainage areas of 200 acres and under ... The Rational Formula (i.e., Modified Rational Method) may be used for the design of detention/retention facilities of 20 acres and less",
+      "page_or_section": "PDF p. 115, § 6-0803.3"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -148,8 +169,18 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Planting plans are required for all extended detention ponds.",
-      "page_or_section": "PDF p. 214 · found by QA search"
+      "excerpt": "Infiltration Practices (§ 6-1303) √ √ 1 √ √ √ Bioretention (§ 6-1307) √ √ 1 √ √ √ √ Vegetated Swales (§ 6-1308) √ √ 1 √ √ √ √ Wet Swale (linear wetland) (§ 6-1315) √ √ √ √ √ Filtering Practice (§ 6-1316) √ √ √ √ √ Constructed Wetland (§ 6-1317) √ √ √ √ Wet Pond (§ 6-1318) √ √ √ √ Extended Detention Pond (§ 6-1319) √ √ √ √ Manufactured (Proprietary) BMP (§ 6-1320)",
+      "page_or_section": "PDF p. 106, § 6-0303.7 Table 6.3 Use and Location of BMPs"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Rooftop Disconnection to Alternative Practice6 (§ 6-1311) √ √ √ √ 6 N/A Sheet Flow to Vegetated Filter or Conserved Open Space (§ 6-1312) ... Vegetated Roof (§ 6-1309) √ √ N/A N/A Rainwater Harvesting (§ 6-1314) √ √ N/A Permeable Pavement (§ 6-1304)",
+      "page_or_section": "PDF p. 105, § 6-0303.7 Table 6.3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "6-1305 Retention and Detention Ponds ... Bioretention filters and basins (a.k.a. rain gardens) are landscaped areas in shallow depressions",
+      "page_or_section": "PDF pp. 158-161, § 6-1305, § 6-1307.1"
     }
   ],
   "extraction_quality": {

@@ -12,6 +12,7 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
+      10,
       100
     ],
     "water_quality_volume_method": "First flush = runoff from the first inch of rain (Rational Method); treat to ≥80% TSS removal or ≤80 mg/L TSS. Bankfull = 2-year/24-hour (NRCS). Infiltrate the greater of (post−pre bankfull volume) OR entire first flush. Flood control storage release ≤0.15 cfs/acre. Also size for 100-year (NRCS).",
@@ -26,7 +27,10 @@
       "Detention / retention systems",
       "Bioretention / rain gardens",
       "Swales",
-      "Pretreatment / treatment train BMPs",
+      "Porous pavement",
+      "Dry wells",
+      "Green roofs",
+      "Water reuse",
       "SEMCOG LID practices"
     ]
   },
@@ -38,18 +42,18 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "First flush volume; the runoff from the first inch of rain ... 80 percent removal of TSS ... Bankfull volume; the 2-year recurrence interval /24 hour storm ... release rate ... will not exceed 0.15 cfs per acre",
-      "page_or_section": "§IV Volume Treatment / flood control"
+      "excerpt": "First flush volume; the runoff from the first inch of rain from the entire contributing watershed as determined by the Rational Method. ... achieve either a minimum of 80 percent removal of TSS ... or a discharge concentration of TSS that does not exceed 80 mg/l. ... Bankfull volume; the 2-year recurrence interval /24 hour storm event, as determined by the NRCS Method.",
+      "page_or_section": "PDF pp. 24-25 (printed 17-18)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "first flush is the runoff from the first inch of precipitation",
-      "page_or_section": "Section VIII Glossary, page 107"
+      "excerpt": "For the purposes of these Rules, first flush is the runoff from the first inch of precipitation.",
+      "page_or_section": "PDF p. 107 (printed 100); also PDF p. 24 (printed 17) 'First flush volume; the runoff from the first inch of rain from the entire contributing watershed'"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "BMPs must be engineered to properly dewater within 48 hours of the storm event",
-      "page_or_section": "Section IV, page 25"
+      "excerpt": "Where more impervious soils exist, BMPs must be engineered to properly dewater within 48 hours of the storm event.",
+      "page_or_section": "PDF p. 25 (printed 18)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -58,18 +62,23 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "maintain at least a 3-foot clearance above the seasonally high water table for most BMPs",
-      "page_or_section": "Section V Part D.5, page 63"
+      "excerpt": "It is necessary to maintain at least a 3-foot clearance above the seasonally high water table for most BMPs (e.g., basins serving large areas).",
+      "page_or_section": "PDF p. 63 (printed 56)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Maximum depth of ponding is 8 inches",
-      "page_or_section": "Section V Rain Garden, page 70"
+      "excerpt": "Bioretention Facility Area • Maximum depth of ponding is 8 inches. However, if sufficient infiltration capacity can be demonstrated, additional ponding may be allowed above grade.",
+      "page_or_section": "PDF p. 66 (printed 59); also PDF p. 67 (printed 60) 'Surface ponding depth must not exceed 8 inches and will empty within 48 hours.'"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Preliminary calculations of runoff from the upstream area for both the 100-year and 2-year recurrence interval 24-hour design storms, for fully developed conditions according to the current land use plan for the area.",
-      "page_or_section": "PDF p. 15 · found by QA search"
+      "excerpt": "Preliminary calculations of runoff from the upstream area for both the 100-year and 2-year recurrence interval 24-hour design storms",
+      "page_or_section": "PDF p. 15 (printed 8)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Enclosed storm drains and piping systems will be sized to accommodate the 10-year flow, with the hydraulic gradient maintained below the top of the pipe.",
+      "page_or_section": "PDF p. 49 (printed 42)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -79,7 +88,17 @@
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "In addition, bioretention, rain gardens, porous pavement, infiltration basins, subsurface infiltration beds, infiltration trenches, vegetated swales, dry wells, green roofs and water reuse can all be used to meet some or all of the first flush/bankfull infiltration requirement for sites with A, B and some C soil types.",
-      "page_or_section": "PDF p. 31 · found by QA search"
+      "page_or_section": "PDF p. 31 (printed 24)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "In the selection of an appropriate stormwater retention/ detention facilities design, wet retention/detention facilities and extended retention/detention facilities are generally preferable to dry retention/detention facilities",
+      "page_or_section": "PDF p. 9"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "For additional information on BMP planning, design and implementation, refer to SEMCOG Low Impact Development Manual for Michigan- A Reference Guide for Implementers and Reviewers.",
+      "page_or_section": "PDF p. 25"
     },
     {
       "field": "design_parameters.wqv_basis",
@@ -163,6 +182,14 @@
         ],
         "quote": "Exit velocities from the forebay must not be erosive during the 2-year recurrence interval design storm.",
         "page": 57
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

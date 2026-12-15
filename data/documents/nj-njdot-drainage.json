@@ -13,8 +13,8 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
-      5,
       10,
+      15,
       25,
       50,
       100
@@ -22,13 +22,17 @@
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
+      "Modified Rational Method",
       "NRCS / SCS Curve Number (TR-55)",
       "TR-20",
+      "HEC-1 Method",
       "HEC-HMS",
-      "Modified Rational Method"
+      "DELMARVA Unit Hydrograph (certain southern NJ coastal plain areas)"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-HMS"
+      "HEC-HMS",
+      "TR-20",
+      "HEC-1"
     ],
     "approved_bmp_categories": [
       "Extended dry detention ponds",
@@ -44,13 +48,28 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Hazard Area Design Flood, which is the 100-year peak discharge increased by 25 percent. State Adopted Flood Studies can be obta",
-      "page_or_section": null
+      "excerpt": "Table 2-2 Recurrence Interval Recurrence Interval Facility Description 100-Year Any drainage facility that requires a NJDEP permit for a non-delineated stream. ... 50-Year Any drainage structure that passes water under a freeway or interstate highway embankment",
+      "page_or_section": "PDF p. 9, Table 2-2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "25-Year Any drainage structure that passes water under a land service highway embankment ... 15-Year Longitudinal systems and cross drain pipes of a freeway or interstate highway. ... 10-Year Longitudinal systems and cross drain",
+      "page_or_section": "PDF p. 9, Table 2-2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Stormwater management for the higher intensity storms (2-year, 10-year, and 100-year) is subsequently provided above the level of the water quality storm.",
+      "page_or_section": "PDF p. 83"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "a Hydrologic Method‡ Less than 20 Acres Rational Formula or Modified Rational Method Less than 5 Square Miles NRCS* TR-55 Method",
-      "page_or_section": null
+      "excerpt": "Less than 20 Acres Rational Formula or Modified Rational Method Less than 5 Square Miles NRCS* TR-55 Methodology Greater than 1 Acre NRCS* TR-20, HEC-1 Method, HEC-HMS or others†",
+      "page_or_section": "PDF p. 15, Table 3-1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "For all projects in certain areas south of the South Central flat inland and New Jersey Coastal Plain, the DELMARVA Unit Hydrograph shall be incorporated into the design",
+      "page_or_section": "PDF p. 15, Table 3-1 note"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -59,13 +78,13 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "B. 1 1/4 inch of rainfall falling uniformly in two hours.",
-      "page_or_section": "12.2 Methodology, page 82"
+      "excerpt": "The water quality design storm peak rate and volume shall be determined in accordance with N.J.A.C. 7:13-2.8(b)2 ... which currently states using either of the following: A. One year, 24-hour storm using SCS Type III rainfall distribution; or B. 1 1/4 inch of rainfall falling uniformly in two hours.",
+      "page_or_section": "PDF p. 82 (printed Page 82)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The basin must be designed so that the design runoff volume is completely infiltrated within 72 hours of the end of the storm.",
-      "page_or_section": "11.2 Methodology, page 76"
+      "excerpt": "Infiltration Basin Same as for detention basin except that the stage vs. discharge curve is based on the infiltration rate; and The basin must be designed so that the design runoff volume is completely infiltrated within 72 hours of the end of the storm.",
+      "page_or_section": "PDF p. 76 (printed Page 76)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -79,13 +98,13 @@
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "Trapezoidal swale bottom widths should be no less than 2 feet",
-      "page_or_section": "12.3, page 83"
+      "excerpt": "E. Trapezoidal swale bottom widths should be no less than 2 feet and side slopes should be no steeper than 2 horizontal to 1 vertical;",
+      "page_or_section": "PDF p. 83 (printed 83), Section 12.3"
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "The slope of the swale shall not be less than 0.5 percent",
-      "page_or_section": "12.3, page 83"
+      "excerpt": "B. The slope of the swale shall not be less than 0.5 percent and the length of the swale shall be of sufficient length to allow for settlement of TSS",
+      "page_or_section": "PDF p. 83 (printed 83), Section 12.3"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -94,18 +113,8 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "HEC-HMS or others† ‡ For all projects in certain areas south of the South Central flat inland and New Jersey Coastal Plain, the DELMARVA Unit Hydrograph shall be incorporated into the design procedure.",
-      "page_or_section": "PDF p. 15 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Stormwater management for the higher intensity storms (2-year, 10-year, and 100-year) is subsequently provided above the level of the water quality storm.",
-      "page_or_section": "PDF p. 83 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The velocity in the pipe shall be that which occurs during passage of the design storm or of the 25- year storm, whichever is greater.",
-      "page_or_section": "PDF p. 70 · found by QA search"
+      "excerpt": "Greater than 1 Acre NRCS* TR-20, HEC-1 Method, HEC-HMS or others†",
+      "page_or_section": "PDF p. 15, Table 3-1"
     },
     {
       "field": "design_parameters.wqv_basis",
@@ -190,20 +199,20 @@
         "page": 75
       },
       {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
           "conveyance"
         ],
         "quote": "Design shall be based on the following frequencies: Recurrence Interval Facility Description 15-Year Freeway or interstate highway 10-Year Land service highway The Manning equation has been modified to allow its use in the calculation of curbed gutter capacity for a triangular shaped gutter.",
         "page": 37
+      },
+      {
+        "years": 15,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 25,

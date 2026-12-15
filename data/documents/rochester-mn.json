@@ -16,16 +16,17 @@
     ],
     "water_quality_volume_method": "Storm sewers: 10-year. Major drainage / ponds: greater of 100-year 24-hour (6.2 in) or 10-day snowmelt; SCS Type II distribution. Subdivision ordinance references this plan. Regional rate-control and water-quality basins recommended; wet detention highlighted for sediment/pollutant removal (Ch.6).",
     "peak_flow_calculation_method": [
-      "SCS 24-hour Type II (100-year intensity)",
-      "10-year storm sewer design",
-      "Regional detention / rate-control basin modeling"
+      "Rational Method (trunk storm sewers)",
+      "SCS runoff methodology via XP-SWMM (regional ponds)",
+      "SCS 24-hour Type II (100-year intensity)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Storm sewers / trunk drainage",
       "Regional detention / rate-control basins",
-      "Water quality / wet detention basins",
       "Sedimentation basins",
+      "Nutrient removal basins (water quality / wet detention)",
+      "Vegetation filter basins",
       "Created or restored wetlands"
     ]
   },
@@ -42,18 +43,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "City of Rochester uses a 10-year frequency storm event for storm sewer design, while the greater of the 100-year, 24-hour frequency rainfall event ... (6.2 inches in 24 hours)",
-      "page_or_section": "§5.2 Design Criteria"
+      "excerpt": "The City of Rochester uses a 10-year frequency storm event for storm sewer design, while the greater of the 100-year, 24-hour frequency rainfall event or the 10-day snowmelt event is used for overland drainage and pond storage design.",
+      "page_or_section": "PDF p. 72 (printed 59), Section 5.2.1"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "the City has selected the 1-year, 6-hour storm event as the criteria for sizing the water quality (permanent pool) volume for treatment ponds. For the Rochester area, this event is equal to 1.8 inches of rainfall.",
-      "page_or_section": "6.3 Design Criteria for Water Quality, page 91"
+      "page_or_section": "PDF p. 91"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Infiltration trenches should be designed for a maximum of 6 days holding time.",
-      "page_or_section": "10.4 Infiltration, page 135"
+      "page_or_section": "PDF p. 135"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -87,13 +88,23 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The preliminary trunk storm sewer design presented in this plan is based on the Rational Method, which is the most widely used method for designing storm sewer systems. Regional pond design is based on the XP-SWMM computer program, which produces runoff hydrographs based on SCS runoff methodology.",
+      "page_or_section": "PDF p. 74 (printed 61), 5.2.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "An SCS 24-hour Type II storm distribution with 100-year intensity was used for the design of ponds and drainage systems.",
-      "page_or_section": "PDF p. 73 · found by QA search"
+      "page_or_section": "PDF p. 73 (printed 60)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "STORMWATER QUALITY 74 6.1 Background 74 6.2 Stormwater Management Basin Types 75 6.2.1 Rate Control Basins 77 6.2.2 Sedimentation Basins 77 6.2.3 Nutrient Removal Basins 77 6.2.4 Vegetation Filter Basins 78 6.2.5 Created or Restored Wetlands 78 6.3 Design Criteria for Water Quality 81 6.4 Water Quality Model 86 7.",
-      "page_or_section": "PDF p. 8 · found by QA search"
+      "excerpt": "6.2 Stormwater Management Basin Types 75 6.2.1 Rate Control Basins 77 6.2.2 Sedimentation Basins 77 6.2.3 Nutrient Removal Basins 77 6.2.4 Vegetation Filter Basins 78 6.2.5 Created or Restored Wetlands",
+      "page_or_section": "PDF p. 8 (TOC page ii)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The preliminary trunk storm sewer design presented in this plan is based on the Rational Method, which is the most widely used method for designing storm sewer systems.",
+      "page_or_section": "PDF p. 74 (printed 61), 5.2.2"
     },
     {
       "field": "design_criteria.water_quality_volume_method",

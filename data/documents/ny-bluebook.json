@@ -13,14 +13,11 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       1,
-      2,
-      10,
-      100
+      10
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "TR-55",
-      "TR-20"
+      "TR-55"
     ],
     "required_hydrologic_hydraulic_software": [
       "HydroCAD",
@@ -78,22 +75,22 @@
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Runoff calculations for 1 and 10-year frequency storms, if required.",
-      "page_or_section": "Page 5.23"
+      "page_or_section": "PDF p. 224 (printed 5.23)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "the shortest allowed with TR-55",
-      "page_or_section": "Page B.1"
+      "excerpt": "Runoff (Q) = 1.6 inches (from TR55 RCN tables) Time of Concentration for Runoff (Tc) = 6 minute (assumed 0.1 hour, the shortest allowed with TR-55)",
+      "page_or_section": "PDF p. 292 (printed B.1)"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "These data can be imported into HydroCAD, USDA NRCS TR20, and other computer models",
-      "page_or_section": "Page 1.5"
+      "excerpt": "These data can be imported into HydroCAD, USDA NRCS TR20, and other computer models for use in watershed evaluations and stormwater management practice design.",
+      "page_or_section": "PDF p. 17 (printed 1.5)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "ESC practices are categorized as vegetative and/or structural controls.",
-      "page_or_section": "Page 2.2"
+      "page_or_section": "PDF p. 22 (printed 2.2); Runoff Control / Soil Stabilization / Sediment Control sections per PDF p. 14 and Table of Contents"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -124,21 +121,6 @@
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "sediment traps and basins should have their temporary storage dewatered over a 48 hour period",
       "page_or_section": "page 5.10, Dewatering Drawdown (sediment control—not assigned to SCM max drawdown field)"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "We want to protect the site for the 2- year, 24-hour storm.",
-      "page_or_section": "PDF p. 293 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "This process imports rainfall values from the 1 year to the 500 year storm.",
-      "page_or_section": "PDF p. 297 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Existing drainage patterns, 100 year floodplain and sub-areas shown, runoff outfall locations identified ____ ____ 9.",
-      "page_or_section": "PDF p. 333 · found by QA search"
     }
   ],
   "extraction_quality": {
@@ -208,14 +190,6 @@
         "page": null
       },
       {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
         "years": 10,
         "purposes": [
           "peak_control",
@@ -223,14 +197,6 @@
         ],
         "quote": "Ditch Capacity – On-site roadside ditch and culvert capacities shall be the 10 yr. peak runoff.",
         "page": 43
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
       }
     ]
   }

@@ -18,8 +18,7 @@
     "water_quality_volume_method": "Design Capture Volume (DCV): retain onsite pollutants in runoff from the 24-hour, 85th percentile storm event. If full retention is not feasible, biofiltration for remaining volume (treat 1.5× DCV not retained, or flow-thru biofiltration holding ≥0.75× DCV not retained). Chula Vista participates in the San Diego County regional MS4 program; city portal often 403 — San Diego Stormwater Standards used as regional technical reference pending a durable Chula Vista-specific PDF.",
     "peak_flow_calculation_method": [
       "Continuous simulation hydrologic modeling",
-      "Approved Q2/Q10 regression equations",
-      "Rational method (runoff to BMPs)"
+      "Approved Q2/Q10 regression equations"
     ],
     "required_hydrologic_hydraulic_software": [
       "San Diego Hydrology Model (SDHM)",
@@ -36,12 +35,12 @@
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "The depth to seasonally high groundwater tables (normal high depth during the wet season) beneath the base of any infiltration BMP must be greater than 10 feet for full infiltration BMPs to be allowed.",
-      "page_or_section": "Appendix C.2.2.2, page 272"
+      "page_or_section": "PDF p. 272 (printed C-9)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Basin length to width ratio is ≥ 2:1 (L:W).",
-      "page_or_section": "Appendix E dry extended detention, page 439"
+      "excerpt": "Basin length to width ratio is ≥ 2:1 (L:W). A larger length to width ratio provides a longer flow path to promote settling.",
+      "page_or_section": "PDF p. 439 (printed E-112), Appendix E FT-4 Dry Extended Detention Basin"
     },
     {
       "field": "design_parameters.mtd_verification_program",
@@ -70,18 +69,13 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Refer to Appendix G of this manual for guidance for continuous simulation hydrologic modeling.",
-      "page_or_section": "PDF p. 121 · found by QA search"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "A runoff factor (similar to a “C” factor used in the rational method) should be used to estimate the runoff draining to the BMP.",
-      "page_or_section": "PDF p. 71 · found by QA search"
+      "excerpt": "In this context, Q2 and Q10 refer to flow rates determined based on either continuous simulation hydrologic modeling or the following approved regression equations",
+      "page_or_section": "PDF p. 115 (printed 6-4), 6.3"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "San Diego Hydrology Model User Manual.",
-      "page_or_section": "PDF p. 145 · found by QA search"
+      "excerpt": "For SDHM users, the approved rainfall data sets are pre-loaded into the software package. ... HSPF or SWMM users shall download the appropriate rainfall record from the Project Clean Water website and load it into the software program.",
+      "page_or_section": "PDF p. 474 (Appendix G)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",

@@ -21,11 +21,20 @@
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Bioretention",
+      "Biofiltration Systems (strips and swales)",
+      "Design Pollution Prevention Infiltration Areas (DPPIAs)",
       "Infiltration Basin",
       "Infiltration Trench",
-      "Sand Filter",
-      "Detention Basin"
+      "Detention Basin",
+      "Traction Sand Traps",
+      "Dry Weather Flow Diversion",
+      "Full-Capture Trash Devices",
+      "Sand Filter (Austin / Delaware media filters)",
+      "Multi-Chamber Treatment Train",
+      "Wet Basin",
+      "Bioretention",
+      "Open Graded Friction Course (OGFC)",
+      "Porous Pavement (non-highway facilities only)"
     ]
   },
   "evidence": [
@@ -41,13 +50,13 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume (WQV) and Water Quality Flows (WQF)",
-      "page_or_section": null
+      "excerpt": "5.3.4 Determining Water Quality Volume (WQV) and Water Quality Flows (WQF)",
+      "page_or_section": "PDF p. 64 (printed 5-10)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Infiltrate WQV, or portion thereof within a maximum of 96 hours.",
-      "page_or_section": "Table B-2 / Appendix B, page 125"
+      "excerpt": "Infiltration Basins, Infiltration Trenches, and Infiltration Galleries: Infiltrate WQV, or portion thereof within a maximum of 96 hours. Longer drawdown times may be allowable if vector controls have been implemented",
+      "page_or_section": "PDF p. 125"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -62,7 +71,7 @@
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "Separation from seasonally high water table > 5 ft., or less as justified by adequate groundwater information or RWQCB concurrence.",
-      "page_or_section": "Table B-2, page 125"
+      "page_or_section": "PDF p. 125"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -71,13 +80,13 @@
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Is the media layer at least 18 in deep with a subsurface drainage layer at least 12 inches deep?",
-      "page_or_section": "Design Elements – Bioretention, page 179"
+      "excerpt": "Is the media layer at least 18 in deep with a subsurface drainage layer at least 12 inches deep? **",
+      "page_or_section": "PDF p. 179 (printed B-68)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
       "excerpt": "Flow-path-to-width ratio of at least 2:1 recommended.",
-      "page_or_section": "Table B-4, page 136"
+      "page_or_section": "PDF p. 136 (printed B-25)"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
@@ -91,8 +100,13 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Detention Basin Infiltration Trench and Basin Austin Media Filter (Earthen & Concrete Vault) Delaware Media Filter The GSRD, Trash Net, and Capture Housing are all stand-alone full-capture trash devices.",
-      "page_or_section": "PDF p. 62 · found by QA search"
+      "excerpt": "Approved Treatment BMPs Biofiltration Systems Design Pollution Prevention Infiltration Areas (DPPIAs) Infiltration Devices Detention Devices Traction Sand Traps Dry Weather Flow Diversion Full-Capture Trash Devices Media Filters Multi-Chamber Treatment Train 1 Wet Basins 1 Bioretention Open Graded Friction Course (OGFC) Porous Pavement (Non-Highway Facilities Only)",
+      "page_or_section": "PDF p. 44 (printed 3-13), Table 3-4"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bioretention Detention Basin Infiltration Trench and Basin Austin Media Filter (Earthen & Concrete Vault) Delaware Media Filter",
+      "page_or_section": "PDF p. 62 (printed 5-8)"
     }
   ],
   "extraction_quality": {

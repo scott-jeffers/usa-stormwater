@@ -11,7 +11,12 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      100
+      2,
+      5,
+      10,
+      50,
+      100,
+      500
     ],
     "water_quality_volume_method": "Water quality control and post-construction stormwater pollution prevention plan requirements included. Technical criteria cover rainfall/runoff, channels, street drainage/inlets/storm sewers, and detention pond design.",
     "peak_flow_calculation_method": [
@@ -23,8 +28,6 @@
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Detention ponds",
-      "Storm sewers and inlets",
-      "Open channels",
       "Post-construction stormwater pollution prevention BMPs"
     ]
   },
@@ -57,17 +60,32 @@
     {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Storm sewers shall be designed to pass the 1% (100-year) storm",
-      "page_or_section": "Street Drainage chapter"
+      "page_or_section": "PDF p. 15 (printed 103)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For all stormwater detention facilities, the releases shall not exceed the pre-development runoff conditions for the 50% (2-year), 20% (5-year), 10% (10-year), 2% (50-year), and 1% (100-year), 24-hour storms under fully urbanized conditions",
+      "page_or_section": "PDF p. 29"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "the 50% (2-year), 20% (5-year), 10% (10-year), 2% (50-year), 1% (100-year) and 0.2% (500-year) storms shall be evaluated.",
+      "page_or_section": "PDF p. 64"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Control",
-      "page_or_section": "TOC / criteria"
+      "excerpt": "Water Quality Control Chapter 5 of the ORDINANCES establishes methods to regulate City of Tulsa's municipal separate storm sewer system and enables the City to comply with all applicable state and federal laws and regulations",
+      "page_or_section": "PDF p. 26 (printed 306); Post-Construction SWPPP per PDF p. 12"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Detention Ponds",
-      "page_or_section": "TOC"
+      "excerpt": "Detention Ponds The chapter presents the requirements for the design and evaluation of all stormwater storage/detention facilities for the City of Tulsa.",
+      "page_or_section": "PDF p. 15"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The third part summarizes the Other Requirements regarding: Construction-Storm Water Pollution Prevention Plan Post-Construction Stormwater Pollution Prevention Plan",
+      "page_or_section": "PDF p. 12"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
@@ -169,6 +187,38 @@
     ],
     "design_storms": [
       {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
           "flood",
@@ -176,6 +226,14 @@
         ],
         "quote": "The Regulatory 1 % (100-year) Flood discharge shall be the design discharge.",
         "page": 78
+      },
+      {
+        "years": 500,
+        "purposes": [
+          "flood"
+        ],
+        "quote": null,
+        "page": null
       }
     ]
   }

@@ -26,14 +26,22 @@
       "USGS regression equations (StreamStats)"
     ],
     "required_hydrologic_hydraulic_software": [
-      "HEC-RAS"
+      "HEC-RAS (bridge replacements)",
+      "FHWA HY-8 (culverts, optional)",
+      "ODOT CDSS (culverts, optional)"
     ],
     "approved_bmp_categories": [
-      "Infiltration Basin",
-      "Extended Detention",
-      "Filter Strip",
       "Detention Basin",
-      "Retention Basin"
+      "Retention Basin",
+      "Extended Detention",
+      "Underground Extended Detention",
+      "Bioretention Cell",
+      "Infiltration Trench",
+      "Infiltration Basin",
+      "Constructed Wetlands",
+      "Filter Strip",
+      "Manufactured Systems",
+      "Vegetated Biofilter"
     ]
   },
   "evidence": [
@@ -44,8 +52,8 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "atory standard also referred to as the \"100-year flood\" or the “1% AEP flood.” The base flood is the national standard used by t",
-      "page_or_section": null
+      "excerpt": "AEP Recurrence Interval 50% 20% 10% 4% 2% 1% 0.2% 2 year 5 year 10 year 25 year 50 year 100 year 500 year",
+      "page_or_section": "PDF p. 33 (printed 1000-11), Section 1004"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
@@ -54,23 +62,23 @@
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Ohio EPA determined that the WQV precipitation depth of 0.90 inches is the appropriate depth for sizing BMPs",
-      "page_or_section": "1111.4 / page 112"
+      "excerpt": "Ohio EPA determined that the WQV precipitation depth of 0.90 inches is the appropriate depth for sizing BMPs in order to achieve an estimated 80 percent reduction in total suspended solids (TSS) on an average annual basis",
+      "page_or_section": "PDF p. 112 (printed 1100-50), Section 1111.4"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Ohio EPA determined that the WQV precipitation depth of 0.90 inches is the appropriate depth for sizing BMPs",
-      "page_or_section": "1111.4 / page 112"
+      "excerpt": "Ohio EPA determined that the WQV precipitation depth of 0.90 inches is the appropriate depth for sizing BMPs in order to achieve an estimated 80 percent reduction in total suspended solids (TSS)",
+      "page_or_section": "PDF p. 112 (printed 1100-50)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "The invert of the structure must be at least 4 feet above the seasonal high-water table and any impervious layer.",
-      "page_or_section": "1113.6 / page 139"
+      "page_or_section": "PDF p. 139 (printed 1100-77)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Bioretention Planting Soil Layer: Provide 30 inches of bioretention planting soil.",
-      "page_or_section": "1113.5.3 / page 136"
+      "excerpt": "A. Bioretention Planting Soil Layer: Provide 30 inches of bioretention planting soil. See Plan Note W101. When planting shrubs or trees, extend the bioretention planting soil layer at least 4 inches below the lowest root ball.",
+      "page_or_section": "PDF p. 136 (printed 1100-74)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
@@ -90,7 +98,7 @@
     {
       "field": "design_parameters.length_to_width_ratio",
       "excerpt": "Use a length to width ratio of at least 3:1 to prevent short-circuiting.",
-      "page_or_section": "1113.4 Retention Basin / page 132"
+      "page_or_section": "PDF p. 132 (printed 1100-70), 1113.4 Retention Basin"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
@@ -99,8 +107,8 @@
     },
     {
       "field": "design_parameters.wetland_detention_hours",
-      "excerpt": "Size the wetland to provide storage for the WQV for a time frame of at least 24 hours, above the permanent pool",
-      "page_or_section": "1113.7 / page 142"
+      "excerpt": "Size the wetland to provide storage for the WQV for a time frame of at least 24 hours, above the permanent pool, while providing a bypass or overflow for larger design check discharge.",
+      "page_or_section": "PDF p. 142 (printed 1100-80), C1113.7 Constructed Wetlands"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
@@ -109,13 +117,23 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Hydraulic analysis of culverts may be performed using the FHWA Design Series No. 5, Hydraulic Design of Highway Culverts. Computer programs such as FHWA HY-8 or software developed by ODOT, CDSS, is available at the OHE Hydraulic Software and Design Resources web page and can be used for these calculations.",
+      "page_or_section": "PDF p. 94, Section 1105.4"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
       "excerpt": "For bridge replacements, the acceptable method of hydraulic analysis is HEC- RAS.",
-      "page_or_section": "PDF p. 94 · found by QA search"
+      "page_or_section": "PDF p. 94"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Intensity Table Exempt Outfalls Manufactured System Detail Vegetated Biofilter Detail Extended Detention Basin Example Retention Basin Example Bioretention Cell Infiltration Basin Example Anti-Seep Collars Amended Vegetated Filter Strip",
-      "page_or_section": "PDF p. 146 · found by QA search"
+      "excerpt": "BMPs that treat water quality and water quantity include: Detention Basin Retention Basin, also called Wet Extended Detention Basin in Ohio EPA permit Bioretention Cell Infiltration Trench Infiltration Basin Constructed Wetlands Amended Vegetated Filter Strip BMPs that treat only water quality include: Manufactured Systems Vegetated Biofilter Vegetated Filter Strip",
+      "page_or_section": "PDF p. 112 (printed 1100-50), Section 1111"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "BMPs that treat only water quantity and must be paired with a water quality BMP include: Stream grade control structures, within Waters of the U.S. Underground Extended Detention",
+      "page_or_section": "PDF p. 112 (printed 1100-50), Section 1111"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

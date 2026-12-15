@@ -2,6 +2,18 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.44 — 2026-12-15: Full review, batch 4 (full pass of every reviewed value)
+
+This version applies the December 2026 full pass, which re-read 1,316 values in 242 records against their source PDFs (verdicts in `data/qa/review-2026-12/rc-full-pass.json` on the `full-review-2026-12` branch: 975 verified, 307 partly right, 22 wrong, 6 not found, 4 unsure, 2 could not be opened). Every new or replaced quote was checked against the text of the cited document (`npm run qa:evidence`: 0 records fail). 181 records changed directly and 23 shared-manual places follow them.
+
+- Values corrected: Kansas City MARC BMP manual drawdown 72 h maximum (was 40; Independence follows), Clarksville water-quality depth 1.1 in (was 1.11), VDOT length-to-width 2:1 minimum (was 3), Connecticut swale slope 2% maximum (was 5), Long Beach swale slope 1% minimum (was 2); Pennsylvania's 18 in permeable-pavement storage removed (it belongs to another row of Table 3-90).
+- Partly right numbers (42, plus copies) keep their value and are marked weak with the reviewer's note, e.g. Houston's 48 in separation applies to infiltration trenches only and Peoria's 42 in to combined-sewer areas only.
+- Criteria rewritten from the PDF: 84 peak-flow method lists now name methods only (many held chapter topics, criteria or design storms, e.g. Bellevue, Fairfax County, Winston-Salem); 59 design-storm lists and 45 sets of storm purposes, 63 BMP category lists, 16 software lists and 14 water-quality-volume descriptions were corrected, with items the manual requires added and unsupported ones dropped.
+- Quotes: 626 quotes replaced and 282 page references corrected with the passage the reviewer found, 318 copies in places that share those manuals updated, and 21 values that had no quote now have one.
+- Links: South Salt Lake, WVDOH, Lawrence and San Antonio point at the current copy of the same edition (the old links return 404); NYSDOT Chapter 8 now cites Revision 104 (April 2026); KDOT cites the full Drainage Design Manual page (Sections 1-7) instead of Section 1 only; FHWA HDS-4, HEC-14, HEC-15, HEC-21, HEC-22 and HEC-24 were read from official mirrors because fhwa.dot.gov did not respond. St. Louis now records that MSD adopted Chapters 3 and 5 of the 2000 Maryland Stormwater Design Manual for BMP design.
+- Correction to the review itself: the first read of 161 values in 33 records used superseded PDF links from an older source list; they were re-read against each record's current edition before any fix was made.
+- Not changed: New Jersey's BMP categories and its 1.25 in / 2-hour water-quality storm (Chapter 5 could not be opened), Austin (the Environmental Criteria Manual is behind a bot check), and practices with no key in the BMP ontology (filter strips, dry wells, rainwater harvesting), which were left out rather than given new keys. The model manual's state counts (5.2, 5.4, 6.0.1, 6.1) still describe 2026.12.41.
+
 ## 2026.12.43 — 2026-12-15: Full review, batch 3 (new editions, quotes, remaining fixes)
 
 This version finishes the December 2026 full review. It moves records to manuals that have been superseded since they were ingested, adds quotes to values that had none, and applies the remaining confirmed flags. Every new or replaced quote was checked against the text of the cited edition (`npm run qa:evidence`: 0 records fail, up from 199 passed / 157 warnings to 233 passed / 123 warnings). The paper's analyzed set (own and issuer records, by its qualifier rules) goes from 419 to 429 values.

@@ -16,9 +16,7 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Capital Storm Design Discharge (CSDD / 100-year)",
-      "Intermediate Storm Design Discharge (ISDD / 10-year)",
-      "Kern County hydrology methods (per bulletin/standards)"
+      "Kern County Hydrology Manual methods"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -53,18 +51,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Capital Storm Design Discharge (CSDD) ... referred to as the 100-year storm; Intermediate Storm Design Discharge (ISDD) ... referred to as the ten-year storm",
-      "page_or_section": "§402-1.04 / §402-1.17"
+      "excerpt": "402-1.04 CAPITAL STORM DESIGN DISCHARGE (CSDD): is that flow determined based upon a precipitation event having a one percent probability ... commonly referred to as the 100-year storm. ... 402-1.17 INTERMEDIATE STORM DESIGN DISCHARGE (ISDD): ... commonly referred to as the ten-year storm.",
+      "page_or_section": "PDF p. 2-3, Sec. 402-1.04 / 402-1.17"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "CSDD and ISDD flows shall be calculated in accordance with the current Kern County",
-      "page_or_section": "§402-3"
+      "excerpt": "The CSDD and ISDD flows shall be calculated in accordance with the current Kern County Hydrology Manual.",
+      "page_or_section": "PDF p. 5 (Sec. 402-4)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Retention basins shall not be permitted unless it can be demonstrated, to the satisfaction of the Director, that the basin will completely drain the design volume within seven (7) days.",
-      "page_or_section": "Sec. 408-8.01, CHAPTER VIII (page 16)"
+      "excerpt": "408-8.01 Retention basins shall not be permitted unless it can be demonstrated, to the satisfaction of the Director, that the basin will completely drain the design volume within seven (7) days.",
+      "page_or_section": "PDF p. 16"
     },
     {
       "field": "design_parameters.practice_mentions.infiltration_basin",
@@ -80,6 +78,16 @@
       "field": "design_parameters.practice_mentions.extended_detention",
       "excerpt": "The design flow into the basin shall be the ISDD five-day runoff hydrograph.",
       "page_or_section": "Sec. 409-1, CHAPTER IX (page 17)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "CHAPTER V. STREET DRAINAGE ... CHAPTER VI. CULVERTS, BRIDGES AND AT-GRADE-CROSSINGS ... CHAPTER VII. CLOSED CONDUIT SYSTEMS, CATCH BASINS ... CHAPTER VIII. RETENTION BASIN DESIGN ... CHAPTER IX. DETENTION BASIN DESIGN ... CHAPTER X. CONSTRUCTED CHANNEL DESIGN CRITERIA",
+      "page_or_section": "PDF pp. 8-21 (printed 211-224), chapter headings"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "402-1.11 DETENTION BASIN: is a storm water facility designed to affect flood hydrograph peak attenuation.",
+      "page_or_section": "PDF p. 3 (printed 206)"
     }
   ],
   "extraction_quality": {

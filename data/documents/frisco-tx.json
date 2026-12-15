@@ -16,12 +16,10 @@
       25,
       100
     ],
-    "water_quality_volume_method": "Section 4 Drainage Design Requirements include stormwater quality treatment (4.18), detention/retention facility design (4.09), and sustainable development provisions. Street and enclosed-system conveyance sized with multi-frequency storms including 100-year street capacity / dry-lane criteria; references NCTCOG construction standards.",
+    "water_quality_volume_method": "Where the Landscape Ordinance requires treatment, the water quality volume is the first 1 inch of rainfall over all impervious area: WQv = 1.0 x Rv x A / 12 with Rv = 0.05 + 0.009I, treated by extended detention, biofiltration or mechanical separators to remove 80% of TSS.",
     "peak_flow_calculation_method": [
-      "Rational Method / Q=CIA for enclosed systems and inlets",
-      "Multi-frequency rainfall (2-, 5-, 25-, 100-year; Hydro-35 / TP-40 era tables referenced)",
-      "Downstream assessment and detention sizing (4.03 / 4.09)",
-      "100-year street capacity / dry-lane criteria"
+      "Rational Method / Q=CIA (drainage areas < 200 acres)",
+      "Unit hydrograph method (HEC-HMS preferred) for drainage areas >= 200 acres"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -59,23 +57,33 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "2-year 5-year 25 year 100- year",
-      "page_or_section": "Section 4.02"
+      "excerpt": "Detention shall be provided for the 2, 5, 25, and 100-year design storms based on the results of a downstream assessment.",
+      "page_or_section": "PDF p. 128 (printed 4-20), Sec. 4.09 A.1; Table 4.3 PDF p. 113 (printed 4-5)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "4.18 Stormwater Quality Treatment",
-      "page_or_section": "Section 4 TOC"
+      "excerpt": "Stormwater quality volume is based on the first one-inch (1\") of rainfall. 2. All impervious areas to be treated unless otherwise approved by the Director of Engineering Services. 3. Extended detention, biofiltration, or mechanical separators shall be used to remove 80% of total suspended solids.",
+      "page_or_section": "PDF p. 140 (printed 4-32)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "I = Percent of impervious cover (expressed as percent value not fraction) Rv = Volumetric runoff coefficient WQv is calculated using the following formula:",
+      "page_or_section": "PDF p. 141 (printed 4-33)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "100-year runoff, Q=CIA (cfs)",
-      "page_or_section": "Section 4 inlet design"
+      "excerpt": "The Rational Method may be used to determine the runoff generated from a property when a contributing drainage area is less than 200 acres. A unit hydrograph method shall be used to determine the runoff generated from a property with a contributing drainage area greater than or equal to 200 acres.",
+      "page_or_section": "PDF p. 110 (printed 4-2)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "United States Army Corps of Engineers HEC-HMS model is the preferred method in developing hydrologic models.",
+      "page_or_section": "PDF p. 113 (printed 4-5)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Stormwater quality volume is based on the first one-inch (1\") of rainfall.",
-      "page_or_section": "Section 4.18.A.1 / Page 4-32"
+      "excerpt": "Stormwater quality volume is based on the first one-inch (1”) of rainfall.",
+      "page_or_section": "PDF p. 140 (printed 4-32)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -89,13 +97,13 @@
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "The maximum ponding depth is twelve inches (12\") above finished grade and contained within the biofiltration system.",
-      "page_or_section": "Section 4.18.C.2.d / Page 4-36"
+      "excerpt": "The maximum ponding depth is twelve inches (12”) above finished grade and contained within the biofiltration system.",
+      "page_or_section": "PDF p. 144 (printed 4-36)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "df = Filter bed depth (ft) 2.5 feet minimum",
-      "page_or_section": "Section 4.18.C.2.j / Page 4-37"
+      "page_or_section": "PDF p. 145 (printed 4-37)"
     },
     {
       "field": "design_parameters.ed_drain_time_hours",

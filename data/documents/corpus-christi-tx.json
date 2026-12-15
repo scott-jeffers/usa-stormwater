@@ -11,14 +11,19 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      5,
+      10,
       25,
+      50,
       100
     ],
     "water_quality_volume_method": "Chapter 9 Water Quality / Water Quality Protection; Chapter 11 general water quality management approach. Detention analysis Chapter 7 including design rainfall events for detention and stormwater retention (7.8).",
     "peak_flow_calculation_method": [
-      "Detention analysis and design rainfall events for detention (Chapter 7)",
-      "Street/roadway level of protection including 25-year and 100-year criteria",
-      "Supports Infrastructure Design Manual (IDM) policies"
+      "Rational Method",
+      "HEC-HMS unit hydrograph method",
+      "Modified Rational Method",
+      "Malcom's Method",
+      "NRCS Method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -65,23 +70,43 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "25-year / 100-year design storm",
-      "page_or_section": "Level of protection"
+      "excerpt": "Rural Roads i. 5-year design storm must be contained in roadside swales ii. 100-year design storm must not indicate ponding above the finished floor elevation of adjacent habitable structures.",
+      "page_or_section": "PDF p. 17, Section 2.7.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Major Highways and Freeways i. 50-year design storm must be contained within the conveyance system, and inlet design shall not indicate ponding across more than one lane",
+      "page_or_section": "PDF p. 17, Section 2.7.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The pond is successfully designed when peak outflow values from the pond are at or below QEX for the 5, 10, and 100-year storm events",
+      "page_or_section": "PDF p. 97, Section 7.3"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Protection",
-      "page_or_section": "Section 9.2"
+      "excerpt": "Chapter 9 WATER QUALITY Additional water quality criteria covered in this Drainage Design Manual (DDM) include Erosion and Sediment Control (Chapter 10) and Best Management Practices Chapter 11.",
+      "page_or_section": "PDF p. 117 (Chapter 9 p. 117); 7.8 Stormwater Retention PDF p. 107"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Design Rainfall Events For Detention",
-      "page_or_section": "Section 7.2"
+      "excerpt": "This section describes the methods to be used in hydrologic analyses of drainage areas up to 200 acres. These analyses may be completed using the Rational Method.",
+      "page_or_section": "PDF p. 29, Section 4.1.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "This section describes methods to be used in hydrologic analyses of drainage areas greater than 200 acres. These analyses shall be completed using the HEC-HMS computer program",
+      "page_or_section": "PDF p. 33, Section 4.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Tier 2 2 < DA ≤ 20 Use the Modified Rational method as long as ponds are not in series Tier 3 20 < DA ≤ 200 Use Malcom's Method OR the NRCS Method or another Unit Hydrograph Method",
+      "page_or_section": "PDF p. 94, Table 7-1"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "the water quality control volume (WQCV) that is recommended for control is the first half inch (0.5 inches) of runoff from the basin tributary to the BMP",
-      "page_or_section": "Chapter 11 – 11.4.3 Water Quality Control Volume; page 178"
+      "excerpt": "the water quality control volume (WQCV) that is recommended for control is the first half inch (0.5 inches) of runoff from the basin tributary to the BMP.",
+      "page_or_section": "PDF p. 178, Section 11.4.3"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -90,8 +115,8 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "A minimum of 3 feet between the bottom of the infiltration trench and the groundwater table is recommended.",
-      "page_or_section": "Chapter 11 – 11.4.4.7 Infiltration Trenches; page 205"
+      "excerpt": "g. A minimum of 3 feet between the bottom of the infiltration trench and the groundwater table is recommended.",
+      "page_or_section": "PDF p. 205"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -101,7 +126,7 @@
     {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "A 40-hour drain time for the WQCV is recommended to remove a significant portion of fine particulates and provide stream bank erosion control.",
-      "page_or_section": "Chapter 11 – 11.4.4.1 Extended Dry Detention Basins; page 179"
+      "page_or_section": "PDF p. 179"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -219,6 +244,23 @@
     },
     "design_storms": [
       {
+        "years": 5,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 25,
         "purposes": [
           "conveyance",
@@ -227,6 +269,14 @@
         ],
         "quote": "25-year design storm HGL shall indicate at least 2 feet of freeboard to bottom chord of bridge ii.",
         "page": 19
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

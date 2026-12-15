@@ -22,12 +22,14 @@
       "Bioretention",
       "Infiltration Basin",
       "Infiltration Trench",
-      "Extended Detention",
       "Sand Filter",
       "Vegetated Swale",
       "Filter Strip",
-      "Oil/Grit Separator",
-      "Retention Basin"
+      "Gravel Wetland",
+      "Porous Pavement",
+      "Tree Filters",
+      "Proprietary STUs",
+      "Underground Infiltration Systems"
     ]
   },
   "evidence": [
@@ -43,18 +45,18 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "foot per second. o Maximum velocity for 10-year design storm: 3 feet per second o If velocities are greater than the maximum ve",
-      "page_or_section": null
+      "excerpt": "An emergency spillway is required to convey the 100-year storm event (assuming the primary outlet is not designed to pass the 100-year storm event).",
+      "page_or_section": "PDF p. 102 (also p. 120); 10-yr outlet/velocity PDF p. 102, 199"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume (WQV): The volume of the first inch of runoff from impervious surfaces (WQV = 1-inch X impervious area)",
-      "page_or_section": null
+      "excerpt": "Water Quality Volume (WQV): The volume of the first inch of runoff from impervious surface (WQV= 1-inch x impervious area).",
+      "page_or_section": "PDF p. 93"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Maximum allowable temporary ponding time is 48 hours.",
-      "page_or_section": "Section 2.3.5 – Bioretention Swale, page 131"
+      "page_or_section": "PDF p. 142 (printed B-46)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
@@ -63,8 +65,8 @@
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Engineered soil media shall be 2-4 feet deep planting soil",
-      "page_or_section": "Section 2.3.5 – Bioretention Basin, page 99"
+      "excerpt": "Engineered soil media shall be 2-4 feet deep planting soil with a mulch surface layer (when not planted with grasses), and the system shall allow 6-12 inches of ponding.",
+      "page_or_section": "PDF p. 134 (printed B-38)"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
@@ -73,8 +75,8 @@
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "the system shall allow 6-12 inches of ponding.",
-      "page_or_section": "Section 2.3.5 – Bioretention Basin, page 99"
+      "excerpt": "Engineered soil media shall be 2-4 feet deep planting soil with a mulch surface layer (when not planted with grasses), and the system shall allow 6-12 inches of ponding.",
+      "page_or_section": "PDF p. 134 (printed B-38)"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
@@ -88,8 +90,8 @@
     },
     {
       "field": "design_parameters.permeable_pavement_storage_depth_inches",
-      "excerpt": "Reservoir Course o Thickness: 4 inches; Increase thickness of reservoir course as needed",
-      "page_or_section": "Section 2.3.4 – Porous Pavement with Storage, page 89"
+      "excerpt": "Reservoir Course o Thickness: 4 inches; Increase thickness of reservoir course as needed to meet the design criteria in accordance with Appendix F.4, Section 2.1.A.4 of the RISDISM.",
+      "page_or_section": "PDF p. 175 (printed B-79), Appendix B Porous Pavement"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -103,8 +105,8 @@
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "Bottom width no greater than 8 feet, but no less than 2 feet.",
-      "page_or_section": "Section 2.3.5 – Bioretention Swale, page 131"
+      "excerpt": "Bottom Width o Minimum: 2 feet o Maximum: 8 feet",
+      "page_or_section": "PDF p. 144 (printed B-48); also PDF p. 142 (printed B-46): 'Bottom width no greater than 8 feet, but no less than 2 feet.'"
     },
     {
       "field": "design_parameters.swale_bottom_width_inches",
@@ -113,8 +115,8 @@
     },
     {
       "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "Bioretention swales shall have a maximum longitudinal slope of 2% without check dams",
-      "page_or_section": "Section 2.3.5 – Bioretention Swale, page 133"
+      "excerpt": "Bioretention swales shall have a maximum longitudinal slope of 2% without check dams provided flow velocities are non-erosive",
+      "page_or_section": "PDF p. 144 (printed B-48), Appendix B-3 Bioretention Swale, Bottom Slope"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -128,8 +130,18 @@
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Basin Bioretention Swale Gravel Wetland (WVTS) Sand Filter Infiltration Basin Infiltration Trench 2.1.4 Pretreatment Vegetated Filter Strip Vegetated filter Strips are uniformly graded, vegetated slopes that treat sheet flow from adjacent areas by reducing runoff velocity and utilizing vegetation to filter coarse sediments and debris.",
-      "page_or_section": "PDF p. 38 · found by QA search"
+      "excerpt": "Teir 3 STUs include: • Gravel Wetland (WVTS) • Bioretention Basin • Bioretention Swale • Bioretention Parking Lane Planter • Bioretention Curb Extension • Porous Pavement • Porous Pavement with Storage • Tree Filter • Tree Filter with Storage • Proprietary STUs",
+      "page_or_section": "PDF p. 64 (printed 3-28), 3.7"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Infiltration swales and basins: Vegetated, open depressions designed to impound volumes of water and allow gradual exfiltration. • Infiltration trenches: Shallow, rock-filled excavations that store runoff in stone voids until they infiltrate through the bottom and sides.",
+      "page_or_section": "PDF p. 59 (printed 3-23), 3.6"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "3.6.6 Underground Infiltration Systems An underground infiltration system consists of open bottomed storage chambers in a crushed stone reservoir.",
+      "page_or_section": "PDF p. 63 (printed 3-27), 3.6.6"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

@@ -3,8 +3,8 @@
     "jurisdiction_name": "West Virginia",
     "jurisdiction_level": "state",
     "state_code": "WV",
-    "document_title": "WVDOH Drainage Manual 3rd Ed.",
-    "version_or_edition": null,
+    "document_title": "WVDOH Drainage Manual, 3rd Edition (2007) with Addendum 1 and 2",
+    "version_or_edition": "3rd Edition (2007) with Addendum 1 and 2",
     "adoption_or_effective_date": null,
     "last_revised_date": null,
     "relationship_to_state_manual": "independent",
@@ -22,12 +22,14 @@
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
+      "Stream gage data analysis (USGS Bulletin 17B)",
       "Rational Method",
       "NRCS / SCS Curve Number (TR-55)",
+      "Regional regression equations",
+      "Modified Rational Method",
+      "SCS (NRCS) Unit Hydrograph Method",
       "TR-20",
-      "HEC-HMS",
-      "HEC-RAS",
-      "Modified Rational Method"
+      "HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [
       "HydroCAD",
@@ -45,18 +47,28 @@
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "WVDOH Drainage Manual 3rd Ed.",
-      "page_or_section": "Title / header"
+      "excerpt": "All Holders ofWest Virginia Division ofHighway's Drainage Manual, 3rd Edition",
+      "page_or_section": "PDF p. 3"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "nage structures shall be designed for a 10-year flood (exceedence probability of 10 percent). PAGE 2-2 ADDENDUM 1 2/2012 CHA",
-      "page_or_section": null
+      "excerpt": "Drainage Inlet Design (Pavement Runoff) 10-year (10%) Pipe Outlet System 10-year (10%) ... Channels, Culverts and Bridges Divided Highways Principal Arterial Highway with high ADT* 50-year (2%) Highways Over 400 ADT* 25-year (4%) Highways Under 400 ADT* 10-year (10%) ... The check storm shall be one that represents the 100-year storm or the overtopping of the roadway, whichever is less.",
+      "page_or_section": "PDF p. 62 (printed 4-13), Sections 4.3.1-4.3.2; HEC-RAS profiles 2/10/25/50/100/500-yr PDF p. 39 (3-8); 2-100-yr backwater range PDF p. 490"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "ment through clearly stated reasons and rationale for specific design decisions. 3.4 RESPONSIBILITY The designer is responsible",
-      "page_or_section": null
+      "excerpt": "Analysis of Stream Gage Data - If systematic stream gage data of sufficient length are available, they can be used to develop peak discharge estimates using statistical analysis such as the USGS’ Bulletin 17B procedures. ... has a widely used simplified graphical peak discharge method known as TR-55.",
+      "page_or_section": "PDF p. 59 (printed 4-10); PDF p. 60 (printed 4-11)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Rational Method - This is the oldest and most widely used method of calculating peak runoff rates for urban and rural watersheds that are less than 200 acres. ... Regional Regression Equations - Regional regression equations are easy to use and a commonly accepted method for estimating peak flows at ungaged sites or gaged sites with insufficient data.",
+      "page_or_section": "PDF p. 60 (printed 4-11)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Other hydrograph methods include the Modified Rational Method and the Unit Hydrograph Method developed by the SCS (NRCS). ... Computer programs, such as the U.S. Department of Agriculture’s TR-20 and the U.S. Army Corps of Engineers’ HEC-HMS, can be used to determine runoff rates from complex watersheds.",
+      "page_or_section": "PDF p. 60 (printed 4-11)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -82,6 +94,11 @@
       "field": "design_parameters.enrich_notes",
       "excerpt": "9 Stormwater Management ... HEC-22, Urban Drainage Design Manual, 2009",
       "page_or_section": "Chapter 1, Table 1-3 List of Recommended Publications"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Table 1-1 List of Acceptable Computer Programs Program Name Supplier HEC-RAS, HEC-HMS US Army Corps of Engineers Hydrologic Engineering Center TR-20, WinTR-55 Natural Resources Conservation Service HY-8, Visual Urban (HY-22), Hydraulic Toolbox, WMS, HMS Federal Highway Administration ... HydroCAD Applied Microcomputer Systems",
+      "page_or_section": "PDF p. 15 (printed 1-2, Addendum 2 6/2015)"
     }
   ],
   "extraction_quality": {
@@ -94,9 +111,9 @@
     ]
   },
   "source": {
-    "document_url": "https://transportation.wv.gov/highways/engineering/Manuals/Drainage/WVDOH%202007%20Drainage%20Manual%20with%20Addendum%201%20and%202.pdf",
-    "landing_page_url": "https://transportation.wv.gov/highways/engineering/Pages/Manuals.aspx",
-    "retrieved_at": "2026-08-11T17:59:28.857Z",
+    "document_url": "https://webapps.transportation.wv.gov/TWS/WVDOTDocumentStorageMigration/PDF/Transportation/highways/engineering/Manuals/Drainage/WVDOH%202007%20Drainage%20Manual%20with%20Addendum%201%20and%202.pdf",
+    "landing_page_url": "https://webapps.transportation.wv.gov/TWS/WVDOTDocumentStorageMigration/PDF/Transportation/highways/engineering/Manuals/Drainage/WVDOH%202007%20Drainage%20Manual%20with%20Addendum%201%20and%202.pdf",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "wv-wvdoh-drainage.pdf"
   },
   "design_parameters": {

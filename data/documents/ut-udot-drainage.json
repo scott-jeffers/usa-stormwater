@@ -20,7 +20,9 @@
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
       "Rational Method",
-      "NRCS / SCS Curve Number (TR-55)"
+      "NRCS / SCS Curve Number (TR-55)",
+      "USGS Bulletin 17C statistical analysis (gaged streams)",
+      "USGS regression equations (StreamStats)"
     ],
     "required_hydrologic_hydraulic_software": [
       "HY-8"
@@ -32,13 +34,23 @@
   "evidence": [
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "he Department’s drainage system for the 10 year storm event must not exceed 0.2 cu ft/sec/acre of developed area. Size the stor",
-      "page_or_section": null
+      "excerpt": "Interstate, Freeway, Expressway 10 year 50 year 50 year 100 year Major sag locations, including all downstream drainage features Arterial, Collector 10 year 50 year 25 year 50 year ... Figure 5.1 — DESIGN FREQUENCY (YEAR) REQUIREMENTS",
+      "page_or_section": "PDF p. 32 (printed 5-2), Figure 5.1; PDF p. 14 (printed 2-4) 10-yr discharge / 100-yr storage"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "........................... 4-2 4.2.3.3 Rational Method ........................................................................",
-      "page_or_section": null
+      "excerpt": "4.2.3.1 Statistical Methods (Bulletin 17C) • Use the USGS Bulletin 17C method for estimating peak flows on streams at or near streamflow gaging stations.",
+      "page_or_section": "PDF p. 26 (printed 4-2)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "4.2.3.2 Regression Equations • Use the USGS StreamStats application for estimating peak flows for streams in ungaged watersheds. ... 4.2.3.3 Rational Method • Use the rational method for peak flow estimates from drainage areas less than 200 acres",
+      "page_or_section": "PDF p. 26 (printed 4-2)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "4.2.3.4 NRCS Curve Number Method • Use the NRCS curve number method for peak flow estimates from ungaged watersheds where hydrographs are required.",
+      "page_or_section": "PDF p. 26 (printed 4-2)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
@@ -48,12 +60,12 @@
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Ensure that the 100 year, 24 hour storm event can be drained from the detention basin within 72 hours, excluding stormwater ponded at a micro pool.",
-      "page_or_section": "Chapter 8, Section 8.2.3.1 Outlet Structure"
+      "page_or_section": "PDF p. 52 (printed 8-2)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Provide at least 4 ft from the bottom of basins to the seasonal high groundwater elevation.",
-      "page_or_section": "Chapter 8, Section 8.2.2.1 Grading"
+      "excerpt": "8.2.2.1 Grading â€¢ Provide at least 4 ft from the bottom of basins to the seasonal high groundwater elevation.",
+      "page_or_section": "PDF p. 52 (printed 8-2)"
     },
     {
       "field": "design_parameters.practice_mentions.infiltration_basin",
@@ -72,8 +84,8 @@
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Use HY-8 for calculations.",
-      "page_or_section": "PDF p. 48 · found by QA search"
+      "excerpt": "Use the FHWA culvert design computer program HY-8 for designing culverts with the following exceptions: Use a 1D or 2D model for culverts located within a FEMA SFHA",
+      "page_or_section": "PDF p. 47 (Sec. 7.2.9); PDF p. 48 ('Use HY-8 for calculations.')"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",

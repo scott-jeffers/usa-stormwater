@@ -11,13 +11,16 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
+      25,
       100
     ],
     "water_quality_volume_method": "Section 5.0 Maintenance, Permitting, and Stormwater Quality; Stormwater Quality Plan requirements. Detention storage calculation in Section 3.9.",
     "peak_flow_calculation_method": [
       "Rational Method runoff calculation (Form C)",
-      "Detention storage calculation (Section 3.9.1)",
-      "100-year fully developed floodplain context for floodplain definition"
+      "Modified Rational Method (detention storage calculation, Section 3.9.1)",
+      "SCS Unit Hydrograph Method",
+      "HEC-HMS"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -43,18 +46,23 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "fully developed 100-year water surface elevation",
-      "page_or_section": "Definitions"
+      "excerpt": "The downstream assessment will be performed for the 1-, 25-, and 100-year storm events. Designing for the 1-year event is required to promote water quality benefits and prevent erosion.",
+      "page_or_section": "PDF p. 34"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The 100-year storm is the flood protection standard for stormwater facilities in the City of Plano.",
+      "page_or_section": "PDF p. 34"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Stormwater Quality Plan",
-      "page_or_section": "Section 5.1"
+      "excerpt": "5.0 MAINTENANCE, PERMITTING, AND STORMWATER QUALITY ... 5.1 Stormwater Quality Plan",
+      "page_or_section": "PDF p. 4 (TOC); PDF p. 77"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Stormwater Storage and Detention",
-      "page_or_section": "Section 3.9"
+      "excerpt": "3.9 STORMWATER STORAGE AND DETENTION Proposed stormwater discharge from a site shall not exceed the calculated discharges from existing conditions for the 1-, 25-, and 100-year design storm.",
+      "page_or_section": "PDF p. 63 (printed 3-25)"
     },
     {
       "field": "design_parameters.practice_mentions.extended_detention",
@@ -73,8 +81,13 @@
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The following methods have been selected to support hydrologic site analysis for the design methods and procedures included in this manual: • Rational and Modified Rational Method • Soil Conservation Service (SCS) Unit Hydrograph Method • HEC-HMS Computer Analysis",
+      "page_or_section": "PDF p. 29"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
       "excerpt": "3.9.1 Detention Storage Calculation The Modified Rational Method is allowed for planning and conceptual design for watersheds of 200 acres and less.",
-      "page_or_section": "PDF p. 63 · found by QA search"
+      "page_or_section": "PDF p. 63 (printed 3-25)"
     }
   ],
   "extraction_quality": {
@@ -140,6 +153,23 @@
     ],
     "value_qualifiers": {},
     "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "water_quality",
+          "channel_protection"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": null,
+        "page": null
+      },
       {
         "years": 100,
         "purposes": [

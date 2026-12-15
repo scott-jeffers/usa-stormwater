@@ -12,21 +12,22 @@
   "design_criteria": {
     "design_storm_return_periods_years": [
       10,
+      25,
       100
     ],
     "water_quality_volume_method": "New development: Water Quality Volume — all runoff from impervious areas must pass through a stormwater control sized for the 90th percentile storm of 1.2 inches. Runoff Reduction — green infrastructure shall retain on-site a portion of runoff from impervious areas. Streambank protection: 24-hour detention of runoff volume for the 10-year 6-hour storm. Redevelopment criteria in Section 1.8 (20% reduction / treatment of baseline impervious).",
     "peak_flow_calculation_method": [
-      "Post-construction water quantity and quality criteria (Table 1-2)",
-      "Detention for 10-year and 100-year development levels as specified",
-      "100-year floodplain construction criteria"
+      "Rational Method (drainage areas ≤ 100 acres)",
+      "Hydrologic modeling (EPA SWMM, HEC-HMS, Hydraflow, CivilStorm, StormCAD, PondPack, HydroCAD)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
       "Green infrastructure practices",
+      "Manufactured treatment devices",
+      "Detention basins",
       "Extended detention basins",
       "Underground detention",
-      "Post-construction BMPs (Chapter 10)",
-      "Sediment ponds"
+      "Post-construction BMPs (Chapter 10)"
     ]
   },
   "evidence": [
@@ -52,23 +53,28 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "10-year, 100-year",
-      "page_or_section": "Quantity criteria"
+      "excerpt": "Peak flow shall be reduced to pre- development levels for the 10-year, 100-year, 1995, and 2006 storms.",
+      "page_or_section": "PDF p. 7 (printed 1-2), Table 1-2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The design storms shall be the flood control storms listed in Table 5-1 and the 25-year 24-hour storm.",
+      "page_or_section": "PDF p. 18 (printed 1-13), Section 1.6.2"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "stormwater control sized for the 90th percentile storm of 1.2 inches",
-      "page_or_section": "Section 1.7.3"
+      "excerpt": "Water Quality Volume – All runoff from impervious areas shall pass through a stormwater control sized for the 90th percentile storm of 1.2 inches. Runoff Reduction – Green infrastructure controls shall be designed to retain on-site the runoff volume equal to 0.8 inches multiplied by the impervious area.",
+      "page_or_section": "PDF p. 7 (printed 1-2), Table 1-2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "24-hour detention of the runoff volume for the 10-year 6-hour storm",
-      "page_or_section": "Section 1.7"
+      "excerpt": "5.2.1 Hydrologic Modeling The following hydrologic models are acceptable: • EPA Stormwater Management Model • HEC-HMS • Hydraflow (AutoCAD Civil 3D) • CivilStorm (Bentley) • StormCAD (Bentley) • PondPack (Bentley) • HydroCad 5.2.2 Rational Method The Rational Method may be used to compute peak flows for drainage areas less than or equal to 100 acres",
+      "page_or_section": "PDF p. 64 (printed 5-2), Section 5.2"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
       "excerpt": "The 90th percentile storm in Fayette County is 1.2 inches. The WQV is determined by multiplying 1.2 inches times the impervious area.",
-      "page_or_section": "10.2.2 / page 138"
+      "page_or_section": "PDF p. 138"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
@@ -77,23 +83,23 @@
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Drain Time: Maximum drain time (i.e., ponding) is 24 hours.",
-      "page_or_section": "10.3.2 Bioretention / page 140"
+      "excerpt": "Drain Time: Maximum drain time (i.e., ponding) is 24 hours. Total drawdown through the soil media is 3 days maximum.",
+      "page_or_section": "PDF p. 140"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "Provide a planting soil bed with a minimum width of 4 feet and a minimum depth of 4 feet (including a 12-inch sand bed).",
-      "page_or_section": "10.3.2 Design Criteria / page 141"
+      "page_or_section": "PDF p. 141"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
       "excerpt": "Grade the top of the planting soil bed to provide a shallow ponding area with a maximum depth of 6 inches.",
-      "page_or_section": "10.3.2 Design Criteria / page 141"
+      "page_or_section": "PDF p. 141"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "An underdrain shall be provided if the underlying soils have an infiltration rate of less than 0.5 inches per hour.",
-      "page_or_section": "10.3.2 / page 140"
+      "excerpt": "Soil Type: An underdrain shall be provided if the underlying soils have an infiltration rate of less than 0.5 inches per hour.",
+      "page_or_section": "PDF p. 140"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
@@ -102,8 +108,8 @@
     },
     {
       "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Design the extended detention outlet so that the \"design\" WQV requires a maximum of 24 hours to discharge.",
-      "page_or_section": "10.6.2 Design Criteria / page 166"
+      "excerpt": "Design the extended detention outlet so that the “design” WQV requires a maximum of 24 hours to discharge.",
+      "page_or_section": "PDF p. 166"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
@@ -113,12 +119,22 @@
     {
       "field": "design_parameters.wetland_detention_hours",
       "excerpt": "Design the extended detention outlet so that a maximum of 24 hours would be required to release the design WQV.",
-      "page_or_section": "10.9.2 Design Criteria / page 173"
+      "page_or_section": "PDF p. 173 (printed 10-37), Section 10.9.2 Constructed Wetlands Design Criteria"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "Revised design standards for permeable pavement, manufactured treatment devices, extended detention basins, and underground detention in Chapter 10 – Post- Construction Stormwater Controls",
-      "page_or_section": "PDF p. 8 · found by QA search"
+      "page_or_section": "PDF p. 8"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "10.3 Green Infrastructure ... 10.4 Manufactured Treatment Devices",
+      "page_or_section": "PDF p. 135 (printed 10-i), Chapter 10 contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "10.5 Detention Basins A detention basin is a traditional stormwater quantity control device",
+      "page_or_section": "PDF p. 161 (printed 10-25)"
     },
     {
       "field": "design_parameters.wqv_basis",
@@ -256,6 +272,14 @@
         ],
         "quote": "The pipe slope drain shall be designed to handle the peak runoff for the 10-year, 24-hour storm.",
         "page": 218
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "flood"
+        ],
+        "quote": null,
+        "page": null
       },
       {
         "years": 100,

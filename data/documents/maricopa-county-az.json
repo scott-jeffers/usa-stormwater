@@ -11,14 +11,15 @@
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      10,
+      25,
+      50,
       100
     ],
     "water_quality_volume_method": "Policy 3.6.6 First Flush: retain or treat the first 0.5 inches of direct runoff. Standard 6.10.2 Minimum Design Storm: new developments shall retain stormwater runoff from a 100-year, 2-hour duration storm (retention volume uses P = 100-year, 2-hour rainfall depth). Use with Drainage Design Manual for Maricopa County (Hydrology/Hydraulics/Erosion Control).",
     "peak_flow_calculation_method": [
-      "100-year floodplain / base flood elevation definition",
-      "Design storm duration criteria (Table 6.2; 6- and 24-hour storms)",
-      "Retention basin percolation design factors (Tables 6.14–6.16)",
-      "Detention basin alternative standards (Standard 6.10.4)"
+      "Rational Method (0-160 acres)",
+      "Unit Hydrograph Method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
@@ -64,23 +65,38 @@
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100-year, 2-hour duration storm",
-      "page_or_section": "Standard 6.10.2"
+      "excerpt": "Standard 6.10.2 Minimum Design Storm. All new developments, regardless of lot size, shall make provisions to retain the stormwater runoff from a 100-year, 2-hour duration storm falling within its boundaries.",
+      "page_or_section": "PDF p. 116"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Arterial/All-Weather Access streets. 50-year frequency dmax vehicular travel lane = 6-inches Collector Streets 25-year frequency dmax vehicular travel lane = 6-inches Local Streets",
+      "page_or_section": "PDF p. 92 (Table 6.7)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Arterial/Major Collector/All-Weather Access Streets 10-year: One 12-foot dry driving lane maintained in each direction",
+      "page_or_section": "PDF p. 91 (Table 6.7)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "shall make provisions to retain the stormwater runoff from a 100-year, 2-hour duration storm",
-      "page_or_section": "Standard 6.10.2"
+      "excerpt": "Drainage Area: 0 to 160 acres (Rational Method or Unit Hydrograph Method) If only design peak charges are needed, then the Rational Method is acceptable.",
+      "page_or_section": "PDF p. 81 (Table 6.2)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Drainage area: 160 acres to 20 square miles (Unit Hydrograph Method)",
+      "page_or_section": "PDF p. 81 (Table 6.2)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The first flush is defined as the first one-half (1/2) inch of direct runoff from the contributing drainage basin.",
-      "page_or_section": "Glossary, page 151"
+      "excerpt": "This minimum standard is “First Flush”, and consists of retaining or treating the first 0.5 inches of direct runoff from a storm event.",
+      "page_or_section": "PDF p. 37, Policy 3.6.6 (glossary definition PDF p. 151: 'The first flush is defined as the first one-half (1/2) inch of direct runoff from the contributing drainage basin.')"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
       "excerpt": "Analysis confirming basin draining within 36 hours of the end of the design precipitation event is required.",
-      "page_or_section": "6.14.3 Additional Report Requirements, page 131"
+      "page_or_section": "PDF p. 131"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
@@ -177,10 +193,35 @@
     },
     "design_storms": [
       {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
         "years": 100,
         "purposes": [
           "flood",
-          "conveyance"
+          "conveyance",
+          "peak_control"
         ],
         "quote": "The 100-year floodplain limits shall be delineated and shown on the subdivision Final Plat or Map of Dedication.",
         "page": 106
