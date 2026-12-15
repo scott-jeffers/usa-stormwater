@@ -2,6 +2,17 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.47 — 2026-12-15: Coverage gaps, batch B (missing manuals added)
+
+42 manuals that were missing from the Atlas are added from their official PDFs. Every value has a verbatim quote and PDF page, was checked against the page text, and was re-read against the PDF before it went in (229 values, all marked for review in `data/qa/value-review.json`; every record has `needs_human_review`).
+
+- **16 new records:** Orange County (Santa Ana Region) TGD, County of San Diego BMP Design Manual, Escondido, Contra Costa C.3 Guidebook, Sacramento Region Stormwater Quality Design Manual, Modesto, Pueblo, Abilene, Oklahoma City, Little Rock, Multnomah County, Utah DEQ LID guide, and the CDOT, MoDOT (EPG Category 748), NDOT and VTrans drainage/hydraulics manuals.
+- **26 places get their own manual** in place of a stand-in or another body's manual: Indianapolis, Tempe, Glendale AZ, Pierce County, Snohomish County, Greenville County, Richland County, Juneau, Fayetteville, Dallas, Colorado Springs, Davenport, Gwinnett County, Birmingham, Missoula, Chula Vista, Lafayette LA, Olympia, Las Cruces, Greenville SC, Grand Prairie, Tampa, Cambridge, Helena, Sioux Falls and Huntsville.
+- **Issuer records:** the iSWM record moves from `dallas-tx` to `nctcog-iswm-tx` and the Alabama LID Handbook from `huntsville-al` to `al-adem-lid-handbook`, keeping all values; places that adopt them follow.
+- **8 places linked:** Irvine, Santa Ana, Fullerton, Garden Grove, Huntington Beach and Orange (North Orange County TGD), and Concord and Contra Costa County (C.3 Guidebook), each with the adopting text.
+- Aliases that counted Irvine, Santa Ana and Multnomah County as covered by other records are removed.
+- Not added (blocked to scripts, scanned without text, or no manual found): Salt Lake County, Fort Collins, Central Oregon Stormwater Manual, Laredo, Gilbert, Gainesville, Oceanside, ARDOT, Cincinnati, Casper, Greensboro, Stamford, Waco, College Station and Port St. Lucie. Those places keep their current entries.
+
 ## 2026.12.46 — 2026-12-15: Coverage gaps, batch A (places linked to manuals already in the Atlas)
 
 This version closes the coverage gaps that need no new manual (completeness lists in `data/qa/review-2026-12/second-pass/completeness.json` on the `full-review-2026-12` branch). Each new place was checked on its own code or website for a sentence adopting the manual; where that sentence could not be read, the place is shown with the manual as a stand-in, which does not count as covered.

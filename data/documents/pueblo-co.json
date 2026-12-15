@@ -1,0 +1,275 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "City of Pueblo",
+    "jurisdiction_level": "municipality",
+    "state_code": "CO",
+    "document_title": "City of Pueblo Drainage Criteria Manual",
+    "version_or_edition": "April 2023 (supersedes Storm Drainage Criteria and Policies, June 9, 1997)",
+    "adoption_or_effective_date": "2023-04",
+    "last_revised_date": "2023-04",
+    "relationship_to_state_manual": "independent"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      2,
+      5,
+      10,
+      50,
+      100,
+      500
+    ],
+    "water_quality_volume_method": "Sites disturbing 1 acre or more inside the MS4 boundary must meet one of the MS4 permit base design standards (WQCV standard, TSS pollutant removal standard, or runoff reduction standard). WQCV (80th percentile runoff event) is computed and SCMs designed per MHFD Urban Storm Drainage Criteria Manual Volume 3 using the Four-Step Process; runoff reduction by disconnection is required to the maximum extent practicable. Detention must be Full Spectrum Detention (WQCV nested in EURV and 100-year volume).",
+    "peak_flow_calculation_method": [
+      "Rational Method (catchments under 90 acres)",
+      "Colorado Urban Hydrograph Procedure (CUHP)",
+      "CUHP with EPA SWMM routing",
+      "Published City hydrologic studies / master drainage plans"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "Pueblo-Rational spreadsheet",
+      "CUHP",
+      "EPA SWMM",
+      "HEC-RAS"
+    ],
+    "approved_bmp_categories": [
+      "Grass buffers",
+      "Grass swales",
+      "Unconnected impervious area / receiving pervious areas",
+      "Bioretention",
+      "Sand filter",
+      "Extended detention basin",
+      "Retention (wet) pond",
+      "Constructed wetland basin",
+      "Permeable pavement systems",
+      "Full Spectrum Detention basins",
+      "Parking lot detention"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "City of Pueblo Drainage Criteria Manual April 2023",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "City of Pueblo Drainage Criteria Manual April 2023",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "The City of Pueblo Stormwater Utility has amended the Storm Drainage Criteria and Policies dated June 9, 1997 and is superseding the manual with City of Pueblo Drainage Criteria Manual dated April, 2023.",
+      "page_or_section": "PDF p. 10 (printed 1-1), Section 1.1"
+    },
+    {
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "This amendment has been adopted by the City Council of the City of Pueblo by resolution in accordance with municipal code 16- 12-3 (18).",
+      "page_or_section": "PDF p. 10 (printed 1-1), Section 1.1"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Policies and technical criteria not specifically addressed in this Manual must follow the provisions of the MHFD Manual, which is incorporated in this Manual by reference.",
+      "page_or_section": "PDF p. 16 (printed 1-7), Section 1.9"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Two design storms must be considered for sizing storm drain systems: 1) the minor (5- year) storm, and 2) the major (100-year) storm.",
+      "page_or_section": "PDF p. 80 (printed 9-1), Section 9.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Culverts installed beneath local and collector streets shall be designed for runoff from the 10-year design storm.",
+      "page_or_section": "PDF p. 101 (printed 12-2), Section 12.3"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The analysis must be based on HEC-RAS for a suitable range of design events including the 2-year, 10-year and 100-year events, at a minimum. For major drainageways, the 50- and 500- year events must also be evaluated.",
+      "page_or_section": "PDF p. 94 (printed 10-5), Section 10.6"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Detention basins should be sized to accommodate the 100-year storage volume and provide a release rate that does not exceed the 100-year historic flow.",
+      "page_or_section": "PDF p. 114 (printed 13-7), Section 13.8.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Water Quality Capture Volume (WQCV) Standard: Requires treatment or infiltration of the WQCV.",
+      "page_or_section": "PDF p. 124 (printed 14-1), Section 14.2.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The City incorporates Volume 3 of the MHFD Manual as the basis for its stormwater quality design criteria.",
+      "page_or_section": "PDF p. 124 (printed 14-1), Section 14.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The EURV includes the water quality capture volume (WQCV), which corresponds to the 80th percentile storm runoff event.",
+      "page_or_section": "PDF p. 108 (printed 13-1), Section 13.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Several methods for calculating runoff are acceptable for use in the City. These are: • Rational Method • Colorado Urban Hydrograph Procedure (CUHP) • CUHP used in combination with the Storm Water Management Model (SWMM)",
+      "page_or_section": "PDF p. 60 (printed 6-1), Section 6.2"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Use of the Pueblo-Rational spreadsheet is required by the City when the Rational Method is used to calculate runoff.",
+      "page_or_section": "PDF p. 61 (printed 6-2), Section 6.2.1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "CUHP Appropriate for use in basins greater than 20 acres in size; required for areas greater than 90 acres in size. Use in combination with SWMM when routing of hydrographs is required.",
+      "page_or_section": "PDF p. 61 (printed 6-2), Table 6-1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The analysis must be based on HEC-RAS for a suitable range of design events including the 2-year, 10-year and 100-year events, at a minimum.",
+      "page_or_section": "PDF p. 94 (printed 10-5), Section 10.6"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Step 2. Calculate the WQCV for the Measure to be Integrated with FSD: • Bioretention • Sand Filter • Extended Detention Basin • Retention (Wet) Pond • Constructed Wetland Basin Step 1. Select & Design Runoff Reduction Measures: (Required on all projects) • Grass Buffers/Swales • Unconnected Impervious Area",
+      "page_or_section": "PDF p. 109 (printed 13-2), Figure 13-1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Soils with good permeability, typically associated with HSGs A and B, provide opportunities for infiltration of runoff and are well-suited to infiltration-based SCMs such as bioretention, permeable pavement systems, sand filters, grass swales, and grass buffers, often without the need for an underdrain system.",
+      "page_or_section": "PDF p. 129 (printed 14-6), Section 14.4.3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Design of SCMs in the City must follow the procedures in Volume 3 of the MHFD Manual. All the types of SCMs included in Volume 3 are applicable in the City.",
+      "page_or_section": "PDF p. 129 (printed 14-6), Section 14.4.2"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Check that WQCV drains in appropriate draw down time for the type of practice (12 – 40 hours, depending on BMP)",
+      "page_or_section": "PDF p. 109 (printed 13-2), Figure 13-1 Step 3"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "Check that the EURV drains in less than or equal to 72 hours",
+      "page_or_section": "PDF p. 109 (printed 13-2), Figure 13-1 Step 3"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "It is based on detaining the excess urban runoff volume (EURV) and releasing it over approximately 72 hours.",
+      "page_or_section": "PDF p. 108 (printed 13-1), Section 13.1 Full Spectrum Detention"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "City of Pueblo Drainage Criteria Manual, April 2023, adopted by City Council resolution; single file, 179 PDF pages (PDF p. 1-179), downloaded from pueblo.us DocumentCenter/View/34041. The manual incorporates the MHFD (UDFCD 2016) Urban Storm Drainage Criteria Manual Volumes 1-3 by reference, and practice-level SCM design values live in MHFD Volume 3 rather than in this document, so most design_parameters are null. Added in the December 2026 gap fill.",
+    "fields_not_found": []
+  },
+  "source": {
+    "document_url": "https://www.pueblo.us/DocumentCenter/View/34041/April-2023-City-of-Pueblo-Drainage-Criteria-Manual",
+    "landing_page_url": "https://www.pueblo.us/",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
+    "original_filename": "pueblo-co.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": 40,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": 72,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "value_qualifiers": {
+      "ed_drain_time_hours": "max",
+      "max_drawdown_hours": "max"
+    },
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "The analysis must be based on HEC-RAS for a suitable range of design events including the 2-year, 10-year and 100-year events, at a minimum.",
+        "page": 94
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Two design storms must be considered for sizing storm drain systems: 1) the minor (5- year) storm, and 2) the major (100-year) storm.",
+        "page": 80
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Culverts installed beneath local and collector streets shall be designed for runoff from the 10-year design storm.",
+        "page": 101
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "For major drainageways, the 50- and 500- year events must also be evaluated.",
+        "page": 94
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "conveyance",
+          "flood"
+        ],
+        "quote": "Detention basins should be sized to accommodate the 100-year storage volume and provide a release rate that does not exceed the 100-year historic flow.",
+        "page": 114
+      },
+      {
+        "years": 500,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "For major drainageways, the 50- and 500- year events must also be evaluated.",
+        "page": 94
+      }
+    ],
+    "practice_mentions": [
+      "bioretention",
+      "sand_filter",
+      "extended_detention",
+      "wet_pond",
+      "constructed_wetland",
+      "swale",
+      "permeable_pavement"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gapfill-mb-4",
+    "enrich_notes": "Pueblo incorporates the MHFD (UDFCD 2016) Urban Storm Drainage Criteria Manual Vols. 1-3 by reference; SCM design follows MHFD Volume 3, so practice-level numbers (media depths, ponding, slopes) are in the MHFD manual, not this one. WQCV = 80th percentile runoff event (no inch depth stated here). WQCV drawdown 12-40 h depending on BMP; EURV (Full Spectrum Detention) drains in <= 72 h; Colorado law: 97% of 5-yr in 72 h, 99% of 100-yr in 120 h. Underground WQ/detention prohibited unless by variance. Parking lot detention max 12 in for 100-yr.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ]
+  }
+}

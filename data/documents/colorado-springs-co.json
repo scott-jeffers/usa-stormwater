@@ -3,66 +3,124 @@
     "jurisdiction_name": "City of Colorado Springs",
     "jurisdiction_level": "municipality",
     "state_code": "CO",
-    "document_title": "Urban Storm Drainage Criteria Manual Volume 3 (MHFD/UDFCD) — regional Front Range reference",
-    "version_or_edition": "November 2015 (Vol.3 Ch.1)",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Colorado Springs Drainage Criteria Manual, Volume 1 and Volume 2 (Stormwater Quality Policies, Procedures and Best Management Practices)",
+    "version_or_edition": "Volume 1: May 2014, revised January 2021 (Table 8-2 updated August 2025); Volume 2: May 2014, revised December 2020",
+    "adoption_or_effective_date": "2014-05",
+    "last_revised_date": "2021-01",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2
+      5,
+      100
     ],
-    "water_quality_volume_method": "Water Quality Capture Volume (WQCV) based on runoff from 0.6 inches of precipitation within the MHFD/UDFCD boundary (≈80th percentile storm); remaining runoff after volume reduction treated through capture and slow release of the WQCV. City drainage portals often HTML/403 — Front Range MS4s commonly apply USDCM Volume 3.",
-    "peak_flow_calculation_method": [],
-    "required_hydrologic_hydraulic_software": [],
+    "water_quality_volume_method": "Water Quality Capture Volume (WQCV) per Volume 2 Chapter 3 (MHFD method): WQCV in watershed inches from the imperviousness equation with a drain-time coefficient (40 h = 1.0, 24 h = 0.9, 12 h = 0.8), based on the 0.6-inch, 80th percentile runoff-producing event; storage volume V = WQCV/12 x A. Full Spectrum Detention also captures the Excess Urban Runoff Volume (EURV) released over 72 hours, with the WQCV released over 40 hours in extended detention basins. Treatment BMP design criteria are incorporated by reference from MHFD USDCM Volume 3 Chapter 4.",
+    "peak_flow_calculation_method": [
+      "Rational Method",
+      "NRCS Curve Number Loss Method and Unit Hydrograph (HEC-HMS)",
+      "EPA SWMM",
+      "Gage analysis"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS",
+      "EPA SWMM"
+    ],
     "approved_bmp_categories": [
-      "Grass Buffers / Swales",
+      "Grass swale",
+      "Grass buffer",
+      "Constructed wetland channel",
+      "Green roof",
+      "Permeable pavement systems",
       "Bioretention",
-      "Permeable Pavement",
-      "Extended Detention Basins",
-      "Sand Filters",
-      "Constructed Wetland / Retention Ponds",
-      "Underground / Source Control BMPs"
+      "Extended detention basin",
+      "Sand filter",
+      "Constructed wetland pond",
+      "Retention pond",
+      "Underground BMPs (by variance)"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Within the UDFCD boundary, the WQCV is based on runoff from 0.6 inches of precipitation.",
-      "page_or_section": "Chapter 1, Common Stormwater Management Terms, page 11"
+      "field": "document_metadata.document_title",
+      "excerpt": "Drainage Criteria Manual Volume 2 May 2014 30 S. Nevada Ave. Colorado Springs, Colorado 80901 www.springsgov.com Revised December 2020",
+      "page_or_section": "PDF p. 306 (Volume 2 title page; Volume 1 title page PDF p. 3, revised January 2021)"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Bioretention (rain gardens): The use of distributed on-site vegetated features such as rain gardens can help maintain natural drainage patterns",
-      "page_or_section": "Chapter 1, Step 1, page 17"
-    },
-    {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "permeable pavement systems, bioretention, extended detention basins, sand filters, constructed wetland ponds, and retention ponds",
-      "page_or_section": "Chapter 1, Section 4.2, page 19"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This chapter hereby incorporates by reference all criteria presented in the current version of the Urban Storm Drainage Criteria Manual (USDCM), Volume 3, Best Management Practices, Chapter 4 Treatment BMPs for purposes of design and implementation, except as modified herein.",
+      "page_or_section": "PDF p. 347 (Vol. 2 printed 4-1), Chapter 4 Section 1.0"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Excess Urban Runoff Volume (EURV): EURV represents the difference between the developed and pre-developed runoff volume for the range of storms that produce runoff from pervious land surfaces (generally greater than the 2-year event).",
-      "page_or_section": "PDF p. 11 · found by QA search"
+      "excerpt": "The minor stormwater system shall be designed to convey runoff up from a storm event with a return period of 5 years (20% annual exceedance probability).",
+      "page_or_section": "PDF p. 32 (Vol. 1 Chapter 3, Section 4.1)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The major storm drain system shall be designed to convey runoff events up to a return period of 100 years (1% annual exceedance probability).",
+      "page_or_section": "PDF p. 32 (Vol. 1 Chapter 3, Section 4.2)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Urbonas et al. (1989) identified the runoff produced from a precipitation event of 0.6 inches as the target for the WQCV, corresponding to the 80th percentile storm event.",
+      "page_or_section": "PDF p. 332 (Vol. 2 printed 3-1), Chapter 3 Section 2.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Therefore, the requirements for WQCV used in metro Denver can be applied within the Fountain Creek watershed.",
+      "page_or_section": "PDF p. 334 (Vol. 2 printed 3-3), Chapter 3 Section 2.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "When a rainfall/runoff methodology is used for hydrologic analyses, the Rational Method, the EPA SWMM method, or the NRCS Unit Hydrograph (Curve Number) method shall be applied.",
+      "page_or_section": "PDF p. 69 (Vol. 1 Chapter 6 Hydrology)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "NRCS Curve Number Loss Method and Unit Hydrograph as implemented in USACE HEC-HMS model",
+      "page_or_section": "PDF p. 69 (Vol. 1 Chapter 6 Hydrology)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "This manual provides design guidance for BMPs providing treatment of the WQCV, including permeable pavement systems with subsurface storage, bioretention, extended detention basins, sand filters, constructed wetland ponds, and retention ponds.",
-      "page_or_section": "PDF p. 19 · found by QA search"
+      "excerpt": "Table 2-1. Primary, Secondary and Incidental Treatment Process Provided by Control Measures",
+      "page_or_section": "PDF p. 320 (Vol. 2 printed 2-6), Table 2-1 (grass swale, grass buffer, constructed wetland channel, green roof, permeable pavement, bioretention, EDB, sand filter, wetland pond, retention pond, underground BMPs)"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Urbonas et al. (1989) identified the runoff produced from a precipitation event of 0.6 inches as the target for the WQCV, corresponding to the 80th percentile storm event.",
+      "page_or_section": "PDF p. 332 (Vol. 2 printed 3-1), Chapter 3 Section 2.1"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "WQCV: The WQCV release rate is determined based on a 40-hour drain time for extended detention basins.",
+      "page_or_section": "PDF p. 257 (Vol. 1 Chapter 13 Storage, Full Spectrum Detention)"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Regional MHFD criteria — prefer city-specific drainage criteria manual when a durable public PDF is available. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 2 removed because no supporting text was found (jurisdiction_name, water_quality_volume_method).",
-    "fields_not_found": []
+    "review_notes": "Files: DCM Volume 1 (Current DCM_Volume_1.pdf, May 2014 rev. January 2021, PDF pp. 1-304) and Volume 2 (Current DCM_Volume_2.pdf, May 2014 rev. December 2020, PDF pp. 305-355), posted 2025-08 on the Stormwater Criteria page. Volume 2 Chapter 1 and Chapter 5 are superseded by the separate DCM Update Chapter 8 (4-Step Process), which was not ingested; Volume 1 Chapter 4 is superseded by DCM Update Chapter 3. Treatment BMP design criteria (bioretention media, ponding, etc.) are incorporated by reference from MHFD USDCM Volume 3 and are not restated in these volumes, so those parameters are null. The 0.6 in value is the precipitation event behind the WQCV (80th percentile), applied to Fountain Creek per Chapter 3. Replaces the MHFD Vol. 3 placeholder. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_parameters.max_drawdown_hours",
+      "design_parameters.shwt_separation_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
+    ]
   },
   "source": {
-    "document_url": "https://www.mhfd.org/files/7af5d4c2f/03_Chapter-1-Stormwater-Management.pdf",
-    "landing_page_url": "https://coloradosprings.gov/",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://coloradosprings.gov/system/files/2025-08/Current%20DCM_Volume_1.pdf",
+    "landing_page_url": "https://coloradosprings.gov/stormwater-enterprise/page/stormwater-criteria",
+    "retrieved_at": "2026-12-15T16:55:00.000Z",
     "original_filename": "colorado-springs-co.pdf"
   },
   "design_parameters": {
@@ -74,7 +132,7 @@
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
+    "ed_drain_time_hours": 40,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
@@ -82,21 +140,44 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "wqv_basis": "rainfall",
+    "value_qualifiers": {
+      "ed_drain_time_hours": "design",
+      "wqv_depth_inches": "design"
+    },
+    "design_storms": [
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "The minor stormwater system shall be designed to convey runoff up from a storm event with a return period of 5 years (20% annual exceedance probability).",
+        "page": 32
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood",
+          "peak_control"
+        ],
+        "quote": "The major storm drain system shall be designed to convey runoff events up to a return period of 100 years (1% annual exceedance probability).",
+        "page": 32
+      }
+    ],
     "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
       "swale",
+      "constructed_wetland",
+      "green_roof",
+      "permeable_pavement",
+      "bioretention",
+      "extended_detention",
+      "sand_filter",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T07:56:21.473Z",
-    "enrich_model": "composer-2.5:run-ac7f43af-7b6e-4532-871f-2df877a02c3c",
-    "enrich_notes": "Corpus is USDCM Vol. 3 Chapter 1 (planning/regulatory). WQCV defined as runoff from 0.6 in. precipitation within UDFCD boundary (~80th percentile storm). Step 2 BMPs named; detailed sizing/dimensions referenced in Chapters 3–5, not in these excerpts.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "WQCV based on the 0.6 in (80th percentile) event; EDB WQCV drain time 40 h, EURV 72 h (Full Spectrum Detention); minimum 12 h drain for non-sedimentation measures. BMP-specific criteria come from MHFD USDCM Vol. 3 by reference.",
     "fields_not_found": [
       "max_drawdown_hours",
       "shwt_separation_inches",
@@ -105,7 +186,6 @@
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
@@ -113,20 +193,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "wqv_basis": "rainfall",
-    "value_qualifiers": {
-      "wqv_depth_inches": "design"
-    },
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
     ]
   }
 }

@@ -3,108 +3,224 @@
     "jurisdiction_name": "City of Helena",
     "jurisdiction_level": "municipality",
     "state_code": "MT",
-    "document_title": "Montana Circular DEQ-8 — Subdivision Storm Water Drainage Standards (capital)",
-    "version_or_edition": "2024 Edition",
-    "adoption_or_effective_date": "2024",
-    "last_revised_date": "2024",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Helena Engineering and Design Standards, Section 4 Storm Drainage Systems (with the Montana Post-Construction Storm Water BMP Design Guidance Manual, September 2017, as companion guidance)",
+    "version_or_edition": "Approved by City Commission on June 10, 2013 (companion guidance: Montana Post-Construction Storm Water BMP Design Guidance Manual, First Edition, September 2017)",
+    "adoption_or_effective_date": "2013-06-10",
+    "last_revised_date": "2013-06-10",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
       10,
+      25,
       100
     ],
-    "water_quality_volume_method": "Initial Storm Water Facility must infiltrate, evapotranspire, and/or capture for reuse post-development runoff from the first 0.5 inches of rainfall on impervious areas (V = 0.5 × Aimp / 12). BMPs per Montana Post-Construction Storm Water BMP Design Manual may satisfy if they treat/remove 80% TSS.",
+    "water_quality_volume_method": "Water quality design storm of 0.5 inch of rainfall (within 24 hours), the LID depth mandated under Helena's MS4 General Permit. For projects requiring a drainage plan the entire runoff from the water quality storm must infiltrate, evapotranspire or be captured for reuse (LID); runoff treatment BMPs sized for the water quality design storm per HEC-22 Chapter 10. Post-development peak flow rates and runoff volumes may not exceed pre-development conditions for any design storm.",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "Modified Rational Method",
-      "TR-55 / SCS Curve Number Method",
-      "Storage-Indication Routing"
+      "Hydrograph analysis per HEC-22 Chapter 3 (24-hour SCS Type I distribution, 10-minute intervals; required for detention)",
+      "Rational Method (conveyance only; sub-basins up to 25 acres, Tc 5-60 minutes)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "Stormshed",
+      "StormCAD",
+      "SWMM",
+      "TR-20",
+      "TR-55",
+      "HSPF",
+      "HydroCAD"
+    ],
     "approved_bmp_categories": [
-      "Initial Storm Water Facility",
-      "Retention / Detention / Infiltration Facilities",
-      "Bioretention",
-      "Pre-treatment Facilities",
-      "Conveyance Structures"
+      "Bioretention (rain gardens)",
+      "Soil amendments",
+      "Rainwater harvesting",
+      "Infiltration systems / retention basins",
+      "Permeable paving",
+      "Vegetated roofs",
+      "Detention ponds",
+      "Underground detention systems (vaults, tanks, pipes)",
+      "Spill control (SC) separators",
+      "API (baffle-type) and coalescing plate (CP) oil/water separators"
     ]
   },
   "evidence": [
     {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Approved by City Commission on June 10, 2013 \nCity of Helena \nPublic Works Department",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "ENGINEERING AND DESIGN \nSTANDARDS",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Approved by City Commission on June 10, 2013",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "First Edition \nSeptember 2017",
+      "page_or_section": "PDF p. 171, Montana Post-Construction Storm Water BMP Design Guidance Manual title page"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The City of Helena is required to enforce stormwater requirements mandated by the Montana Department of Environmental Quality under the Small Municipal Separate Storm Sewer System (MS4) requirements of the National Pollutant Discharge Elimination System (NPDES).",
+      "page_or_section": "PDF p. 27 (printed 19), Section 4.1"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This manual is a guidance document.",
+      "page_or_section": "PDF p. 174, Montana Post-Construction Manual, Preface"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "2-year, 24-hour storm (stream bank protection",
+      "page_or_section": "PDF p. 29 (printed 21), Section 4.2.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "10-year, 24-hour storm (on-site conveyance)",
+      "page_or_section": "PDF p. 29 (printed 21), Section 4.2.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "25-year, 24-hour storm (conveyance-storm mains)",
+      "page_or_section": "PDF p. 29 (printed 21), Section 4.2.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "100-year, 24-hour storm (runoff control)",
+      "page_or_section": "PDF p. 29 (printed 21), Section 4.2.2"
+    },
+    {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "first 0.5 inches of rainfall on impervious areas",
-      "page_or_section": "DEQ-8"
+      "excerpt": "The entire runoff from the water quality storm must infiltrate, evapotranspire, or be captured for reuse for all new development projects meeting the requirements within these engineering standards.",
+      "page_or_section": "PDF p. 27 (printed 19), Section 4.1.1"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Retention facilities should be designed to infiltrate, evapotranspire, and/or capture for reuse storm water and to hold runoff no more than 72 hours.",
-      "page_or_section": "5.1 GENERAL, page 29"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Runoff treatment BMPs are designed as part of the onsite stormwater system and must treat the water quality design storm (0.5\" within 24 hours).",
+      "page_or_section": "PDF p. 54 (printed 46), Section 4.5.3.3.1"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Detention facilities should be designed to infiltrate, evapotranspire, and/or capture for reuse storm water and to hold runoff no more than 72 hours.",
-      "page_or_section": "6.1 GENERAL, page 31"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "For detention facilities that have a minimum one-foot separation from the bottom of the facility to the seasonally high groundwater or bedrock layer",
-      "page_or_section": "6.2 DESIGN, page 31"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Be constructed such that the bottom of the facility is one foot above any limiting layer.",
-      "page_or_section": "5.2 DESIGNS, page 29"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "The BMPs may include infiltration basins, bioretention, biofiltration swales, extended detention basins, wet detention basins, and proprietary treatment devices. Permeable pavement systems and dispersion BMPs are not allowed as the initial storm water facility.",
-      "page_or_section": "3.5 / standard plans BMP allowance, page 16"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "(2) a 10-year storm event; and (3) a 100-year storm event.",
-      "page_or_section": "PDF p. 11 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "for a 60-minute storm at the 2-year recurrence interval at Helena Airport is 0.51 in/hour.",
-      "page_or_section": "PDF p. 58 · found by QA search"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "developments must not increase peak flow rates or runoff volume beyond the pre-development conditions for any design storm.",
+      "page_or_section": "PDF p. 28 (printed 20), Section 4.1.5"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Calculations must be performed using the Storage Indication Method, Modified Rational Method in Section 3.7, or another method approved by the Department.",
-      "page_or_section": "PDF p. 32 · found by QA search"
+      "excerpt": "The design storm for all hydrograph analyses is a 24-hour duration, standard SCS Type I rainfall distribution resolved to 10-minute time intervals.",
+      "page_or_section": "PDF p. 29 (printed 21), Section 4.2.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "3.7.4 STORAGE-INDICATION ROUTING Storage-indication routing may be used to calculate detention or infiltration facility volumes.",
-      "page_or_section": "PDF p. 22 · found by QA search"
+      "excerpt": "Runoff control (detention) facilities shall be designed using hydrograph analysis. Use the procedures and methods outlined in Chapter 3 of the HEC-22 Manual.",
+      "page_or_section": "PDF p. 29 (printed 21), Section 4.2.3"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Conveyance systems may be designed using hydrograph-based computer modeling methods or the Rational Formula.",
+      "page_or_section": "PDF p. 30 (printed 22), Section 4.2.3"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Drainage sub-basin area (A) shall not exceed 25 acres for a single calculation.",
+      "page_or_section": "PDF p. 30 (printed 22), Section 4.2.5.1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Acceptable computer modeling packages include the following:",
+      "page_or_section": "PDF p. 30 (printed 22), Section 4.2.3 (list: Stormshed, StormCAD, SWMM, TR-20, TR-55, HSPF, Hydrocad)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bioretention (rain gardens)",
+      "page_or_section": "PDF p. 57 (printed 49), Section 4.5.3.5.1 approved LID techniques"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "In addition, the City is not opposed to the following LID techniques though they may be more difficult to design, construct, and maintain:",
+      "page_or_section": "PDF p. 57 (printed 49), Section 4.5.3.5.1 (permeable paving, vegetated roofs)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Use the criteria and methods set forth in Section 10.3 of the HEC-22 Manual as modified herein.",
+      "page_or_section": "PDF p. 58 (printed 50), Section 4.5.4.5 Detention Ponds; 4.5.4.12 Underground Detention Systems PDF p. 61; 4.5.4.13 Infiltration Systems/Retention Basins PDF p. 63"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Infiltration systems for runoff control shall be designed to infiltrate the 100-year, 24-hour design storm volume in 24 hours or less after the storm is over.",
+      "page_or_section": "PDF p. 63 (printed 55), Section 4.5.4.13.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "A baffle-type (API) or coalescing plate (CP) separator is required at:",
+      "page_or_section": "PDF p. 54 (printed 46), Section 4.5.3.3; SC separator design requirements PDF p. 67 (printed 59), Section 4.5.4.15.4"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Runoff treatment BMPs are designed as part of the onsite stormwater system and must treat the water quality design storm (0.5\" within 24 hours).",
+      "page_or_section": "PDF p. 54 (printed 46), Section 4.5.3.3.1; Table 4-1 PDF p. 29 lists Water Quality Design Storm 0.5 in precipitation"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "Source: LID rainfall depth mandated under MS4 General Permit for the City of Helena",
+      "page_or_section": "PDF p. 29 (printed 21), Table 4-1 note"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Infiltration systems for runoff control shall be designed to infiltrate the 100-year, 24-hour design storm volume in 24 hours or less after the storm is over.",
+      "page_or_section": "PDF p. 63 (printed 55), Section 4.5.4.13.1"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "All detention ponds must be designed to detain the 2-year 24-hour storm for a minimum of 12 hours for water quality.",
+      "page_or_section": "PDF p. 59 (printed 51), Section 4.5.4.7"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Depth to seasonal high water table, bedrock, hardpan or other impermeable layer shall be no less than 3' below the bottom of roof downspout infiltration systems and 5' below the bottom of all other infiltration facilities.",
+      "page_or_section": "PDF p. 64 (printed 56), Section 4.5.4.13.1"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "DEQ-8 is subdivision stormwater drainage standards — partial design coverage for capital MS4. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": []
+    "review_notes": "Added in the December 2026 gap fill (replaces the Montana DEQ-8 placeholder). pages.json PDF pp. 1-168 = City of Helena Engineering and Design Standards, approved by City Commission June 10, 2013 (printed page = PDF page - 8 in Section 4); taken from the Internet Archive copy (2019-06-06) of the former agency URL https://www.helenamt.gov/fileadmin/user_upload/City_Public_Works/engineering/Documents/Standards/Engineering_Standards-Final.pdf because the current agency URL (document_url) returned 403 Access Denied to scripted download; same file name, identity with the current posting not byte-verified. PDF pp. 169-375 = Montana Post-Construction Storm Water BMP Design Guidance Manual, First Edition, September 2017 (HDR for Montana's MS4 municipalities incl. Helena, with Montana DEQ), from the Internet Archive copy (2019-06-06) of https://www.helenamt.gov/fileadmin/user_upload/City_Public_Works/engineering/MT-Post-Construction-Storm-Water-Manual.pdf; 39 of its pages have no text layer. The state manual is guidance only ('does not convey requirements' unless adopted) and the 2013 Helena standards do not adopt it (they reference HEC-22), so relationship is independent and design values come from the Helena standards only. A 2019 draft update of the Helena standards (2019_Draft_Helena_Engineering_Standards.FINAL_r2.pdf) exists in the archive and a 2025 Engineering Standards Update public meeting was listed on helenamt.gov; neither was used. Check whether a newer adopted edition is now posted.",
+    "fields_not_found": [
+      "document_metadata.issuing_agency_category (city manual)",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
+    ]
   },
   "source": {
-    "document_url": "https://deq.mt.gov/files/Water/Forms/DEQ_8_2024_FINAL_2024_09_20.pdf",
-    "landing_page_url": "https://deq.mt.gov/water",
-    "retrieved_at": "2026-08-10T10:10:49.504Z",
+    "document_url": "https://www.helenamt.gov/files/assets/helena/government/departments/public-works/documents/engineering_standards-final.pdf",
+    "landing_page_url": "https://www.helenamt.gov/Departments/Public-Works/Engineering",
+    "retrieved_at": "2026-12-15T21:10:10.000Z",
     "original_filename": "helena-mt.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": 72,
-    "shwt_separation_inches": 12,
+    "wqv_depth_inches": 0.5,
+    "max_drawdown_hours": 24,
+    "shwt_separation_inches": 60,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
+    "ed_drain_time_hours": 12,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
@@ -112,27 +228,65 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "ed_drain_time_hours": "min",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": "2-year, 24-hour storm (stream bank protection",
+        "page": 29
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "10-year, 24-hour storm (on-site conveyance)",
+        "page": 29
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "25-year, 24-hour storm (conveyance-storm mains)",
+        "page": 29
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "100-year, 24-hour storm (runoff control)",
+        "page": 29
+      }
+    ],
     "practice_mentions": [
       "bioretention",
-      "extended_detention",
       "infiltration_basin",
-      "manufactured_treatment",
       "permeable_pavement",
-      "swale",
-      "wet_pond"
+      "green_roof",
+      "extended_detention",
+      "manufactured_treatment"
     ],
-    "enriched_at": "2026-08-13T08:33:50.516Z",
-    "enrich_model": "composer-2.5:run-029a41c5-0792-4338-9b0b-7bb52f5dc9de",
-    "enrich_notes": "DEQ-8 defers detailed BMP sizing to Montana Post-Construction Storm Water BMP Design Manual (2017). Initial-storm volume (0.5 in on impervious) appears in atlas metadata but not in supplied corpus chunks. Infiltration facilities require 24 in (2 ft) above a limiting layer (7.2.A), stricter than detention/retention 12 in (1 ft) to seasonally high groundwater or limiting layer (5.2.B, 6.2). Infiltration must drain within 48 h (7.2.D). Design infiltration rate uses measured rate ÷ 2.0 safety factor (Appendix A); Table 3 rates not included in excerpts. Permeable pavement and dispersion BMPs are prohibited as the initial storm water facility (3.5).",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "Values taken only from the City of Helena Engineering and Design Standards (2013), which are the binding city requirements; the Montana Post-Construction Storm Water BMP Design Guidance Manual (2017) is a guidance document that says it conveys no requirements unless a municipality adopts it, and the 2013 Helena standards (which predate it and rely on HEC-22) do not adopt it, so its BMP criteria were not recorded as Helena requirements. WQ storm 0.5 in rainfall (Table 4-1, Section 4.5.3.3.1). Infiltration systems for runoff control must infiltrate the 100-yr, 24-hr volume within 24 hr. Detention ponds detain the 2-yr, 24-hr storm at least 12 hr for water quality. Infiltration separation to SHWT/bedrock 5 ft (3 ft for roof downspout systems, which are otherwise not acceptable). Table 4-8 maximum infiltration rates by soil texture (20 to 0.5 in/hr) with safety factors 2.0 (EPA) / 1.75 (ASTM) are caps, not a single design rate, so design_infiltration_rate was left null. Detention pond minimum bottom width 6 ft is not a swale value.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
@@ -140,37 +294,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min"
-    },
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "The minimum storage volume of infiltration facilities must be the difference between the preand post-development runoff volume from the 2-year 24-hour storm event.",
-        "page": 35
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "conveyance",
-          "peak_control"
-        ],
-        "quote": "Conveyance structures must be designed to meet the following during a 10-year storm event: A.",
-        "page": 26
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "Detention facilities must include a description of routing 100-year peak flows without damaging adjacent or down-gradient buildings.",
-        "page": 32
-      }
     ]
   }
 }

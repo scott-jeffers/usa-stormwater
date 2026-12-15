@@ -3,209 +3,236 @@
     "jurisdiction_name": "City and Borough of Juneau",
     "jurisdiction_level": "municipality",
     "state_code": "AK",
-    "document_title": "Alaska Storm Water Guide (capital MS4)",
-    "version_or_edition": "December 2011",
-    "adoption_or_effective_date": "2011-12",
-    "last_revised_date": "2011-12",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City and Borough of Juneau Manual of Stormwater Best Management Practices",
+    "version_or_edition": "August 2010 (revision of the June 2009 manual)",
+    "adoption_or_effective_date": "2009-06",
+    "last_revised_date": "2010-08",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
-      2,
-      5,
+      25,
       100
     ],
-    "water_quality_volume_method": "Treat runoff from 90% of average-year storms (goal: 80% average annual post-development TSS reduction). WQv = (Rv)×(A)×(P)/12 where P is the 90% cumulative frequency rainfall depth (~0.5–1.25 in by climatic region).",
+    "water_quality_volume_method": "Volume-based BMPs (wet ponds, infiltration basins, treatment wetlands) are sized for WQv = WQd x Rv x A / 12, with Rv = 0.05 + 0.009(I) and WQd the water quality design rainfall depth from Table D-1 (90% exceedance storm depth: 1.51 in Airport area, 1.92 in Downtown area). Flow-based BMPs (swales, oil-water separators) use Rational Method with Table D-1 water quality intensities (on-line/off-line, Tc 10 or 30 min). Threshold: >5,000 sq ft new or replaced pollution-generating impervious surface.",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "TR-55",
-      "WinTR-20 / SCS methods",
-      "HEC-HMS",
-      "EPA SWMM"
+      "Rational Method (sub-basins 10 acres or less, Tc < 100 min)",
+      "SCS/NRCS unit hydrograph (TR-55)",
+      "Santa Barbara Unit Hydrograph (SBUH)"
     ],
     "required_hydrologic_hydraulic_software": [
-      "ILLUDAS",
-      "TR55-1986",
-      "WinTR55",
-      "WinTR20 SCS",
-      "HEC-HMS"
+      "HEC-RAS (recommended for backwater analysis)",
+      "SWMM (recommended for pipe backwater analysis)"
     ],
     "approved_bmp_categories": [
-      "Wet Pond",
-      "Extended Storage Pond / Dry ED Ponds",
-      "Dry Pond",
-      "Wet Vaults",
-      "Oil/Grit Separator",
-      "Dry Swale / Wet Swale",
-      "Bioretention / Infiltration"
+      "Biofiltration swales",
+      "Vegetated filter strips",
+      "Infiltration basins",
+      "Wet ponds",
+      "Constructed wetlands",
+      "Hydrodynamic separators",
+      "Oil-water separators",
+      "Sand filters",
+      "Catch basin inserts",
+      "Spill control",
+      "Flow splitters"
     ]
   },
   "evidence": [
     {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "City and Borough of Juneau Manual of Stormwater Best Management Practices",
+      "page_or_section": "PDF p. 2, title page"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "City and Borough of Juneau Manual of Stormwater Best Management Practices August 2010",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Originally Issued: June 2009 Revised: August 2010",
+      "page_or_section": "PDF p. 2, title page"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This Manual of Stormwater Best Management Practices supports the City and Borough of Juneau’s (CBJ’s) Building Regulations Excavation and Grading Code (19.12.120.1).",
+      "page_or_section": "PDF p. 8 (printed 1-1), Chapter 1"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Compliance with this manual does not exempt project proponents from requirements of other regulations. Relevant federal, state and local stormwater regulations are summarized in Table 1-1. Additional detail is found in DEC’s Alaska Storm Water Guide.",
+      "page_or_section": "PDF p. 14 (printed 1-7), Chapter 1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "According to CBJ code Chapter 49.35 “development shall accommodate the post-development 25-year storm event.”",
+      "page_or_section": "PDF p. 28 (printed 5-1), Chapter 5, Design Event Storm Frequency"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Roadway Culverts 100 years (1%) Driveway Culverts 25 years (4%) Trunk Storm Sewer System and Storm Sewer Feeder Lines 25 years (4%) Outfall Energy Dissipation 100 years (1%)",
+      "page_or_section": "PDF p. 28 (printed 5-1), Table 5-1"
+    },
+    {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Treat runoff from 90% of average-year storms",
-      "page_or_section": "Alaska Storm Water Guide"
+      "excerpt": "The water quality volume will be calculated by applying the water quality design depth to the BMP’s drainage area to determine the required volume.",
+      "page_or_section": "PDF p. 132 (printed D-8), Appendix D"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "the rainfall depth associated with 90 percent of the runoff producing storms is 1.25 inches",
-      "page_or_section": "Chapter 2, Box 1 Example 1 (Coastal Climatic Region), page 59"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "P = design rainfall depth (90% cumulative frequency depth) (~ 0.5 to 1.25 inches)",
-      "page_or_section": "Table 3-4 Unified sizing criteria, page 78"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Channel Protection Storage Volume Cpv Provide 24 hours of extended detention of the runoff from the 1-year, 24-hour duration storm event to reduce bank-full flows and protect downstream channels",
-      "page_or_section": "PDF p. 78"
-    },
-    {
-      "field": "design_parameters.green_roof_slope_percent",
-      "excerpt": "Green roofs can be installed on building roofs with slopes up to 25 percent.",
-      "page_or_section": "PDF p. 200"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Some jurisdictions may require peak discharge control for the 2-year storm event.",
-      "page_or_section": "PDF p. 78 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The MOA approach uses a maximum melt event (an approximate 5-year return period).",
-      "page_or_section": "PDF p. 81 · found by QA search"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Extreme Flood Control The postdevelopment peak rate of discharge for the 100-year, 24-hour storm should be reduced to the predevelopment peak rate.",
-      "page_or_section": "PDF p. 87 · found by QA search"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The water quality design depth for this manual was set at the 90% exceedence level of storm event precipitation depths using the following methodology.",
+      "page_or_section": "PDF p. 129 (printed D-5), Appendix D"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Alaska Storm Water Guide December 2011 A partial list of hydrologic modeling software accepted by some Alaskan municipalities includes the following: ILLUDAS TR55-1986 WinTR553 WinTR20 SCS HEC-HMS Rational Method For small sites (e.g., a single residential structure), generally the easiest to implement method for determining peak event runoff rates is the rational method.",
-      "page_or_section": "PDF p. 73 · found by QA search"
+      "excerpt": "Exception: For drainage sub-basins of 10 acres or less with a time of concentration of less than 100 minutes, the capacity of conveyance elements may be determined using the rational method.",
+      "page_or_section": "PDF p. 29 (printed 5-2), Chapter 5"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Soil Conservation Service methods if evaluating small basins (TR-55 or EPA SWMM)) coupled with site topography and flood routing analysis.",
-      "page_or_section": "PDF p. 88 · found by QA search"
+      "excerpt": "The SCS (now known as National Resource Conservation Service (NRCS) unit hydrograph method (TR-55) or the Santa Barbara Unit Hydrograph (SBUH) method) may be used for conveyance sizing where tributary areas are greater than or equal to 10 acres and if storage features are ignored.",
+      "page_or_section": "PDF p. 135 (printed D-11), Appendix D"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "A partial list of hydrologic modeling software accepted by some Alaskan municipalities includes the following: ILLUDAS TR55-1986 WinTR553 WinTR20 SCS HEC-HMS",
-      "page_or_section": "PDF p. 73 (printed 3-5)"
+      "excerpt": "A computer program capable of backwater profile analysis, such as Hydrologic Engineering Center-River Analysis System (HEC-RAS) for surface water conveyance or Storm Water Management Model (SWMM) for pipe conveyance, is recommended over hand calculations.",
+      "page_or_section": "PDF p. 29 (printed 5-2), Chapter 5, Backwater Analysis"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Storm water treatment suitability matrix BMP family BMP list RUNOFF HYDROLOGY WATER QUALITY BENEFIT Rate control Volume reduction TSS P&N Metals Fecal coliform Retention Wet Pond High Low Primary Secondary Secondary Secondary Extended Storage Pond High Low Primary Secondary Secondary Secondary Wet Vaults Medium Lowa Primary Secondary Secondary Minor Detention Dry Pond High Low Secondary Minor",
-      "page_or_section": "PDF p. 181 · found by QA search"
+      "excerpt": "Appendix C provides details on application, design, construction and maintenance of the following basic water quality BMPs:",
+      "page_or_section": "PDF p. 22 (printed 3-3), Chapter 3; list continues: vegetated filter strips, biofiltration swales, hydrodynamic separators, wet ponds, constructed wetlands, infiltration basins"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Rev = [(S)(Rv)(A)] / 12 where S = soil specific recharge factor in inches Channel Protection Storage Volume Cpv Provide 24 hours of extended detention of the runoff from the 1-year, 24-hour duration storm event to reduce bank-full flows and protect downstream channels from erosive velocities and unstable conditions.",
-      "page_or_section": "PDF p. 78 · found by QA search"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Appendix C provides details on application, design, construction and maintenance of the following oil control BMPs:",
+      "page_or_section": "PDF p. 23 (printed 3-4), Chapter 3; list: oil water separators, sand filtration, catch basin inserts; spill control and flow splitters follow"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "This method resulted in a 90% exceedence level storm precipitation depth of 1.51 inches for the airport.",
+      "page_or_section": "PDF p. 129 (printed D-5), Appendix D; Table D-1 PDF p. 127 (printed D-3): Airport Area 1.51 in, Downtown Area 1.92 in"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "WQv = (1.51)(0.302)(10)/12",
+      "page_or_section": "PDF p. 132 (printed D-8), Appendix D, WQv equation example for the Airport area"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "WQd = Water quality rainfall depth (in) (See Table D-1)",
+      "page_or_section": "PDF p. 132 (printed D-8), Appendix D"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Basins should be designed to store the design volume and infiltrate it into the ground within 72 hours.",
+      "page_or_section": "PDF p. 87 (printed C-14), Appendix C, Infiltration Basin Design Requirements"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Basic swales: water table must be minimum 2 feet below bottom of swale",
+      "page_or_section": "PDF p. 77 (printed C-4), Appendix C, Biofiltration Swale design criteria"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Flow length to width ratio shall be 3:1 minimum to maximize water and plant contact.",
+      "page_or_section": "PDF p. 97 (printed C-24), Appendix C, Constructed Wetland"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "minimum flow path ratio is 3:1",
+      "page_or_section": "PDF p. 92 (printed C-19), Appendix C, Wet Pond Geometry (two-cell ponds; single-cell 4:1)"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Basic swales: 1% to 3% or up to 6% with check dams",
+      "page_or_section": "PDF p. 76 (printed C-3), Appendix C, Biofiltration Swale design criteria"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via Alaska Storm Water Guide. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": []
+    "review_notes": "Source: CBJ Manual of Stormwater Best Management Practices, August 2010 revision (originally issued June 2009; errata sheet on PDF p. 5 lists the August 2010 changes, including Table D-1 WQ depths 1.51 in Airport / 1.92 in Downtown). Single 150-page PDF downloaded from juneau.org (pages.json PDF pp. 1-150; printed page numbering by chapter, e.g. PDF p. 28 = 5-1, PDF p. 74 = C-1, PDF p. 125 = D-1). The manual is CBJ's own manual supporting its Excavation and Grading Code; it borrows text and the WQv method from DEC's Alaska Storm Water Guide but does not adopt it, so relationship is independent. Replaces the earlier stand-in record (Alaska Storm Water Guide). WQ depth is area-specific; the Airport-area value is recorded and the Downtown 1.92 in is in enrich_notes. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "document_metadata.issuing_agency_category"
+    ]
   },
   "source": {
-    "document_url": "https://plants.alaska.gov/pdf/akswguide.pdf",
-    "landing_page_url": "https://plants.alaska.gov/",
-    "retrieved_at": "2026-08-10T10:10:49.504Z",
+    "document_url": "https://juneau.org/wp-content/uploads/gravity_forms/22-7ff2ee940870648f1475ee0f927da631/2020/04/Aug_2010_Manual_Stormwater_BMPs_000.pdf",
+    "landing_page_url": "https://juneau.org/engineering-public-works/stormwater-management",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
     "original_filename": "juneau-ak.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.25,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
+    "wqv_depth_inches": 1.51,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 24,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": 24,
-    "length_to_width_ratio": null,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": 3,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_longitudinal_slope_percent": 6,
     "green_roof_media_depth_inches": null,
-    "green_roof_slope_percent": 25,
+    "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "infiltration_basin",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
       "swale",
-      "wet_pond"
+      "infiltration_basin",
+      "wet_pond",
+      "constructed_wetland",
+      "sand_filter",
+      "manufactured_treatment",
+      "bioretention",
+      "infiltration_trench",
+      "permeable_pavement"
     ],
-    "enriched_at": "2026-08-13T08:44:30.196Z",
-    "enrich_model": "composer-2.5:run-2bba3978-fca6-4462-a82a-294c45b41242",
-    "enrich_notes": "WQv uses P from local 90% storm or snowmelt analysis; Coastal/Southeast example uses 1.25 in rainfall (Interior examples use 0.5 in rain or 1.2 in melt). Unified sizing also cites P roughly 0.5–1.25 in and annual rainfall note up to 1.25–1.75 in. Juneau aligns with Coastal region feasibility tables. Oil/grit separators need 50% TSS removal for particles >20 µm under 2-year, 6-hour event (ADEC non-objection), not a numeric MTD verification program.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": null,
+    "enrich_notes": "WQ design depth varies by hydrologic area (Table D-1): Airport area (Mendenhall Valley, North Douglas) 1.51 in; Downtown area (Downtown, Lemon Creek, Douglas) 1.92 in; the Airport value is recorded. WQv = WQd x Rv x A / 12 (Alaska Storm Water Guide method). Infiltration basins store the WQ volume and infiltrate within 72 h; max storage depth 12 in. SHWT 2 ft is for basic biofiltration swales. L:W 3:1 min for constructed wetlands and two-cell wet ponds (4:1 single cell). Swale slope 1-3%, up to 6% with check dams (recorded 6 as max). Hydrodynamic separators sized for 80% TSS removal (100 mg/L, 80 micron), no named verification program.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
-      "length_to_width_ratio",
+      "ed_drain_time_hours",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
       "mtd_verification_program"
     ],
     "wqv_basis": "rainfall",
     "value_qualifiers": {
-      "ed_drain_time_hours": "design",
-      "green_roof_slope_percent": "max",
-      "wqv_depth_inches": "typical"
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
+      "wqv_depth_inches": "design"
     },
     "design_storms": [
       {
-        "years": 1,
+        "years": 25,
         "purposes": [
-          "channel_protection"
+          "conveyance"
         ],
-        "quote": "Rev = [(S)(Rv)(A)] / 12 where S = soil specific recharge factor in inches Channel Protection Storage Volume Cpv Provide 24 hours of extended detention of the runoff from the 1-year, 24-hour duration storm event to reduce bank-full flows and protect downstream channels from erosive velocities and uns",
-        "page": 78
-      },
-      {
-        "years": 2,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "Some jurisdictions may require peak discharge control for the 2-year storm event.",
-        "page": 78
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "Overbank Flood Protection Qp Provide peak discharge control of the 5-year storm event such that the postdevelopment peak rate does not exceed the downstream conveyance capacity or cause overbank flooding in local urban watersheds.",
-        "page": 78
+        "quote": "According to CBJ code Chapter 49.35 “development shall accommodate the post-development 25-year storm event.”",
+        "page": 28
       },
       {
         "years": 100,
         "purposes": [
-          "flood"
+          "conveyance"
         ],
-        "quote": "Extreme Flood Control The postdevelopment peak rate of discharge for the 100-year, 24-hour storm should be reduced to the predevelopment peak rate.",
-        "page": 87
+        "quote": "Roadway Culverts 100 years (1%)",
+        "page": 28
       }
     ]
   }

@@ -1,0 +1,204 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "Vermont Agency of Transportation",
+    "jurisdiction_level": "state",
+    "state_code": "VT",
+    "document_title": "VTrans Hydraulics Manual (Technical Manual)",
+    "version_or_edition": "Adopted May 28, 2015; latest revision May 28, 2015",
+    "adoption_or_effective_date": "2015-05-28",
+    "last_revised_date": "2015-05-28",
+    "relationship_to_state_manual": "independent",
+    "issuing_agency_category": "dot"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      10,
+      25,
+      50,
+      100
+    ],
+    "water_quality_volume_method": "Not set in this manual: stormwater treatment systems are designed in compliance with the ANR Vermont Stormwater Management Manual (VSMM) and permitted through the ANR Stormwater Program.",
+    "peak_flow_calculation_method": [
+      "Bulletin 17B streamgage analysis",
+      "Runoff Curve Number and Unit Hydrograph (NRCS TR-55)",
+      "Rational Method (< 0.3 sq mi)",
+      "USGS Regression Equations (Olson 2014)",
+      "NETC Regression (steep New England streams)",
+      "FHWA small rural watershed method",
+      "USGS Urban Hydrograph"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-RAS (bridge analysis and design)",
+      "HY-8 (culvert analysis and design)",
+      "USGS StreamStats"
+    ],
+    "approved_bmp_categories": [
+      "Culverts and bridges (crossing structures)",
+      "Roadside, median, and storm drainage systems",
+      "Stormwater treatment facilities per VSMM (stormwater wetlands, wet ponds, infiltration systems)"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "TECHNICAL MANUAL Hydraulics Manual Adopted: May 28, 2015 Latest Revision: May 28, 2015",
+      "page_or_section": "PDF p. 2, title page"
+    },
+    {
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "Adopted: May 28, 2015",
+      "page_or_section": "PDF p. 2, title page"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Design stormwater management systems in compliance with the ANR “Vermont Stormwater Management Manual” (VSMM) and acquire permits in accordance with the ANR Stormwater Program.",
+      "page_or_section": "PDF p. 19, Chapter 2 environmental criteria"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Freeways 1% Principal arterial roads and streets 2% Minor arterial roads and streets 2% Collector roads and streets 2% Local roads and streets 4%",
+      "page_or_section": "PDF p. 38 (printed 4-4), Table 4-2 Minimum Design Frequency by Roadway Classification"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Roadside, median, and storm drainage systems should pass the 10% annual exceedance probability (AEP) storm event without flooding",
+      "page_or_section": "PDF p. 144 (printed 8-4), Section 8.3.4.2 Design Frequencies"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Additionally, regardless of the design event, evaluate all proposed culverts and bridges over perennial streams for performance during a 1% AEP event to ensure that there are no unexpected flood hazards.",
+      "page_or_section": "PDF p. 38 (printed 4-4), Section 4.2.3"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Refer to the latest edition of the Vermont Agency of Natural Resources (ANR) “Vermont Stormwater Management Manual” (VSMM) for the stormwater management requirements associated with new development and the redevelopment of existing impervious areas.",
+      "page_or_section": "PDF p. 22, Chapter 2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "VTrans has determined that the methods presented in Table 4-3 are the most appropriate and accurate methods for assessing hydrologic conditions for highway design in Vermont.",
+      "page_or_section": "PDF p. 39 (printed 4-5), Section 4.3.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Table 4-3. Methods for Evaluating Hydrology",
+      "page_or_section": "PDF p. 40 (printed 4-6), Table 4-3"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "placed on using the USACE’s Hydraulic Engineering Center River Analysis System (HEC-RAS) software for bridge analysis and design and the FHWA’s HY-8 software for culvert analysis and design.",
+      "page_or_section": "PDF p. 4 (printed ii), About the Manual"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Reference is also made to the most recent version of the ANR “Vermont Stormwater Management Manual” (VSMM) for the appropriate design of stormwater treatment facilities (stormwater wetlands, wet ponds, infiltration systems, etc.) for use in Vermont.",
+      "page_or_section": "PDF p. 4 (printed ii), About the Manual"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "VTrans Hydraulics Manual, adopted and latest revision May 28, 2015, single 201-page PDF (PDF pp. 1-201) from vtrans.vermont.gov (structures documents folder; the hydraulics landing page returned 403/404 to scripts). VTrans Road Drainage Standards v5.1 (2022) link returned 404 and was not ingested; later HEIs (e.g., HEI 24-001..004) not ingested. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.max_drawdown_hours",
+      "design_parameters.shwt_separation_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
+    ]
+  },
+  "source": {
+    "document_url": "https://vtrans.vermont.gov/sites/aot/files/highway/documents/structures/VTrans%20Hydraulics%20Manual.pdf",
+    "landing_page_url": "https://vtrans.vermont.gov/highway/hydraulics",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
+    "original_filename": "vt-vtrans-hydraulics.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "practice_mentions": [],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "Highway hydraulics manual (crossings and storm drains); minimum design frequency by roadway class: freeways 1% AEP, arterials/collectors/railroads 2%, local roads 4%, storm drains 10% (2% at depressed roadways/sags). Stormwater treatment BMP sizing deferred to the ANR VSMM, so no BMP numeric parameters are stated. 2024 Hydraulic Engineering Instructions (HEIs) amend parts of the manual and were not ingested.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ],
+    "value_qualifiers": {},
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Roadside, median, and storm drainage systems should pass the 10% annual exceedance probability (AEP) storm event without flooding",
+        "page": 144
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Local roads and streets 4%",
+        "page": 38
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Collector roads and streets 2%",
+        "page": 38
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood"
+        ],
+        "quote": "Additionally, regardless of the design event, evaluate all proposed culverts and bridges over perennial streams for performance during a 1% AEP event to ensure that there are no unexpected flood hazards.",
+        "page": 38
+      }
+    ]
+  }
+}

@@ -3,293 +3,237 @@
     "jurisdiction_name": "Snohomish County",
     "jurisdiction_level": "county",
     "state_code": "WA",
-    "document_title": "Stormwater Management Manual for Western Washington",
-    "version_or_edition": "2024 Edition",
-    "adoption_or_effective_date": "2024-07",
-    "last_revised_date": "2024-07",
-    "relationship_to_state_manual": "unknown",
-    "issuing_agency_category": null
+    "document_title": "Snohomish County Drainage Manual (Volumes I, III and V)",
+    "version_or_edition": "July 2026 (Effective Date: July 1, 2026)",
+    "adoption_or_effective_date": "2026-07-01",
+    "last_revised_date": "2026-07",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
-      10,
-      25,
       50,
       100
     ],
-    "water_quality_volume_method": null,
+    "water_quality_volume_method": "Water Quality Design Volume is either the simulated daily volume that captures 91% of the runoff volume over a multi-decade record in an approved continuous runoff model, or (single event hydrograph method) the NRCS curve-number runoff from the 6-month, 24-hour storm, taken as 72% of the 2-year, 24-hour rainfall depth. Flow-based BMPs use the flow rate at or below which 91% of runoff volume is treated (full 2-year release rate downstream of detention).",
     "peak_flow_calculation_method": [
-      "Continuous Simulation Models",
-      "Single Event Hydrograph Method",
-      "SBUH",
-      "SCS method",
-      "NRCS Method",
-      "HSPF"
+      "Continuous runoff hydrologic modeling (15-minute time step)",
+      "Single event hydrograph method with NRCS curve number equations (volume-based treatment sizing)"
     ],
     "required_hydrologic_hydraulic_software": [
-      "WWHM",
-      "HSPF",
-      "MGSFlood",
-      "KCRTS"
+      "WWHM2012 (Version 4.2.16 or later approved by Ecology)",
+      "MGSFlood (Version 4.49 or later approved by Ecology; not for bioretention design)"
     ],
     "approved_bmp_categories": [
-      "Flow Control BMPs",
-      "Runoff Treatment BMPs",
-      "LID BMPs",
-      "Source Control BMPs",
-      "Construction Stormwater BMPs",
-      "Pretreatment BMPs",
-      "Oil Control BMPs",
-      "Phosphorus Treatment BMPs",
-      "Metals Treatment BMPs",
-      "Basic Treatment BMPs"
+      "Downspout infiltration and dispersion systems",
+      "Concentrated flow, sheet flow and full dispersion",
+      "Post-construction soil quality and depth",
+      "Rain gardens",
+      "Bioretention cells, swales and planter boxes",
+      "Permeable pavement",
+      "Tree retention and tree planting",
+      "Vegetated roofs",
+      "Rainwater harvesting",
+      "Presettling basin",
+      "Infiltration basin",
+      "Infiltration trench",
+      "Compost-amended vegetated filter strips",
+      "Sand filter basin, sand filter vault and linear sand filter",
+      "Media filter drain",
+      "Biofiltration swales (basic, wet, continuous inflow)",
+      "Basic filter strip",
+      "Wetponds, wetvaults and stormwater treatment wetlands",
+      "Combined detention and wetpool facilities",
+      "Oil and water separators",
+      "Ecology TAPE GULD manufactured technologies"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_name",
-      "excerpt": "Washington State Department of Ecology",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Washington State Department of Ecology\nWater Quality Program",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "Issaquah, WA",
-      "page_or_section": "Appendix I-B: Altering the MRs with Basin Plans, Page 199"
-    },
-    {
       "field": "document_metadata.document_title",
-      "excerpt": "Stormwater Management Manual for Western Washington",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.version_or_edition",
-      "excerpt": "2024 Stormwater Management Manual for Western Washington",
-      "page_or_section": "page 5"
-    },
-    {
-      "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Prepared by: Washington State Department of Ecology",
-      "page_or_section": "Title Page"
+      "excerpt": "Snohomish County Drainage Manual Volume I Minimum Technical Requirements Effective Date: July 1, 2026",
+      "page_or_section": "PDF p. 1 (Volume I cover)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Stormwater discharges shall match developed discharge durations to pre-developed dur- ations for the range of pre-developed discharge rates from 50% of the 2-year peak flow up to the full 50-year peak flow.",
-      "page_or_section": null
+      "excerpt": "Minimum Requirement 7 specifies that stormwater discharges to streams shall match developed discharge durations to predeveloped durations for the range of predeveloped discharge rates from 50% of the 2-year peak flow up to the full 50-year peak flow.",
+      "page_or_section": "PDF p. 160 (Vol. III printed 4), Chapter 2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For impoundments under 10 acre-feet, the emergency overflow spillway weir section must be designed to pass the 100-year runoff event for developed conditions assuming a broad-crested weir.",
+      "page_or_section": "PDF p. 187 (Vol. III printed 31), detention pond emergency spillway"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Using an approved continuous runoff model, the Water Quality Design Volume shall be the simulated daily volume that represents the upper limit of the range of daily volumes that accounts for 91% of the entire runoff volume over a multi-decade period of record.",
+      "page_or_section": "PDF p. 31 (Vol. I printed 26), Minimum Requirement 6"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The design storm for sizing volume-based treatment facilities is the 6-month, 24-hour rainfall depth, which shall be calculated as 72% of the 2-year, 24-hour rainfall depth at the project location.",
+      "page_or_section": "PDF p. 162 (Vol. III printed 6), Section 2.3.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "A continuous simulation model has considerable advantages over the single event-based methods such as the SCSUH, SBUH, or the Rational Method. HSPF is a continuous simulation model",
-      "page_or_section": "PDF p. 484 (Volume III, III-2.1)"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "a single event design storm may be used for determining the Water Quality Design Storm Volume as an alternative to using an approved continuous simulation model.",
-      "page_or_section": "PDF p. 497 (Volume III, III-2.3)"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "NRCS has developed “curve number” (CN) values based on soil type and land use.",
-      "page_or_section": "PDF p. 497 (Volume III, III-2.3)"
+      "excerpt": "An approved continuous runoff hydrologic model must be used for design of all flow control, treatment facilities designed on a flow basis, and for modeling wetlands as needed to meet Minimum Requirement 8.",
+      "page_or_section": "PDF p. 158 (Vol. III printed 2), Section 2.1"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Western Washington Hydrology Model (WWHM) l MGSFlood l King County Runoff Time Series (KCRTS) The approval status is specific to whether the program may be used to gain compliance with the 2024 – 2029 Municipal Stormwater General Permit requirements.",
-      "page_or_section": "PDF p. 485 (Volume III, III-2.2)"
+      "excerpt": "WWHM2012 Version 4.2.16, released October 10, 2018, and subsequent versions approved by Ecology",
+      "page_or_section": "PDF p. 158 (Vol. III printed 2), Section 2.1"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "an Ecology approved continuous simulation hydrologic model based on the EPA’s HSPF (Hydrologic Simulation Program-Fortran) program, or an approved equivalent model, must be used",
-      "page_or_section": "PDF p. 483 (Volume III, III-2.1)"
+      "excerpt": "MGSFlood Version 4.49, released May 9, 2019, and subsequent versions approved by Ecology, with the caveat that MGSFlood cannot be used to design BMP T7.30 Bioretention.",
+      "page_or_section": "PDF p. 158 (Vol. III printed 2), Section 2.1"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The types of BMPs that this manual refers to are: Flow Control BMPs Runoff Treatment BMPs LID BMPs Source Control BMPs Construction BMPs ... Ecology further classifies Runoff Treatment BMPs into the following categories: Pretreatment BMPs Oil Control BMPs Phosphorus Treatment BMPs Metals Treatment BMPs Basic Treatment BMPs",
-      "page_or_section": "PDF p. 71-72 (Volume I, Chapter 1, pages 71-72)"
+      "excerpt": "BMP T10.10 Wetponds - Basic and Large",
+      "page_or_section": "PDF pp. 235-237 (Vol. V contents); BMP chapters PDF pp. 263-426"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Document that the maximum ponded depth from the infiltration BMP can infiltrate through the infilt- ration BMP surface within 48 hours.",
-      "page_or_section": "PDF p. 823 (Volume V, Ch. 5, SSC-4 Soil Infiltration Rate/Drawdown Time)"
+      "excerpt": "infiltration facility designed for treatment purposes must be designed to drain the water quality design volume within 48 hours",
+      "page_or_section": "PDF p. 214 (Vol. III printed 58); also SSC-4, PDF p. 210"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "SSC-5 Depth to Bedrock, Water Table, or Impermeable Layer The base of BMP T7.10: Infiltration Ponds or BMP T7.20: Infiltration Trenches shall be ≥ 5 feet above the seasonal high-water mark, bedrock (or hardpan) or other low permeability layer. A sep- aration down to 3 feet may be considered",
-      "page_or_section": "PDF p. 823 (Volume V, Chapter 5, SSC-5)"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "A 5-foot separation between the bottom of the well and the top of the groundwater is required, unless a demonstrative approach confirms that a separation of 3 feet will meet the nonendangerment standard.",
-      "page_or_section": "Volume I - Chapter 4 - Page 166"
+      "excerpt": "The base of all infiltration basins or trench systems shall be ... 5 feet above the seasonal high-water mark, bedrock (or hardpan) or other low permeability layer.",
+      "page_or_section": "PDF p. 211 (Vol. III printed 55), SSC-5"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Soil Depth The \"Default\" and \"Custom\" BSM depth must be 18 inches to provide Runoff Treatment and good growing conditions for selected plants.",
-      "page_or_section": "PDF p. 921 (Volume V, Chapter 5)"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "If the high water table extends to within five (5) feet of the bottom of an infiltration BMP, the site is seldom suitable.",
-      "page_or_section": "Volume III - Chapter 1 - Page 478"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "They are not generally appropriate for sites that have a design infiltration rate less than 0.3 inches per hour.",
-      "page_or_section": "Volume III - Chapter 1 - Page 478"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Design (long-term) infiltration rates up to 3 in/hr can also be considered",
-      "page_or_section": "Volume V - Chapter 5 - Page 822 (SSC-4)"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Use an initial saturated hydraulic conductivity (Ksat)for the Bioretention Soil Mix (BSM) of 12 in/hr.",
-      "page_or_section": "Volume V - Chapter 5 - Page 910"
+      "excerpt": "Soil depth must be a minimum of 18 inches to provide water quality treatment and good growing conditions for selected plants",
+      "page_or_section": "PDF p. 324 (Vol. V printed 85), BMP T7.30 Bioretention"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "Deep ponds (greater than 8 feet) may stratify during summer",
-      "page_or_section": "Volume III - Chapter 1 - Page 478"
+      "excerpt": "The minimum depth of the first cell shall be 4 feet, exclusive of sediment storage requirements.",
+      "page_or_section": "PDF p. 394 (Vol. V printed 155), BMP T10.10 Wetponds"
     },
     {
-      "field": "design_parameters.permeable_pavement_storage_depth_inches",
-      "excerpt": "The permeable pavement design includes a 6\" layer of sand that meets the size gradation (by weight) given in Table V-7.1: Sand Medium Specification.",
-      "page_or_section": "Volume V - Chapter 5 - Page 838"
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "The ratio of flowpath length to width from the inlet to the outlet shall be at least 3:1.",
+      "page_or_section": "PDF p. 394 (Vol. V printed 155), BMP T10.10 Wetponds"
     },
     {
-      "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "biofiltration swales are usually situated on sites with slopes of less than 6%, although greater slopes can be considered.",
-      "page_or_section": "Volume III - Chapter 1 - Page 478"
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Bed width (bottom) (2 - 10 ft)4",
+      "page_or_section": "PDF p. 369 (Vol. V printed 130), Table 5.7 Biofiltration Swale Sizing Criteria"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "100 yr peak flow instead of 50 yr) in more vulnerable areas.",
-      "page_or_section": "PDF p. 64 · found by QA search"
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "Ecology has assigned Use Level Designations (ULDs) to systems and technologies evaluated according to the Technical Assessment Protocol - Ecology (TAPE) and the Chemical Technical Assessment Protocol (CTAPE).",
+      "page_or_section": "PDF p. 426 (Vol. V printed 187), Chapter 12"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Stormwater control or treatment structures should not be located within the expected 25-year water level elevations for salmonid-bearing waters.",
-      "page_or_section": "PDF p. 123 · found by QA search"
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "Snohomish County will allow use of systems and technologies with a GULD without a code modification",
+      "page_or_section": "PDF p. 426 (Vol. V printed 187), Chapter 12"
     }
   ],
   "extraction_quality": {
     "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Snohomish County coverage via Stormwater Management Manual for Western Washington (2024 Edition); values copied from wa-state-western. Basis: stand_in. Placeholder only: the place has its own manual, Snohomish County Drainage Manual, Volumes I-VI (Effective July 1, 2026 (prior editions 2016, 2021)), https://snohomishcountywa.gov/1130/Drainage-Manual, not yet in the atlas (December 2026 gap fill).",
+    "review_notes": "Files: Drainage Manual Vol. I (Minimum Technical Requirements, PDF pp. 1-152), Vol. III (Hydrologic Analysis and Flow Control BMPs, PDF pp. 153-232) and Vol. V (Runoff Treatment BMPs, PDF pp. 233-429), all effective July 1, 2026, from snohomishcountywa.gov DocumentCenter (View/149134, 149136, 149138). Vols. II, IV and VI (construction SWPPP, source control, maintenance) not ingested. WQ storm is location-specific (6-month, 24-hour = 72% of 2-year, 24-hour depth), so no single WQ depth is recorded. Bioretention ponding (12 in max, 24 h surface drawdown) is labeled a recommendation and was not recorded. Bioretention is infeasible with less than 1 ft (small areas) or 3 ft separation to seasonal high water; the 5 ft value is for infiltration basins/trenches. Swale longitudinal slope 1.5-2.5% (Table 5.7) not recorded because steeper slopes are allowed with check steps. Replaces the Ecology 2024 SWMMWW placeholder. Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.water_quality_volume_method",
-      "document_metadata.adoption_or_effective_date",
-      "document_metadata.last_revised_date"
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent"
     ]
   },
   "source": {
-    "document_url": "https://www.cityofcamas.us/sites/default/files/fileattachments/community_development/page/9505/2024swmmww_6-14-24.pdf",
-    "landing_page_url": "https://www.ecology.wa.gov/regulations-permits/guidance-technical-assistance/stormwater-permittee-guidance-resources/stormwater-manuals",
-    "retrieved_at": "2026-12-15T20:42:39.000Z",
+    "document_url": "https://snohomishcountywa.gov/DocumentCenter/View/149134/Drainage-Manual-Vol-I",
+    "landing_page_url": "https://snohomishcountywa.gov/1130/Drainage-Manual",
+    "retrieved_at": "2026-12-15T16:20:00.000Z",
     "original_filename": "snohomish-county-wa.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
-    "max_drawdown_hours": 72,
+    "max_drawdown_hours": 48,
     "shwt_separation_inches": 60,
     "bioretention_media_depth_min_inches": 18,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": null,
+    "permanent_pool_depth_inches": 48,
     "ed_drain_time_hours": null,
-    "length_to_width_ratio": null,
+    "length_to_width_ratio": 3,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
+    "swale_bottom_width_inches": 24,
     "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": null,
-    "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "infiltration_basin",
-      "infiltration_trench",
-      "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
-    ],
-    "enriched_at": "2026-08-13T10:30:23.281Z",
-    "enrich_model": "composer-2.5:run-15fcaecd-6c82-4db6-b1d9-efa1f41386a1",
-    "enrich_notes": "Manual cites multiple SHWT separations by practice: 5 ft (60 in) default for infiltration ponds/trenches and UIC presumptive rule; 3 ft (36 in) may be allowed with analysis; permeable pavement and small rain gardens use 1 ft (12 in) to restriction layer; bioretention uses 1 ft or 3 ft by contributing area thresholds. UIC drawdown stated as 48–72 hours. Site infeasibility for infiltration when native design rate < 0.3 in/hr; long-term design rates up to 3 in/hr and BSM design Ksat 12 in/hr are referenced but no single mandated design infiltration rate. Wet pond permanent pool: deep ponds > 8 ft may stratify (maximum guidance, not minimum pool depth). Permeable pavement treatment sand layers 6 in (basic) and 12 in (basic + metals) are treatment layers, not a named storage depth.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "wqv_depth_inches",
-      "bioretention_ponding_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
+    "mtd_verification_program": "TAPE (Ecology GULD)",
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
+      "length_to_width_ratio": "min",
       "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min"
+      "permanent_pool_depth_inches": "min",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min"
     },
     "design_storms": [
       {
         "years": 2,
         "purposes": [
-          "peak_control"
+          "channel_protection"
         ],
-        "quote": "Stormwater discharges shall match developed discharge durations to pre-developed durations for the range of pre-developed discharge rates from 8% of the 2-year peak flow to 50% of the 2-year peak flow.",
-        "page": 127
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "S = Perform inspections after major storm events (24-hour storm event with a 10-year or greater recurrence interval). b Inspection should occur during storm event.",
-        "page": 1200
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "conveyance"
-        ],
-        "quote": "General Criteria l A biofiltration swale can be sized as both a Runoff Treatment BMP (for the Water Quality Design Flow Rate), and as a conveyance BMP to pass the peak hydraulic flows of the 25-year storm if it is located \"online\". l The ideal cross section of a biofiltration swale is a trapezoid. l",
-        "page": 978
+        "quote": "Minimum Requirement 7 specifies that stormwater discharges to streams shall match developed discharge durations to predeveloped durations for the range of predeveloped discharge rates from 50% of the 2-year peak flow up to the full 50-year peak flow.",
+        "page": 160
       },
       {
         "years": 50,
         "purposes": [
-          "peak_control",
-          "flood"
+          "channel_protection",
+          "peak_control"
         ],
-        "quote": "The design must assure that flows delivered to Type 5 stream reaches will approximate, but in no case exceed, durations ranging from 50% of the 2-year to the 50-year peak flow.",
-        "page": 135
+        "quote": "Minimum Requirement 7 specifies that stormwater discharges to streams shall match developed discharge durations to predeveloped durations for the range of predeveloped discharge rates from 50% of the 2-year peak flow up to the full 50-year peak flow.",
+        "page": 160
       },
       {
         "years": 100,
         "purposes": [
-          "peak_control",
-          "conveyance",
           "flood"
         ],
-        "quote": "These outlets must pass the peak runoff expected from the contributing drainage area for a 100-year storm.",
-        "page": 434
+        "quote": "For impoundments under 10 acre-feet, the emergency overflow spillway weir section must be designed to pass the 100-year runoff event for developed conditions assuming a broad-crested weir.",
+        "page": 187
       }
+    ],
+    "practice_mentions": [
+      "bioretention",
+      "swale",
+      "wet_pond",
+      "constructed_wetland",
+      "permeable_pavement",
+      "infiltration_basin",
+      "infiltration_trench",
+      "green_roof",
+      "sand_filter",
+      "manufactured_treatment"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_schema_version": 2,
+    "enrich_notes": "WQ storm location-specific (72% of 2-yr, 24-hr). 5 ft separation is for infiltration basins/trenches (3 ft allowed with mounding analysis). Wetpond first cell 4-8 ft deep; single-cell wetponds need 4:1 flowpath. Swale bottom 2-10 ft.",
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "ed_drain_time_hours",
+      "wetland_detention_hours",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent"
     ]
   }
 }

@@ -1,199 +1,167 @@
 {
   "document_metadata": {
-    "jurisdiction_name": "City of Tampa (SWFWMD criteria)",
+    "jurisdiction_name": "City of Tampa",
     "jurisdiction_level": "municipality",
     "state_code": "FL",
-    "document_title": "SWFWMD Environmental Resource Permit Applicant's Handbook Volume II - Design Requirements for Stormwater Treatment and Management Systems, Water Quality and Water Quantity",
-    "version_or_edition": "Effective October 31, 2025 (with appendices, as adopted)",
-    "adoption_or_effective_date": "2025-10-31",
-    "last_revised_date": "2025-10-31",
+    "document_title": "City of Tampa Stormwater Technical Standards Manual",
+    "version_or_edition": "Revised June 2022 (originally adopted December 5th, 1996)",
+    "adoption_or_effective_date": "1996-12-05",
+    "last_revised_date": "2022-06",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      5,
       25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Treatment volume is set by the Vol. I performance standard (nutrient load reduction per Vol. I Sections 8.3 and 9), determined by the type of treatment system and its treatment efficiency; Vol. II no longer prescribes 1-inch / 1/2-inch volumes or the OFW 50% increase.",
+    "water_quality_volume_method": "Treatment per SWFWMD regulations, plus a City minimum: new development retains 1/2 inch of runoff from the entire site (or, optionally, the runoff from the first 1 inch of rainfall); redevelopment retains 1/2 inch of runoff from the area of new construction, with credit for existing impervious area of like or less intense use. Water quality volumes are retained below the 5-year discharge weir and drawn down within 72 hours by percolation.",
     "peak_flow_calculation_method": [
-      "Historic peak discharge or legally allowable discharge (open basins)",
-      "NRCS Type II Florida Modified 24-hour rainfall distribution with AMC II on SWFWMD 24-hour/25-year (open) or 24-hour/100-year (closed) rainfall maps",
-      "Soil Conservation Service / NRCS National Engineering Handbook Section 4 hydrology methods",
-      "Rainfall minus losses and storage",
-      "Rational method (projects less than 10 acres total contributing area)",
-      "USDA-SCS TR-55 Urban Hydrology for Small Watersheds / Technical Paper No. 149 (infiltration)"
+      "Rational Method (required for sites under 10 acres; other methods for larger sites with prior approval)",
+      "FDOT Zone VI rainfall intensity curves"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Wet detention systems",
-      "Detention with effluent filtration (manmade underdrains)",
-      "On-line retention treatment systems",
-      "Off-line retention treatment systems",
-      "Underground exfiltration treatment systems",
-      "Dry grassed swales / sediment-oil-grease pretreatment",
-      "Sensitive karst area stormwater systems"
+      "Retention basins (percolation ponds)",
+      "Detention basins (wet and dry ponds)",
+      "Underground vaults",
+      "Trench drains / exfiltration trenches",
+      "Drain fields",
+      "Underdrain systems",
+      "Grassed swales (right-of-way water quality)"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_name",
-      "excerpt": "FOR USE WITHIN THE GEOGRAPHIC LIMITS OF THE SOUTHWEST FLORIDA WATER MANAGEMENT DISTRICT",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "This Volume II ... is intended for use only within the jurisdictional boundaries of the Southwest Florida Water Management District.",
-      "page_or_section": "Section 1.0 Introduction"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "administration of Chapter 62-330, Florida Administrative Code (F.A.C.).",
-      "page_or_section": "Section 1.0 Introduction"
-    },
-    {
       "field": "document_metadata.document_title",
-      "excerpt": "ENVIRONMENTAL RESOURCE PERMIT APPLICANT'S HANDBOOK VOLUME II DESIGN REQUIREMENTS FOR STORMWATER TREATMENT AND MANAGEMENT SYSTEMS WATER QUALITY AND WATER QUANTITY",
-      "page_or_section": "Title Page"
+      "excerpt": "CITY OF TAMPA STORMWATER TECHNICAL STANDARDS MANUAL Originally adopted December 5th, 1996 Revised June 2022",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "WITHIN THE GEOGRAPHIC LIMITS OF THE SOUTHWEST FLORIDA WATER MANAGEMENT DISTRICT EFFECTIVE October 31, 2025 Volume II is incorporated by reference in Rule 40D-1.660, F.A.C.",
-      "page_or_section": "PDF p. 1, Title Page"
+      "excerpt": "Originally adopted December 5th, 1996 Revised June 2022",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "EFFECTIVE October 31, 2025",
-      "page_or_section": "PDF p. 1, Title Page"
-    },
-    {
-      "field": "document_metadata.last_revised_date",
-      "excerpt": "EFFECTIVE October 31, 2025",
-      "page_or_section": "PDF p. 1, Title Page"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Tampa Code gives the official (the mayor or their designee) authority to establish/publish technical standards and adopts them by reference.",
+      "page_or_section": "PDF p. 7 (printed 1), Section I.A"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Each Water Management District has adopted an ERP Applicant's Handbook Volume II ... District-specific design and performance criteria for stormwater quantity or, flood control systems, design criteria for stormwater quality systems",
-      "page_or_section": "Section 1.0 Introduction"
+      "excerpt": "Private development will provide treatment in accordance with the SWFWMD regulations; however, a minimum water quality treatment will be required by the City of Tampa per the guidelines below.",
+      "page_or_section": "PDF p. 33 (printed 27), Section IV.C.2.c"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "off-site discharges and peak stages for the existing and developed conditions shall be computed using the Southwest Florida Water Management District's 24-hour, 25-year rainfall maps and the Natural Resources Conservation Service type II Florida Modified 24-hour rainfall distribution",
-      "page_or_section": "Section 3.1 Discharges"
+      "excerpt": "Allowable peak discharge rate is based on a 5-year DOT Zone VI storm and pre­developed conditions.",
+      "page_or_section": "PDF p. 32 (printed 26), Section IV.C.2.b.i"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "the required retention volume shall be the post-development runoff volume less the pre-development runoff volume computed using the Southwest Florida Water Management District's 24-hour/100-year rainfall map",
-      "page_or_section": "Section 3.1 Discharges (closed basin)"
+      "excerpt": "Post-development peak discharge rate is calculated for a 25-year, 24-hour, Zone VI storm and proposed impervious conditions.",
+      "page_or_section": "PDF p. 32 (printed 26), Section IV.C.2.b.i"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "the proposed stormwater management system shall not be required to account for storm events less frequent than the 25-year event for the rate of discharge in an open basin or the 100-year event for the volume of discharge in a closed basin.",
-      "page_or_section": "Section 3.1.e"
+      "excerpt": "Retention systems shall be sized to store the difference in runoff (volume) generated from the post- versus the pre-developed condition based on a 50-year, 24-hour, Zone VI storm.",
+      "page_or_section": "PDF p. 32 (printed 26), Section IV.C.2.b.ii"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Retention of the post-development runoff (volume) of a 100-year, 24-hour, Zone VI storm will be required.",
+      "page_or_section": "PDF p. 33 (printed 27), Section IV.C.2.b.iii.b"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "The required water quality system must have treatment capacity for the volume of runoff necessary to meet the performance standard specified in Part II of Volume I. ... will be determined by the applicable performance standard as set forth in Section 8.3. of Volume I and methodology described in Section 9 of Volume I. Treatment volume shall be determined by the treatment efficiency.",
-      "page_or_section": "PDF p. 20 (printed 17), 3.5.a; PDF p. 22 (printed 19), 4.1.a.2"
+      "excerpt": "New Development - Retention of 1/2 inch of runoff from the entire site. As an option, the permittee may provide retention of the runoff from the first 1\" inch of rainfall.",
+      "page_or_section": "PDF p. 33 (printed 27), Section IV.C.2.c"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Total treatment volume shall again be available within 72 hours, however, only that volume which can again be available within 36 hours may be counted as part of the volume required for water quantity storage",
-      "page_or_section": "Section 4.1.c On-line Retention"
+      "excerpt": "Redevelopment - Retention of 1/2 inch of runoff from the area of new construction with credit for existing impervious areas based on like or less intense use.",
+      "page_or_section": "PDF p. 33 (printed 27), Section IV.C.2.c"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "historic discharge, which is the peak rate at which runoff leaves a parcel of land by gravity under existing site conditions, or the legally allowable discharge at the time of permit application",
-      "page_or_section": "Section 3.1.a"
+      "excerpt": "The Stormwater Engineering Division requires the Rational Method to be used for all sites less than ten (10) acres in size.",
+      "page_or_section": "PDF p. 34 (printed 28), Section IV.C.4.a"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The Natural Resource Conservation Service Type II Florida Modified rainfall distribution will be used unless the applicant demonstrates that a different distribution better characterizes the actual rainfall distribution",
-      "page_or_section": "Section 6.3 Rainfall Distribution"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Soil Conservation Service design methods (see, for example, U.S. Department of Agriculture, Soil Conservation Service, \"National Engineering Handbook, Section 4, Hydrology.\"",
-      "page_or_section": "Section 6.7 Runoff"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Rational method, for systems serving projects of less than 10 acres total contributing area.",
-      "page_or_section": "Section 6.7.c"
+      "excerpt": "Design storms are to be obtained from the Florida Department of Transportation Zone VI Rainfall Intensity Curves.",
+      "page_or_section": "PDF p. 35 (printed 29), Section IV.C.4.b"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "a. Wet Detention Systems ... b. Detention with Effluent Filtration System (Manmade Underdrains) ... c. On-line Treatment Systems ... d. Off-line Treatment Systems ... e. Underground Exfiltration Systems",
-      "page_or_section": "Part IV Table of Contents / Section 4.1"
+      "excerpt": "Maintenance and Screening for Retention/Detention Ponds, Vaults, and Drain Fields Maintenance",
+      "page_or_section": "PDF p. 36 (printed 30), Section IV.C.8"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Normally, a dry grassed swale system designed for detention of the first one-fourth inch of runoff with an overall depth of no more than 4 inches will satisfy the requirement for prior removal of sediment, oils and greases.",
-      "page_or_section": "Section 4.1.a.3"
+      "excerpt": "Underground trench drains employing filter gravel or rock bed and perforated pipe shall be designed according to the following general design criteria:",
+      "page_or_section": "PDF p. 37 (printed 31), Section IV.C.10"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Especially iIn sensitive karst areas, stormwater management systems must be designed and",
-      "page_or_section": "Section 5.10 Sensitive Karst Areas"
+      "excerpt": "Underdrains or exfiltration systems may be required to facilitate groundwater control or for water quality permitting.",
+      "page_or_section": "PDF p. 51 (printed 45), Section IV.D.10.g.xii"
     },
     {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The seasonal high water level must be at least one foot below the bottom of the exfiltration pipe.",
-      "page_or_section": "PDF p. 24 (printed 21), 4.1.e.3"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The seasonal high water level must be at least one foot below the bottom of the exfiltration pipe.",
-      "page_or_section": "4.1.e.3 / page 27"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Water quality treatment to be provided in swales in the right-of-way",
+      "page_or_section": "PDF p. 31 (printed 25), Section IV.B.3.b"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The volume of runoff to be treated from a site shall be determined by the type of treatment system, i.e., wet detention, detention with effluent filtration, on-line retention treatment system, or off-line retention treatment system.",
-      "page_or_section": "PDF p. 22 (printed 19), 4.1 Retention and Detention Criteria"
+      "excerpt": "New Development - Retention of 1/2 inch of runoff from the entire site.",
+      "page_or_section": "PDF p. 33 (printed 27), Section IV.C.2.c"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "New Development - Retention of 1/2 inch of runoff from the entire site.",
+      "page_or_section": "PDF p. 33 (printed 27), Section IV.C.2.c"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Total treatment volume shall again be available within 72 hours",
-      "page_or_section": "4.1.c.2 / page 26"
+      "excerpt": "Storage volumes shall be drawn down within a 72-hour period by natural percolation through the soil.",
+      "page_or_section": "PDF p. 36 (printed 30), Section IV.C.7.c (Drainage Systems for Water Quality Treatment)"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The total detention volume shall again be available within 36 hours.",
-      "page_or_section": "4.1.b.4 / page 26"
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "The distance between the pond bottom and the seasonal high groundwater table shall be at least 1 foot.",
+      "page_or_section": "PDF p. 36 (printed 30), Section IV.C.7.c"
     },
     {
       "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "Credit for the PPV is limited to a maximum depth of 8 feet",
-      "page_or_section": "4.1.a.3 / page 24"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "dry grassed swale system designed for detention of the first one-fourth inch of runoff with an overall depth of no more than 4 inches",
-      "page_or_section": "4.1.a.3(c) / page 25"
+      "excerpt": "minimum basin depth shall be 5.0 feet below the design low water elevation to discourage undesirable growth over the entire pond area.",
+      "page_or_section": "PDF p. 51 (printed 45), Section IV.D.10.g.xi (Outflow Control Structures)"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Municipal map coverage via SWFWMD ERP AH Vol II. Canonical special_district record: fl-swfwmd-erp-ah2. Previously mislabeled as county; reclassified to municipality proxy. Regional SWFWMD ERP Applicant's Handbook Vol II (Tampa Bay / SW Florida WMD), not a City of Tampa municipal manual. Source PDF appears draft (DRAFT/NEW DATE OCR artifacts and duplicated text). Numeric WQ depths also defer heavily to statewide AH Volume I; Vol II retains classic one-inch wet detention / half-inch retention-filtration-exfiltration sizing plus OFW +50%. Jurisdiction coded as county per task guidance.",
+    "review_notes": "Single PDF (97 pages): City of Tampa Stormwater Technical Standards Manual, cover reads 'Originally adopted December 5th, 1996 / Revised June 2022' (posted by the City 10/07/2022; ADA version in the 2026 file path). PDF p. 1-57 = manual text (PDF page = printed page + 6 in Sections I-IV); PDF p. 58-97 = Stormwater Division Standard Details (drawings). Private-development water quality is per SWFWMD rules plus a City minimum (1/2 inch runoff retention); the manual does not adopt a state manual, so relationship is independent. The 5.0 ft minimum depth below design low water applies to detention basins with standing water designed under IV.D.10 (public easement/right-of-way systems). Not recorded: maximum adjusted percolation rate 1.5 ft/hr (a cap, not a design rate); 2 ft SHWT separation for right-of-way retention relying entirely on percolation (IV.D.10.g.vi) versus 1 ft for private WQ ponds, dry ponds and trench drains (recorded 1 ft). Replaces the SWFWMD Applicant's Handbook placeholder. Added in the December 2026 gap fill.",
     "fields_not_found": [
       "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.swfwmd.state.fl.us/sites/default/files/medias/documents/SWFWMD%20AHVII%20with%20Appendices-Adopted%20on%2010-31-25.pdf",
-    "landing_page_url": "https://www.swfwmd.state.fl.us/business/epermitting/rules",
-    "retrieved_at": "2026-12-15T00:00:00.000Z",
+    "document_url": "https://www.tampa.gov/sites/default/files/document/2026/stormwatertechnicalstandardsmanual_ada.pdf",
+    "landing_page_url": "https://www.tampa.gov/document/stormwater-technical-standards-manual-107326",
+    "retrieved_at": "2026-12-15T16:00:00.000Z",
     "original_filename": "tampa-fl.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
+    "wqv_depth_inches": 0.5,
+    "max_drawdown_hours": 72,
     "shwt_separation_inches": 12,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": null,
+    "permanent_pool_depth_inches": 60,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
@@ -202,25 +170,64 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "constructed_wetland",
-      "infiltration_trench",
-      "sand_filter",
-      "swale",
-      "wet_pond"
+    "value_qualifiers": {
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "min",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "min"
+    },
+    "wqv_basis": "runoff",
+    "design_storms": [
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Allowable peak discharge rate is based on a 5-year DOT Zone VI storm and pre­developed conditions.",
+        "page": 32
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharge rate is calculated for a 25-year, 24-hour, Zone VI storm and proposed impervious conditions.",
+        "page": 32
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Retention systems shall be sized to store the difference in runoff (volume) generated from the post- versus the pre-developed condition based on a 50-year, 24-hour, Zone VI storm.",
+        "page": 32
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "Retention of the post-development runoff (volume) of a 100-year, 24-hour, Zone VI storm will be required.",
+        "page": 33
+      }
     ],
-    "enriched_at": "2026-08-13T10:19:41.125Z",
-    "enrich_model": "composer-2.5:run-003f6361-6447-417b-8cd8-f9176e67438a",
-    "enrich_notes": "WQ treatment depth is explicitly one inch of runoff for wet detention and one-half inch of runoff (or first one inch of rainfall, with optional one-half inch runoff for drainage areas under 100 acres) for retention, effluent filtration, and exfiltration; no single scalar wqv_depth_inches assigned. Treatment volume recovery times vary: 36 hours (detention with effluent filtration), 72 hours (on-line/off-line retention and underground exfiltration), with only volume recoverable within 36 hours counting toward quantity storage where stated. Wet detention treatment volume must discharge over no less than 120 hours. PPV credit limited to maximum 8 feet depth below control elevation. Exfiltration design applies safety factor 2.0 to rate but no numeric design infiltration rate given.",
+    "practice_mentions": [
+      "wet_pond",
+      "infiltration_basin",
+      "infiltration_trench",
+      "swale"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "WQ: 1/2 in runoff retention (new development, entire site; option of first 1 in of rainfall); drawdown 72 h by percolation; pond bottom >= 1 ft above SHW (WQ ponds, dry ponds, trench drains, exfiltration). Wet detention basins (public systems) min 5.0 ft deep below design low water. Exfiltration trench min bottom width 24 in, min 12 in filter material (not swale fields). Max adjusted percolation rate 1.5 ft/hr.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
-      "max_drawdown_hours",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
       "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
@@ -229,27 +236,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "shwt_separation_inches": "min"
-    },
-    "design_storms": [
-      {
-        "years": 25,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "(10) All terminal discharge structures are designed to withstand the 25-year, 24-hour postdevelopment discharge without functional failure.",
-        "page": 36
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "(b) Industrial, commercial or other non-residential buildings susceptible to flood damage should have the lowest floor elevated above the 100-year flood elevation.",
-        "page": 20
-      }
     ]
   }
 }

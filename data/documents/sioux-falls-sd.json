@@ -3,129 +3,216 @@
     "jurisdiction_name": "City of Sioux Falls",
     "jurisdiction_level": "municipality",
     "state_code": "SD",
-    "document_title": "SDDOT Erosion and Sediment Control and Stormwater Management Course Manual (partial)",
-    "version_or_edition": "Revised October 2024",
-    "adoption_or_effective_date": null,
-    "last_revised_date": "2024-10",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Sioux Falls Engineering Design Standards, Chapter 11 Drainage Improvements (with Chapter 11 Appendix, Tables and Figures)",
+    "version_or_edition": "Chapter 11 dated 01/07/22; Appendix dated 04/14/17",
+    "adoption_or_effective_date": "2022-01-07",
+    "last_revised_date": "2022-01-07",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2
+      2,
+      5,
+      100
     ],
-    "water_quality_volume_method": null,
-    "peak_flow_calculation_method": [],
-    "required_hydrologic_hydraulic_software": [],
+    "water_quality_volume_method": "Water Quality Capture Volume (WQCV, watershed inches) read from Figure 11.48 by tributary imperviousness and the BMP's drain time (12 hr porous landscape detention / retention pond, 24 hr constructed wetland basin, 40 hr extended detention and sand filter basins); design volume = WQCV x area / 12 (x 1.2 for EDB sediment). Required for projects of 2 acres or more or with 1 acre or more of new impervious area; adapted from UDFCD Volume 3.",
+    "peak_flow_calculation_method": [
+      "Rational Method (basins generally less than 100 acres)",
+      "Soil Conservation Service (SCS/NRCS) method (areas larger than 100 acres)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "SWMM-based modeling software (City projects)"
+    ],
     "approved_bmp_categories": [
-      "Erosion Control BMPs",
-      "Sediment Control BMPs",
-      "Slope / channel velocity controls",
-      "Stabilized construction entrance"
+      "Grass Buffer",
+      "Grass Swale",
+      "Porous Landscape Detention",
+      "Extended Detention Basin",
+      "Sand Filter Extended Detention Basin",
+      "Constructed Wetlands Basin",
+      "Retention Pond",
+      "Constructed Wetlands Channel",
+      "Water Quality Catch Basins and Inserts",
+      "Bioretention"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "open vegetated swales, natural depressions to allow infiltration of runoff onsite",
-      "page_or_section": "5.3 SWPPP Contents / page 95"
+      "field": "document_metadata.document_title",
+      "excerpt": "Chapter 11 Drainage Improvements",
+      "page_or_section": "PDF p. 1, cover (U30011.docx 01/07/22)"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "they improve the efficiency of other sediment controls, such as vegetated swales, filter strips, or infiltration devices",
-      "page_or_section": "Slope Flow Control / page 16"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Check dams – are small dams constructed in an open channel, swale, or ditch.",
-      "page_or_section": "Channel Velocity Control / page 17"
-    },
-    {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "structural stormwater management practices such as stormwater ponds, open vegetated swales",
-      "page_or_section": "5.3 Post-Construction Stormwater Management / page 95"
-    },
-    {
-      "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "Check dams are generally placed in areas where the slope is 6% or greater",
-      "page_or_section": "Channel Velocity Control / page 17"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "U30011.docx 01/07/22",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "All sediment and erosion controls shall be selected, designed, and installed to function properly and withstand a 2 year/24-hour rain event.",
-      "page_or_section": "PDF p. 8 (printed 4)"
+      "excerpt": "The residential and commercial design storm return frequency shall not be less than 5 years for the minor design storm and 100 years for the major design storm.",
+      "page_or_section": "PDF p. 6 (printed 11-3), Section 11.1.3.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Determine the two-year flow rate in the proposed grass swale for water quality.",
+      "page_or_section": "PDF p. 39 (printed 11-36), Section 11.8.3"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "A fundamental requirement for any site addressing storm water quality is to provide water quality capture volume (WQCV).",
+      "page_or_section": "PDF p. 33 (printed 11-30), Section 11.8.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "All projects have to meet the requirements of Section 11.8 Best Management Practices except those that are less than two acres and have less than one acre of new impervious area.",
+      "page_or_section": "PDF p. 32 (printed 11-29), Section 11.8"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "For areas smaller than 100 acres, the Rational formula is acceptable to compute runoff. For areas larger than 100 acres, the Soil Conservation Service method or other acceptable computer applications shall be used.",
+      "page_or_section": "PDF p. 15 (printed 11-12), Section 11.2.1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Watershed and storm sewer modeling for City projects shall be completed using SWMM-based modeling software or other software capable of exporting to a SWMM format.",
+      "page_or_section": "PDF p. 6 (printed 11-3), Section 11.1.3"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Erosion Control for Bridge: The Department will not measure for erosion and sediment control for bridge.",
-      "page_or_section": "PDF p. 217 · found by QA search"
+      "excerpt": "11.8.2 Grass Buffer",
+      "page_or_section": "PDF p. 3, contents"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "11.8.12 Bioretention",
+      "page_or_section": "PDF p. 3, contents"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "The planting soil should have a minimum depth of 4 feet.",
+      "page_or_section": "PDF p. 74 (printed 11-71), Section 11.8.12.5.b"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "The ponded area should have a maximum depth of 6 inches. If collector pipes are used, the maximum pond depth can be increased to 12 inches.",
+      "page_or_section": "PDF p. 74 (printed 11-71), Section 11.8.12.5.b"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "A deeper zone of 4 to 8 feet average depth in the remaining pond area to promote sedimentation and nutrient uptake by phytoplankton.",
+      "page_or_section": "PDF p. 62 (printed 11-59), Section 11.8.9 Retention Pond, Step 3"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "release the WQCV (i.e., not the \"design volume\") over a 40-hour period, with no more than 50 percent of the WQCV being released in 12 hours.",
+      "page_or_section": "PDF p. 47 (printed 11-44), Section 11.8.6 Extended Detention Basin, Step 2"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "It is best to have a basin length to width ratio between 2:1 and 3:1.",
+      "page_or_section": "PDF p. 48 (printed 11-45), Section 11.8.6 Extended Detention Basin"
+    },
+    {
+      "field": "design_parameters.wetland_detention_hours",
+      "excerpt": "Use a water quality outlet that is capable of releasing the WQCV in no less than a 24-hour period.",
+      "page_or_section": "PDF p. 55 (printed 11-52), Section 11.8.8 Constructed Wetlands Basin, Step 4"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Maintain a longitudinal slope for the grass swale between 0.2 and 1.0 percent.",
+      "page_or_section": "PDF p. 39 (printed 11-36), Section 11.8.3 Grass Swale, Step 3"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "ESC-focused state course manual — not a full municipal post-construction design manual. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": [
-      "design_criteria.water_quality_volume_method"
-    ]
+    "review_notes": "City of Sioux Falls Engineering Design Standards Chapter 11 Drainage Improvements (u30011-ch11-2022.pdf, footer 01/07/22, PDF pp. 1-76, printed 11-n at PDF p. n+3) plus the Chapter 11 Appendix of tables and figures (u30011-appendix.pdf, dated 04/14/17, PDF pp. 77-186; most figure pages are images without text). Both are Wayback copies of the siouxfalls.gov URLs (live site returned 403 to scripts; the 2024-05 appendix capture was truncated, so the 2026-05-06 capture was used). BMP sections adapted from UDFCD Volume 3; many BMP dimensions are 'should'. Added in the December 2026 gap fill.",
+    "fields_not_found": []
   },
   "source": {
-    "document_url": "https://dot.sd.gov/media/kywakwy4/escontrolsw.pdf",
-    "landing_page_url": "https://danr.sd.gov/",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://www.siouxfalls.gov/files/assets/public/v/1/planning-and-development/construction-mgmt-amp-design/engineering-design-standards/u30011-ch11-2022.pdf",
+    "landing_page_url": "https://www.siouxfalls.gov/",
+    "retrieved_at": "2026-12-15T21:10:18.000Z",
     "original_filename": "sioux-falls-sd.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
     "max_drawdown_hours": null,
     "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "bioretention_media_depth_min_inches": 48,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
-    "length_to_width_ratio": null,
-    "wetland_detention_hours": null,
+    "permanent_pool_depth_inches": 48,
+    "ed_drain_time_hours": 40,
+    "length_to_width_ratio": 2,
+    "wetland_detention_hours": 24,
     "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_longitudinal_slope_percent": 1,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "ed_drain_time_hours": "design",
+      "length_to_width_ratio": "min",
+      "permanent_pool_depth_inches": "range",
+      "swale_longitudinal_slope_percent": "max",
+      "wetland_detention_hours": "min"
+    },
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "water_quality"
+        ],
+        "quote": "Determine the two-year flow rate in the proposed grass swale for water quality.",
+        "page": 39
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "The residential and commercial design storm return frequency shall not be less than 5 years for the minor design storm and 100 years for the major design storm.",
+        "page": 6
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "peak_control",
+          "flood"
+        ],
+        "quote": "The residential and commercial design storm return frequency shall not be less than 5 years for the minor design storm and 100 years for the major design storm.",
+        "page": 6
+      }
+    ],
     "practice_mentions": [
       "swale",
-      "wet_pond"
+      "extended_detention",
+      "sand_filter",
+      "constructed_wetland",
+      "wet_pond",
+      "bioretention",
+      "manufactured_treatment"
     ],
-    "enriched_at": "2026-08-13T10:10:35.062Z",
-    "enrich_model": "composer-2.5:run-cea31b98-162e-4bc1-baf8-3db7ebb8913e",
-    "enrich_notes": "Corpus is SDDOT erosion/sediment control and construction general permit material (SWPPP, inspections, dewatering). Post-construction stormwater is referenced only generically (stormwater ponds, open vegetated swales, infiltration/natural depressions) without numeric SCM sizing, WQv depth, drawdown, or media depths. Check dam text cites 6% channel/slope threshold and 50-foot natural buffer; neither maps to requested design parameter fields.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "WQCV is read from Figure 11.48 (imperviousness-based, watershed inches), so no single wqv_depth_inches; the bioretention section suggests 0.73 in of rainfall 'should' be infiltrated for recharge (not recorded as the WQ requirement). Retention pond WQCV surcharge released over 12 hr; porous landscape detention 12-hr drain, WQCV depth 6-12 in; sand filter EDB max 3 ft depth with 18-in sand layer. Constructed wetland channel bottom width >= 8 ft (not a swale value). Bioretention not where water table within 6 ft of land surface. Detention: 5-yr through principal outlet, 100-yr through overflow.",
     "enrich_schema_version": 2,
     "fields_not_found": [
       "wqv_depth_inches",
       "max_drawdown_hours",
       "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
       "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
     ]
   }
 }

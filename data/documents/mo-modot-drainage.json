@@ -1,0 +1,160 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "Missouri Department of Transportation",
+    "jurisdiction_level": "state",
+    "state_code": "MO",
+    "document_title": "Engineering Policy Guide (EPG) Category 748 Hydraulics and Drainage",
+    "version_or_edition": "Online EPG wiki articles 748.1-748.9 as retrieved 2026-12-15 (category page revision oldid 33818)",
+    "adoption_or_effective_date": null,
+    "last_revised_date": null,
+    "relationship_to_state_manual": "independent",
+    "issuing_agency_category": "dot"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      10,
+      25,
+      50,
+      100
+    ],
+    "water_quality_volume_method": null,
+    "peak_flow_calculation_method": [],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-RAS"
+    ],
+    "approved_bmp_categories": []
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Acting as the Federal Highway Administration’s (FHWA’s) agent, MoDOT must evaluate every project to determine whether it could have a negative impact on the base (1% or 100-year) floodplain and/or regulatory floodway.",
+      "page_or_section": "corpus p. 10, EPG 748.8 Development in Floodplains (intro)"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "Articles in \"748 Hydraulics and Drainage\"",
+      "page_or_section": "corpus p. 1, EPG Category:748 Hydraulics and Drainage"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The flood frequency establishes a design storm and associated discharge; EPG 748 criteria establish the acceptable level of performance for that event.",
+      "page_or_section": "corpus p. 1, EPG Category:748 (intro)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "On Major Routes, for bridges and box culverts, the water level shall be no higher than 1 foot below the lowest shoulder point during a 50- to 100-year event.",
+      "page_or_section": "corpus p. 3, EPG 748.2.2.1 Major Routes"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For pipes, the water level shall be no higher than 1 ft. below the lowest shoulder point during a 10- to 25-year event.",
+      "page_or_section": "corpus p. 3, EPG 748.2.2.2 Minor Routes"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Bridge freeboard should be based on a 50-year flood frequency.",
+      "page_or_section": "corpus p. 4, EPG 748.3.5.2 Design Frequency"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "FEMA HEC-RAS models for streams with detailed studies typically can be used as the base model for the existing conditions model.",
+      "page_or_section": "corpus p. 10, EPG 748.8 (FEMA hydraulic models)"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "MoDOT Engineering Policy Guide is a wiki with no PDF export (the printable view is deprecated); the corpus is the article text of the Category:748 page and the ten 748 articles (748.1-748.9, including two 748.7 pages), fetched from epg.modot.org on 2026-12-15, one corpus page per article in the order: 1 Category:748, 2 748.1, 3 748.2, 4 748.3, 5 748.4, 6 748.5, 7 748.6, 8 748.7 Bridge Deck and Bridge End Drainage, 9 748.7 Bridge Reports and Layouts (moved stub), 10 748.8, 11 748.9. page_or_section cites corpus page plus EPG article/section. original_filename is the slug placeholder; the source is HTML, not a PDF. Category 748 has no water quality or hydrology method content, so design_parameters are all null. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "document_metadata.adoption_or_effective_date",
+      "document_metadata.last_revised_date",
+      "design_criteria.water_quality_volume_method",
+      "design_criteria.peak_flow_calculation_method",
+      "design_criteria.approved_bmp_categories"
+    ]
+  },
+  "source": {
+    "document_url": "https://epg.modot.org/index.php/Category:748_Hydraulics_and_Drainage",
+    "landing_page_url": "https://epg.modot.org/index.php/Category:748_Hydraulics_and_Drainage",
+    "retrieved_at": "2026-12-15T16:20:00.000Z",
+    "original_filename": "mo-modot-drainage.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "practice_mentions": [],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gap-fill-dec-2026",
+    "enrich_notes": "EPG 748 sets roadway/structure hydraulic performance criteria only (roadway design frequency, freeboard, headwater Hw/D 1.5 for culverts 4 ft or less and 1.2 over 4 ft, backwater 0-2 ft or 0-1 ft in the 100-year event). No water quality volume or post-construction BMP criteria; roadside ditch/culvert frequencies are in EPG 749 and storm sewers in EPG 750, outside this category.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ],
+    "value_qualifiers": {},
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "For pipes, the water level shall be no higher than 1 ft. below the lowest shoulder point during a 10- to 25-year event.",
+        "page": 3
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "For pipes, the water level shall be no higher than 1 foot below the lowest shoulder point during a 25- to 50-year event.",
+        "page": 3
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance",
+          "other"
+        ],
+        "quote": "Bridge freeboard should be based on a 50-year flood frequency.",
+        "page": 4
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood"
+        ],
+        "quote": "For bridges and box culverts on interstates use the 100-year event.",
+        "page": 3
+      }
+    ]
+  }
+}

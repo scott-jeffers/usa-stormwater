@@ -3,149 +3,160 @@
     "jurisdiction_name": "City of Chula Vista",
     "jurisdiction_level": "municipality",
     "state_code": "CA",
-    "document_title": "City of San Diego Stormwater Standards (San Diego County MS4 regional reference)",
-    "version_or_edition": "August 2024 Edition",
-    "adoption_or_effective_date": "2024-08-15",
-    "last_revised_date": "2024-08",
-    "relationship_to_state_manual": "unknown"
+    "document_title": "City of Chula Vista BMP Design Manual for Permanent Site Design, Storm Water Treatment, and Hydromodification Management",
+    "version_or_edition": "August 2023 Update (appendices B and E from the August 2021 Update)",
+    "adoption_or_effective_date": "2023-08-03",
+    "last_revised_date": "2023-08",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
-      10,
-      100
+      10
     ],
-    "water_quality_volume_method": "Design Capture Volume (DCV): retain onsite pollutants in runoff from the 24-hour, 85th percentile storm event. If full retention is not feasible, biofiltration for remaining volume (treat 1.5× DCV not retained, or flow-thru biofiltration holding ≥0.75× DCV not retained). Chula Vista participates in the San Diego County regional MS4 program; city portal often 403 — San Diego Stormwater Standards used as regional technical reference pending a durable Chula Vista-specific PDF.",
+    "water_quality_volume_method": "Retain (or biofilter where retention is infeasible) the Design Capture Volume DCV = 3630 x C x d x A, where d is the 24-hour 85th percentile storm depth from Figure B.1-1 (isopluvial map) or a site-specific rainfall analysis; hydromodification flow control for 0.1Q2 (or 0.3Q2/0.5Q2 with a susceptibility study) to Q10 by continuous simulation or sizing factors.",
     "peak_flow_calculation_method": [
-      "Continuous simulation hydrologic modeling",
-      "Approved Q2/Q10 regression equations"
+      "Continuous simulation hydrologic modeling (project-specific or Appendix B sizing factors) for hydromodification flow control"
     ],
-    "required_hydrologic_hydraulic_software": [
-      "San Diego Hydrology Model (SDHM)",
-      "EPA SWMM"
-    ],
+    "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Harvest and Use",
-      "Infiltration / Bioretention / Permeable pavement",
+      "Trees",
+      "Impervious Area Dispersion",
+      "Green Roofs",
+      "Permeable Pavement",
+      "Rain Barrels",
+      "Amended Soils",
+      "Cistern (Harvest and Use)",
+      "Infiltration Basins",
+      "Bioretention",
+      "Dry Wells",
+      "Biofiltration with Partial Retention",
       "Biofiltration",
-      "Flow-thru treatment controls"
+      "Nutrient Sensitive Media Design",
+      "Proprietary Biofiltration",
+      "Vegetated Swales",
+      "Media Filters",
+      "Sand Filters",
+      "Dry Extended Detention Basin",
+      "Proprietary Flow-thru Treatment Control"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The depth to seasonally high groundwater tables (normal high depth during the wet season) beneath the base of any infiltration BMP must be greater than 10 feet for full infiltration BMPs to be allowed.",
-      "page_or_section": "PDF p. 272 (printed C-9)"
+      "field": "document_metadata.document_title",
+      "excerpt": "The City of Chula Vista BMP Design Manual (City BMPDM), August 2023 Update provides guidance for land development and public improvement projects to comply with the 2013 Municipal Separate Storm Sewer System (MS4) Permit",
+      "page_or_section": "PDF p. 2, approval memo"
     },
     {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Basin length to width ratio is ≥ 2:1 (L:W). A larger length to width ratio provides a longer flow path to promote settling.",
-      "page_or_section": "PDF p. 439 (printed E-112), Appendix E FT-4 Dry Extended Detention Basin"
-    },
-    {
-      "field": "design_parameters.mtd_verification_program",
-      "excerpt": "An active General Use Level Designation for Basic Treatment, Phosphorus Treatment or Enhanced Treatment under the Washington State Technology Acceptance Protocol-Ecology program is the preferred method",
-      "page_or_section": "Appendix B.6, page 257"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "maximum 36-hour drawdown time for the aggregate storage layer, with surface ponding no greater than a maximum 24-hour drawdown",
-      "page_or_section": "Appendix E INF-2 bioretention, page 386"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Surface ponding drawdown time is between 24 and 96 hours.",
-      "page_or_section": "Appendix E dry extended detention, page 439"
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "The effective date of these changes is August 3, 2023.",
+      "page_or_section": "PDF p. 2, approval memo"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For flow rates ranging from 10 percent, 30 percent or 50 percent of the pre-development 2- year runoff event (0.1Q2, 0.3Q2, or 0.5Q2) to the pre-development 10-year runoff event (Q10), the post-project discharge rates and durations must not exceed the pre-development rates and durations by more than 10 percent.",
-      "page_or_section": "PDF p. 115 · found by QA search"
+      "excerpt": "0.1Q2 to Q10 for streams with high susceptibility to erosion (this is the default range of flows to control when a stream susceptibility study has not been prepared);",
+      "page_or_section": "PDF p. 61 (printed 2-11), Section 2.3"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Size overflow structure to pass 100-year peak flow.",
-      "page_or_section": "PDF p. 440 · found by QA search"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The 24-hour, 85th percentile storm event shall be based on Figure B.1-1 in Appendix B or an approved site-specific rainfall analysis.",
+      "page_or_section": "PDF p. 55 (printed 2-5), Chapter 2"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Calculate DCV = (3630 x C x d x A) – TCV - RCV",
+      "page_or_section": "PDF p. 159 (Appendix B, printed B-11), Worksheet B.1-1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "In this context, Q2 and Q10 refer to flow rates determined based on either continuous simulation hydrologic modeling or the following approved regression equations",
-      "page_or_section": "PDF p. 115 (printed 6-4), 6.3"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "For SDHM users, the approved rainfall data sets are pre-loaded into the software package. ... HSPF or SWMM users shall download the appropriate rainfall record from the Project Clean Water website and load it into the software program.",
-      "page_or_section": "PDF p. 474 (Appendix G)"
+      "excerpt": "Manual or using project-specific continuous simulation modeling. The sizing factors were developed based on unit-area continuous simulation models.",
+      "page_or_section": "PDF p. 123 (printed 6-11), Chapter 6"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Participation in an offsite stormwater alternative compliance program would allow a PDP to fulfill the requirement of providing retention and/or biofiltration pollutant controls onsite that completely fulfill the performance standards specified in Chapter 5 (pollutant controls) with onsite flow-thru treatment controls and offsite mitigation of the DCV not retained onsite.",
-      "page_or_section": "PDF p. 47 · found by QA search"
+      "excerpt": "INF-1: Infiltration Basins INF-2: Bioretention INF-3: Permeable Pavement (Pollutant Control) INF-4: Dry Wells",
+      "page_or_section": "PDF p. 221 (Appendix E, printed E-1)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "FT-1: Vegetated Swales FT-2: Media Filters FT-3: Sand Filters FT-4: Dry Extended Detention Basin FT-5: Proprietary Flow-thru Treatment Control",
+      "page_or_section": "PDF p. 221 (Appendix E, printed E-1)"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Projects shall comply with this requirement by incorporating design, construction, and maintenance principles to drain retained water within 96 hours and minimize standing water.",
+      "page_or_section": "PDF p. 80 (printed 4-2), Chapter 4 vector control requirement"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Minimum depth to groundwater and bedrock ≥ 10 ft.",
+      "page_or_section": "PDF p. 302 (Appendix E.15 INF-3 Permeable Pavement, printed E-82)"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Media Layer ≥ 18 inches A deep media layer provides additional filtration and supports plants with deeper roots.",
+      "page_or_section": "PDF p. 291 (Appendix E.14 INF-2 Bioretention, printed E-71)"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Surface Ponding ≥ 6 and ≤ 12 inches",
+      "page_or_section": "PDF p. 290 (Appendix E.14 INF-2 Bioretention, printed E-70)"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "Surface ponding drawdown time is between 24 and 96 hours. Minimum drawdown time of 24 hours allows for adequate settling time and maximizes pollutant removal.",
+      "page_or_section": "PDF p. 368 (Appendix E.24 FT-4 Dry Extended Detention Basin, printed E-148)"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Bottom width is ≥ 2 feet and ≤ 8 feet.",
+      "page_or_section": "PDF p. 347 (Appendix E.21 FT-1 Vegetated Swales, printed E-127)"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Longitudinal slope is ≥ 1.5% and ≤ 6%.",
+      "page_or_section": "PDF p. 346 (Appendix E.21 FT-1 Vegetated Swales, printed E-126)"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Regional placeholder — replace with Chula Vista / County BMP Design Manual when a durable public PDF is available. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": []
+    "review_notes": "City of Chula Vista BMP Design Manual, August 2023 Update chapters (PDF pp. 1-148, approval memo and SDRWQCB letter at pp. 2-6), plus the Appendix B hydrologic calculations and sizing methods (PDF pp. 149-220) and Appendix E BMP design fact sheets (PDF pp. 221-377) posted alongside it, both marked August 2021 Update. All three are Wayback copies of the chulavistaca.gov showpublisheddocument URLs (the live city site returned 404 to scripts); a 2026-08 capture of the chapters was truncated, so the 2025-03-10 capture was used. Regional San Diego model BMPDM structure. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_criteria.required_hydrologic_hydraulic_software"
+    ]
   },
   "source": {
-    "document_url": "https://www.sandiego.gov/sites/default/files/2024-08/sws_manual_august_2024_update.pdf",
-    "landing_page_url": "https://www.chulavistaca.gov/",
-    "retrieved_at": "2026-08-10T10:27:43.524Z",
+    "document_url": "https://www.chulavistaca.gov/home/showpublisheddocument/26756/638291652881200000",
+    "landing_page_url": "https://www.chulavistaca.gov/departments/public-works/services/storm-water-pollution-prevention/documents-and-reports",
+    "retrieved_at": "2026-12-15T21:06:42.000Z",
     "original_filename": "chula-vista-ca.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
+    "max_drawdown_hours": 96,
     "shwt_separation_inches": 120,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "bioretention_media_depth_min_inches": 18,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
-    "length_to_width_ratio": 2,
+    "ed_drain_time_hours": 24,
+    "length_to_width_ratio": null,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 6,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": "TAPE",
-    "practice_mentions": [
-      "bioretention",
-      "extended_detention",
-      "green_roof",
-      "infiltration_basin",
-      "infiltration_trench",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
-    ],
-    "enriched_at": "2026-08-13T07:52:55.245Z",
-    "enrich_model": "composer-2.5:run-d393e0b7-368c-47d2-bb5c-696112fb03fb",
-    "enrich_notes": "Chula Vista proxy uses San Diego County Stormwater Standards (August 2024). Pollutant control sizing is DCV from 24-hour 85th percentile rainfall (Appendix B), not a fixed inch WQV depth in excerpts. Bioretention and permeable pavement cite max 36-hour aggregate drawdown (24-hour surface ponding for bioretention); dry extended detention surface ponding drawdown 24–96 hours. Full infiltration requires seasonally high groundwater more than 10 ft below BMP base (Appendix C.2.2.2). Proprietary BMPs prefer Washington State TAPE General Use Level Designation.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "wqv_depth_inches",
-      "max_drawdown_hours",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent"
-    ],
+    "mtd_verification_program": null,
     "value_qualifiers": {
-      "length_to_width_ratio": "min",
-      "shwt_separation_inches": "min"
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "ed_drain_time_hours": "min",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max"
     },
     "design_storms": [
       {
@@ -153,26 +164,42 @@
         "purposes": [
           "channel_protection"
         ],
-        "quote": "For the San Diego region, the lower flow threshold shall be a fraction (0.1, 0.3, or 0.5) of the pre-development 2-year flow rate based on continuous simulation modeling (0.1Q2, 0.3Q2, or 0.5Q2).",
-        "page": 646
+        "quote": "0.1Q2 to Q10 for streams with high susceptibility to erosion (this is the default range of flows to control when a stream susceptibility study has not been prepared);",
+        "page": 61
       },
       {
         "years": 10,
         "purposes": [
-          "channel_protection",
-          "flood"
+          "channel_protection"
         ],
-        "quote": "reach) should be equal to or below the 10-year floodplain elevation.",
-        "page": 43
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "Exceptions may be made at the discretion of the City Engineer, but shall never exceed the 100-year floodplain elevation.",
-        "page": 43
+        "quote": "0.1Q2 to Q10 for streams with high susceptibility to erosion (this is the default range of flows to control when a stream susceptibility study has not been prepared);",
+        "page": 61
       }
+    ],
+    "practice_mentions": [
+      "infiltration_basin",
+      "bioretention",
+      "permeable_pavement",
+      "green_roof",
+      "sand_filter",
+      "swale",
+      "extended_detention",
+      "manufactured_treatment"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "WQ standard is the 24-hour 85th percentile storm (DCV) read from isopluvial Figure B.1-1, so no single wqv_depth_inches. Biofiltration media filtration rate min 5 in/hr. Vault drawdown <= 96 hr (<= 36 hr if used for flow equalization). Harvest and use drains in 36 hr. Proprietary BMPs in the ACP credit system must meet Ecology TAPE (approval letter only), so mtd_verification_program not set. Bioretention surface ponding limited to a 24-hour drawdown.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
     ]
   }
 }
