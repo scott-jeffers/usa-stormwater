@@ -44,11 +44,6 @@
       "page_or_section": "p. 43"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "90th percentile rainfall 1.20 inches (Section 4.2)",
-      "page_or_section": "Chapter 7, Table 7.1"
-    },
-    {
       "field": "design_parameters.shwt_separation_inches",
       "excerpt": "Min 2 ft separation to seasonal high-water table or bedrock",
       "page_or_section": "Fact Sheet: Infiltration Bioretention (F-4), Chapter 6"
@@ -127,6 +122,11 @@
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "These include ponds, wetlands, infiltration practices, filtering practices and open channel systems.",
       "page_or_section": "PDF p. 143 · found by QA search"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Contour lines of the 90% rainfall event are presented in Figure 4.1. The minimum 90% rainfall value shall be 1.0 inch.",
+      "page_or_section": "PDF p. 44 (printed 4-2)"
     }
   ],
   "extraction_quality": {
@@ -142,7 +142,7 @@
     "original_filename": "albany-ny.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.2,
+    "wqv_depth_inches": 1,
     "max_drawdown_hours": null,
     "shwt_separation_inches": 48,
     "bioretention_media_depth_min_inches": 30,
@@ -193,7 +193,7 @@
       "shwt_separation_inches": "min",
       "swale_bottom_width_inches": "min",
       "swale_longitudinal_slope_percent": "min",
-      "wqv_depth_inches": "design"
+      "wqv_depth_inches": "min"
     },
     "design_storms": [
       {

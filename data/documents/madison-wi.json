@@ -74,16 +74,6 @@
       "page_or_section": "Design standards"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "using green infrastructure that captures at least the first ½ inch of rainfall over the total site impervious area",
-      "page_or_section": "Sec. 37.09(3)(c)2.k / Page 15"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "using green infrastructure that captures at least the first 1/2 inch of rainfall over the total site impervious area",
-      "page_or_section": "Sec. 37.09(3)(c)3.c / Page 16"
-    },
-    {
       "field": "design_parameters.practice_mentions.green_roof",
       "excerpt": "green roofs, and rain barrels.",
       "page_or_section": "Sec. 37.04 Definitions / Page 4"
@@ -156,7 +146,7 @@
     "original_filename": "madison-wi.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 0.5,
+    "wqv_depth_inches": null,
     "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
@@ -203,10 +193,8 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "wqv_basis": "rainfall",
-    "value_qualifiers": {
-      "wqv_depth_inches": "min"
-    },
+    "wqv_basis": null,
+    "value_qualifiers": {},
     "design_storms": [
       {
         "years": 10,

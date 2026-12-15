@@ -105,16 +105,6 @@
       "page_or_section": "p90"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The water quality outlet should be designed to drain the basin within 24 to 96 hours (also referred to as drawdown time; the 24-hour limit is specified to provide adequate settling time; the 96-hour limit is specified to avoid vector control concerns).",
-      "page_or_section": "SC-2 Sediment/Desilting Basin, pages 82-83"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "With a drawdown time of 40 hours, the equation becomes:",
-      "page_or_section": "SC-2 Sediment/Desilting Basin, page 83"
-    },
-    {
       "field": "design_parameters.practice_mentions.bioretention",
       "excerpt": "Bioretention • Drain time does not exceed 96 hours after end of rain event",
       "page_or_section": "Section 10.4 TBMP Maintenance Indicators, page 237"
@@ -151,7 +141,7 @@
   },
   "design_parameters": {
     "wqv_depth_inches": null,
-    "max_drawdown_hours": 96,
+    "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -197,9 +187,7 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "value_qualifiers": {
-      "max_drawdown_hours": "max"
-    },
+    "value_qualifiers": {},
     "design_storms": [
       {
         "years": 2,

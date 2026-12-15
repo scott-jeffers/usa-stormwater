@@ -2,6 +2,18 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.42 — 2026-12-15: Full review, batch 2 (the paper's analyzed values)
+
+The paper cites 2026.12.41; that version is kept unchanged on the branch `dataset-2026.12.41` (commit 0838711) so its numbers can be reproduced. This version corrects values in the seven parameters the paper analyzes, each read against the cited PDF page in the December 2026 full review. The analyzed set (own and issuer records, by the paper's qualifier rules) goes from 436 to 419 values.
+
+- 56 of the paper's values corrected, requalified or removed, and 11 more values in the same seven parameters that were outside the analyzed set. Records that adopt a corrected manual (21 copies, e.g. the New York, Washington, Mississippi and Massachusetts cities) follow it.
+- Numbers that did not match their own quotes: El Paso drawdown 72 h (was 24), Fremont drawdown 72 h and separation 60 in, Western Washington drawdown 48 h, Lansing drawdown 48 h, Mississippi drawdown 120 h and infiltration 0.52 in/hr, Ohio separation 36 in, Maine separation 36 in.
+- Practice-specific numbers replaced by the general rule: Fort Wayne media 48 in, New York media 30 in, Springfield media 24 in, Tacoma separation 60 in, Raleigh separation 24 in, Clean Water Services media 18 in, Pinellas media 24 in, New York water-quality depth 1.0 in minimum (1.2 in was a worked example).
+- Removed as not this requirement: engineered-media rates filed as native-soil infiltration (Fremont, San José, Harris County and its adopters, Long Beach, San Bernardino, Vancouver, Eugene), construction sediment basins (Caltrans, Denton), flood detention (Topeka, Oakland, Chesapeake), fee credits and pool sizing (Lancaster, Pennsylvania 1.2 in), Orlando's pavement-base clearance, Madison's green-infrastructure capture, Las Vegas's WEF input depth, RG-348's swale depth below grade.
+- Qualifiers and bases fixed: NJDOT, Massachusetts draft, Fort Worth and Clarksville extended detention are minimums; Michigan and Pennsylvania 2006 depths are runoff; Wichita, VDOT (now 1.0 in), Boston and Hawaii DOT depths are rainfall; Columbia and Alabama ponding are design values, not maximums; Tacoma's 3 in/hr is a maximum.
+- Kept with a better quote or marked weak: Montana DEQ-8, Chattanooga, Frisco, West Virginia (quotes replaced); Lincoln, Portland, Amarillo, Wichita channel protection and Tahoe (practice-specific, verdict weak).
+- Not yet done: the 26 superseded manuals that hold paper values are being reread from their new editions, and the model manual's state counts (5.2, 5.4, 6.0.1, 6.1) still describe 2026.12.41.
+
 ## Data, 2026-12-15: Full review, batch 1 (values outside the paper's analysis)
 
 A full review read each value against its stored quote, then reread every flagged value against the source PDF. This batch fixes the flags the PDF confirmed, limited to fields the paper does not analyze. The paper's 436 analyzed values are unchanged; this was checked against values.csv before and after.

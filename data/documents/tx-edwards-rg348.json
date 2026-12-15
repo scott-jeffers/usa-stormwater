@@ -109,11 +109,6 @@
       "page_or_section": "Table of Contents, Chapter 1"
     },
     {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The seasonal high water table should be at least 4 feet below the surface.",
-      "page_or_section": "3.2.4 Grassy Swales / page 3-11"
-    },
-    {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "The outflow structure should be sized to allow for complete drawdown of the water quality volume in 48 hours.",
       "page_or_section": "3.4.5 Extended Detention Basins / page 3-49"
@@ -156,7 +151,7 @@
   "design_parameters": {
     "wqv_depth_inches": null,
     "max_drawdown_hours": null,
-    "shwt_separation_inches": 48,
+    "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
@@ -201,7 +196,6 @@
     "value_qualifiers": {
       "ed_drain_time_hours": "design",
       "length_to_width_ratio": "min",
-      "shwt_separation_inches": "min",
       "swale_longitudinal_slope_percent": "max"
     },
     "design_storms": [

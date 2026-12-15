@@ -75,11 +75,6 @@
       "page_or_section": "Table 4.3-A, Section 4.3 Design Storms, page 34"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Outlet structures shall be designed to provide a minimum dewatering time of 36 hours and a maximum dewatering time of 72 hours.",
-      "page_or_section": "Section 4.13.4 Construction Erosion and Sediment Control Requirements, page 73"
-    },
-    {
       "field": "design_parameters.practice_mentions.extended_detention",
       "excerpt": "For water quality, refer to Section 2.2.3 for design of extended detention outlets.",
       "page_or_section": "Section 4.9.6 Outlet Structures for Detention Facilities, page 66"
@@ -108,7 +103,7 @@
   },
   "design_parameters": {
     "wqv_depth_inches": 1.5,
-    "max_drawdown_hours": 72,
+    "max_drawdown_hours": null,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -149,7 +144,6 @@
     ],
     "wqv_basis": "rainfall",
     "value_qualifiers": {
-      "max_drawdown_hours": "max",
       "wqv_depth_inches": "design"
     },
     "design_storms": [

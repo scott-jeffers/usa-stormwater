@@ -61,11 +61,6 @@
       "page_or_section": "PDF p. 468 (printed 1214, Section 1207.1)"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The MOP uses 0.37 inches for the Las Vegas Valley for the average rain fall depth",
-      "page_or_section": "Section 1207 / page 468"
-    },
-    {
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "Calculations for sizing water quality capture volumes for detention basins should use the maximized detention volume calculation (per Water Environment Federation [WEF] Manual of Practice [MOP] No. 23), a 24-hr drain time",
       "page_or_section": "Section 1207.1 / page 468"
@@ -160,7 +155,7 @@
     "original_filename": "las-vegas-nv.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 0.37,
+    "wqv_depth_inches": null,
     "max_drawdown_hours": 72,
     "shwt_separation_inches": 24,
     "bioretention_media_depth_min_inches": null,
@@ -199,14 +194,13 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "wqv_basis": "rainfall",
+    "wqv_basis": null,
     "value_qualifiers": {
       "ed_drain_time_hours": "range",
       "length_to_width_ratio": "min",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min",
-      "swale_longitudinal_slope_percent": "max",
-      "wqv_depth_inches": "design"
+      "swale_longitudinal_slope_percent": "max"
     },
     "design_storms": [
       {

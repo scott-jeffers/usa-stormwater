@@ -9,10 +9,12 @@
    "basis": "rainfall"
   },
   "albany-ny|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
+   "qualifier": "min",
+   "verdict": "corrected",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "corrected_value": 1.0,
+   "note": "Dec 2026 full review, read against the PDF: 90% rainfall varies by location (Fig. 4.1) with a 1.0 in minimum; 1.2 was a worked example"
   },
   "anchorage-ak|wqv_depth_inches": {
    "qualifier": "design",
@@ -97,7 +99,8 @@
    "qualifier": "design",
    "verdict": "ok",
    "value": 1,
-   "basis": "runoff"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: one inch of rainfall times total impervious area (1.25 in for projects of 100,000 sf or more)"
   },
   "boulder-co|wqv_depth_inches": {
    "qualifier": "design",
@@ -385,9 +388,10 @@
   },
   "harrisburg-pa|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: 1.2 in/2 h is the wet basin permanent-pool and MRC sizing storm, not a water-quality depth"
   },
   "hartford-ct|wqv_depth_inches": {
    "qualifier": "design",
@@ -399,7 +403,8 @@
    "qualifier": "design",
    "verdict": "ok",
    "value": 1,
-   "basis": "runoff"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: P is the 85th-percentile 24-h storm depth multiplied by a runoff coefficient"
   },
   "hialeah-fl|wqv_depth_inches": {
    "qualifier": "design",
@@ -438,10 +443,12 @@
    "basis": "rainfall"
   },
   "indiana-manual|wqv_depth_inches": {
-   "qualifier": "typical",
-   "verdict": "weak",
+   "qualifier": "min",
+   "verdict": "corrected",
    "value": 1,
-   "basis": "rainfall"
+   "basis": "runoff",
+   "corrected_value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: treat at least one-half inch of runoff from impervious surfaces"
   },
   "juneau-ak|wqv_depth_inches": {
    "qualifier": "typical",
@@ -464,15 +471,17 @@
   },
   "lancaster-pa-swmf|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 1,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: stormwater fee credit eligibility storm, not a design depth"
   },
   "las-vegas-nv|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 0.37,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: 0.37 in is the WEF event-average input P6, not the capture depth"
   },
   "lexington-ky|wqv_depth_inches": {
    "qualifier": "design",
@@ -481,10 +490,11 @@
    "basis": "rainfall"
   },
   "long-beach-ca|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
+   "qualifier": "min",
+   "verdict": "ok",
    "value": 0.75,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: at a minimum, for at least the water quality design storm volume"
   },
   "ma-massdot-drainage|wqv_depth_inches": {
    "qualifier": "design",
@@ -506,9 +516,10 @@
   },
   "madison-wi|wqv_depth_inches": {
    "qualifier": "min",
-   "verdict": "weak",
+   "verdict": "removed",
    "value": 0.5,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: green-infrastructure capture within rate/volume control, not a water-quality depth"
   },
   "maine-manual|wqv_depth_inches": {
    "qualifier": "design",
@@ -530,9 +541,10 @@
   },
   "michigan-manual|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "weak",
+   "verdict": "ok",
    "value": 1,
-   "basis": "rainfall"
+   "basis": "runoff",
+   "note": "Dec 2026 full review, read against the PDF: 1.0 in of runoff is the conservative alternative; primary criterion is the 10% exceedance event (0.77-1.00 in)"
   },
   "milwaukee-wi|wqv_depth_inches": {
    "qualifier": "design",
@@ -613,10 +625,12 @@
    "basis": "rainfall"
   },
   "ny-state|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
+   "qualifier": "min",
+   "verdict": "corrected",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "corrected_value": 1.0,
+   "note": "Dec 2026 full review, read against the PDF: 90% rainfall varies by location (Fig. 4.1) with a 1.0 in minimum; 1.2 was a worked example"
   },
   "nyc-ny|wqv_depth_inches": {
    "qualifier": "design",
@@ -650,15 +664,17 @@
   },
   "pa-bmp-2006|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "weak",
+   "verdict": "ok",
    "value": 1,
-   "basis": "rainfall"
+   "basis": "runoff",
+   "note": "Dec 2026 full review, read against the PDF: first 1.0 in of runoff from new impervious surfaces"
   },
   "pa-state|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: 1.2 in/2 h is the wet basin permanent-pool and MRC sizing storm, not a water-quality depth"
   },
   "pasadena-tx|wqv_depth_inches": {
    "qualifier": "design",
@@ -722,9 +738,10 @@
   },
   "reading-pa|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: 1.2 in/2 h is the wet basin permanent-pool and MRC sizing storm, not a water-quality depth"
   },
   "reno-nv|wqv_depth_inches": {
    "qualifier": "design",
@@ -745,10 +762,12 @@
    "basis": "rainfall"
   },
   "rochester-ny|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
+   "qualifier": "min",
+   "verdict": "corrected",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "corrected_value": 1.0,
+   "note": "Dec 2026 full review, read against the PDF: 90% rainfall varies by location (Fig. 4.1) with a 1.0 in minimum; 1.2 was a worked example"
   },
   "rockville-md|wqv_depth_inches": {
    "qualifier": "design",
@@ -818,16 +837,18 @@
    "basis": "rainfall"
   },
   "syracuse-ny|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
+   "qualifier": "min",
+   "verdict": "corrected",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "corrected_value": 1.0,
+   "note": "Dec 2026 full review, read against the PDF: 90% rainfall varies by location (Fig. 4.1) with a 1.0 in minimum; 1.2 was a worked example"
   },
   "tahoe-trpa-bmp|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "weak",
    "value": 1,
-   "note": "Quote names the 20-year, 1-hour storm, not a depth",
+   "note": "Dec 2026 full review, read against the PDF: 20-yr/1-hr storm at 1 in/hr applied to impervious surfaces",
    "basis": "rainfall"
   },
   "toledo-oh|wqv_depth_inches": {
@@ -850,11 +871,10 @@
   },
   "va-vdot-drainage|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 1,
-   "corrected_value": 0.5,
-   "note": "Quote defines WQV as the first one-half inch of runoff from impervious surfaces",
-   "basis": "runoff"
+   "note": "Dec 2026 full review, read against the PDF: Part II B Target Rainfall Event 1.00 in x Rv; 0.5 in runoff is the grandfathered Part V criterion",
+   "basis": "rainfall"
   },
   "vt-state|wqv_depth_inches": {
    "qualifier": "design",
@@ -882,16 +902,17 @@
   },
   "west-virginia-manual|wqv_depth_inches": {
    "qualifier": "design",
-   "verdict": "weak",
+   "verdict": "ok",
    "value": 1,
-   "note": "Quote mentions the 1 in depth but not the requirement",
+   "note": "Dec 2026 full review, read against the PDF: one-inch rainfall performance goal; quote replaced",
    "basis": "rainfall"
   },
   "wichita-ks-vol2|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
    "value": 1.2,
-   "basis": "runoff"
+   "basis": "rainfall",
+   "note": "Dec 2026 full review, read against the PDF: 1.2 in is the 85th-percentile rainfall depth"
   },
   "wilmington-nc|wqv_depth_inches": {
    "qualifier": "design",
@@ -906,10 +927,12 @@
    "basis": "runoff"
   },
   "yonkers-ny|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
+   "qualifier": "min",
+   "verdict": "corrected",
    "value": 1.2,
-   "basis": "rainfall"
+   "basis": "rainfall",
+   "corrected_value": 1.0,
+   "note": "Dec 2026 full review, read against the PDF: 90% rainfall varies by location (Fig. 4.1) with a 1.0 in minimum; 1.2 was a worked example"
   },
   "youngstown-oh|wqv_depth_inches": {
    "qualifier": "design",
@@ -977,10 +1000,9 @@
   },
   "bellingham-wa|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 48,
-   "corrected_value": 72.0,
-   "note": "Quote: within 48 to 72 hours"
+   "note": "Dec 2026 full review, read against the PDF: ponded depth must infiltrate within 48 h"
   },
   "bend-or|max_drawdown_hours": {
    "qualifier": "max",
@@ -1014,8 +1036,9 @@
   },
   "ca-caltrans-construction|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "weak",
-   "value": 96
+   "verdict": "removed",
+   "value": 96,
+   "note": "Dec 2026 full review, read against the PDF: construction sediment/desilting basin (SC-2), not a post-construction practice"
   },
   "ca-caltrans-project-planning|max_drawdown_hours": {
    "qualifier": "max",
@@ -1055,7 +1078,8 @@
   "chattanooga-tn|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
-   "value": 72
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: WQv released between 48 and 72 h; quote replaced (old quote was an inspection trigger)"
   },
   "chesapeake-va|max_drawdown_hours": {
    "qualifier": "max",
@@ -1104,8 +1128,9 @@
   },
   "denton-tx|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "ok",
-   "value": 72
+   "verdict": "removed",
+   "value": 72,
+   "note": "Dec 2026 full review, read against the PDF: construction sediment basin dewatering, not a post-construction drawdown"
   },
   "dover-de|max_drawdown_hours": {
    "qualifier": "max",
@@ -1120,10 +1145,9 @@
   },
   "el-paso-tx|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 72,
-   "corrected_value": 24.0,
-   "note": "Quote: infiltrate collected water within 24 hours"
+   "note": "Dec 2026 full review, read against the PDF: all storm water storage shall drain within 72 h, as the stored quote says"
   },
   "elizabeth-nj|max_drawdown_hours": {
    "qualifier": "max",
@@ -1142,10 +1166,9 @@
   },
   "everett-wa|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 48,
-   "corrected_value": 72.0,
-   "note": "Quote: within 48 to 72 hours"
+   "note": "Dec 2026 full review, read against the PDF: ponded depth must infiltrate within 48 h"
   },
   "fl-fsesci-tier1|max_drawdown_hours": {
    "qualifier": "max",
@@ -1182,7 +1205,8 @@
   "flint-mi|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
-   "value": 72
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: surface water must drain within 48 h; 72 h is the whole cross section"
   },
   "fort-wayne-in|max_drawdown_hours": {
    "qualifier": "max",
@@ -1191,10 +1215,9 @@
   },
   "fremont-ca|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 72,
-   "corrected_value": 48.0,
-   "note": "Quote: empties over two days"
+   "note": "Dec 2026 full review, read against the PDF: treatment measures drain completely within 72 h, as the stored quote says"
   },
   "fresno-ca|max_drawdown_hours": {
    "qualifier": "max",
@@ -1204,7 +1227,8 @@
   "frisco-tx|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
-   "value": 48
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: orifice sized for 24-48 h of detention; quote replaced (old quote was the maintenance drain)"
   },
   "grand-rapids-mi|max_drawdown_hours": {
    "qualifier": "max",
@@ -1219,10 +1243,9 @@
   },
   "gulfport-ms|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 120,
-   "corrected_value": 48.0,
-   "note": "Quote: drain to 24 in below the surface within 48 hours (maximum)"
+   "note": "Dec 2026 full review, read against the PDF: infiltration devices must dewater within 5 days"
   },
   "harris-county-tx|max_drawdown_hours": {
    "qualifier": "max",
@@ -1281,10 +1304,9 @@
   },
   "jackson-ms|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 120,
-   "corrected_value": 48.0,
-   "note": "Quote: drain to 24 in below the surface within 48 hours (maximum)"
+   "note": "Dec 2026 full review, read against the PDF: infiltration devices must dewater within 5 days"
   },
   "jacksonville-fl|max_drawdown_hours": {
    "qualifier": "max",
@@ -1318,10 +1340,9 @@
   },
   "lansing-mi|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 48,
-   "corrected_value": 72.0,
-   "note": "Quote: entire cross section drained within 72 hours"
+   "note": "Dec 2026 full review, read against the PDF: surface water must drain within 48 h; 72 h is the whole cross section"
   },
   "las-cruces-nm|max_drawdown_hours": {
    "qualifier": "max",
@@ -1398,8 +1419,8 @@
    "qualifier": "max",
    "verdict": "corrected",
    "value": 72,
-   "corrected_value": 48.0,
-   "note": "Quote: sized to drain within 48 hours"
+   "note": "Dec 2026 full review, read against the PDF: 48 h is the infiltration-facility rule (7.2); quote replaced",
+   "corrected_value": 48
   },
   "mn-state-2008|max_drawdown_hours": {
    "qualifier": "max",
@@ -1423,17 +1444,16 @@
   },
   "ms-state-vol2|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 120,
-   "corrected_value": 48.0,
-   "note": "Quote: drain to 24 in below the surface within 48 hours (maximum)"
+   "note": "Dec 2026 full review, read against the PDF: infiltration devices must dewater within 5 days"
   },
   "mt-deq8|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "corrected",
    "value": 72,
-   "corrected_value": 48.0,
-   "note": "Quote: sized to drain within 48 hours"
+   "note": "Dec 2026 full review, read against the PDF: 48 h is the infiltration-facility rule (7.2); quote replaced",
+   "corrected_value": 48
   },
   "murfreesboro-tn|max_drawdown_hours": {
    "qualifier": "max",
@@ -1484,10 +1504,9 @@
   },
   "olympia-wa|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 48,
-   "corrected_value": 72.0,
-   "note": "Quote: within 48 to 72 hours"
+   "note": "Dec 2026 full review, read against the PDF: ponded depth must infiltrate within 48 h"
   },
   "oregon-manual|max_drawdown_hours": {
    "qualifier": "max",
@@ -1738,8 +1757,9 @@
   },
   "topeka-ks|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "ok",
-   "value": 24
+   "verdict": "removed",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: dry flood detention release (80% in 24 h), not a water-quality drawdown"
   },
   "trenton-nj|max_drawdown_hours": {
    "qualifier": "max",
@@ -1758,10 +1778,9 @@
   },
   "wa-state-western|max_drawdown_hours": {
    "qualifier": "max",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 48,
-   "corrected_value": 72.0,
-   "note": "Quote: within 48 to 72 hours"
+   "note": "Dec 2026 full review, read against the PDF: ponded depth must infiltrate within 48 h"
   },
   "west-virginia-manual|max_drawdown_hours": {
    "qualifier": "max",
@@ -1830,8 +1849,9 @@
   },
   "amarillo-tx|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 12
+   "verdict": "weak",
+   "value": 12,
+   "note": "Dec 2026 full review, read against the PDF: advisory 1-2 ft below vegetated swales only; no other separation in the manual"
   },
   "ann-arbor-mi|shwt_separation_inches": {
    "qualifier": "min",
@@ -2049,10 +2069,9 @@
   },
   "fremont-ca|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 60,
-   "corrected_value": 120.0,
-   "note": "Quote: at least a 10-foot separation"
+   "note": "Dec 2026 full review, read against the PDF: 5 ft separation for bioretention and most facilities; 10 ft is infiltration trenches only"
   },
   "fresno-ca|shwt_separation_inches": {
    "qualifier": "min",
@@ -2200,8 +2219,8 @@
    "qualifier": "min",
    "verdict": "corrected",
    "value": 12,
-   "corrected_value": 18.0,
-   "note": "Quote: a minimum of 18 inches"
+   "note": "Dec 2026 full review, read against the PDF: infiltration BMPs at least 3 ft above seasonal high water table (Ch. 6)",
+   "corrected_value": 36
   },
   "md-state|shwt_separation_inches": {
    "qualifier": "min",
@@ -2222,8 +2241,8 @@
    "qualifier": "min",
    "verdict": "corrected",
    "value": 12,
-   "corrected_value": 24.0,
-   "note": "Quote: two feet above a limiting layer"
+   "note": "Dec 2026 full review, read against the PDF: 2 ft above a limiting layer for infiltration facilities (7.2.A); quote replaced",
+   "corrected_value": 24
   },
   "mn-state-2008|shwt_separation_inches": {
    "qualifier": "min",
@@ -2250,8 +2269,8 @@
    "qualifier": "min",
    "verdict": "corrected",
    "value": 12,
-   "corrected_value": 24.0,
-   "note": "Quote: two feet above a limiting layer"
+   "note": "Dec 2026 full review, read against the PDF: 2 ft above a limiting layer for infiltration facilities (7.2.A); quote replaced",
+   "corrected_value": 24
   },
   "new-haven-ct|shwt_separation_inches": {
    "qualifier": "min",
@@ -2282,10 +2301,9 @@
   },
   "ohio-rainwater|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 36,
-   "corrected_value": 12.0,
-   "note": "Quote: 1 ft required (2 ft recommended)"
+   "note": "Dec 2026 full review, read against the PDF: at least 3 ft to seasonal high water table (infiltration trench)"
   },
   "oregon-manual|shwt_separation_inches": {
    "qualifier": "min",
@@ -2294,8 +2312,9 @@
   },
   "orlando-fl|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
+   "verdict": "removed",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: 2 ft is a roadway pavement-base clearance, not a stormwater practice separation"
   },
   "pa-bmp-2006|shwt_separation_inches": {
    "qualifier": "min",
@@ -2353,8 +2372,8 @@
    "qualifier": "min",
    "verdict": "corrected",
    "value": 12,
-   "corrected_value": 18.0,
-   "note": "Quote: a minimum of 18 inches"
+   "note": "Dec 2026 full review, read against the PDF: infiltration BMPs at least 3 ft above seasonal high water table (Ch. 6)",
+   "corrected_value": 36
   },
   "portland-or|shwt_separation_inches": {
    "qualifier": "min",
@@ -2373,8 +2392,10 @@
   },
   "raleigh-nc|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 12
+   "verdict": "corrected",
+   "value": 12,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: surface infiltration pits at least 2 ft above SHWT; 12 in was the level spreader rule"
   },
   "reading-pa|shwt_separation_inches": {
    "qualifier": "min",
@@ -2475,8 +2496,10 @@
   },
   "tacoma-wa|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 12
+   "verdict": "corrected",
+   "value": 12,
+   "corrected_value": 60,
+   "note": "Dec 2026 full review, read against the PDF: infiltration basins/trenches at least 5 ft (3 ft with mounding analysis); 1 ft was downspout drywells"
   },
   "tahoe-trpa-bmp|shwt_separation_inches": {
    "qualifier": "min",
@@ -2515,8 +2538,9 @@
   },
   "tx-edwards-rg348|shwt_separation_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 48
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: swale-only advisory depth measured below ground surface, not below the practice"
   },
   "ut-udot-drainage|shwt_separation_inches": {
    "qualifier": "min",
@@ -2720,10 +2744,9 @@
   },
   "fort-wayne-in|bioretention_media_depth_min_inches": {
    "qualifier": "min",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 48,
-   "corrected_value": 18.0,
-   "note": "Quote: at least 18 inches of soil or media"
+   "note": "Dec 2026 full review, read against the PDF: planting soil bed at least 4 ft (design table); 18 in is the water-quality credit condition"
   },
   "fremont-ca|bioretention_media_depth_min_inches": {
    "qualifier": "min",
@@ -2853,9 +2876,10 @@
   },
   "ny-state|bioretention_media_depth_min_inches": {
    "qualifier": "min",
-   "verdict": "weak",
+   "verdict": "corrected",
    "value": 12,
-   "note": "Quote is for infiltration rain gardens, not bioretention"
+   "note": "Dec 2026 full review, read against the PDF: bioretention filter media 30 in min, 48 in max; 12 in was the rain garden spec",
+   "corrected_value": 30
   },
   "nyc-ny|bioretention_media_depth_min_inches": {
    "qualifier": "min",
@@ -2879,9 +2903,10 @@
   },
   "oregon-manual|bioretention_media_depth_min_inches": {
    "qualifier": "min",
-   "verdict": "weak",
+   "verdict": "corrected",
    "value": 9,
-   "note": "Growing medium of unclear practice"
+   "note": "Dec 2026 full review, read against the PDF: primary treatment in the top 18 in of the planter; 9 in was a diagram dimension",
+   "corrected_value": 18
   },
   "pa-bmp-2006|bioretention_media_depth_min_inches": {
    "qualifier": "min",
@@ -2910,8 +2935,10 @@
   },
   "pinellas-county-fl|bioretention_media_depth_min_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 12
+   "verdict": "corrected",
+   "value": 12,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: 12 in engineered soil filter bed plus 12 in BAM bed"
   },
   "portland-me|bioretention_media_depth_min_inches": {
    "qualifier": "min",
@@ -3011,8 +3038,10 @@
   },
   "springfield-mo|bioretention_media_depth_min_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 12
+   "verdict": "corrected",
+   "value": 12,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: 24 in with underdrain (the usual case); 12 in only without underdrain"
   },
   "stamford-ct|bioretention_media_depth_min_inches": {
    "qualifier": "min",
@@ -3092,9 +3121,10 @@
    "value": 12
   },
   "alabama-handbook|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
+   "qualifier": "design",
    "verdict": "ok",
-   "value": 6
+   "value": 6,
+   "note": "Dec 2026 full review, read against the PDF: planned ponding depth should be 6 in; no maximum stated"
   },
   "albany-ny|bioretention_ponding_depth_inches": {
    "qualifier": "max",
@@ -3158,9 +3188,10 @@
    "value": 6
   },
   "columbia-mo|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
+   "qualifier": "design",
    "verdict": "ok",
-   "value": 6
+   "value": 6,
+   "note": "Dec 2026 full review, read against the PDF: 6 in design ponding for rain gardens, not a maximum"
   },
   "ct-state|bioretention_ponding_depth_inches": {
    "qualifier": "max",
@@ -3592,9 +3623,9 @@
   },
   "bend-or|design_infiltration_rate_in_per_hr": {
    "qualifier": "max",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 2.5,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: growing-medium rate for extended filtration facilities, not native soil"
   },
   "birmingham-al|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3682,9 +3713,9 @@
   },
   "eugene-or|design_infiltration_rate_in_per_hr": {
    "qualifier": "max",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 2.5,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: growing-medium rate for extended filtration facilities, not native soil"
   },
   "flint-mi|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3703,9 +3734,9 @@
   },
   "fremont-ca|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 5,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: 5 in/hr is the bioretention soil media rate, not native soil"
   },
   "grand-prairie-tx|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3714,16 +3745,15 @@
   },
   "gulfport-ms|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 0.52,
-   "corrected_value": 2.0,
-   "note": "Quote: underdrain likely where in-situ permeability is below 2 in/hr"
+   "note": "Dec 2026 full review, read against the PDF: underlying soils at least 0.52 in/hr"
   },
   "harris-county-tx|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "weak",
+   "verdict": "removed",
    "value": 30,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: 30 in/hr is the engineered media rate, not native soil"
   },
   "hartford-ct|design_infiltration_rate_in_per_hr": {
    "qualifier": "max",
@@ -3758,9 +3788,9 @@
   },
   "kansas-city-marc-bmp|design_infiltration_rate_in_per_hr": {
    "qualifier": "design",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 0.0208,
-   "note": "Assumed rate for sizing calculations"
+   "note": "Dec 2026 full review, read against the PDF: 0.0208 in/hr is a pervious concrete design-example floor"
   },
   "kennewick-wa|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3784,14 +3814,15 @@
   },
   "lincoln-ne|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 2
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: infiltration planter requirement only"
   },
   "long-beach-ca|design_infiltration_rate_in_per_hr": {
    "qualifier": "max",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 5,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: 5 in/hr is the biofilter media Ksat target, not native soil"
   },
   "louisville-ky|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3820,10 +3851,9 @@
   },
   "ms-state-vol2|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "corrected",
+   "verdict": "ok",
    "value": 0.52,
-   "corrected_value": 2.0,
-   "note": "Quote: underdrain likely where in-situ permeability is below 2 in/hr"
+   "note": "Dec 2026 full review, read against the PDF: underlying soils at least 0.52 in/hr"
   },
   "ne-ndot-stf|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3853,25 +3883,27 @@
   },
   "pa-penndot-drainage|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 0.5
+   "verdict": "removed",
+   "value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: swale soil-layer permeability, not a native-soil design rate"
   },
   "pasadena-tx|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "weak",
+   "verdict": "removed",
    "value": 30,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: 30 in/hr is the engineered media rate, not native soil"
   },
   "pearland-tx|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 30,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: 30 in/hr is the engineered media rate, not native soil"
   },
   "portland-or|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 2
+   "verdict": "weak",
+   "value": 2,
+   "note": "Dec 2026 full review, read against the PDF: minimum for drywells and soakage trenches (Performance Approach), not all facilities"
   },
   "providence-ri|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3914,15 +3946,15 @@
   },
   "san-bernardino-county-ca|design_infiltration_rate_in_per_hr": {
    "qualifier": "design",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 2.5,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: 2.5 in/hr is the amended-soil percolation default, not native soil"
   },
   "san-jose-ca|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "ok",
+   "verdict": "removed",
    "value": 5,
-   "note": "Rate for engineered media or pavement, not native soil"
+   "note": "Dec 2026 full review, read against the PDF: 5 in/hr is the bioretention soil media rate, not native soil"
   },
   "south-carolina-manual|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3946,9 +3978,9 @@
   },
   "springfield-mo|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
-   "verdict": "weak",
+   "verdict": "removed",
    "value": 0.5,
-   "note": "Quote gives the in-service rate for pervious pavement (10 in/hr)"
+   "note": "Dec 2026 full review, read against the PDF: 0.5 in/hr is the underdrain trigger, not a minimum design rate"
   },
   "stamford-ct|design_infiltration_rate_in_per_hr": {
    "qualifier": "max",
@@ -3962,10 +3994,10 @@
    "value": 0.5
   },
   "tacoma-wa|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "weak",
+   "qualifier": "max",
+   "verdict": "ok",
    "value": 3,
-   "note": "Quote gives an 8 in/hr condition"
+   "note": "Dec 2026 full review, read against the PDF: design long-term rate up to 3 in/hr for treatment is a ceiling"
   },
   "tarrant-county-tx|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3984,10 +4016,9 @@
   },
   "vancouver-wa|design_infiltration_rate_in_per_hr": {
    "qualifier": "design",
-   "verdict": "corrected",
+   "verdict": "removed",
    "value": 250,
-   "corrected_value": 12.0,
-   "note": "Assumed rate for bioretention soil mix (12 in/hr)"
+   "note": "Dec 2026 full review, read against the PDF: 12 in/hr is the assumed bioretention soil mix rate, not native soil"
   },
   "vt-state|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -4355,9 +4386,10 @@
    "value": 72
   },
   "cambridge-ma|ed_drain_time_hours": {
-   "qualifier": "max",
+   "qualifier": "min",
    "verdict": "ok",
-   "value": 24
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: extended dry detention minimum 24 h detention time"
   },
   "carson-city-nv|ed_drain_time_hours": {
    "qualifier": "design",
@@ -4376,8 +4408,9 @@
   },
   "chesapeake-va|ed_drain_time_hours": {
    "qualifier": "max",
-   "verdict": "ok",
-   "value": 48
+   "verdict": "removed",
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: 10-year detention recovery, not a water-quality extended detention time"
   },
   "chicago-il|ed_drain_time_hours": {
    "qualifier": "max",
@@ -4385,9 +4418,10 @@
    "value": 72
   },
   "clarksville-tn|ed_drain_time_hours": {
-   "qualifier": "range",
+   "qualifier": "min",
    "verdict": "ok",
-   "value": 24
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: detained at least 24 h but no more than 72 h (7.6.5)"
   },
   "columbia-sc|ed_drain_time_hours": {
    "qualifier": "design",
@@ -4421,9 +4455,10 @@
    "value": 24
   },
   "de-deldot-drainage|ed_drain_time_hours": {
-   "qualifier": "design",
+   "qualifier": "typical",
    "verdict": "ok",
-   "value": 24
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: descriptive text, not a requirement"
   },
   "de-wet-ponds-draft|ed_drain_time_hours": {
    "qualifier": "design",
@@ -4479,9 +4514,10 @@
    "value": 48
   },
   "fort-worth-tx|ed_drain_time_hours": {
-   "qualifier": "design",
+   "qualifier": "min",
    "verdict": "ok",
-   "value": 24
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: discharge the ED volume in 24 hours or longer"
   },
   "fremont-ca|ed_drain_time_hours": {
    "qualifier": "min",
@@ -4494,9 +4530,10 @@
    "value": 96
   },
   "frisco-tx|ed_drain_time_hours": {
-   "qualifier": "max",
+   "qualifier": "range",
    "verdict": "ok",
-   "value": 48
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: orifice sized for 24-48 h of detention"
   },
   "fulton-county-ga|ed_drain_time_hours": {
    "qualifier": "design",
@@ -4621,9 +4658,10 @@
    "value": 72
   },
   "ma-state-draft|ed_drain_time_hours": {
-   "qualifier": "max",
+   "qualifier": "min",
    "verdict": "ok",
-   "value": 24
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: extended dry detention minimum 24 h detention time"
   },
   "macon-ga|ed_drain_time_hours": {
    "qualifier": "design",
@@ -4661,9 +4699,10 @@
    "value": 48
   },
   "nj-njdot-drainage|ed_drain_time_hours": {
-   "qualifier": "max",
+   "qualifier": "min",
    "verdict": "ok",
-   "value": 24
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: no more than 90% released over 24 h sets a minimum detention time"
   },
   "nm-nmdot-drainage|ed_drain_time_hours": {
    "qualifier": "max",
@@ -4682,8 +4721,9 @@
   },
   "oakland-ca|ed_drain_time_hours": {
    "qualifier": "max",
-   "verdict": "ok",
-   "value": 24
+   "verdict": "removed",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: 100-year flood detention drawdown, not water-quality extended detention"
   },
   "oh-odot-drainage|ed_drain_time_hours": {
    "qualifier": "min",
@@ -4781,9 +4821,10 @@
    "value": 24
   },
   "springfield-ma|ed_drain_time_hours": {
-   "qualifier": "max",
+   "qualifier": "min",
    "verdict": "ok",
-   "value": 24
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: extended dry detention minimum 24 h detention time"
   },
   "springfield-mo|ed_drain_time_hours": {
    "qualifier": "design",
@@ -4823,8 +4864,10 @@
   },
   "va-state|ed_drain_time_hours": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 48
+   "verdict": "corrected",
+   "value": 48,
+   "corrected_value": 24,
+   "note": "Dec 2026 full review, read against the PDF: general goal to hold flows at least 24 h; >48 h is a bacteria suggestion"
   },
   "vt-state|ed_drain_time_hours": {
    "qualifier": "design",
@@ -4832,14 +4875,16 @@
    "value": 24
   },
   "wayne-county-mi|ed_drain_time_hours": {
-   "qualifier": "min",
+   "qualifier": "design",
    "verdict": "ok",
-   "value": 48
+   "value": 48,
+   "note": "Dec 2026 full review, read against the PDF: 48 h stated discharge duration (channel protection)"
   },
   "wichita-ks-vol2|ed_drain_time_hours": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
+   "verdict": "weak",
+   "value": 24,
+   "note": "Dec 2026 full review, read against the PDF: 24 h channel-protection extended detention (centroid to centroid); no WQv drain time in this chapter"
   },
   "wilmington-de|ed_drain_time_hours": {
    "qualifier": "design",

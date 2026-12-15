@@ -99,16 +99,6 @@
       "field": "design_parameters.bioretention_media_depth_min_inches",
       "excerpt": "Df = engineered soil media depth in Feet (typically 1.5 – 2.0)",
       "page_or_section": "3.5.2 Sizing a Bioretention System, page 15"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "meet Harris County minimum 30\"/hour Infiltration rate requirements",
-      "page_or_section": "Appendix B, page 42"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "must provide a minimum safety factor of 2",
-      "page_or_section": "3.5.3 Engineered Soil Media, page 15"
     }
   ],
   "extraction_quality": {
@@ -137,7 +127,7 @@
     "bioretention_media_depth_min_inches": 18,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 30,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
@@ -174,7 +164,6 @@
     "wqv_basis": "runoff",
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "typical",
-      "design_infiltration_rate_in_per_hr": "min",
       "max_drawdown_hours": "max",
       "wqv_depth_inches": "design"
     }

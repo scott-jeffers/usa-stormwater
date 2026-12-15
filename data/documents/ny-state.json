@@ -86,8 +86,8 @@
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "90th percentile rainfall 1.20 inches (Section 4.2)",
-      "page_or_section": "Chapter 7, Table 7.1, page 7-1"
+      "excerpt": "Contour lines of the 90% rainfall event are presented in Figure 4.1. The minimum 90% rainfall value shall be 1.0 inch.",
+      "page_or_section": "PDF p. 44 (printed 4-2)"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
@@ -96,8 +96,8 @@
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Infiltration rain gardens shall have a 12 inch minimum and 18 inch maximum filter media depth",
-      "page_or_section": "Fact Sheet: Rain Garden (RR-6), page 5-60"
+      "excerpt": "Depth of filter media shall be 30 inches min and 48 inches max",
+      "page_or_section": "PDF p. 210 (printed 6-68, Fact Sheet: Filtration Bioretention (F-5)); same for Infiltration Bioretention (F-4) PDF p. 209"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
@@ -152,10 +152,10 @@
     "original_filename": "ny-state.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.2,
+    "wqv_depth_inches": 1,
     "max_drawdown_hours": null,
     "shwt_separation_inches": 24,
-    "bioretention_media_depth_min_inches": 12,
+    "bioretention_media_depth_min_inches": 30,
     "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": 0.5,
@@ -202,7 +202,7 @@
       "length_to_width_ratio": "min",
       "shwt_separation_inches": "min",
       "swale_bottom_width_inches": "min",
-      "wqv_depth_inches": "design"
+      "wqv_depth_inches": "min"
     },
     "design_storms": [
       {

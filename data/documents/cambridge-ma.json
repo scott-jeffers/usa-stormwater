@@ -90,11 +90,6 @@
       "page_or_section": "Appendix A Infiltration Basin, page A-142 (~381)"
     },
     {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Water levels in the extended detention wetlands may increase by as much as three feet after a storm, and return gradually to normal within 24 hours of the rain event.",
-      "page_or_section": "Appendix A Extended Detention Wetlands, page A-86 (~325)"
-    },
-    {
       "field": "design_criteria.design_storm_return_periods_years",
       "excerpt": "Engineering Handbook, Part 630, Chapter 16, for the 2-year, 10-year, and 100-year 24-hour storms.",
       "page_or_section": "PDF p. 148 · found by QA search"
@@ -113,6 +108,11 @@
       "field": "design_criteria.approved_bmp_categories",
       "excerpt": "(Filtering)11 Yes Yes Yes No Both Yes Yes Yes Varies Constructed Stormwater Wetland Yes Yes Yes No Both Yes Varies Varies Varies Extended Dry Detention Basin Yes No Yes No Both Yes No Varies Varies SCM Non-Structural Street Cleaning ESSD Credits Credit 6: Reduce Impervious Area Credit 7: Buffer Zone Improvement Structural Pretreatment Structural Treatment Page 2-50",
       "page_or_section": "PDF p. 64 · found by QA search"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "Extended dry detention basins provide a minimum 24-hour detention time and incorporate in their design additional features aimed at enhancing pollutant removal, such as a sediment forebay, micropool, or shallow marsh.",
+      "page_or_section": "PDF p. 407 (printed A-168, Appendix A Dry Detention Basins)"
     }
   ],
   "extraction_quality": {
@@ -178,7 +178,7 @@
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
       "design_infiltration_rate_in_per_hr": "min",
-      "ed_drain_time_hours": "max",
+      "ed_drain_time_hours": "min",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min",
       "wqv_depth_inches": "design"

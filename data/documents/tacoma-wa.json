@@ -83,23 +83,13 @@
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "A minimum of one foot of separation is required from the bottom of the drywell to the seasonal high groundwater table.",
-      "page_or_section": "Volume 3, BMP L602.b, Section 2.3.3.5"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "A minimum of one foot of separation is required between the lowest elevation of the rain garden soil or any underlying gravel infiltration layer and the seasonal high groundwater elevation or other impermeable layer.",
-      "page_or_section": "Volume 6, Section 2.2.2.1.2.2 Groundwater Separation"
+      "excerpt": "The base of all infiltration basins or trench systems shall be ≥ 5 feet above the seasonal high- water mark, bedrock (or hardpan) or other low permeability layer. A 3-foot minimum separation may be considered if the groundwater mounding analysis, volumetric receptor capacity, and the des",
+      "page_or_section": "PDF p. 490 (printed 3-63), Vol 3 §6.6.4 Depth to Bedrock, Water Table, or Impermeable Layer"
     },
     {
       "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Design (long-term) infiltration rates up to 3 inches/hour can be considered if the infiltration receptor is not a sole-source aquifer",
-      "page_or_section": "Volume 5, Section 7.6.4.1 Infiltration Rates"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "if the measured infiltration rate is at least 8 inches per hour.",
-      "page_or_section": "Volume 3, Section 2.5.3 Design Criteria (perforated stub-outs in fill)"
+      "excerpt": "For treatment purposes, the measured (initial) soil infiltration rate shall be 9 inches/hour or less. Design (long-term) infiltration rates up to 3 inches/hour can be considered if the infiltration receptor is not a sole-source aquifer",
+      "page_or_section": "PDF p. 729 (printed 5-41), Vol 5 §7.6.4.1"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
@@ -126,7 +116,7 @@
   "design_parameters": {
     "wqv_depth_inches": null,
     "max_drawdown_hours": 48,
-    "shwt_separation_inches": 12,
+    "shwt_separation_inches": 60,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
@@ -173,7 +163,7 @@
       "mtd_verification_program"
     ],
     "value_qualifiers": {
-      "design_infiltration_rate_in_per_hr": "min",
+      "design_infiltration_rate_in_per_hr": "max",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min"
     },
