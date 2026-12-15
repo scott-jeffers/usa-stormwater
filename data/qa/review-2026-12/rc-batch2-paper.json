@@ -1,0 +1,472 @@
+{
+ "bellevue-wa": {
+  "slug": "bellevue-wa",
+  "new_title": "Storm and Surface Water Engineering Standards",
+  "new_edition": "January 2026",
+  "new_date": "2026-01",
+  "pdf_url": "https://bellevuewa.gov/sites/default/files/media/file/2026/2026-storm-engineering-standards.pdf",
+  "landing_url": "https://bellevuewa.gov/city-government/departments/utilities/utilities-projects-plans-standards/utilities-codes-and-standards/surface-water-engineering-standards",
+  "values": [
+   {
+    "field": "design_parameters.shwt_separation_inches",
+    "old_value": 60,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "General - The base of all infiltrating BMPs shall be at least 5 feet (with reductions allowed for certain smaller BMPs) above the seasonal high-water mark, bedrock (or hardpan), or other low permeability layer.",
+    "page": "PDF p. 182 (printed D5-12)",
+    "note": "Same wording as 2023 D5-03.2.3 Step 3. Reduced separations for bioretention (1 or 3 ft) and permeable pavement (1 ft) still listed on PDF p. 183.",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Implements Ecology DOE Manual-aligned Minimum Requirements #1–#9 ...",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "There are several levels of runoff treatment, depending on the type of land use activities. Volume V of the DOE Manual includes performance goals for Basic, Enhanced, Phosphorus, and Oil Control treatment, and a menu of facility options for each treatment type.",
+    "page": "PDF p. 32 (printed D1-26)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": "Minimum Requirement #7 Flow Control (duration matching per DOE Manual); Detention facility design standards; Infiltration system design / feasibility checklist; Flow control exemptions for Ecology-approved receiving waters",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "D1-04.2(g) Minimum Requirement #7 - Flow Control Projects must provide flow control to reduce the impacts of stormwater runoff from hard surfaces and land cover conversions.",
+    "page": "PDF p. 33 (printed D1-27)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "On-site stormwater management / LID BMPs; Runoff treatment BMPs; Flow control detention facilities; Infiltration systems",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "D7-06 FLOW CONTROL - DETENTION FACILITIES D7-07 INFILTRATION SYSTEMS",
+    "page": "PDF p. 3 (table of contents)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "memphis-tn": {
+  "slug": "memphis-tn",
+  "new_title": "Memphis/Shelby County Stormwater Management Manual, Third Edition (SWMM 3.0)",
+  "new_edition": "Third Edition, November 7, 2024 (effective February 1, 2025)",
+  "new_date": "2025-02-01",
+  "pdf_url": "https://engineering.memphistn.gov/wp-content/uploads/2024/11/SWMM-Final.pdf",
+  "landing_url": "https://engineering.memphistn.gov/roadway-drainage-design/memphis-shelby-county-stormwater-management-manual-swmm/",
+  "note": "Third Edition is a full rewrite (single volume, 210 PDF pages) replacing the 2007 Second Edition Volumes 1-3. Searched for drawdown/drain time/72 hours, length-to-width, permanent pool and water quality criteria.",
+  "values": [
+   {
+    "field": "design_parameters.max_drawdown_hours",
+    "old_value": 72,
+    "new_value": null,
+    "qualifier": "max",
+    "quote": null,
+    "page": null,
+    "note": "No drawdown/drain-time limit in SWMM 3.0. Only mention is a documentation item '(d) Draw down time.' in detention pond documentation (PDF p. 112, printed 86). The page-6-14 '72 hours' rule of Volume 1 is gone. Paper value would have no current source.",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_parameters.permanent_pool_depth_inches",
+    "old_value": 144,
+    "new_value": "unchanged",
+    "qualifier": "max",
+    "quote": "2. The maximum depth of the pool at normal pool elevation shall be 12 feet. 3. The average depth of the pool at normal pool elevation shall be less than 6 feet.",
+    "page": "PDF p. 118 (printed 92), Section 8.10.3 Normal Pool (Retention Pond)",
+    "note": "Old text allowed deeper pools with aerator/fountain; new text has no such exception. Also new: average depth < 6 ft. (Dry detention pond max pool depth 10 ft, Section 8.9.2.1, PDF p. 117.)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_parameters.length_to_width_ratio",
+    "old_value": 4,
+    "new_value": null,
+    "qualifier": "min",
+    "quote": "(a) The length to width ratio and any additional features in the pool intended to promote efficient settling of sediment, if applicable.",
+    "page": "PDF p. 113 (printed 87), pond documentation requirements",
+    "note": "New edition only asks that the L:W ratio be documented; no 4:1 minimum is stated anywhere.",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "10; 100",
+    "new_value": "2; 5; 10; 25; 50; 100",
+    "qualifier": null,
+    "quote": "1. Peak flows are not greater than those under pre-construction conditions for the 24- hour event for the 2-year, 5-year, 10-year, 25-year, 50-year, and 100-year return periods.",
+    "page": "PDF p. 48 (printed 22), Section 2.7.8",
+    "note": "Summary of changes (PDF p. 5, printed iv): 'Sets the 25-year event as the lowest return period for the active system.' The old 10-year active drainage path definition no longer applies. Design storms in design_parameters.design_storms should change accordingly.",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "Water quality BMPs are encouraged but not required under Volume 1 policy; stormwater management (detention) is mandatory. ...",
+    "new_value": "No local water quality treatment beyond TDEC (state MS4/permit) requirements; peak-flow management mandatory",
+    "qualifier": null,
+    "quote": "10. Requires no water quality treatment other than that required by TDEC.",
+    "page": "PDF p. 5 (printed iv), Summary of Significant Technical Changes",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": "Detention required for new development and significant redevelopment; 10-year storm defines active drainage path capacity context; 100-year floodplain ...",
+    "new_value": "Post-construction peak flows not to exceed pre-construction for 2- to 100-year 24-hour events; rational method or unit hydrograph (e.g., USDA-NRCS TR-55); modified rational method prohibited for hydrographs; NOAA Atlas 14 rainfall",
+    "qualifier": null,
+    "quote": "Some of the acceptable unit hydrograph methods include: 1. USDA-NRCS TR-55 dimensionless unit hydrograph.",
+    "page": "PDF p. 75 (printed 49), Section 4.10.4.3",
+    "note": "Also PDF p. 5: '7. Prohibits the use of the modified rational method.'; NOAA Atlas-14 is 'the only source of frequency rainfall values' (PDF p. 73).",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "Detention; Water quality BMPs (encouraged); Erosion and sediment control measures",
+    "new_value": "Detention ponds; retention (wet) ponds; underground detention; channels/culverts; LID and TDEC stormwater control measures supported",
+    "qualifier": null,
+    "quote": "3. Support implementation of low impact development and TDEC stormwater control measures for protecting water quality and habitat, in accordance with the Memphis 3.0 Comprehensive Plan.",
+    "page": "PDF p. 3 (printed ii), Executive Summary",
+    "note": "Chapter 8 sections: 8.9 Detention Pond, 8.10 Retention Pond, 8.11 Underground Detention (PDF pp. 117-119).",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "portland-or": {
+  "slug": "portland-or",
+  "new_title": "2025 City of Portland Stormwater Management Manual",
+  "new_edition": "March 2025 (effective March 1, 2025)",
+  "new_date": "2025-03-01",
+  "pdf_url": "https://www.portland.gov/bes/stormwater/documents/2025-stormwater-management-manual/download",
+  "landing_url": "https://www.portland.gov/bes/stormwater/2025-stormwater-management-manual",
+  "note": "Text at WORK/pdfs-extra/batch2/portland-or__new.json (532 pp; PDF has no page labels, printed page = running header like '4-7'). The 2025 SWMM is restructured (Ch. 3 Simplified Approach, Ch. 4 Presumptive/Performance, Ch. 5 private facilities, Ch. 6 public ROW). All seven numeric values carry over. Real changes are in water_quality_volume_method: the treatment standard is now 80% TSS removal (was 70%) and the 1.61-inch water quality storm is distributed over 36 hours (was 24 hours). Presumptive/Performance basins, planters and sand filters now allow 'Maximum ponding depth: 18 inches' (PDF p. 180/182/208); the 12-inch ponding value still holds for Simplified Approach rain gardens, basins and planters. approved_bmp_categories: Table 4-4 lists Trench Dispersion as new; Rain Garden and Driveway Center Strip remain only as Simplified Approach facilities (Ch. 3); no 'Subsurface Sand Filter' entry was found.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     2,
+     5,
+     10,
+     25,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The 24-hr storm depth for the 2-, 5-, 10-, 25-, and 100-year design storm events are distributed in 10-minute increments as described in Appendix A-3.",
+    "page": "PDF p. 137 (printed 4-7)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Achieve 70% TSS removal from runoff resulting from 90% of the average annual rainfall (1.61 inches over 24 hours, or 0.19 in/hr for a 5-minute time of concentration); the water quality design storm is sized for 90% of the average annual rainfall.",
+    "new_value": "Water quality treatment: remove 80% of TSS from the runoff from 90% of the average annual rainfall; water quality design storm is 1.61 inches over 36 hours, or 0.19 in/hr for a 5-minute time of concentration (water quality infiltration standard: infiltrate that runoff).",
+    "qualifier": "changed: 70% -> 80% TSS, 24-hour -> 36-hour distribution",
+    "quote": "Filter the stormwater runoff from the water quality storm event prior to offsite discharge (i.e., remove 80% of total suspended solids (TSS) from the stormwater runoff from 90% of the average annual rainfall).",
+    "page": "PDF p. 134 (printed 4-4); storm depth: PDF p. 137 (printed 4-7) 'The City's water quality design storm represents 90% of the average annual rainfall and is 1.61 inches over 36 hours, or 0.19 inch per hour for a time of concentration of 5 minutes'",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "Rational Method",
+     "Santa Barbara Urban Hydrograph (SBUH) Method",
+     "NRCS TR-55",
+     "HEC-HMS",
+     "HEC-1",
+     "EPA-SWMM",
+     "Continuous Simulation"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "Rational Method for rate-based facilities/sumps (PDF p. 153, printed 4-23); continuous simulation allowed under the Performance Approach (PDF p. 137)",
+    "quote": "For all other designs, either the SBUH Method, the Natural Resources Conservation Service's Technical Release 55 (NRCS's TR-55), the Army Corps of Engineers' Hydrologic Engineering Center - Hydrologic Modeling System (HEC-HMS) or HEC-1 (Flood Hydrograph Package), or the Environmental Protection Agency's Storm Water Management Model (EPA-SWMM).",
+    "page": "PDF p. 154 (printed 4-24)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "required_hydrologic_hydraulic_software",
+    "old_value": [
+     "Presumptive Approach Calculator (PAC)"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "It requires the use of the City-provided Presumptive Approach Calculator (PAC) and limits the design to within the listed PAC-recommended ranges.",
+    "page": "PDF p. 133 (printed 4-3)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Ecoroof",
+     "Permeable Pavement",
+     "Filter Strip",
+     "Driveway Center Strip",
+     "Green Street",
+     "Rain Garden",
+     "Basin",
+     "Planter",
+     "Surface Sand Filter",
+     "Grassy Swale",
+     "Wet Pond",
+     "Extended Wet Pond",
+     "Dry Pond",
+     "Sump",
+     "Drywell",
+     "Soakage Trench",
+     "Subsurface Sand Filter",
+     "Manufactured Stormwater Treatment Technologies (MSTT)",
+     "Structured Detention"
+    ],
+    "new_value": [
+     "Ecoroof",
+     "Permeable Pavement",
+     "Filter Strip",
+     "Green Street",
+     "Basin",
+     "Planter",
+     "Surface Sand Filter",
+     "Grassy Swale",
+     "Wet Pond",
+     "Extended Wet Pond",
+     "Dry Pond",
+     "Sump",
+     "Drywell",
+     "Soakage Trench",
+     "Manufactured Stormwater Treatment Technology (MSTT)",
+     "Structured Detention",
+     "Trench Dispersion",
+     "Rain Garden (Simplified Approach)",
+     "Driveway Center Strip (Simplified Approach)"
+    ],
+    "qualifier": "Table 4-4 Stormwater Facilities Options; adds Trench Dispersion; no Subsurface Sand Filter found",
+    "quote": "Grassy Swale • • • Wet Pond • • Extended Wet Pond • • • • • Dry Pond • • • • Sump • • • Drywell • • • • Soakage Trench • • • • Manufactured Stormwater Treatment Technology (MSTT) • • • • Structured Detention • • • • • • Trench Dispersion",
+    "page": "PDF p. 138 (printed 4-8), Table 4-4",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_depth_inches",
+    "old_value": 1.61,
+    "new_value": "unchanged",
+    "qualifier": "design (now distributed over 36 hours, was 24)",
+    "quote": "The City's water quality design storm represents 90% of the average annual rainfall and is 1.61 inches over 36 hours, or 0.19 inch per hour for a time of concentration of 5 minutes (see Table 4-2 and Appendix A-2).",
+    "page": "PDF p. 137 (printed 4-7)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "max_drawdown_hours",
+    "old_value": 30,
+    "new_value": "unchanged",
+    "qualifier": "max",
+    "quote": "When full, the drawdown time to the reference point must not exceed 30 hours for the following stormwater facilities (with the reference point for measuring drawdown listed in parentheses after each stormwater facility):",
+    "page": "PDF p. 154 (printed 4-24)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "shwt_separation_inches",
+    "old_value": 60,
+    "new_value": "unchanged",
+    "qualifier": "min",
+    "quote": "Infiltration facilities must be at least 5 ft above seasonal high groundwater, unless otherwise approved by the City.",
+    "page": "PDF p. 62 (printed 2-6)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "bioretention_ponding_depth_inches",
+    "old_value": 12,
+    "new_value": "unchanged",
+    "qualifier": "max; Simplified Approach rain garden (also basins/planters). Presumptive/Performance basins and planters allow 'Maximum ponding depth: 18 inches' (PDF p. 180, printed 5-24; p. 182, printed 5-26)",
+    "quote": "Ponding depth (vertical distance between the top of the soil and the elevation of an overflow rim, such as a standpipe grate): 12 inches.",
+    "page": "PDF p. 113 (printed 3-25), Rain Gardens",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_infiltration_rate_in_per_hr",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": "min; drywells (now worded as measured rate); Level 1 full infiltration also triggered at >= 2 in/hr design rate (PDF p. 140, printed 4-10)",
+    "quote": "Soils must have a measured infiltration rate of at least 2 inches per hour.",
+    "page": "PDF p. 100 (printed 3-12), Drywells",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "ed_drain_time_hours",
+    "old_value": 30,
+    "new_value": "unchanged",
+    "qualifier": "max; wet ponds and extended wet ponds, measured to the top of the permanent pool",
+    "quote": "Wet ponds and extended wet ponds (the top of the permanent pool).",
+    "page": "PDF p. 154 (printed 4-24) (list under the 30-hour drawdown sentence)",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "swale_bottom_width_inches",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "min; private property (public property: 4 ft)",
+    "quote": "Grassy swales on private property: • Minimum top width: 10 ft • Minimum bottom width: 2 ft (must be flat)",
+    "page": "PDF p. 211 (printed 5-55)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_basis",
+    "old_value": "rainfall",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The City's water quality design storm represents 90% of the average annual rainfall and is 1.61 inches over 36 hours",
+    "page": "PDF p. 137 (printed 4-7)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=2] (channel_protection)",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": "hydromodification flow control",
+    "quote": "Limit the half the 2-year, 24-hour post- development peak stormwater runoff rate to no more than half the 2-year, 24-hour pre- development peak stormwater runoff rate.",
+    "page": "PDF p. 134 (printed 4-4)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=5] (other)",
+    "old_value": 5,
+    "new_value": "unchanged",
+    "qualifier": "now quotable as peak_control (storm sewer capacity flow control)",
+    "quote": "Limit post-development peak stormwater runoff rates to no more than their pre-development peak stormwater runoff rates for the 2-, 5-, and 10-year, 24-hour storm events.",
+    "page": "PDF p. 134 (printed 4-4)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=10] (flood, peak_control, conveyance)",
+    "old_value": 10,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Infiltrate the stormwater runoff from the 10-year event.",
+    "page": "PDF p. 134 (printed 4-4), Table 4-1 Level 1",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=25] (flood, conveyance, peak_control)",
+    "old_value": 25,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Limit the 25-year, 24-hour post-development peak stormwater runoff rate to no",
+    "page": "PDF p. 134 (printed 4-4), Table 4-1 Level 3 (combined sewer)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=100] (flood, conveyance, peak_control)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The structure must be designed to pass the 100-year design storm as overflow without flooding the contributing drainage area.",
+    "page": "PDF p. 290 (printed 6-48)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "bioretention",
+     "extended_detention",
+     "green_roof",
+     "infiltration_basin",
+     "infiltration_trench",
+     "manufactured_treatment",
+     "permeable_pavement",
+     "sand_filter",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "all ten still present (Table 4-4 facility list)",
+    "quote": "Manufactured Stormwater Treatment Technology (MSTT)",
+    "page": "PDF p. 138 (printed 4-8)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
+ "seattle-wa": {
+  "slug": "seattle-wa",
+  "new_title": "Stormwater Manual, Directors' Rule 03-2026/DWW-200 (2026 Seattle Stormwater Manual)",
+  "new_edition": "July 2026",
+  "new_date": "2026-07-01",
+  "pdf_url": "https://www.seattle.gov/documents/departments/sdci/codes/stormwatercode/2026stormwatermanualcombined.pdf",
+  "landing_url": "https://www.seattle.gov/sdci/codes/codes-we-enforce-(a-z)/stormwater-code",
+  "note": "Read from the SDCI combined 2026 manual (WORK/pages/seattle-wa-2026.json, 1158 pages); rc-currency's newer.url (SPU DWW-200_Stormwater-Manual_2026.pdf) is the same July 2026 Directors' Rule 03-2026/DWW-200.",
+  "values": [
+   {
+    "field": "design_parameters.max_drawdown_hours",
+    "old_value": 24,
+    "new_value": "unchanged",
+    "qualifier": "max",
+    "quote": "The surface pool drawdown time must be a maximum of 24 hours (drain time is calculated as the maximum ponding depth divided by the subgrade soil design infiltration rate).",
+    "page": "PDF p. 420 (printed 5-69, Vol. 3 Section 5.4.4.5 Infiltrating Bioretention design criteria)",
+    "note": "Wording changed from 'shall be' to 'must be'; value same. Appendix D-8.1 Criterion 4 still says 'less than 24 hours' (PDF p. 852, printed D-18).",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "The daily runoff volume at or below which 91 percent of the total runoff volume for the simulation period occurs, as determined using an approved continuous model.",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "SMC, 22.805.090.B.1.a – The daily runoff volume at or below which 91 percent of the total runoff volume for the simulation period occurs, as determined using an approved continuous model.",
+    "page": "PDF p. 113 (printed 5-15, Vol. 1 Section 5.4.1.1)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": "Continuous Simulation Method; Single Event Hydrograph Method; Rational Method",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Hydrologic analysis methods may be grouped into three categories: • Continuous rainfall-runoff models use multi-decade precipitation and evaporation time series as input to produce a corresponding multi-decade time series of runoff.",
+    "page": "PDF p. 900 (printed F-1, Appendix F-2)",
+    "note": "Same page lists single-event rainfall-runoff models and 'The rational method is appropriate for designing conveyance systems that receive runoff from small, quickly responding areas (less than 10 acres)'.",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "2; 5; 10; 25; 50; 100",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Recurrence Interval 2-Hour Total (inches) 6-month 0.40 2-yr 0.58 5-yr 0.70 10-yr 0.78 20-yr 0.88 25-yr 0.92 50-yr 1.04 100-yr 1.14",
+    "page": "PDF p. 984 (printed 3, appendix rainfall table)",
+    "note": "Requirement-level quotes: 2-yr to 50-yr flow duration (PDF p. 109, printed 5-11); 25-yr and 5-yr conveyance capacity (PDF p. 70, printed 3-6); 100-yr flow increase trigger (PDF p. 83, printed 4-7).",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": "On-site stormwater management; Flow control; Water quality treatment; Conveyance; Soil amendment; Tree planting and retention; Dispersion; Infiltration; ...",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Soil amendment can also be used to help achieve on-site stormwater management, flow control, and water quality treatment standards.",
+    "page": "PDF p. 353 (printed 5-2, Vol. 3 Ch. 5)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ }
+}

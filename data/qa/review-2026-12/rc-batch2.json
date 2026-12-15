@@ -1,0 +1,840 @@
+{
+ "charlotte-nc": {
+  "slug": "charlotte-nc",
+  "new_title": "Charlotte-Mecklenburg Stormwater Design Manual (Hydrology, Channels, Closed Pipe Systems, Culverts, Energy Dissipators)",
+  "new_edition": "July 2026 (adopted; Revision 4 dated 12/8/2026)",
+  "new_date": "2026-07-01 effective; file dated 2026-12-08",
+  "pdf_url": "https://www.charlottenc.gov/files/sharedassets/city/v/1/services/stormwater/documents/regulations/storm-water-design-manual/charlottestormwaterdesignmanual20261208.pdf",
+  "landing_url": "https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations/Storm-Water-Design-Manual",
+  "note": "curl got HTTP 403; the PDF was obtained through WebFetch (raw bytes saved) and extracted to WORK/pdfs-extra/batch2/charlotte-nc__new.json (127 pp.). Cover 'July 2026'; Certification of Adoption: 'On July 1, 2026, City of Charlotte and Mecklenburg County officials recognize this newly revised manual as the reference for stormwater design criteria'; Revision Log rev. 3 7/1/2026 adoption, rev. 4 12/8/2026 changes only Figure 6-3 (riprap apron geotextile). Printed page = PDF page - 1. All record values carry over; page numbers differ from the draft (old quotes cited p. 47/48, now PDF p. 50/51) and two quotes had draft typos ('10-yr', 'HW must be check') that are fixed in the adopted text. Table 2-1 (PDF p. 13) is a clean source for design storms by asset type. The manual still defers post-construction/WQ sizing to separate ordinances (PDF p. 11, printed 10: 'Post Construction Stormwater Ordinances/Regulations'); water_quality_volume_method stays null and all paper fields stay null. Table 3-1 (PDF p. 28) still gives 'Trapezoidal with minimum bottom width of 2 feet preferred' for channels (not treatment swales). Table caption mismatch in the PDF itself: text says 'Table 2-3' but the methods table is captioned 'Table 2-4'.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     2,
+     10,
+     25,
+     50,
+     100
+    ],
+    "new_value": "unchanged",
+    "qualifier": "10/25/50/100-yr are design storms by asset type (Table 2-1); 2-yr appears only in the Rational frequency-factor and rainfall tables",
+    "quote": "Table 2-1. Summary of design storm requirements (refer to Table 1-1 for roadway classifications) Type of Asset Design Storm Channels (Chapter 3) 10-year Pipe Systems (Chapter 4) Along roadways 10-year At sags on local streets 25-year At sags on arterials and singular access streets 50-year ... Streets across regulated floodways 100-year, 24-hour per FEMA",
+    "page": "PDF p. 13 (printed 12)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=2] (other)",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": "frequency factor / IDF tables only, not a required design storm",
+    "quote": "Table 2-5. Frequency factors Recurrence Interval (years) Cf 2 1 10 1 25 1.1 50 1.2 100 1.25",
+    "page": "PDF p. 15 (printed 14)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=10] (conveyance, flood)",
+    "old_value": 10,
+    "new_value": "unchanged",
+    "qualifier": "old quote said '10-yr'; adopted text says '10-year'",
+    "quote": "Driveway pipes Driveway pipes designed for the 10-year storm must not cause flow to encroach on adjacent streets for the following storms: • For local streets: 25-year • For arterials and limited access streets: 50-year",
+    "page": "PDF p. 51 (printed 50)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=25] (other)",
+    "old_value": 25,
+    "new_value": "unchanged",
+    "qualifier": "sags on local streets; local-street culverts; driveway-pipe encroachment check",
+    "quote": "Table 2-1. Summary of design storm requirements (refer to Table 1-1 for roadway classifications) Type of Asset Design Storm Channels (Chapter 3) 10-year Pipe Systems (Chapter 4) Along roadways 10-year At sags on local streets 25-year At sags on arterials and singular access streets 50-year",
+    "page": "PDF p. 13 (printed 12)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=50] (other)",
+    "old_value": 50,
+    "new_value": "unchanged",
+    "qualifier": "sags on arterials and singular access streets; arterial culverts",
+    "quote": "Table 2-1. Summary of design storm requirements (refer to Table 1-1 for roadway classifications) Type of Asset Design Storm Channels (Chapter 3) 10-year Pipe Systems (Chapter 4) Along roadways 10-year At sags on local streets 25-year At sags on arterials and singular access streets 50-year",
+    "page": "PDF p. 13 (printed 12)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=100] (flood, conveyance)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": "old quote read 'HW must be check for the 100-yr flood'; adopted text corrected; also repeated for culverts at PDF p. 71 (printed 70)",
+    "quote": "HW must be checked for the 100-year flood to ensure compliance with the floodway UDO and 100+1 criteria",
+    "page": "PDF p. 50 (printed 49)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[0]",
+    "old_value": "Rational Method (with frequency factor Cf, custom runoff coefficients, and custom rainfall intensities)",
+    "new_value": "unchanged",
+    "qualifier": "0-100 acres",
+    "quote": "Either the Rational Method or the NRCS Method may be used as described in Table 2-3. ... Required adjustments • Frequency factor, Cf • Custom runoff coefficients • Custom rainfall intensities",
+    "page": "PDF p. 14 (printed 13)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[1]",
+    "old_value": "NRCS Method / Curve Number (TR-55; Type II center-weighted 6-hour storm unless otherwise specified)",
+    "new_value": "unchanged",
+    "qualifier": "0-2,000 acres",
+    "quote": "The NRCS method should be based on a Type II, center-weighted storm with a duration of six hours.",
+    "page": "PDF p. 20 (printed 19)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[2]",
+    "old_value": "Custom Charlotte-Mecklenburg precipitation tables (Appendix 2)",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Appendix 2: Precipitation Data .................................................................... 106 A2.1 | 1-year Precipitation Tables",
+    "page": "PDF p. 6 (printed 5), table of contents",
+    "paper_field": false
+   },
+   {
+    "field": "required_hydrologic_hydraulic_software",
+    "old_value": [
+     "HEC software (City verification)",
+     "HydroCAD",
+     "StormCAD"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "used by City for review; designers may use any software implementing the manual's methods",
+    "quote": "1.4 | Allowable Software The City will typically use HEC software to review and verify designs submitted by the development community and may also utilize HydroCAD and StormCAD for evaluation. Designers are permitted to use any software that implements the methods outlined in this manual.",
+    "page": "PDF p. 9 (printed 8)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[0-1] (vegetated / armored channels)",
+    "old_value": [
+     "Vegetated channels (turfgrass and native plant)",
+     "Armored channels (when vegetated not feasible)"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "TOC calls the armored type '3.5 Riprap Channels'",
+    "quote": "• Use vegetated channels whenever feasible • Implement armored channels only when a vegetated channel is not feasible and provide justification",
+    "page": "PDF p. 28 (printed 27)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[2-3] (closed pipe systems, culverts)",
+    "old_value": [
+     "Closed pipe systems",
+     "Culverts"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Chapter 4: Closed Pipe Systems .................................................................... 47",
+    "page": "PDF p. 5 (printed 4), table of contents (Chapter 5 Culverts listed on PDF p. 5-6)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[4-5] (riprap aprons, plunge pools)",
+    "old_value": [
+     "Riprap aprons (energy dissipation)",
+     "Plunge pools (energy dissipation)"
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "6.4 | Design Requirements for Riprap Aprons ................................................................. 90 6.5 | Design Requirements for Plunge Pools ................................................................... 95",
+    "page": "PDF p. 6 (printed 5), table of contents",
+    "paper_field": false
+   }
+  ]
+ },
+ "cook-county-il": {
+  "slug": "cook-county-il",
+  "new_title": "MWRD Watershed Management Ordinance Technical Guidance Manual, Article 5: Requirements for Stormwater Management",
+  "new_edition": "Rev. 4",
+  "new_date": "2025-06-13",
+  "pdf_url": "https://mwrd.org/media/3037",
+  "landing_url": "https://mwrd.org/doing-business/watershed-management-ordinance-and-infiltrationinflow/watershed-management-ordinance-wmo-and-technical-guidance-manual-tgm/technical-guidance-manual-tgm",
+  "values": [
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Volume control storage equals one (1) inch of stormwater runoff from newly developed impervious surfaces, treated using retention-based volume control practices first, then flow-through practices for any untreated portion. Site detention release rate must not exceed existing runoff rate (or calculated allowable release rate, whichever is smaller). Volume control storage may credit against required site detention volume.",
+    "new_value": "Volume control storage = first 1 inch of runoff from the impervious area of the development (Vc = Ai/12; green roofs, porous pavement, non-compacted gravel, ballast and synthetic turf excluded); required when development impervious area >= 0.10 acre. Onsite retention-based practices first, then offsite retention-based; with a documented site constraint: reduce Vc 5% per 1% impervious reduction, or provide equivalent detention volume (combined/District-tributary sewers), or flow-through pretreatment of Vc (tributary to a waterway). Retention-based credit may apply toward detention. Detention release limited to existing runoff rate where lower than the gross allowable release rate, which is now watershed-specific (0.20-0.30 cfs/acre, Table 5.8) instead of a uniform 0.30 cfs/acre.",
+    "qualifier": "1 inch depth unchanged; wording now 'impervious area of the development' (old TGM mixed 'all impervious surfaces' and 'newly developed'); release rates changed to watershed-specific",
+    "quote": "§503.2 of the WMO defines the volume control storage as the first inch of stormwater runoff from the impervious area of the development.",
+    "page": "PDF p. 26 (printed 5-23)",
+    "paper_field": false
+   },
+   {
+    "field": "water_quality_volume_method (release rate part)",
+    "old_value": "Site detention release rate must not exceed existing runoff rate (or calculated allowable release rate, whichever is smaller).",
+    "new_value": "Gross allowable release rate (100-year) is watershed-specific: Calumet Sag Channel 0.30, Little Calumet River 0.25, Lower Des Plaines 0.20, North Branch 0.30, Poplar Creek 0.25, Upper Salt Creek 0.20 cfs/acre; net rate based on existing runoff rate when that is lower.",
+    "qualifier": "changed (old TGM: 0.30 cfs per acre for all watersheds)",
+    "quote": "The gross allowable release rate is the maximum allowable release rate from a development during the 100-year storm event. This includes all release rates from restricted, unrestricted, and depressional storage areas of the development. The gross allowable release rate is determined by the watershed specific release rate of the watershed planning area where the development is located and summarized in Table 5.8.",
+    "page": "PDF p. 56 (printed 5-53)",
+    "paper_field": false
+   },
+   {
+    "field": "water_quality_volume_method (detention credit part)",
+    "old_value": "Volume control storage may credit against required site detention volume.",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "When detention is required for the development, credit for retention-based practices may be applied toward the detention requirements.",
+    "page": "PDF p. 27 (printed 5-24)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": "Existing vs proposed runoff comparison (no increase)",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "When stormwater detention is not required for the development, the proposed runoff rate must be less than or equal to the existing runoff rate;",
+    "page": "PDF p. 16 (printed 5-13)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": "Site detention with allowable release rate",
+    "new_value": "unchanged",
+    "qualifier": "release rates now watershed-specific (Table 5.8)",
+    "quote": "The net allowable release rate is the maximum allowable release rate from the control structure of a detention facility.",
+    "page": "PDF p. 56 (printed 5-53)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": "Curve number method (CN tables in TGM)",
+    "new_value": "unchanged",
+    "qualifier": "Table 5.12, modified from TR-55 Table 2-2a; TR-55 plus event hydrograph method for major systems",
+    "quote": "The composite runoff curve number must be calculated using the runoff curve numbers shown in Table 5.12. This table is a modified version of Table 2-2a from the NRCS TR-55 Manual.",
+    "page": "PDF p. 129 (printed 5-126)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Retention-based volume control practices",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Typical retention-based practices include: • Infiltration trenches and basins • Bioretention facilities • Porous/permeable pavement • Dry-wells • Bioswale with check dams • Storage below the outlet of a detention facility • Constructed wetlands that have forebays, deepwater zones, and micropools • Green roofs",
+    "page": "PDF p. 35 (printed 5-32)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Flow-through practices (vegetated swales, filter strips, oil/grit separators)",
+    "new_value": "Flow-through practices (vegetated filter strips, bio-swales, constructed wetlands, storm structure inserts, mechanical structures such as oil/grit separators)",
+    "qualifier": null,
+    "quote": "Typical flow-through practices include: • Vegetated filter strips • Bio-swales • Constructed wetlands • Storm structure inserts (sumps, hoods, trash racks) • Mechanical structures (e.g., oil/grit separators, pollutant removal devices)",
+    "page": "PDF p. 34 (printed 5-31)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Site detention facilities",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The net allowable release rate is the maximum allowable release rate from the control structure of a detention facility.",
+    "page": "PDF p. 56 (printed 5-53)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Erosion and sediment control BMPs",
+    "new_value": null,
+    "qualifier": "not in Article 5 (erosion and sediment control is a separate TGM article); keep only if the record also cites that article",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   }
+  ]
+ },
+ "fl-fsesci-tier1": {
+  "slug": "fl-fsesci-tier1",
+  "new_title": "Florida Stormwater Erosion and Sedimentation Control Inspectors Manual (FSESCI Tier I Manual)",
+  "new_edition": "October 2018",
+  "new_date": "2018-10-03",
+  "pdf_url": "https://publicfiles.dep.state.fl.us/DEAR/DEARweb/Stormwater_training/Manual/FSESCI%20TIER%20I%20Manual%20100318.pdf",
+  "landing_url": "https://www.fsesci.com/downloads/",
+  "note": "Page-by-page text comparison of the October 2018 file against the cited July 2018 copy (WORK/pages/fl-fsesci-tier1.json): both 202 pages, the only text difference is the cover date ('July 2018' -> 'October 2018'). All values and page numbers unchanged. Printed page labels ('Page N of 202') equal PDF indexes. peak_flow_calculation_method and required_hydrologic_hydraulic_software are empty in the record; all paper fields are null and the manual (an inspector training manual) states none of them. The TOC quote for approved_bmp_categories is abridged with '...' between the three chapter entries.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     2,
+     10
+    ],
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "If the discharge is direct or indirect to a stream, the discharge flow rate should not exceed 50 % of the peak flow rate for all events between the 2-year and the 10-year, 24-hour event.",
+    "page": "PDF p. 197 (printed 197)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=2] (peak_control)",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "If the discharge is direct or indirect to a stream, the discharge flow rate should not exceed 50 % of the peak flow rate for all events between the 2-year and the 10-year, 24-hour event.",
+    "page": "PDF p. 197 (printed 197)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[years=10] (peak_control)",
+    "old_value": 10,
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "If no emergency spillway is used, the principal spillway must be designed to pass the entire peak flow expected from a 10-year storm.",
+    "page": "PDF p. 106 (printed 106)",
+    "paper_field": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Temporary (or permanent) sediment or wet detention basin providing 3,600 cubic feet of storage per acre drained",
+    "new_value": "unchanged",
+    "qualifier": "construction-phase sediment basin sizing (2015 CGP), not a post-construction WQV",
+    "quote": "According to the 2015 CGP requirements, drainage basins with 10 or more disturbed acres at one time, a temporary (or permanent) sediment or wet detention basin providing 3,600 cubic feet of storage per acre drained must be provided until the final stabilization of the site.",
+    "page": "PDF p. 103 (printed 103)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Temporary BMPs for Erosion and Sedimentation Control",
+     "BMPs—Vegetation for Erosion Control",
+     "BMPs for Dewatering"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "chapter titles 3-5",
+    "quote": "Chapter 3: Temporary BMPs for Erosion and Sedimentation Control ... Chapter 4: BMPs—Vegetation for Erosion Control ... 122 ... Chapter 5: BMPs for Dewatering ... 179",
+    "page": "PDF pp. 4-5 (printed 4-5), table of contents",
+    "paper_field": false
+   }
+  ]
+ },
+ "ia-dot-drainage": {
+  "slug": "ia-dot-drainage",
+  "new_title": "Iowa DOT Design Manual Section 4A-1: Introduction to Stormwater Drainage System Design",
+  "new_edition": "2026 Update (web section)",
+  "new_date": "2026-05-29",
+  "pdf_url": null,
+  "landing_url": "https://iowadot.gov/design-manual/chapter-4-drainage/4a-1-introduction-stormwater-drainage-system-design",
+  "note": "New edition is an HTML web section, not a PDF; quotes come from the page text. The page literally reads '100 year100-year storm' (inline revision markup), so the 100-year quote stops before that phrase.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": 10,
+    "new_value": "unchanged",
+    "qualifier": "minor system design storm",
+    "quote": "In this manual, a minor design storm is generally taken to be a storm event that has a 10% probability of being equaled or exceeded in any year (often referred to as the 10-year storm).",
+    "page": "web section 4A-1 (Stormwater Drainage Systems), Chronology of Changes 5/29/2026",
+    "paper_field": false
+   },
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": "major system design storm",
+    "quote": "In this manual, a major design storm is generally taken to be a storm event that has a 1% probability of being equaled or exceeded in any year",
+    "page": "web section 4A-1 (Stormwater Drainage Systems), Chronology of Changes 5/29/2026",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Detention Basin",
+    "new_value": "unchanged",
+    "qualifier": "listed as a minor-system component, no design criteria in 4A-1",
+    "quote": "Minor systems consist of curbs, gutters, inlets, pipe and other conduits, open channels, pumps, detention basins, water quality control systems, etc.",
+    "page": "web section 4A-1 (Stormwater Drainage Systems), Chronology of Changes 5/29/2026",
+    "paper_field": false
+   }
+  ]
+ },
+ "il-iepa-stormwater": {
+  "slug": "il-iepa-stormwater",
+  "new_title": "Illinois Urban Manual (online edition: Sections 1-3 and individually revised practice standards)",
+  "new_edition": "online; Sections 1-3 dated 2018-05, practice standards mostly 2025-02",
+  "new_date": "2025-02",
+  "pdf_url": null,
+  "landing_url": "https://illinoisurbanmanual.org/practice-standards/",
+  "note": "No single compiled PDF. Read: Section 2 (https://illinoisurbanmanual.org/wp-content/uploads/2018/05/Section-2-Nonpoint-Source-Pollution-Control-Processes-and-Planning-Principles.pdf), Section 3 (.../2018/05/Section-3-Planning-Procedures.pdf), Code 835 Filter Strip, 840 Grass-Lined Channel, 847 Infiltration Trench (.../2025/02/Code-8xx-*.pdf). The 2013 Appendix phosphorus-loading examples (source of the old 48 in / 4:1 values, which were example inputs, not design standards) are not posted on the new site. Permeable Pavement (Code 890) is no longer listed on the practice-standards page; the 2020/10/890.pdf link on the practice-selection-guide page returns an HTML page, not a PDF. The IUM Common BMPs Quick Reference Guide link also returned HTML.",
+  "values": [
+   {
+    "field": "permanent_pool_depth_inches",
+    "old_value": 48,
+    "new_value": null,
+    "qualifier": "old value was 'mean depth of 4 feet' in 2013 Appendix Example 6 (an example input); no wet pond standard or example in the current online manual",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "length_to_width_ratio",
+    "old_value": 4,
+    "new_value": null,
+    "qualifier": "old value was '4:1 length to width ratio' in 2013 Appendix Example 6 (example input); not in current online manual",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": "NRCS / SCS Curve Number (TR-55)",
+    "new_value": null,
+    "qualifier": "no curve number / TR-55 text found in current Sections 2-3 or Codes 835/840/847 (also not found in the 2013 text by search); standards specify design storms (10-year, 24-hour) without a method",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Infiltration Trench",
+    "new_value": "unchanged",
+    "qualifier": "Code 847 (2025-02 upload)",
+    "quote": "An excavated trench filled with coarse granular material in which stormwater runoff is collected for temporary storage and infiltration.",
+    "page": "Code 847 PDF p. 1 (printed 847 – 1)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Vegetated Swale",
+    "new_value": "unchanged",
+    "qualifier": "planning principle; the conveyance standard is Code 840 Grass-Lined Channel",
+    "quote": "Reduce flows by use of open vegetated swales, filter strips, and natural depressions and preserve existing natural drainageways.",
+    "page": "Section 2 PDF p. 17 (printed 2 - 17)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Filter Strip",
+    "new_value": "unchanged",
+    "qualifier": "Code 835 (2025-02 upload)",
+    "quote": "The principal purpose of this practice is to remove sediment and other pollutants from runoff water by filtration, deposition, infiltration, absorption, and vegetative uptake.",
+    "page": "Code 835 PDF p. 1 (printed 835 – 1)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Permeable Pavement",
+    "new_value": null,
+    "qualifier": "Code 890 Permeable Pavement (1/99) no longer listed among current practice standards",
+    "quote": null,
+    "page": null,
+    "paper_field": false
+   }
+  ]
+ },
+ "mi-mdot-drainage": {
+  "slug": "mi-mdot-drainage",
+  "new_title": "MDOT Drainage Manual Chapter 7 - Inlet and Enclosed Storm Drainage Systems",
+  "new_edition": "Revised September 2026",
+  "new_date": "2026-09",
+  "pdf_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Design/Drainage-Manual/Chapter-7.pdf",
+  "landing_url": "https://www.michigan.gov/mdot/business/design/drainage-manual",
+  "note": "New edition adds a 1% (100-year) harmful-interference check for all storm sewers (Table 7-2) and, in 7.3.8, matching pre/post release rates up to the 100-year and the 2-year 24-hour storm for MS4 requirements; consider adding 100 (and 2) to design storms.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": 10,
+    "new_value": "unchanged",
+    "qualifier": "storm sewer design storm (Table 7-2)",
+    "quote": "Table 7-2. Storm Sewer Minimum Design Criteria AEP (ARI) Roadway Classification Design Storm Harmful Interference MDOT: Interstate, Freeways (Urban/Rural) 10% (10-year) 1% (100-year)",
+    "page": "PDF p. 14 (printed 7-14)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storms[50] quote: depressed roadways",
+    "old_value": "7.4.2 Depressed Roadways ... runoff shall be computed using a 2 percent chance (50-year) frequency and the hydraulic grade line must be a minimum of 1 foot below the gutter grade",
+    "new_value": "unchanged",
+    "qualifier": "now section 7.3.5 / Table 7-2; HGL 1 ft below gutter grade for 50-year now stated for non-depressed interstates/freeways in 7.3.4",
+    "quote": "MDOT: Depressed Interstate, Freeway or Discharge to MDOT Pump Station 2% (50-year) 1% (100-year)",
+    "page": "PDF p. 14 (printed 7-14)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": 50,
+    "new_value": "unchanged",
+    "qualifier": "depressed roadways / pump stations; HGL check for freeways",
+    "quote": "For non-depressed interstates, freeways limit the HGL elevation to a minimum of 1 foot below the gutter grade for the 2% AEP (50-year) storm.",
+    "page": "PDF p. 13 (printed 7-13)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": "Rational Method",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Design pavement drainage using the Rational Method (refer to Chapter 3, Hydrology).",
+    "page": "PDF p. 12 (printed 7-12)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Detention Basin",
+    "new_value": "unchanged",
+    "qualifier": "peak flow storage; sizing in other chapters",
+    "quote": "Peak flows can be reduced by storing runoff in basins, oversized storm sewer pipes, swales with outlet control devices, or other storage facilities.",
+    "page": "PDF p. 15 (printed 7-15)",
+    "paper_field": false
+   }
+  ]
+ },
+ "milwaukee-wi": {
+  "slug": "milwaukee-wi",
+  "new_title": "MMSD Rules Chapter 13 - Surface Water and Stormwater",
+  "new_edition": "Amended May 21, 2026",
+  "new_date": "2026-05-21",
+  "pdf_url": "https://www.mmsd.com/download_file/view/2942a322-c00a-4d8c-8ceb-13a227a413e9/340",
+  "landing_url": "https://www.mmsd.com/government-business/rules-regulations/rules",
+  "note": "All stormwater values in 13.302-13.304 read the same as the July 2020 text (section numbers unchanged). Header: 'Amended July 27, 2020; Amended March 27, 2023; Amended May 21, 2026'.",
+  "values": [
+   {
+    "field": "wqv_depth_inches",
+    "old_value": 0.5,
+    "new_value": "unchanged",
+    "qualifier": "design (GI detention volume for 5,000 sf to 1/2 acre net new impervious; sec. 13.302(3)(c))",
+    "quote": "shall include green infrastructure with a detention volume equal to one-half inch multiplied by the area of the net new impervious surface, except as provided in pars. 2 and 3 and sub. (4) below.",
+    "page": "PDF p. 12 (printed 12)",
+    "paper_field": true
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Green infrastructure detention: 0.5 inch × net new impervious for sites 5,000 sf to ½ acre (MMSD Ch 13). Larger sites follow peak/volume match release criteria.",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "If either development or redevelopment will add one-half acre or more of impervious surface, then a site development stormwater runoff management plan shall achieve either the allowable runoff release rate or the allowable runoff volume.",
+    "page": "PDF p. 12 (printed 12)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": "Allowable release: 100-year ≤ 0.5 cfs/acre; 2-year ≤ 0.15 cfs/acre",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "“Allowable runoff release rate” means a post-development peak outflow during the 1% probability (100-year) storm that is no more than 0.5 cubic feet per second multiplied by the area of the site in acres and a post-development peak outflow during the 50% probability (2-year) storm event that is no more than 0.15 cubic feet per second multiplied by the area of the site in acres.",
+    "page": "PDF p. 11 (printed 11)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": "Or volume matching alternative per Chapter 13",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "“Allowable runoff volume” means a post-development runoff volume that is no greater than the pre-development volume for both the 1% probability (100-year) and 50% probability (2-year) storm events during the critical time.",
+    "page": "PDF p. 11 (printed 11)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": 2,
+    "new_value": "unchanged",
+    "qualifier": "peak control",
+    "quote": "If a change in a site development stormwater runoff management plan approved by the District would increase runoff release rates for the 1%/100 year or 50%/2-year storms, then governmental units shall re-submit the materials required by sub. (3), along with information describing the reason for the change.",
+    "page": "PDF p. 17 (printed 17)",
+    "paper_field": false
+   },
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": "peak control",
+    "quote": "If a change in a site development stormwater runoff management plan approved by the District would increase runoff release rates for the 1%/100 year or 50%/2-year storms, then governmental units shall re-submit the materials required by sub. (3), along with information describing the reason for the change.",
+    "page": "PDF p. 17 (printed 17)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Green infrastructure",
+    "new_value": "unchanged",
+    "qualifier": "detention-volume table: bioswale 7.5, constructed wetlands 8.3, green roof 1.0, native landscaping 0.4, porous pavement 3.0, rain garden 4.4 gal/sf; tree 25 gal (unchanged)",
+    "quote": "Green infrastructure includes, but is not limited to: rain gardens; wetlands; green roofs; bioswales, including dry ponds or other detention facilities designed to increase infiltration; permeable surfacing; landscaping with deeply rooted plants; cisterns; rain barrels; trees; soil amendments; wet ponds, when project-specific modeling shows sufficient detention volume; and removal of structures or pavement to allow revegetation and infiltration.",
+    "page": "PDF p. 11 (printed 11)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Detention",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "(f) construction of structures that provide only quantity control, with structures serving multiple sites being preferable to structures serving individual sites.",
+    "page": "PDF p. 13 (printed 13)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": "Volume control practices",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Governmental units shall manage the volume, timing, and peak flow rate of runoff from development or redevelopment approved by a governmental unit after the effective date of this chapter.",
+    "page": "PDF p. 11 (printed 11)",
+    "paper_field": false
+   }
+  ]
+ },
+ "mn-mndot-drainage": {
+  "slug": "mn-mndot-drainage",
+  "new_title": "MnDOT Drainage Manual (2024-2026)",
+  "new_edition": "chapters 1-3 24-01, 4-5 24-02, ch. 8 and App. E 26-01",
+  "new_date": "2024-06-24 (Ch. 1-3); Ch. 8 2026-04-20",
+  "pdf_url": "https://edocs-public.dot.state.mn.us/edocs_public/DMResultSet/download?docId=39113050",
+  "landing_url": "https://www.dot.state.mn.us/bridge/hydraulics/drainagemanual.html",
+  "note": "Nothing to reread: the record has no values (all design_criteria lists empty, all design_parameters null; the 2000 PDF was text-less when enriched). New edition is split by chapter: Ch.1 docId=38620480, Ch.2 38620487, Ch.3 Hydrology 38625200, Ch.4 38670893, Ch.5 38670902, Ch.8 Storm Drainage Systems 39113050 (all at edocs-public.dot.state.mn.us/edocs_public/DMResultSet/download?docId=...). Not downloaded. If the record is re-enriched, Ch.3 and Ch.8 are the relevant chapters; pdf_url above is Ch.8.",
+  "values": []
+ },
+ "wi-wisdot-drainage": {
+  "slug": "wi-wisdot-drainage",
+  "new_title": "WisDOT Facilities Development Manual Chapter 13 Drainage, Section 10 Hydrology (FDM 13-10-1 Design Criteria)",
+  "new_edition": "FDM 13-10-1 dated August 17, 2026; 13-10-3, 13-10-5, 13-10-10 dated November 17, 2025",
+  "new_date": "2026-08-17",
+  "pdf_url": "https://wisconsindot.gov/rdwy/fdm/fd-13-10.pdf",
+  "landing_url": "https://wisconsindot.gov/pages/doing-bus/eng-consultants/cnslt-rsrces/rdwy/fdm.aspx",
+  "note": "All record values still supported by the Aug 2026 file; no numeric design_parameters in either edition. Quotes for 25/50/100-yr storms are on the same pages (2,3,4) as before.",
+  "values": [
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": [
+     2,
+     5,
+     10,
+     25,
+     50,
+     100,
+     500
+    ],
+    "new_value": "unchanged",
+    "qualifier": "return periods listed in Table 1.1 (AEP correlation); design frequencies in Tables 1.2/1.3 are 10, 25, 50 yr with 100-yr FEMA/check storm",
+    "quote": "Table 1.1 Correlation Between Return Period and Annual Exceedance Probability Return Period Event Annual Exceedance Probability (AEP) Percent Storm 2-Year 0.5 50% 5-Year 0.2 20% 10-Year 0.1 10% 25-Year 0.04 4% 50-Year 0.02 2% 100-Year 0.01 1% 500-Year 0.002 0.2%",
+    "page": "PDF p. 1 (printed 1)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": null,
+    "new_value": "unchanged",
+    "qualifier": "still not stated; treatment ponds defer to FDM Chapter 10 / Statewide Stormwater Engineer",
+    "quote": "For stormwater ponds or features required for treatment reference this subsection for the hydraulic methods described within but also reference FDM Chapter 10 and inquire with the Bureau of Technical Services Statewide Stormwater Engineer for the appropriate pollutant removal requirements.",
+    "page": "PDF p. 14 (printed 14)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.peak_flow_calculation_method",
+    "old_value": [
+     "Rational Method",
+     "NRCS / SCS Curve Number (TR-55)",
+     "TR-20",
+     "HEC-HMS"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "FDM 13-10-5 (Nov 17, 2025) also lists USGS regression equations, gage analysis, published studies",
+    "quote": "Among the methods presented in this chapter are: 1. Rational method 2. Hydrology for small watersheds, NRCS - Urban Hydrology for Small Watersheds, (TR-55)",
+    "page": "PDF p. 7 (printed 7)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.required_hydrologic_hydraulic_software",
+    "old_value": [
+     "HydroCAD",
+     "HEC-HMS"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "HydroCAD preferred; HEC-HMS allowed (not required)",
+    "quote": "For example, HydroCAD is available to WisDOT staff which when set up properly uses TR-20/55 based methodology and its use is preferred as winTR-55 is not a standard WisDOT BITS software installation.",
+    "page": "PDF p. 10 (printed 10)",
+    "paper_field": false
+   },
+   {
+    "field": "design_criteria.approved_bmp_categories",
+    "old_value": [
+     "Detention Basin"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "detention basins for peak rate control; requires coordination with BPD Statewide Drainage Engineers",
+    "quote": "For projects anticipating the need for detention ponds for peak rate control only (not TS 4 or other required stormwater treatment purpose), contact the Bureau of Project Development Statewide Drainage Engineer(s) prior to design.",
+    "page": "PDF p. 13 (printed 13)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[2]",
+    "old_value": {
+     "years": 2,
+     "purposes": [
+      "other"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "Table 1.1 AEP table only",
+    "quote": "Table 1.1 Correlation Between Return Period and Annual Exceedance Probability Return Period Event Annual Exceedance Probability (AEP) Percent Storm 2-Year 0.5 50% 5-Year 0.2 20% 10-Year 0.1 10% 25-Year 0.04 4% 50-Year 0.02 2% 100-Year 0.01 1% 500-Year 0.002 0.2%",
+    "page": "PDF p. 1 (printed 1)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[5]",
+    "old_value": {
+     "years": 5,
+     "purposes": [
+      "other"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "Table 1.1 AEP table only",
+    "quote": "Table 1.1 Correlation Between Return Period and Annual Exceedance Probability Return Period Event Annual Exceedance Probability (AEP) Percent Storm 2-Year 0.5 50% 5-Year 0.2 20% 10-Year 0.1 10% 25-Year 0.04 4% 50-Year 0.02 2% 100-Year 0.01 1% 500-Year 0.002 0.2%",
+    "page": "PDF p. 1 (printed 1)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[10]",
+    "old_value": {
+     "years": 10,
+     "purposes": [
+      "other"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "Table 1.1; also 10-yr median ditches / low-speed urban pavement spread, inlets, storm sewer (Table 1.2) - purpose could be conveyance",
+    "quote": "Table 1.1 Correlation Between Return Period and Annual Exceedance Probability Return Period Event Annual Exceedance Probability (AEP) Percent Storm 2-Year 0.5 50% 5-Year 0.2 20% 10-Year 0.1 10% 25-Year 0.04 4% 50-Year 0.02 2% 100-Year 0.01 1% 500-Year 0.002 0.2%",
+    "page": "PDF p. 1 (printed 1)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[25]",
+    "old_value": {
+     "years": 25,
+     "purposes": [
+      "conveyance"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "Table 1.3 note 5 (sideroad storm sewers)",
+    "quote": "5. Increase design frequency on sideroad storm sewers to 25-year if the tailwater prevents mainline and ramp drainage features from meeting standards.",
+    "page": "PDF p. 4 (printed 4)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[50]",
+    "old_value": {
+     "years": 50,
+     "purposes": [
+      "conveyance"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "Table 1.2 note 6",
+    "quote": "6. 50-year design frequency may be required if tailwater creates issues for mainline culverts and ditches.",
+    "page": "PDF p. 3 (printed 3)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[100]",
+    "old_value": {
+     "years": 100,
+     "purposes": [
+      "flood",
+      "conveyance"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "FDM 13-10-1.4.1 (Aug 17, 2026); also 100-yr check storm in 1.4.2",
+    "quote": "In addition to the required design frequency event, any proposed drainage facility located in a mapped floodplain regulated by the Federal Emergency Management Agency (FEMA) shall also be evaluated for the 100-year (one-percent risk) flood.",
+    "page": "PDF p. 2 (printed 2)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.design_storms[500]",
+    "old_value": {
+     "years": 500,
+     "purposes": [
+      "other"
+     ]
+    },
+    "new_value": "unchanged",
+    "qualifier": "Table 1.1 AEP table only",
+    "quote": "Table 1.1 Correlation Between Return Period and Annual Exceedance Probability Return Period Event Annual Exceedance Probability (AEP) Percent Storm 2-Year 0.5 50% 5-Year 0.2 20% 10-Year 0.1 10% 25-Year 0.04 4% 50-Year 0.02 2% 100-Year 0.01 1% 500-Year 0.002 0.2%",
+    "page": "PDF p. 1 (printed 1)",
+    "paper_field": false
+   },
+   {
+    "field": "design_parameters.practice_mentions",
+    "old_value": [
+     "extended_detention"
+    ],
+    "new_value": "unchanged",
+    "qualifier": "text names detention basins/ponds only; 'extended detention' not stated in either edition (mention is loose)",
+    "quote": "especially detention basins used to minimize downstream flooding by attenuating the peak flows of storms with specific frequencies.",
+    "page": "PDF p. 13 (printed 13)",
+    "paper_field": false
+   }
+  ]
+ },
+ "winston-salem-nc": {
+  "slug": "winston-salem-nc",
+  "new_title": "City of Winston-Salem Infrastructure Development Standards",
+  "new_edition": "July 2026",
+  "new_date": "2026-07",
+  "pdf_url": "https://www.cityofws.org/DocumentCenter/View/43402/2026-Infrastructure-Development-Standards-July-2026",
+  "landing_url": "https://www.cityofws.org/596/Publications",
+  "note": "Cover reads 'INFRASTRUCTURE DEVELOPMENT STANDARDS July 2026' (148 pp. vs 149 in April 2020). The record holds only descriptive text fields (no numeric design parameters, no design storms); all are still supported by the 2026 edition. PDF page labels are blank; printed labels (e.g. IV-5) taken from the page text. Not in the record but stated in the new edition (PDF p. 75, ribbon-pavement roadside ditches and driveway pipes): 'computations are required to show the ditch section can contain the 10-year storm with 3” freeboard. Ditch design should be checked using the 25-year storm.' and a 50-year storm check; design_storm_return_periods_years is empty in the record and could be filled (10, 25, 50; also 100-year floodplain references). No paper fields stated (SCM criteria deferred to NCDEQ manual).",
+  "values": [
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Stormwater management and permitting administered under City Code Chapter 75 with NCDEQ Stormwater Design Manual MDC (85% TSS SCMs; first-inch / 1-year rate criteria commonly applied per city post-construction permit process). Infrastructure Development Standards cover storm drain systems and stormwater management process (Sections IV / VI / VII).",
+    "new_value": "unchanged",
+    "qualifier": "SCM sizing deferred to NCDEQ Stormwater Design Manual MDC and City Code Ch. 75 Sec. 75-302(b)(2)",
+    "quote": "The SCM(s) designed must be approved device(s) for 85% TSS (Total Suspended Solids) removal and referenced in the NCDEQ Stormwater Design Manual. ... The design of the SCM(s) meets all of the MDC (Minimum Design Criteria) in the relevant chapter of the NCDEQ Stormwater Design Manual  The SCM(s) are designed so that the first inch runoff volume is discharged at a rate equal to or less than the predevelopment discharge rate for the 1 year, 24 hour rainfall event per Section 75-302(b)(2) of the ordinance",
+    "page": "PDF p. 115 (printed VI-19)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[0]",
+    "old_value": "Storm drain system design standards (Section IV)",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "4. Storm Drain System a) Unless otherwise noted, storm drain systems shall be designed in accordance with the requirements of the North Carolina Department of Transportation Guidelines for Drainage Studies and Hydraulic Design, latest edition. b) The minimum pipe diameter shall be l5 inches.",
+    "page": "PDF p. 53 (printed IV-5)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[1]",
+    "old_value": "Stormwater management permitting process",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "C. STORMWATER MANAGEMENT PERMIT Department of Public Works/Stormwater Division",
+    "page": "PDF p. 101 (printed VI-5)",
+    "paper_field": false
+   },
+   {
+    "field": "peak_flow_calculation_method[2]",
+    "old_value": "NCDEQ Land Quality / stormwater standards coordination",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "All erosion control devices shall be constructed and maintained in accordance with the most current standards of the Land Quality Section of the North Carolina Department of Environmental Quality, Division of Energy, Mineral & Land Resources.",
+    "page": "PDF p. 37",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[0]",
+    "old_value": "NCDEQ-approved SCMs (85% TSS)",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "The SCM(s) used in a design to meet the water quality provisions of the ordinance must be approved and referenced for 85% TSS removal in the NCDEQ Stormwater Design Manual and meet all of the relevant MDC of that manual.",
+    "page": "PDF p. 119 (printed VI-23)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[1]",
+    "old_value": "Storm drain systems",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Unless otherwise noted, storm drain systems shall be designed in accordance with the requirements of the North Carolina Department of Transportation Guidelines for Drainage Studies and Hydraulic Design, latest edition.",
+    "page": "PDF p. 53 (printed IV-5)",
+    "paper_field": false
+   },
+   {
+    "field": "approved_bmp_categories[2]",
+    "old_value": "Post-construction stormwater management facilities",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "C. STORMWATER MANAGEMENT Refer to the “Post Construction Stormwater Control Ordinance” which can be found on the City’s website at the following address: https://www.cityofws.org/794/Post-Construction-Stormwater-Management",
+    "page": "PDF p. 62 (printed IV-14)",
+    "paper_field": false
+   }
+  ]
+ }
+}
