@@ -547,7 +547,7 @@
   "quote": "[2-yr: peak_control] The terrace should have enough capacity to handle the peak runoff expected from a 2-year, 24-hour design storm without overtopping || [5-yr: other] _____________________________________________________________ 5 year: _____________________________________________________________ 10 year: || [10-yr: peak_control] The diameter shall be the minimum necessary to pass the pre-developed 10-year peak flow (Q10) || [25-yr: conveyance+peak_control] Drains and culverts passing under public roads and arterial streets shall be designed for the 25-year event || [50-yr: peak_control] If the post-development flow duration values exceed any of the pre-development flow levels between 100% of the 2-year and 100% of the 50-year pre-development peak flow values more than 10 percent of the time (110 Percent Threshold) then the flow duration requirement has not been met || [100-yr: peak_control+flood+conveyance] These outlets must pass the peak runoff expected from the contributing drainage area for a 100-year storm",
   "page": "[2-yr: peak_control] PDF p. 177 || [5-yr: other] PDF p. 131 || [10-yr: peak_control] PDF p. 237 || [25-yr: conveyance+peak_control] PDF p. 278 || [50-yr: peak_control] PDF p. 271 || [100-yr: peak_control+flood+conveyance] PDF p. 233",
   "verdict": "found",
-  "note": "multi-part value: one verbatim excerpt per supported component, ' || '-separated, pages in same order"
+  "note": "multi-part value: one verbatim excerpt per supported component, ' || '-separated, pages in same order; 5-yr ('other') appears only as a blank row in the pre/post runoff summary form (p. 131)"
  },
  {
   "id": "V1517",
@@ -1027,7 +1027,7 @@
   "quote": null,
   "page": null,
   "verdict": "not_found",
-  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers)"
+  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers); a newer-edition text exists at pdfs-extra/batch2/mckinney-tx__new.json but was not used because it is not the cited edition"
  },
  {
   "id": "V1752",
@@ -1037,7 +1037,7 @@
   "quote": null,
   "page": null,
   "verdict": "not_found",
-  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers)"
+  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers); a newer-edition text exists at pdfs-extra/batch2/mckinney-tx__new.json but was not used because it is not the cited edition"
  },
  {
   "id": "V1757",
@@ -1127,7 +1127,7 @@
   "quote": null,
   "page": null,
   "verdict": "not_found",
-  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers)"
+  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers); a newer-edition text exists at pdfs-extra/batch2/mesa-az__new.json but was not used because it is not the cited edition"
  },
  {
   "id": "V1795",
@@ -1137,7 +1137,7 @@
   "quote": null,
   "page": null,
   "verdict": "not_found",
-  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers)"
+  "note": "blocked: no PDF text; curl of the cited pdf_url returned an HTML access-denied page (not retried with extra headers); a newer-edition text exists at pdfs-extra/batch2/mesa-az__new.json but was not used because it is not the cited edition"
  },
  {
   "id": "V1797",
@@ -2478,5 +2478,285 @@
   "page": "PDF p. 19 (printed 13)",
   "verdict": "found",
   "note": "VSMP/VESCP authority (p. 8); Stormwater Management Design and Construction Standards Manual (p. 21)."
+ },
+ {
+  "id": "V2500",
+  "slug": "richmond-va",
+  "field": "design_criteria.approved_bmp_categories",
+  "value": "Virginia BMP Clearinghouse / Handbook practices; Detention / retention; Runoff reduction BMPs; Erosion and sediment control measures (VESCH)",
+  "quote": "the facility design shall follow the Virginia Stormwater BMP Clearinghouse which can be found in the following website:",
+  "page": "PDF p. 27 (printed 21)",
+  "verdict": "found",
+  "note": "VESMP / Virginia Stormwater Management Handbook p. 7; erosion and sediment controls per VESCH (p. 63, 69)."
+ },
+ {
+  "id": "V2501",
+  "slug": "richmond-va",
+  "field": "design_parameters.design_storms",
+  "value": "10-yr: other; 100-yr: flood",
+  "quote": "Proposed peak flows for 2- and 10-year storms",
+  "page": "PDF p. 55 (printed 14)",
+  "verdict": "found",
+  "note": "Plan checklist item; 100-year FEMA floodplain p. 62. 2-yr also required (omitted from value)."
+ },
+ {
+  "id": "V2502",
+  "slug": "richmond-va",
+  "field": "design_parameters.practice_mentions",
+  "value": "swale",
+  "quote": "Storm drainage facility: any kind of natural or man-made structure, such as a sewer, ditch, creek, river, lake, swale, or any other facility that stormwater or runoff may flow through in a concentrated manner, either regularly or sporadically.",
+  "page": "PDF p. 6 (printed 5)",
+  "verdict": "found",
+  "note": "Only mention of a swale (in a definition)."
+ },
+ {
+  "id": "V2503",
+  "slug": "riverside-county-ca",
+  "field": "design_criteria.water_quality_volume_method",
+  "value": "Priority Development Projects must implement LID BMPs to infiltrate, evapotranspire, harvest/use, or biotreat runoff. Design Capture Volume (DCV) is based approximately on the 85th percentile 24-hour storm event (isohyetal map Exhibit A). Remaining DCV may be addressed with treatment-control BMPs; hydromodification criteria apply in the Santa Ana Region.",
+  "quote": "To simplify design calculations (that is, to avoid the need to perform continuous simulation for design of all BMPs), the 85th percentile, 24-hour storm event is taken as the “Design Storm” for this WQMP.",
+  "page": "PDF p. 28",
+  "verdict": "found",
+  "note": "p. 25: Treatment Control BMPs treat the portion of the DCV not treated by LID BMPs."
+ },
+ {
+  "id": "V2509",
+  "slug": "riverside-county-ca",
+  "field": "design_parameters.practice_mentions",
+  "value": "bioretention; constructed_wetland; extended_detention; green_roof; infiltration_basin; infiltration_trench; permeable_pavement; swale",
+  "quote": "For Transportation Projects, potential LID Principles and BMPs to be evaluated include:  Minimizing Road Widths  Drainage Swales  Bioretention  Permeable Pavements  Sidewalk Trees and Tree Boxes  Infiltration Basins",
+  "page": "PDF p. 147",
+  "verdict": "found",
+  "note": "Green roof (p. 32), constructed wetland (8 hits), extended detention (3 hits), infiltration trench (p. 36) also present."
+ },
+ {
+  "id": "V2511",
+  "slug": "roanoke-va",
+  "field": "design_criteria.water_quality_volume_method",
+  "value": "Ch.12: stormwater quality BMPs per DEQ BMP Clearinghouse; runoff reduction method / water quality compliance worksheet per 9VAC25-870-65. Phosphorus removal is primary design target (assumes metals/TSS also controlled). Channel protection and flood protection for SWM facilities per 9VAC25-870-66. Hydrology Ch.5: open-channel minor 10-year (lining 2- or 10-year by size), major 100-year; culverts 10-/25-year; storm drains 10-year; check 100-year where flooding risk.",
+  "quote": "Water quality control is required as well and is discussed in Chapter 12. 5.2.3.1 New Development Channel protection and flood protection shall be addressed in accordance with the criteria set forth in Section 9VAC25-870-66 of the Stormwater Mangement Regulations.",
+  "page": "PDF p. 2",
+  "verdict": "found",
+  "note": "Partial: this PDF is Chapter 5 (Hydrology) only; BMP Clearinghouse / runoff reduction / phosphorus details of Ch. 12 are not in it. Hydrology frequencies in value are supported on p. 1-2."
+ },
+ {
+  "id": "V2513",
+  "slug": "roanoke-va",
+  "field": "design_criteria.approved_bmp_categories",
+  "value": "Virginia BMP Clearinghouse practices; Manufactured BMPs (Clearinghouse-listed only); Retention / detention (Ch.10); Open channels / culverts / storm drains",
+  "quote": "Storm drainage systems consist of open channels, culverts, and storm drains.",
+  "page": "PDF p. 1",
+  "verdict": "found",
+  "note": "Partial: Chapter 5 PDF does not mention the Virginia BMP Clearinghouse, manufactured BMPs or Ch. 10 retention/detention."
+ },
+ {
+  "id": "V2514",
+  "slug": "roanoke-va",
+  "field": "design_parameters.design_storms",
+  "value": "2-yr: other; 10-yr: conveyance; 25-yr: other; 100-yr: conveyance",
+  "quote": "Culverts: Principal Arterial Roads 25-year Other Roads 10-year",
+  "page": "PDF p. 2",
+  "verdict": "found",
+  "note": "p. 1: Minor Channel Capacity 10-year, Minor Channel Protective Lining 2-year; p. 2: Major Channel Capacity 100-year; storm drains 10-year; check 100-year flow."
+ },
+ {
+  "id": "V2516",
+  "slug": "rochester-mn",
+  "field": "design_criteria.water_quality_volume_method",
+  "value": "Storm sewers: 10-year. Major drainage / ponds: greater of 100-year 24-hour (6.2 in) or 10-day snowmelt; SCS Type II distribution. Subdivision ordinance references this plan. Regional rate-control and water-quality basins recommended; wet detention highlighted for sediment/pollutant removal (Ch.6).",
+  "quote": "The City of Rochester uses a 10-year frequency storm event for storm sewer design, while the greater of the 100-year, 24-hour frequency rainfall event or the 10-day snowmelt event is used for overland drainage and pond storage design.",
+  "page": "PDF p. 72",
+  "verdict": "found",
+  "note": "SCS Type II distribution p. 73."
+ },
+ {
+  "id": "V2521",
+  "slug": "rochester-mn",
+  "field": "design_parameters.wqv_basis",
+  "value": "rainfall",
+  "quote": "the City has selected the 1-year, 6-hour storm event as the criteria for sizing the water quality (permanent pool) volume for treatment ponds. For the Rochester area, this event is equal to 1.8 inches of rainfall.",
+  "page": "PDF p. 91",
+  "verdict": "found",
+  "note": "WQ (permanent pool) volume from the 1-yr, 6-hr storm (1.8 in rainfall)."
+ },
+ {
+  "id": "V2522",
+  "slug": "rochester-mn",
+  "field": "design_parameters.design_storms",
+  "value": "10-yr: conveyance; 100-yr: peak_control+flood",
+  "quote": "The City of Rochester uses a 10-year frequency storm event for storm sewer design, while the greater of the 100-year, 24-hour frequency rainfall event or the 10-day snowmelt event is used for overland drainage and pond storage design.",
+  "page": "PDF p. 72",
+  "verdict": "found",
+  "note": ""
+ },
+ {
+  "id": "V2523",
+  "slug": "rochester-mn",
+  "field": "design_parameters.practice_mentions",
+  "value": "infiltration_basin; infiltration_trench; swale; wet_pond",
+  "quote": "Examples of treatment type BMPs include; vegetative swales, buffer areas, infiltration basins and detention ponds.",
+  "page": "PDF p. 86",
+  "verdict": "found",
+  "note": "p. 134: 'These practices include the use of grass swales, infiltration trenches and infiltration ponds.'; wet ponds 16 hits."
+ },
+ {
+  "id": "V2544",
+  "slug": "rockford-il",
+  "field": "design_criteria.approved_bmp_categories",
+  "value": "Site runoff storage / detention; Overland flow paths; Best Management Practices hierarchy (avoidance → LID → structural); Illinois Urban Manual practices",
+  "quote": "The City requires Best Management Practices (BMP’s) to be considered for stormwater management. This section contains guidelines and standards to reduce and manage stormwater runoff. A hierarchy of BMP strategies shown below:",
+  "page": "PDF p. 19",
+  "verdict": "found",
+  "note": "Site Runoff Storage (detention) T2-03 p. 62; Overland Flow Paths T2-01(d); Illinois Urban Manual p. 78."
+ },
+ {
+  "id": "V2545",
+  "slug": "rockford-il",
+  "field": "design_parameters.design_storms",
+  "value": "1-yr: conveyance; 2-yr: other; 5-yr: other; 10-yr: flood+conveyance; 25-yr: other; 50-yr: other; 100-yr: flood",
+  "quote": "All floodplain storage lost above the existing 10-year flood elevation shall be replaced above the proposed 10-year flood elevation.",
+  "page": "PDF p. 107",
+  "verdict": "found",
+  "note": "Partial: 10-yr storm sewer p. 131, 100-yr flood p. 119; 2/5/10-yr sediment-basin design events p. 79; rainfall table 1-100 yr p. 18. No 1-yr conveyance criterion found (1-yr only in the rainfall table and '1% probability in any 1-year')."
+ },
+ {
+  "id": "V2546",
+  "slug": "rockford-il",
+  "field": "design_parameters.practice_mentions",
+  "value": "bioretention; infiltration_trench; permeable_pavement; swale",
+  "quote": "Utilize stormwater infiltration methods such as porous and permeable pavements and infiltration trenches to reduce and store stormwater runoff",
+  "page": "PDF p. 20",
+  "verdict": "found",
+  "note": "Bioretention 1 hit p. 20; swales 15 hits."
+ },
+ {
+  "id": "V2565",
+  "slug": "round-rock-tx",
+  "field": "design_parameters.design_storms",
+  "value": "2-yr: other; 10-yr: other; 25-yr: peak_control",
+  "quote": "On-site SWM ponds shall be designed to reduce post-development peak rates of discharge to existing pre-development peak rates of discharge for the 2, 10, and 25 year storm events at each point of discharge from the project or development site.",
+  "page": "PDF p. 4",
+  "verdict": "found",
+  "note": "2- and 10-yr are also peak-control storms (not 'other')."
+ },
+ {
+  "id": "V2566",
+  "slug": "round-rock-tx",
+  "field": "design_parameters.practice_mentions",
+  "value": "extended_detention; infiltration_basin; wet_pond",
+  "quote": "SWM ponds may be further classified as retention or detention ponds and may incorporate water quality Best Management Practices (BMPs) such as sedimentation, infiltration, or filtration.",
+  "page": "PDF p. 4",
+  "verdict": "found",
+  "note": "Partial: no 'infiltration basin' wording, only infiltration as a BMP process; no 'extended' detention."
+ },
+ {
+  "id": "V2572",
+  "slug": "sacramento-ca",
+  "field": "design_parameters.design_storms",
+  "value": "10-yr: conveyance+peak_control; 100-yr: flood",
+  "quote": "The 10-year event detention volume must be completely contained within underground pipes and designated detention facilities.",
+  "page": "PDF p. 17",
+  "verdict": "found",
+  "note": "100-year event storage p. 8."
+ },
+ {
+  "id": "V2573",
+  "slug": "sacramento-ca",
+  "field": "design_parameters.practice_mentions",
+  "value": "bioretention; extended_detention; green_roof; permeable_pavement; wet_pond",
+  "quote": "Green roofs, pervious pavement, gravel, pavers with pervious base and joints shall be considered entirely pervious.",
+  "page": "PDF p. 8",
+  "verdict": "found",
+  "note": "Bioretention planters p. 33; detention basins p. 8/17; wet pond weakly supported."
+ },
+ {
+  "id": "V2581",
+  "slug": "saint-paul-mn",
+  "field": "design_parameters.wqv_basis",
+  "value": "runoff",
+  "quote": "Water Quality Volume means for Construction Activity, one and one-tenth (1.1) inches of runoff from the sum of the new and Fully Reconstructed Impervious Surfaces created by the project (calculated as an instantaneous volume).",
+  "page": "PDF p. 9",
+  "verdict": "found",
+  "note": ""
+ },
+ {
+  "id": "V2582",
+  "slug": "saint-paul-mn",
+  "field": "design_parameters.practice_mentions",
+  "value": "bioretention; green_roof; infiltration_basin; infiltration_trench; manufactured_treatment; permeable_pavement; sand_filter; swale; wet_pond",
+  "quote": "Infiltration options include, but are not limited to: infiltration basins, infiltration trenches, rainwater gardens, bioretention areas without underdrains, swales with impermeable check dams, and natural depressions.",
+  "page": "PDF p. 34",
+  "verdict": "found",
+  "note": "p. 35: sand filters, hydrodynamic separator; green roof p. 18; wet ponds p. 17."
+ },
+ {
+  "id": "V2590",
+  "slug": "salem-or",
+  "field": "design_parameters.design_storms",
+  "value": "100-yr: flood",
+  "quote": null,
+  "page": null,
+  "verdict": "not_found",
+  "note": "blocked: source PDF (cityofsalem.net showpublisheddocument/420) returns an HTML error page to curl; no text available."
+ },
+ {
+  "id": "V2591",
+  "slug": "salem-or",
+  "field": "design_parameters.practice_mentions",
+  "value": "bioretention; constructed_wetland; extended_detention; green_roof; infiltration_trench; manufactured_treatment; permeable_pavement; swale",
+  "quote": null,
+  "page": null,
+  "verdict": "not_found",
+  "note": "blocked: source PDF (cityofsalem.net showpublisheddocument/420) returns an HTML error page to curl; no text available."
+ },
+ {
+  "id": "V2596",
+  "slug": "salt-lake-city-ut",
+  "field": "design_parameters.design_storms",
+  "value": "100-yr: peak_control",
+  "quote": "Salt Lake City requires all commercial, industrial, and residential developments with impervious areas greater than 15,000 square feet to provide onsite detention facilities to limit the discharge to a pre-development rate of 0.2 cubic feet per second per acre during the 100-year storm.",
+  "page": "PDF p. 11",
+  "verdict": "found",
+  "note": ""
+ },
+ {
+  "id": "V2597",
+  "slug": "salt-lake-city-ut",
+  "field": "design_parameters.practice_mentions",
+  "value": "extended_detention; swale",
+  "quote": "The goal of this BMP is to review all street maintenance projects for applicability of installation of structural BMPs such as grass swales and detention basins to reduce pollutants.",
+  "page": "PDF p. 54",
+  "verdict": "found",
+  "note": "Extended detention only as generic detention basins."
+ },
+ {
+  "id": "V2602",
+  "slug": "san-antonio-tx",
+  "field": "design_parameters.design_storms",
+  "value": "1-yr: other; 2-yr: other; 5-yr: other; 10-yr: other; 25-yr: other; 50-yr: other; 100-yr: other; 500-yr: other",
+  "quote": null,
+  "page": null,
+  "verdict": "not_found",
+  "note": "blocked: sanantonio.gov PDF URL returns an HTML page to curl; no text available."
+ },
+ {
+  "id": "V2603",
+  "slug": "san-bernardino-county-ca",
+  "field": "design_criteria.water_quality_volume_method",
+  "value": "Priority Projects must meet LID performance criteria by retaining/treating the Design Capture Volume (DCV) for the water quality design storm via infiltration, evapotranspiration, biofiltration, or detention near the source. Hydrologic Conditions of Concern (HCOC) performance criteria address hydromodification. Mojave River Watershed has a separate TGD.",
+  "quote": "MS4 Permit Section XI.D.6 prescribes performance criteria for managing the LID water quality control volume and Section X1.E.5 prescribes criteria for projects that have potential to cause a HCOC.",
+  "page": "PDF p. 31",
+  "verdict": "found",
+  "note": "p. 15: Section 4 guidelines for computing the project DCV for LID and HCOC criteria."
+ },
+ {
+  "id": "V2604",
+  "slug": "san-bernardino-county-ca",
+  "field": "design_criteria.peak_flow_calculation_method",
+  "value": "Design Capture Volume (DCV) calculation for LID; HCOC / hydromodification performance criteria; LID BMP selection and feasibility evaluation",
+  "quote": "Section 4 provides guidelines for computing the project design capture volume (DCV) for LID and pre- and post-development hydrologic factors (runoff volume, time of concentration, and peak runoff velocity) for HCOC performance criteria.",
+  "page": "PDF p. 15",
+  "verdict": "found",
+  "note": "Value is a volume/criteria method rather than a peak-flow method; LID BMP selection p. 9."
  }
 ]
