@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.51 — 2026-12-15: Brownsville's own drainage policy
+
+- **Brownsville** now shows its own Drainage Policy (Engineering Department; approved by the City Commission on June 20, 2023) instead of the San Antonio stand-in. It sets detention for the 2-, 10-, 25- and 50-year storms (release at the 10-year pre-development rate), storm sewers for the 10-year storm checked at the 50-year, and the Rational / SCS unit hydrograph methods. It has no water-quality volume or practice design values, so no numeric parameters are recorded. Every quote was checked against the PDF and the record is marked for review.
+
 ## 2026.12.50 — 2026-12-15: Coverage gaps, follow-up (manuals saved by hand, Vermont 2017, code checks)
 
 - **Places that now show their own manual** (saved by hand from sites that block scripts; same checks as batch B, every record marked for review): Montgomery (Post Construction Stormwater Management Technical Memorandum, January 2026; the scanned 1981 manual was read with OCR but is not cited by the memo), Pearland (Engineering Design Criteria Manual, October 2020), Franklin TN (BMP Manual 2021), Yuma (Drainage Policy, Ordinances 1670 and 1836) and Asheville (Standard Specifications and Details Manual, Section 8 Stormwater, revised June 2025).

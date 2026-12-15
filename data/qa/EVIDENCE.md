@@ -1,6 +1,6 @@
 # Evidence QA report
 
-Generated: 2026-12-15T22:47:49.616Z by `npm run qa:evidence`
+Generated: 2026-12-15T23:32:55.338Z by `npm run qa:evidence`
 
 Strict check: each excerpt must appear in the source manual (exact, or a close
 in-order match with **every number identical**), and each extracted number must
@@ -14,12 +14,12 @@ be stated in its own excerpt.
 | Warnings only | 115 |
 | Failed (excerpt not in source) | 0 |
 
-## Excerpts (7955)
+## Excerpts (7950)
 
 | Result | Count | Share |
 |--------|------:|------:|
-| Exact | 7570 | 95.2% |
-| Close match, numbers identical | 367 | 4.6% |
+| Exact | 7567 | 95.2% |
+| Close match, numbers identical | 365 | 4.6% |
 | Can't check: PDF text lost the numbers | 18 | 0.2% |
 | … of which checked by eye on the page image (`data/qa/visual-checks.json`) | 5 | 0.1% |
 | Not found in source / different number | 0 | 0.0% |
