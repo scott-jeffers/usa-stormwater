@@ -3,87 +3,176 @@
     "jurisdiction_name": "City of Asheville",
     "jurisdiction_level": "municipality",
     "state_code": "NC",
-    "document_title": "NCDEQ Stormwater Design Manual (city MS4 / MDC)",
-    "version_or_edition": "Revised: 1-3-2017",
-    "adoption_or_effective_date": "2017-01-03",
-    "last_revised_date": "2017-01-03",
+    "document_title": "City of Asheville Standard Specifications and Details Manual, Section 8 - Stormwater",
+    "version_or_edition": "City Council Approved May 13, 2014; 1st Revision June 9, 2015; Revised June 14, 2016 and June, 2025",
+    "adoption_or_effective_date": "2014-05-13",
+    "last_revised_date": "2025-06",
     "relationship_to_state_manual": "adopts_state_manual_directly"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      10
+      2,
+      10,
+      25,
+      50,
+      100
     ],
-    "water_quality_volume_method": "Combined SCM design volume handles the required storm depth for the applicable NCDEQ stormwater program (e.g., 1\" under 15A NCAC 02H .1021(6) for non-coastal HQW/ORW runoff treatment).",
+    "water_quality_volume_method": "The first 1 inch of rainfall is detained per the design criteria of the selected stormwater control measure; the 1-inch volume is computed by the Simple Method (or as the current NCDENR BMP manual allows), and the City also requires 85% TSS removal. SCMs are designed to the NCDENR Stormwater BMP Manual / NC Minimum Design Criteria.",
     "peak_flow_calculation_method": [
-      "NCDEQ MDC outlet erosion protection for 10-year peak"
+      "Rational Method",
+      "NRCS Method",
+      "NRCS TR-20 routing",
+      "TR-55 routing (preliminary design of smaller basins)",
+      "Manning Equation (pipe and channel sizing)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Infiltration systems",
-      "Bioretention cells",
-      "Permeable pavement",
-      "Vegetated swales",
-      "Level spreader-filter strips",
-      "SCM devices per 15A NCAC 02H .1051–.1062"
+      "Retention and detention basins (wet basins)",
+      "Dry detention basins",
+      "Underground storage",
+      "Proprietary quality control devices",
+      "Pervious pavements",
+      "Bio-retention basins and wetlands (LID devices)",
+      "Cisterns"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "--- page 2 --- NCDEQ Stormwater BMP Manual ________________________________________________________________________________________________________ C-0. MDC for all SCMs 2 Revised: 1-3-2017 GENERAL MDC 1. SIZING. The design volume of SCMs shall take into",
-      "page_or_section": "p. 2"
+      "excerpt": "CITY OF ASHEVILLE",
+      "page_or_section": "PDF p. 1 (printed 1), cover"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "SECTION 8 - STORMWATER",
+      "page_or_section": "PDF p. 1 (printed 1), cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "May 13, 2014",
+      "page_or_section": "PDF p. 1 (printed 1), cover"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "June, 2025",
+      "page_or_section": "PDF p. 1 (printed 1), cover"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "--- page 2 --- NCDEQ Stormwater BMP Manual ________________________________________________________________________________________________________ C-0. MDC for all SCMs 2 Revised: 1-3-2017 GENERAL MDC 1. SIZING. The design volume of SCMs shall take into",
-      "page_or_section": "p. 2"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Rule 15A NCAC 02H .1021(6) requires that for projects designed to achieve runoff treatment, the required storm depth is one inch for non-coastal HQW and ORW management zones.",
-      "page_or_section": "GENERAL MDC 1. SIZING., page 2"
-    },
-    {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Some SCMs that allow water to infiltrate include: infiltration systems, bioretention cells, permeable pavement",
-      "page_or_section": "GENERAL MDC 2: CONTAMINATED SOILS., page 2"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "vegetated swales, level spreader-filter strips, and berms",
-      "page_or_section": "GENERAL MDC 2: CONTAMINATED SOILS., page 2"
-    },
-    {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "Recommend pumping down wet ponds and wetlands rather than using a drawdown orifice",
-      "page_or_section": "GENERAL MDC 6: DEWATERING., page 3"
+      "excerpt": "They shall be designed and constructed as described in this manual and in accordance with the latest design standards established by the NCDENR Stormwater BMP Manual or, upon approval (currently pending), by the Stormwater Minimum Design Criteria (MDC), or by other superseding design Manuals.",
+      "page_or_section": "PDF p. 6 (printed 6), Section 8C.01"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The outlets of SCMs shall be designed so that they do not cause erosion immediately downslope of the discharge point during the peak flow from the 10-year storm event as shown by engineering calculations.",
-      "page_or_section": "PDF p. 3 (printed 3), General MDC 4"
+      "excerpt": "Public and private storm drain systems shall be designed on the basis of the 10-year storm for inlet spacing, the 25-year storm for drainage pipe sizing, the 50-year storm for cross-street drainage, and the 100 year storm for flood plain areas.",
+      "page_or_section": "PDF p. 2 (printed 2), Section 8B.04"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The system shall be designed to limit the two-year and ten-year developed peak discharge rates to pre-developed peak discharge rates using a duration of 24-hours with an NRCS Type II design storm.",
+      "page_or_section": "PDF p. 6 (printed 6), Section 8C.02a"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Curb inlets shall be designed to intercept stormwater before the gutter spread exceeds six (6) feet for the two (2) year storm.",
+      "page_or_section": "PDF p. 3 (printed 3), Section 8B.07"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The first one (1) inch of rainfall shall be detained in accordance with the design criteria of the storm water control measure to be used.",
+      "page_or_section": "PDF p. 7 (printed 7), Section 8C.03"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The first 1-inch of rainfall must be calculated by the Simple Method or as allowed by the most current BMP manual.",
+      "page_or_section": "PDF p. 7 (printed 7), Section 8C.03"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Runoff rates shall be calculated by the Rational Method, Natural Resource Conservation Service (NRCS) Method, or other acceptable procedure.",
+      "page_or_section": "PDF p. 2 (printed 2), Section 8B.04"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Use NRCS TR-20 method of routing. The TR-55 routing method may be used for preliminary design of smaller basins.",
+      "page_or_section": "PDF p. 6 (printed 6), Section 8C.02c"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Storm drain pipe shall be sized in accordance with the Manning Equation.",
+      "page_or_section": "PDF p. 2 (printed 2), Section 8B.04"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Some SCMs that allow water to infiltrate include: infiltration systems, bioretention cells, permeable pavement, and depending upon native soils, vegetated swales, level spreader-filter strips, and berms.",
-      "page_or_section": "PDF p. 2 · found by QA search"
+      "excerpt": "Retention and detention facilities shall be designed in accordance with the latest BMP manual.",
+      "page_or_section": "PDF p. 7 (printed 7), Section 8C.04"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "8C.06   Dry Detention Basin Design",
+      "page_or_section": "PDF p. 7 (printed 7), Section 8C.06"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Proprietary Devices will be reviewed on an individual basis for compliance with the quality control standards and approved by the City Engineer or his/her designee.",
+      "page_or_section": "PDF p. 8 (printed 8), Section 8C.08"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bio-retention basins, wetlands, other environmental systems and devices incorporating low impact design (LID) principles are encouraged to be used and shall be designed and constructed in accordance with the latest BMP manual or MDCs.",
+      "page_or_section": "PDF p. 8 (printed 8), Section 8C.10"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "The first one (1) inch of rainfall shall be detained in accordance with the design criteria of the storm water control measure to be used.",
+      "page_or_section": "PDF p. 7 (printed 7), Section 8C.03"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "structure so that the basin contains no standing water five days after the end of a storm.",
+      "page_or_section": "PDF p. 8 (printed 8), Section 8C.06 Dry Detention Basin Design"
+    },
+    {
+      "field": "design_parameters.practice_mentions.wet_pond",
+      "excerpt": "For wet basins, an emergency drain (with a pipe sized to drain the pond in less than 24 hours) shall be installed in all ponds to allow access for riser repairs and sediment removal.",
+      "page_or_section": "PDF p. 7 (printed 7), Section 8C.04"
+    },
+    {
+      "field": "design_parameters.practice_mentions.permeable_pavement",
+      "excerpt": "Pervious pavements in conjunction with underground storage may be used to meet part of the requirements for stormwater quantity.",
+      "page_or_section": "PDF p. 8 (printed 8), Section 8C.09"
+    },
+    {
+      "field": "design_parameters.practice_mentions.bioretention",
+      "excerpt": "Bio-retention basins, wetlands, other environmental systems and devices incorporating low impact design (LID) principles are encouraged to be used",
+      "page_or_section": "PDF p. 8 (printed 8), Section 8C.10"
+    },
+    {
+      "field": "design_parameters.practice_mentions.constructed_wetland",
+      "excerpt": "Bio-retention basins, wetlands, other environmental systems and devices incorporating low impact design (LID) principles are encouraged to be used",
+      "page_or_section": "PDF p. 8 (printed 8), Section 8C.10"
+    },
+    {
+      "field": "design_parameters.practice_mentions.manufactured_treatment",
+      "excerpt": "Proprietary Devices will be reviewed on an individual basis for compliance with the quality control standards",
+      "page_or_section": "PDF p. 8 (printed 8), Section 8C.08"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via NCDEQ Design Manual (Cary/Wilmington pattern). City portal PDF may be 403-blocked.",
+    "review_notes": "Replaces the NCDEQ C-0 MDC stand-in with the City's own Standard Specifications and Details Manual, Section 8 - Stormwater (Council approved May 13, 2014; revised June 14, 2016 and June 2025), saved by the owner from the City code library (amlegal) as ashevillenc-nc-1.pdf, 9 PDF pages, single file (pages 1-9). Section 8C.01 requires SCMs to be designed to the NCDENR Stormwater BMP Manual / MDC, so device-level criteria (media depth, SHWT, etc.) come from the state manual and are not in this document; relationship set to adopts_state_manual_directly on that basis. City-specific items: 1-inch first-flush detained (Simple Method) plus 85% TSS; 2- and 10-yr 24-h Type II peak control; pass 50-yr (100-yr in flood fringe); conveyance 10/25/50/100-yr and 2-yr gutter spread 6 ft; dry detention basin no standing water 5 days after storm (recorded as max_drawdown_hours 120). Not recorded as atlas values: wet-basin emergency drain sized to drain pond in <24 h (maintenance drain, not a WQ drawdown), basin side slopes 3:1 to 10:1, 1 ft freeboard, 4 ft max depth for unfenced basins, underground storage min slope 0.5%. Added in the December 2026 gap fill.",
     "fields_not_found": []
   },
   "source": {
-    "document_url": "https://www.deq.nc.gov/energy-mineral-and-land-resources/stormwater/bmp-manual/c-0-mdc-all-scms/download",
-    "landing_page_url": "https://www.ashevillenc.gov/department/engineering/stormwater/",
-    "retrieved_at": "2026-08-10T10:10:49.504Z",
+    "document_url": "https://codelibrary.amlegal.com/codes/ashevillenc/latest/ashevilledesign/0-0-0-1031",
+    "landing_page_url": "https://codelibrary.amlegal.com/codes/ashevillenc/latest/ashevilledesign/0-0-0-1",
+    "retrieved_at": "2026-12-15T23:00:00.000Z",
     "original_filename": "asheville-nc.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": 1,
-    "max_drawdown_hours": null,
+    "max_drawdown_hours": 120,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -101,16 +190,14 @@
     "practice_mentions": [
       "bioretention",
       "constructed_wetland",
+      "manufactured_treatment",
       "permeable_pavement",
-      "swale",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T07:28:14.604Z",
-    "enrich_model": "composer-2.5:run-a0792260-8bb8-4858-b9e8-22848a92de2c",
-    "enrich_notes": "Corpus is NCDEQ C-0 General MDC only (pages 2–7); device-specific MDC in Part C / Rules .1051–.1062 not included. One-inch storm depth cited via 15A NCAC 02H .1021(6) for non-coastal HQW/ORW runoff treatment. Dewatering required qualitatively (MDC 6) with no max drawdown hours.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "Dec 2026 gap fill from the City of Asheville Standard Specifications and Details Manual Section 8 (9 pages). Device design criteria are deferred to the NCDENR BMP Manual/MDC and are not in this document.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "max_drawdown_hours",
       "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
@@ -128,16 +215,81 @@
     ],
     "wqv_basis": "rainfall",
     "value_qualifiers": {
+      "max_drawdown_hours": "max",
       "wqv_depth_inches": "design"
     },
     "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "The system shall be designed to limit the two-year and ten-year developed peak discharge rates to pre-developed peak discharge rates using a duration of 24-hours with an NRCS Type II design storm.",
+        "page": 6
+      },
       {
         "years": 10,
         "purposes": [
           "peak_control"
         ],
-        "quote": "The outlets of SCMs shall be designed so that they do not cause erosion immediately downslope of the discharge point during the peak flow from the 10-year storm event as shown by engineering calculations.",
+        "quote": "The system shall be designed to limit the two-year and ten-year developed peak discharge rates to pre-developed peak discharge rates using a duration of 24-hours with an NRCS Type II design storm.",
+        "page": 6
+      },
+      {
+        "years": 2,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Curb inlets shall be designed to intercept stormwater before the gutter spread exceeds six (6) feet for the two (2) year storm.",
         "page": 3
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Public and private storm drain systems shall be designed on the basis of the 10-year storm for inlet spacing, the 25-year storm for drainage pipe sizing, the 50-year storm for cross-street drainage, and the 100 year storm for flood plain areas.",
+        "page": 2
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Public and private storm drain systems shall be designed on the basis of the 10-year storm for inlet spacing, the 25-year storm for drainage pipe sizing, the 50-year storm for cross-street drainage, and the 100 year storm for flood plain areas.",
+        "page": 2
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Public and private storm drain systems shall be designed on the basis of the 10-year storm for inlet spacing, the 25-year storm for drainage pipe sizing, the 50-year storm for cross-street drainage, and the 100 year storm for flood plain areas.",
+        "page": 2
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "Public and private storm drain systems shall be designed on the basis of the 10-year storm for inlet spacing, the 25-year storm for drainage pipe sizing, the 50-year storm for cross-street drainage, and the 100 year storm for flood plain areas.",
+        "page": 2
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "other"
+        ],
+        "quote": "The system shall be designed to pass the 50-year, 24-hour event (except in flood fringe areas where the system must pass the 100-year, 24-",
+        "page": 6
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "The system shall be designed to pass the 50-year, 24-hour event (except in flood fringe areas where the system must pass the 100-year, 24-",
+        "page": 6
       }
     ]
   }

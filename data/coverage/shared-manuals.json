@@ -253,30 +253,6 @@
           "slug": "pasadena-tx",
           "basis": "stand_in",
           "note": "Harris County LID criteria used as a placeholder for Pasadena's own drainage criteria."
-        },
-        {
-          "slug": "pearland-tx",
-          "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was stand_in). The place has its own manual, not yet in the Atlas: {\"title\": \"City of Pearland Engineering Design Criteria Manual (EDCM), Chapter 5 Stormwater Design Criteria\", \"edition\": \"October 2020 (a newer city document, id 34314, is also posted; not read)\", \"url\": \"https://pearlandtx.gov/home/showpublisheddocu. Evidence: \"Search-result text only (PDF returns 403): EDCM table of contents lists Chapter 5 'Stormwater Design Criteria' (general requirements, drainage policy); the manual requires a final drainage plan approv\" (https://pearlandtx.gov/home/showpublisheddocument/30579/637654805511100000)."
-        }
-      ]
-    },
-    {
-      "id": "adem-lid-handbook",
-      "issuer": "Alabama DEM (ADEM)",
-      "representative": "al-adem-lid-handbook",
-      "document_urls": [
-        "https://adem.alabama.gov/programs/water/waterforms/LIDHandbook.pdf"
-      ],
-      "members": [
-        {
-          "slug": "al-adem-lid-handbook",
-          "basis": "issuer"
-        },
-        {
-          "slug": "montgomery-al",
-          "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was state_manual). The place has its own manual, not yet in the Atlas: City of Montgomery Stormwater Management Manual (city calls it 'officially adopted'; edition not confirmed) plus the Post Construction Stormwater Management Technical Memorandum dated 15 Aug 2022 (effective date given as 1 Oct 2015). Memo: https://mo. Evidence: \"City of Montgomery's officially adopted Stormwater Management Manual.\" (https://www.montgomeryal.gov/government/city-government/city-departments/engineering-environmental-services/stormwater-management/post-construction-stormwater-management)."
         }
       ]
     },
@@ -305,6 +281,11 @@
           "slug": "kansas-city-ks",
           "basis": "regional_manual",
           "note": "Adoption confirmed in the December 2026 gap fill: \"In 2009, the UG adopted the Stormwater Treatment Ordinance which identifies stormwater quality requirements for projects. In general, sites disturbing greater than 1 acre of land are required to meet the 2012 Mid-America Regional Council (MARC) Best Management Practices (BMP) Manual.\" (https://wycokck.org/files/assets/public/v/1/planning-amp-urban-design/documents/engineering/planning-engineering-guidance.pdf)."
+        },
+        {
+          "slug": "jefferson-city-mo",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed from the city code (saved Dec 2026): \"Storm drainage systems and facilities. The design procedures stipulated in the KC-APWA 5600 shall be followed insofar as it is applicable. Written justification for all deviations must be prepared and submitted in accordance with the variance procedures set forth in this chapter. Erosion and sedimen\" (Jefferson City Code Ch. 31 Art. II, Sec. 31-200(A)(1)-(3) General requirements - Design criteria; Ord. No. 15419 (7-20-2015); PDF p. 14 of 48, https://library.municode.com/mo/jefferson_city/codes/code_of_ordinances?nodeId=CD_ORD_CH31STFLMA) The city adds its own numbers (1.37 in water quality storm, 6-72 h extended detention), which are not in this record."
         }
       ]
     },
@@ -326,8 +307,8 @@
         },
         {
           "slug": "evansville-in",
-          "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was state_manual). Adoption of this manual could not be confirmed from the place's own code or site."
+          "basis": "state_manual",
+          "note": "Adoption confirmed from the city code (saved Dec 2026): \"In determining the sufficiency or appropriateness of an ECM, BMP, or other storm water quality or quantity control measure, the standard reference shall be the most current edition of the IDEM Storm Water Quality Manual. However, options are not limited to this publication and\" (Evansville Municipal Code Ch. 16.20 (Construction Site and Post-Construction Storm Water Runoff Control), § 16.20.140 Standard reference manuals and guidance documents; Ord. G-2008-11; PDF pp. 935-936 of 1652, https://codepublishing.com/IN/Evansville/html/Evansville13/Evansville1304.html)"
         },
         {
           "slug": "gary-in",
@@ -398,25 +379,6 @@
           "slug": "portland-me",
           "basis": "state_manual",
           "note": "Adoption confirmed in the December 2026 recheck: \"All development, except Level I minor residential development, shall comply with the standards of Section 5 of the Technical Manual including basic, general and flooding standards ... comply with the Urban Impaired Stream standards pursuant to Maine DEP Chapter 500 Stormwater Management Rules, as de\" (https://parcelsfolder.portlandmaine.gov/Files/053/053%20%20D007/Planning/%232017-289%20(53-D-7)%20MMC%20East%20Tower%20and%20Visitor%20Garage/4c,%20%20PB%20Hearing%203.27.18/Hearing%20Report%20Attachments/7.%20%20SP%20Ord%20Extract%20re%20env-%20storm-sewer.pdf). Quote is a city-hosted extract of the site plan ordinance (Land Use Code Ch. 14, 2018 hearing packet). The city's 2022 LID proposal to Maine DEP (https://www.maine.gov/dep/ftp/temp/2022-ms4-noi-swmp/MS4%20LID%20Proposed%20Ordinances/MER041024%20Portland%20LID%20Proposal%209-1-2022.pdf) says the Tech"
-        }
-      ]
-    },
-    {
-      "id": "maricopa-dpsm",
-      "issuer": "Maricopa County",
-      "representative": "maricopa-county-az",
-      "document_urls": [
-        "https://www.esd.maricopa.gov/DocumentCenter/View/2369/Drainage-Policies-and-Standards-Manual-for-Maricopa-County---revised-112025-PDF"
-      ],
-      "members": [
-        {
-          "slug": "maricopa-county-az",
-          "basis": "issuer"
-        },
-        {
-          "slug": "yuma-az",
-          "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was stand_in). The place has its own manual, not yet in the Atlas: {\"title\": \"City of Yuma storm water retention ordinance/policy (on-lot retention standards), title and edition not read\", \"edition\": \"unknown\", \"url\": \"https://yumaaz.gov/home/showpublisheddocument/354/637309677149470000 (per search index; not opened. Evidence: \"Storm water shall be contained within each lot, plot, or parcel of land by any of the following methods: On-Site Retention, Retention Basin, Combination Storage\" (https://yumaaz.gov/home/showpublisheddocument/354/637309677149470000)."
         }
       ]
     },
@@ -517,25 +479,6 @@
       ]
     },
     {
-      "id": "missouri-gi-guide",
-      "issuer": "Missouri DNR",
-      "representative": "missouri-manual",
-      "document_urls": [
-        "https://dnr.mo.gov/sites/dnr/files/vfc/2023/05/main/pub2446-mo-guide-to-green-infrastructure_1.pdf"
-      ],
-      "members": [
-        {
-          "slug": "missouri-manual",
-          "basis": "issuer"
-        },
-        {
-          "slug": "jefferson-city-mo",
-          "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was state_manual). Adoption of this manual could not be confirmed from the place's own code or site. Evidence: \"City of Jefferson Standard Drawings (2020 Revision) ... 3. Standard Drawing - APWA Division III Stormwater\" (https://www.jeffersoncitymo.gov/government/stormwater___flood_plain_management/index.php)."
-        }
-      ]
-    },
-    {
       "id": "mn-swm-2008",
       "issuer": "Minnesota PCA",
       "representative": "mn-state-2008",
@@ -568,30 +511,11 @@
         {
           "slug": "jackson-ms",
           "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was state_manual). Adoption of this manual could not be confirmed from the place's own code or site. Evidence: \"The City shall update the Stormwater Quality Protection Ordinance (Sec. 122-305(g)) ... The storm water rates from the completed construction improvements shall not exceed the pre-construction runoff \" (https://www.mdeq.ms.gov/wp-content/uploads/2017/06/CityofJacksonMS4Permit(Final).pdf)."
+          "note": "Placeholder only (checked against the city code, Dec 2026). The city code sets its own runoff-rate rule and names no state design manual: \"The stormwater rates from the completed construction improvements shall not exceed the pre-construction runoff rates plus one cubic foot per second (cfs). However, if postconstruction runoff exceeds these rates, sufficient detention storage shall be provided to limit project area stormwater runoff t\" (Jackson Code of Ordinances Ch. 122 Art. IV, Sec. 122-305(f) (Stormwater management plans for nonresidential users); Ord. No. 2000-27(9); PDF p. 5 of 7, https://library.municode.com/ms/jackson/codes/code_of_ordinances)"
         },
         {
           "slug": "gulfport-ms",
           "basis": "state_manual"
-        }
-      ]
-    },
-    {
-      "id": "nashville-swmm-v4",
-      "issuer": "Metro Nashville",
-      "representative": "nashville-tn-vol4",
-      "document_urls": [
-        "https://www.nashville.gov/sites/default/files/2021-08/SWMM-Vol4-01_SECTION_1_0_ALL.pdf"
-      ],
-      "members": [
-        {
-          "slug": "nashville-tn-vol4",
-          "basis": "issuer"
-        },
-        {
-          "slug": "franklin-tn",
-          "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was stand_in). The place has its own manual, not yet in the Atlas: {\"title\": \"City of Franklin Stormwater Management Manual (city web pages call it the 'BMP Manual'), under Title 23 Stormwater Management Ordinance\", \"edition\": \"2021 BMP Manual, effective July 1, 2021 (2016 edition superseded); ordinance amended by O. Evidence: \"The City of Franklin's Stormwater Management Ordinance gives authority to this Stormwater Management Manual in its municipal code. ... All new development and redevelopment within the City of Franklin\" (https://franklintn.gov/government/departments-a-j/engineering/stormwater/construction-development/2021-bmp-manual)."
         }
       ]
     },
@@ -624,11 +548,6 @@
           "slug": "gastonia-nc",
           "basis": "stand_in",
           "note": "Placeholder only (December 2026 recheck; was state_manual). Adoption of this manual could not be confirmed from the place's own code or site. Evidence: \"The City of Gastonia has existing requirements other than Qualifying Alternative Program(s) for implementation of the NPDES Phase II MS4 post-construction program requirements. These existing requirem\" (https://deq.nc.gov/energy-mineral-and-land-resources/stormwater/public-notices/individual-permits/ncs000429-gastonia-draft-swmp/open)."
-        },
-        {
-          "slug": "asheville-nc",
-          "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was state_manual). The place has its own manual, not yet in the Atlas: City of Asheville Standard Specifications and Details Manual, Section 8 - Stormwater; City Council approved May 13, 2014, revised June 2025; hosted on American Legal: https://codelibrary.amlegal.com/codes/ashevillenc/latest/ashevilledesign/0-0-0-2518. Evidence: \"City Council Approved May 13, 2014; Revised June 2025 ... SECTION 7 - SOIL EROSION AND SEDIMENTATION CONTROL SECTION 8 - STORMWATER\" (https://codelibrary.amlegal.com/codes/ashevillenc/latest/ashevilledesign/0-0-0-2518)."
         },
         {
           "slug": "cumberland-county-nc",
@@ -729,7 +648,7 @@
         {
           "slug": "cleveland-oh",
           "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was state_manual). Adoption of this manual could not be confirmed from the place's own code or site."
+          "note": "Placeholder only (checked against the city code, Dec 2026). The city code adopts only the Ohio EPA construction general permit and names no design manual: \"The Director shall review storm water pollution prevention plans submitted to him or her and grant written approval if he or she determines that the plan meets the requirements prescribed in Ohio EPA Permit No. OHC000005 effective April 23, 2018 and any subsequent versions of that permit issued by t\" (Cleveland Codified Ordinances Ch. 3116 (Construction and Post-Construction Site Storm Water Runoff Control), § 3116.06(a); Ord. No. 861-2022; PDF p. 2 of 3, https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-49787)"
         }
       ]
     },
@@ -784,7 +703,7 @@
         {
           "slug": "brownsville-tx",
           "basis": "stand_in",
-          "note": "Placeholder only (December 2026 recheck; was stand_in). The place has its own manual, not yet in the Atlas: {\"title\": \"City of Brownsville Drainage Policy (Engineering Department), with Construction Details\", \"edition\": \"2023 (approved by City Commission June 20, 2023)\", \"url\": \"https://pateichler.github.io/brownsville-epw-web/attachments/COB-EPW-Drainage_. Evidence: \"City news release: 'The Commission also approved the 2023 Drainage Policy and Construction Details for the City of Brownsville.' The policy moves the design standard from a 5-year to a 50-year storm.\" (https://www.brownsvilletx.gov/m/newsflash/home/detail/1531)."
+          "note": "Placeholder only. Checked against the city code (Dec 2026): Ch. 46 Art. V Storm Water Pollution Prevention (Ord. No. 2013-1576) \"sets forth guidelines, standard practices, rules and regulations to control polluted storm water runoff and non-storm water discharges\" (Sec. 46-251; https://library.municode.com/tx/brownsville/codes/code_of_ordinances?nodeId=PTIICOOR_CH46EN_ARTVSTWAPOPR) and states no design storms, volumes or BMP design criteria. Brownsville's design document is its 2023 Drainage Policy and Construction Details (approved June 20, 2023), not yet in the Atlas."
         }
       ]
     },
@@ -860,7 +779,7 @@
       "issuer": "Vermont DEC",
       "representative": "vt-state",
       "document_urls": [
-        "http://legislature.vermont.gov/Documents/2016/WorkGroups/House%20Fish%20and%20Wildlife/Stormwater%20Manual%20Revisions/W~Kevin%20Burke~Draft%20Stormwater%20Manual%20Revisions%20DEC~3-22-2016.pdf"
+        "https://dec.vermont.gov/sites/dec/files/wsm/stormwater/docs/Permitinformation/2017%20VSMM_Rule_and_Design_Guidance_04172017.pdf"
       ],
       "members": [
         {

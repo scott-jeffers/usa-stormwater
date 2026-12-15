@@ -3,119 +3,201 @@
     "jurisdiction_name": "City of Pearland",
     "jurisdiction_level": "municipality",
     "state_code": "TX",
-    "document_title": "Harris County Low Impact Development & Green Infrastructure Design Criteria for Storm Water Management",
-    "version_or_edition": "Adopted April 2011",
-    "adoption_or_effective_date": "2011-04-01",
-    "last_revised_date": "2011-04-01",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Pearland Engineering Design Criteria Manual, Chapter 5 Stormwater Design Criteria and Chapter 8 Stormwater Management",
+    "version_or_edition": "October 2020 (file 'Revised EDCM2020 1.pdf'; the Chapter 5 cover notes an August 2021 amendment that is not in this file)",
+    "adoption_or_effective_date": "2020-10",
+    "last_revised_date": "2020-10",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Projects exceeding one acre require a Storm Water Quality (SWQ) Permit and SWQMP; treat the first 1 inch of runoff. LID IMPs may satisfy quality and detention credits per Harris County criteria. Conventional gravity detention minimum rate 0.55 ac-ft per acre.",
-    "peak_flow_calculation_method": [
-      "Rational Method (sites ≤ 10 acres; NRCS TR-55 for time of concentration)",
-      "HCFCD PCPM hydrologic methodology with detailed routing (sites > 10 acres)"
+    "design_storm_return_periods_years": [
+      3,
+      5,
+      10,
+      100
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "water_quality_volume_method": "No water quality volume or treatment depth is specified. Chapter 8 lists acceptable post-construction minimum control measures (alternative turnarounds, grassed swales, catch basin inserts, wet ponds, dry ponds) and defers SW3P and BMP design to TCEQ guidelines. Detention (minimum 0.65 ac-ft per acre disturbed) is for flood mitigation, not water quality.",
+    "peak_flow_calculation_method": [
+      "Rational Method (areas up to 200 acres)",
+      "Small Watershed Hydrograph Method (H.R. Malcolm; detention for 2-200 acre projects)",
+      "HEC-HMS rainfall-runoff modeling with Green-Ampt losses and Clark unit hydrograph (areas over 200 acres / FEMA submittals)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS",
+      "HEC-RAS",
+      "ICPR (Interconnected Pond Routing)",
+      "XP-SWMM"
+    ],
     "approved_bmp_categories": [
-      "Bioretention systems",
-      "Vegetated swale / bioswale",
-      "Permeable pavement",
-      "Rainwater harvesting",
-      "Green roof",
-      "Filter strips / tree box filters"
+      "Dry (manicured) detention ponds",
+      "Naturalized detention basins",
+      "Wet detention ponds",
+      "Pumped detention systems"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "by November 1, 2011, as a part of the Harris County Public Infrastructure Department Architecture & Engineering Division (HCPID-AED) and Harris County Flood Control District (HCFCD) Storm Water Management Programs. This requirement is specifically located in the Bacteria Reduct",
-      "page_or_section": "pp. 3–4"
+      "excerpt": "This chapter includes criteria for the design of storm drainage improvements for the City of Pearland, Texas.",
+      "page_or_section": "PDF p. 90 (printed Ch. 5 p. 2 of 62), Section 5.1"
+    },
+    {
+      "field": "document_metadata.jurisdiction_level",
+      "excerpt": "These Storm Drainage Design Requirements shall be effective within the City of Pearland and in the subdivisions located within its extraterritorial jurisdiction.",
+      "page_or_section": "PDF p. 90 (printed Ch. 5 p. 2 of 62), Section 5.1"
+    },
+    {
+      "field": "document_metadata.state_code",
+      "excerpt": "City of Pearland, Texas",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "Engineering Design Criteria Manual",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "October 2020",
+      "page_or_section": "PDF p. 1, cover; Chapter 5 cover PDF p. 89"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Chapter 5 has been amended in August 2021. Please see amended section for EDCM chapter 5",
+      "page_or_section": "PDF p. 89, Chapter 5 cover note"
+    },
+    {
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "October 2020",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The criteria of this Manual supersedes the previous document of the same name dated December 2018.",
+      "page_or_section": "PDF p. 91 (printed Ch. 5 p. 3 of 62), Section 5.1.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The design storm event for sizing storm sewers will be 3-year rainfall.",
+      "page_or_section": "PDF p. 107 (printed Ch. 5 p. 19 of 62), Section 5.5.2.A.a"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For major thoroughfares and secondary thoroughfares, the design storm event will be 5-year rainfall.",
+      "page_or_section": "PDF p. 107 (printed Ch. 5 p. 19 of 62), Section 5.5.2.A.a"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For ponds discharging into creeks or ditches, the outfall structure shall be designed for the 3, 10, and 100-year storm frequencies.",
+      "page_or_section": "PDF p. 137 (printed Ch. 5 p. 49 of 62), Section 5.8.3.B"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All the City of Pearland open channels will be designed to contain the runoff from the 100-year frequency storm within the right-of-way",
+      "page_or_section": "PDF p. 122 (printed Ch. 5 p. 34 of 62), Section 5.7.1.A"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "treat the first 1 inch of runoff",
-      "page_or_section": "Harris County LID/GI Design Criteria"
+      "excerpt": "Post-construction storm water management in new development and redevelopment should include minimum control measures to control post-construction runoff.",
+      "page_or_section": "PDF p. 217 (printed Ch. 8 p. 13 of 14), Section 8.6"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Vwq = (P / 12) * A Where, • Vwq = water quality volume in Cubic Feet • P = depth of runoff to treat (1” under these guidelines)",
-      "page_or_section": "PDF p. 15, Section 3.5.2"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The SW3P and BMPs shall be prepared and designed in accordance with TCEQ and other regulatory guidelines.",
+      "page_or_section": "PDF p. 206 (printed Ch. 8 p. 2 of 14), Section 8.1"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "treatment of the first 1\" of runoff",
-      "page_or_section": "Table 6 / 3.5.1 Requirements, page 14"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "For areas up to 200 acres served by storm sewer or roadside ditch, peak discharges will be based on the Rational Method.",
+      "page_or_section": "PDF p. 103 (printed Ch. 5 p. 15 of 62), Section 5.5.1.A.a"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "For LID projects, the goal is to drain within 72 hours, unless pre-existing conditions are shown to take longer.",
-      "page_or_section": "Part II § Detention, page 7"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Medium Projects in the City of Pearland will have their mitigation detention volumes calculated using the Small Watershed Method presented in Section 5.6.2.",
+      "page_or_section": "PDF p. 136 (printed Ch. 5 p. 48 of 62), Section 5.8.3.B"
     },
     {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "The Engineered Soil Media depth should be determined based on the mature root depth of the selected vegetation, (typically between 18 and 24 inches). Trees and larger shrubs may require a greater soil depth.",
-      "page_or_section": "PDF p. 31, Section 1.5.2"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "In cases where FEMA submittals are required, the design engineer should use the Clark unit hydrograph method.",
+      "page_or_section": "PDF p. 120 (printed Ch. 5 p. 32 of 62), Section 5.6.4"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Bioretention & Engineered Soil",
-      "page_or_section": "Table 1 Acceptable LID IMPs, page 7"
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "For projects in excess of 200 acres, HEC-HMS, HEC-RAS modeling shall be performed.",
+      "page_or_section": "PDF p. 138 (printed Ch. 5 p. 50 of 62), Section 5.8.3.C"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Vegetated Swale",
-      "page_or_section": "Table 1 Acceptable LID IMPs, page 7"
-    },
-    {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "Permeable Pavement",
-      "page_or_section": "Table 1 / 1.6 Permeable Pavement Systems, pages 7, 33"
-    },
-    {
-      "field": "design_parameters.practice_mentions.green_roof",
-      "excerpt": "1.9 Green Roof",
-      "page_or_section": "page 35"
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "This routing should be performed in an appropriate computer program such as Interconnected Pond Routing (ICPR) and XP Stormwater Management Model (XP-SWMM) (or others as approved by the City Engineer).",
+      "page_or_section": "PDF p. 138 (printed Ch. 5 p. 50 of 62), Section 5.8.3.C.e"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Green Roof X X Disconnection X X Soil Amendment X X Rainwater Harvesting X* (2) X* (3) *(1) Voids within the permeable pavement itself can not be counted for detention, see section 3.6.1. *(2) Acceptable for Storm Water Quality if re-used for irrigation or other non-potable uses. *(3) Various LID practices will be considered, so long as sufficient volume reductions and the design approach are proven.",
-      "page_or_section": "PDF p. 8 · found by QA search"
+      "excerpt": "Two types of detention facilities are acceptable in the City of Pearland.",
+      "page_or_section": "PDF p. 142 (printed Ch. 5 p. 54 of 62), Section 5.8.6.A"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Site ≤ 10 Acres • No adverse impact for 2-Year, 10- Year, and 100-Year events. • Peak flow: Rational Method • NRCS TR-55 (Chapter 3) presents an acceptable method for calculating time of concentration (tc).",
-      "page_or_section": "PDF p. 10, Section 2.3.1 Table 4"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Wet detention pond must be approved by the City prior to the design and preparation of construction plans.",
+      "page_or_section": "PDF p. 142 (printed Ch. 5 p. 54 of 62), Section 5.8.6.B"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "10 Acres < Site < 640 Acres • No adverse impact for 2-Year, 10- Year, and 100-Year events. • Hydrologic Methodology (see PCPM for details). • Detailed routing may be required.",
-      "page_or_section": "PDF p. 10, Section 2.3.1 Table 4"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "pumped detention shall be allowed under the following conditions:",
+      "page_or_section": "PDF p. 140 (printed Ch. 5 p. 52 of 62), Section 5.8.5"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "The stormwater detention pond should be designed to drain the stormwater within 72 hours so as to provide storage room for the following storm event.",
+      "page_or_section": "PDF p. 134 (printed Ch. 5 p. 46 of 62), Section 5.8.1.A.d"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "The detention pond shall be designed to empty the storage volume within 72 hours.",
+      "page_or_section": "PDF p. 140 (printed Ch. 5 p. 52 of 62), Section 5.8.5.D (pumped detention)"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "The depth of permanent pool shall not be less than 4 feet.",
+      "page_or_section": "PDF p. 142 (printed Ch. 5 p. 54 of 62), Section 5.8.6.B Wet Detention Pond"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via Harris County LID/GI SWQ criteria (Houston metro pattern). Prefer city-specific drainage criteria PDF if found.",
+    "review_notes": "Replaces the Harris County LID/GI criteria placeholder. Source file: 'Revised EDCM2020 1.pdf' (254 PDF pages, text layer), City of Pearland Engineering Design Criteria Manual, October 2020, all 12 chapters. Chapter 5 Stormwater Design Criteria = PDF pp. 89-152 (printed 'Page N of 62' = PDF p. N+88); Chapter 8 Stormwater Management = PDF pp. 205-218 (printed 'Page N of 14' = PDF p. N+204). The Chapter 5 cover (PDF p. 89) says Chapter 5 was amended in August 2021; that amendment is not in this file, so values reflect the October 2020 Chapter 5 and should be checked against the amended chapter. The manual is a flood-control/drainage manual: no water quality volume, infiltration, bioretention, swale or green roof sizing requirements. Grassed swale 'minimum bottom width of 2 feet to 10 feet' (PDF p. 217) is stated as typical in a BMP description and was not recorded; roadside ditch 2 ft bottom width is a conveyance ditch, not a treatment swale. Rainfall frequencies 25, 50 and 500 years are defined (PDF p. 101) and in IDF tables but are not design storms (500-year WSE is a fill-mitigation limit). Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.design_storm_return_periods_years"
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.shwt_separation_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
     ]
   },
   "source": {
-    "document_url": "https://oce.harriscountytx.gov/Portals/43/Documents/Publications/SWQ_LID_design_criteria.pdf",
-    "landing_page_url": "https://www.pearlandtx.gov/",
-    "retrieved_at": "2026-08-10T10:27:43.524Z",
+    "document_url": "https://pearlandtx.gov/home/showpublisheddocument/30579/637654805511100000",
+    "landing_page_url": "https://pearlandtx.gov/departments/engineering-and-public-works/engineering",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "pearland-tx.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1,
+    "wqv_depth_inches": null,
     "max_drawdown_hours": 72,
     "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": 18,
+    "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": null,
+    "permanent_pool_depth_inches": 48,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
@@ -124,20 +206,64 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "bioretention",
-      "green_roof",
-      "permeable_pavement",
-      "swale"
+    "value_qualifiers": {
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "min"
+    },
+    "design_storms": [
+      {
+        "years": 3,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "The design storm event for sizing storm sewers will be 3-year rainfall.",
+        "page": 107
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "For major thoroughfares and secondary thoroughfares, the design storm event will be 5-year rainfall.",
+        "page": 107
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "For ponds discharging into creeks or ditches, the outfall structure shall be designed for the 3, 10, and 100-year storm frequencies.",
+        "page": 137
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "All the City of Pearland open channels will be designed to contain the runoff from the 100-year frequency storm within the right-of-way",
+        "page": 122
+      }
     ],
-    "enriched_at": "2026-08-13T09:41:40.056Z",
-    "enrich_model": "composer-2.5:run-66e8a281-6d48-4ff7-a397-705deae69aec",
-    "enrich_notes": "Harris County Pearland LID criteria: WQv uses P=1 inch; bioretention sizing uses Df typically 1.5–2.0 ft and ponding H in feet; infiltration design requires safety factor of 2 on media rate; Appendix B as-built test requires minimum 30 in/hr media infiltration; surface ponding must not exceed 24 hours (bioretention/permeable pavement); LID detention goal drain within 72 hours; 2-yr event max bioretention surface ponding 2 ft (100-yr 4 ft).",
+    "practice_mentions": [
+      "swale",
+      "wet_pond",
+      "bioretention",
+      "extended_detention"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": null,
+    "enrich_notes": "Detention pond drawdown 72 h (5.8.1.A.d; pumped detention 5.8.5.D). Wet detention pond permanent pool not less than 4 ft (5.8.6.B). Minimum detention 0.65 ac-ft/ac disturbed (0.70 ac-ft/ac pumped) is flood mitigation, not mapped. Grassed swale 2-10 ft bottom width is 'typically', not recorded.",
     "enrich_schema_version": 2,
     "fields_not_found": [
+      "wqv_depth_inches",
       "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "permanent_pool_depth_inches",
+      "design_infiltration_rate_in_per_hr",
       "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
@@ -146,12 +272,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "wqv_basis": "runoff",
-    "value_qualifiers": {
-      "bioretention_media_depth_min_inches": "typical",
-      "max_drawdown_hours": "max",
-      "wqv_depth_inches": "design"
-    }
+    ]
   }
 }

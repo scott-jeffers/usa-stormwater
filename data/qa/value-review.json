@@ -43,13 +43,6 @@
    "value": 1,
    "basis": "runoff"
   },
-  "asheville-nc|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
-   "value": 1,
-   "basis": "rainfall",
-   "note": "Dec 2026 full review, read against the PDF: follows nc-state: F0223: This document gives 1 inch only as an example for non-coastal HQW/ORW management zones and says the required depth varies by program rule; it does not state a single statewide WQ depth."
-  },
   "athens-ga|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
@@ -99,12 +92,6 @@
    "qualifier": "design",
    "verdict": "ok",
    "value": 0.6,
-   "basis": "rainfall"
-  },
-  "burlington-vt|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
-   "value": 1,
    "basis": "rainfall"
   },
   "cary-nc|wqv_depth_inches": {
@@ -231,12 +218,6 @@
   "durham-nc|wqv_depth_inches": {
    "qualifier": "min",
    "verdict": "ok",
-   "value": 1,
-   "basis": "rainfall"
-  },
-  "evansville-in|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
    "value": 1,
    "basis": "rainfall"
   },
@@ -487,18 +468,6 @@
    "value": 1.2,
    "basis": "rainfall"
   },
-  "montgomery-al|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
-   "value": 1,
-   "basis": "runoff"
-  },
-  "montpelier-vt|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
-   "value": 1,
-   "basis": "rainfall"
-  },
   "murfreesboro-tn|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
@@ -605,12 +574,6 @@
    "note": "Dec 2026 full review, read against the PDF: 1.2 in/2 h is the wet basin permanent-pool and MRC sizing storm, not a water-quality depth"
   },
   "pasadena-tx|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 1,
-   "basis": "runoff"
-  },
-  "pearland-tx|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
    "value": 1,
@@ -801,12 +764,6 @@
    "note": "Dec 2026 full review, read against the PDF: Part II B Target Rainfall Event 1.00 in x Rv; 0.5 in runoff is the grandfathered Part V criterion",
    "basis": "rainfall"
   },
-  "vt-state|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "weak",
-   "value": 1,
-   "basis": "rainfall"
-  },
   "wayne-county-mi|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
@@ -855,12 +812,6 @@
    "basis": "rainfall",
    "corrected_value": 0.9,
    "note": "Dec 2026 full review, read against the PDF: follows ohio-rainwater: new edition (Ch 2.16 Water Quality Volume Oct 2021; Ch 2.9 Bioretention Apr 2026; Ch 2.0 Oct 2021; App. 2.A.3 May 2022) Ch 2.16 (Oct 2021) PDF p. 2 (printed Page 2): design"
-  },
-  "yuma-az|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 0.5,
-   "basis": "runoff"
   },
   "alabama-handbook|max_drawdown_hours": {
    "qualifier": "max",
@@ -927,11 +878,6 @@
    "value": 72
   },
   "boise-id|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 48
-  },
-  "burlington-vt|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
    "value": 48
@@ -1057,11 +1003,6 @@
    "qualifier": "max",
    "verdict": "ok",
    "value": 30
-  },
-  "evansville-in|max_drawdown_hours": {
-   "qualifier": "typical",
-   "verdict": "ok",
-   "value": 24
   },
   "everett-wa|max_drawdown_hours": {
    "qualifier": "max",
@@ -1311,16 +1252,6 @@
    "verdict": "ok",
    "value": 48
   },
-  "montgomery-al|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 96
-  },
-  "montpelier-vt|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 48
-  },
   "ms-state-vol2|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
@@ -1424,11 +1355,6 @@
    "value": 24
   },
   "paterson-nj|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 72
-  },
-  "pearland-tx|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
    "value": 72
@@ -1640,11 +1566,6 @@
    "verdict": "ok",
    "value": 72
   },
-  "vt-state|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 48
-  },
   "wa-state-western|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
@@ -1678,11 +1599,6 @@
    "verdict": "removed",
    "value": 48,
    "note": "Minimum extended-detention time (40 h), not a maximum drawdown"
-  },
-  "yuma-az|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 36
   },
   "akron-oh|shwt_separation_inches": {
    "qualifier": "min",
@@ -1878,11 +1794,6 @@
    "verdict": "ok",
    "value": 60
   },
-  "evansville-in|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 36
-  },
   "everett-wa|shwt_separation_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -2076,16 +1987,6 @@
    "value": 36
   },
   "mn-state-2008|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 36
-  },
-  "montgomery-al|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
-  "montpelier-vt|shwt_separation_inches": {
    "qualifier": "min",
    "verdict": "ok",
    "value": 36
@@ -2378,11 +2279,6 @@
    "verdict": "ok",
    "value": 60
   },
-  "vt-state|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 36
-  },
   "wa-state-western|shwt_separation_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -2477,11 +2373,6 @@
    "verdict": "ok",
    "value": 18
   },
-  "burlington-vt|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
   "ca-caltrans-project-planning|bioretention_media_depth_min_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -2548,12 +2439,6 @@
    "qualifier": "min",
    "verdict": "ok",
    "value": 18
-  },
-  "evansville-in|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "removed",
-   "value": 12,
-   "note": "Sand or gravel drainage bed, not bioretention media"
   },
   "everett-wa|bioretention_media_depth_min_inches": {
    "qualifier": "min",
@@ -2658,16 +2543,6 @@
    "value": 30,
    "note": "Dec 2026 full review, read against the PDF: filter media 'must be at least 2.5 feet deep' (p. 375)"
   },
-  "montgomery-al|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 36
-  },
-  "montpelier-vt|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
   "new-haven-ct|bioretention_media_depth_min_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -2725,11 +2600,6 @@
   },
   "paterson-nj|bioretention_media_depth_min_inches": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 18
-  },
-  "pearland-tx|bioretention_media_depth_min_inches": {
-   "qualifier": "typical",
    "verdict": "ok",
    "value": 18
   },
@@ -2885,11 +2755,6 @@
    "verdict": "ok",
    "value": 16
   },
-  "vt-state|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
   "wa-state-western|bioretention_media_depth_min_inches": {
    "qualifier": "min",
    "verdict": "weak",
@@ -2966,11 +2831,6 @@
    "qualifier": "max",
    "verdict": "ok",
    "value": 6
-  },
-  "burlington-vt|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 12
   },
   "chicago-il|bioretention_ponding_depth_inches": {
    "qualifier": "max",
@@ -3100,16 +2960,6 @@
    "verdict": "ok",
    "value": 12
   },
-  "montgomery-al|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 12
-  },
-  "montpelier-vt|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 12
-  },
   "new-haven-ct|bioretention_ponding_depth_inches": {
    "qualifier": "max",
    "verdict": "ok",
@@ -3153,12 +3003,6 @@
    "value": 12,
    "corrected_value": 18.0,
    "note": "Quote: maximum depth of runoff is 18 inches"
-  },
-  "pearland-tx|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
-   "verdict": "removed",
-   "value": 24,
-   "note": "Quote is a ponding time (24 hours), not a depth"
   },
   "philadelphia-pa|bioretention_ponding_depth_inches": {
    "qualifier": "max",
@@ -3263,11 +3107,6 @@
    "verdict": "ok",
    "value": 12
   },
-  "vt-state|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 12
-  },
   "wayne-county-mi|bioretention_ponding_depth_inches": {
    "qualifier": "max",
    "verdict": "ok",
@@ -3323,11 +3162,6 @@
    "value": 12
   },
   "mobile-al|permeable_pavement_storage_depth_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 9
-  },
-  "montgomery-al|permeable_pavement_storage_depth_inches": {
    "qualifier": "min",
    "verdict": "ok",
    "value": 9
@@ -3408,11 +3242,6 @@
    "qualifier": "min",
    "verdict": "ok",
    "value": 1
-  },
-  "burlington-vt|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 0.2
   },
   "carson-city-nv|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3594,11 +3423,6 @@
    "verdict": "ok",
    "value": 2.41
   },
-  "montpelier-vt|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 0.2
-  },
   "ms-state-vol2|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
    "verdict": "ok",
@@ -3640,12 +3464,6 @@
    "note": "Dec 2026 full review, read against the PDF: swale soil-layer permeability, not a native-soil design rate"
   },
   "pasadena-tx|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "removed",
-   "value": 30,
-   "note": "Dec 2026 full review, read against the PDF: 30 in/hr is the engineered media rate, not native soil"
-  },
-  "pearland-tx|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
    "verdict": "removed",
    "value": 30,
@@ -3766,11 +3584,6 @@
    "verdict": "removed",
    "value": 250,
    "note": "Dec 2026 full review, read against the PDF: 12 in/hr is the assumed bioretention soil mix rate, not native soil"
-  },
-  "vt-state|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 0.2
   },
   "west-virginia-manual|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -3957,12 +3770,6 @@
    "verdict": "ok",
    "value": 36
   },
-  "montpelier-vt|permanent_pool_depth_inches": {
-   "qualifier": "min",
-   "verdict": "removed",
-   "value": 48,
-   "note": "Depth that triggers a safety bench, not a pool-depth rule"
-  },
   "oregon-manual|permanent_pool_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
@@ -4021,12 +3828,6 @@
    "verdict": "ok",
    "value": 36
   },
-  "vt-state|permanent_pool_depth_inches": {
-   "qualifier": "min",
-   "verdict": "removed",
-   "value": 48,
-   "note": "Depth that triggers a safety bench, not a pool-depth rule"
-  },
   "wayne-county-mi|permanent_pool_depth_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -4082,11 +3883,6 @@
    "qualifier": "min",
    "verdict": "ok",
    "value": 48
-  },
-  "burlington-vt|ed_drain_time_hours": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 24
   },
   "ca-casqa-municipal|ed_drain_time_hours": {
    "qualifier": "typical",
@@ -4297,11 +4093,6 @@
    "verdict": "ok",
    "value": 72
   },
-  "jefferson-city-mo|ed_drain_time_hours": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 40
-  },
   "kansas-city-marc-bmp|ed_drain_time_hours": {
    "qualifier": "design",
    "verdict": "ok",
@@ -4365,11 +4156,6 @@
   },
   "mn-state-2008|ed_drain_time_hours": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
-  "montpelier-vt|ed_drain_time_hours": {
-   "qualifier": "design",
    "verdict": "ok",
    "value": 24
   },
@@ -4553,11 +4339,6 @@
    "corrected_value": 24,
    "note": "Dec 2026 full review, read against the PDF: new edition (Version 1.2, 2025 (memo dated October 14, 2025; effective 12/18/2025)) PDF p. 913 (P-BAS-03 Extended Detention Pond, Section 5.2): design"
   },
-  "vt-state|ed_drain_time_hours": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 24
-  },
   "wayne-county-mi|ed_drain_time_hours": {
    "qualifier": "design",
    "verdict": "ok",
@@ -4687,12 +4468,6 @@
    "qualifier": "min",
    "verdict": "ok",
    "value": 3
-  },
-  "evansville-in|length_to_width_ratio": {
-   "qualifier": "min",
-   "verdict": "removed",
-   "value": 2,
-   "note": "Construction sediment trap"
   },
   "fl-nwfwmd-erp-ah2|length_to_width_ratio": {
    "qualifier": "min",
@@ -4985,12 +4760,6 @@
    "corrected_value": 2,
    "note": "Dec 2026 full review, read against the PDF: F0565: 3:1 is the desirable ratio; the minimum is 2:1 (PDF p. 115, printed 11-111, Section 11.6.5; Table 11-7 footnote PDF p. 116 also says no less than 2:1)."
   },
-  "vt-state|length_to_width_ratio": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 3,
-   "note": "Dec 2026 full review, read against the PDF: wet pond 3:1 or more; 2:1 is the shallow wetland flow path"
-  },
   "wilmington-de|length_to_width_ratio": {
    "qualifier": "min",
    "verdict": "ok",
@@ -5052,11 +4821,6 @@
    "value": 48,
    "note": "Dec 2026 full review, read against the PDF: target detention time 24 to 48 hours (gravel wetlands); the field holds the upper bound"
   },
-  "montgomery-al|wetland_detention_hours": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 48
-  },
   "oh-odot-drainage|wetland_detention_hours": {
    "qualifier": "min",
    "verdict": "ok",
@@ -5097,11 +4861,6 @@
    "note": "Dec 2026 full review, read against the PDF: F0564: Current source: Version 1.2. The 24-hour figure is the extended detention time for the optional ED portion of the treatment volume (footnote 3: ED may provide a maximum of 50% of Tv; refer to P-BAS-03), in the Level 1 basin option and the Level 2 pond/wetland combination. It is not a general minimum wetland detention time."
   },
   "albany-ny|swale_bottom_width_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
-  "burlington-vt|swale_bottom_width_inches": {
    "qualifier": "min",
    "verdict": "ok",
    "value": 24
@@ -5160,11 +4919,6 @@
    "value": 24
   },
   "los-angeles-ca|swale_bottom_width_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
-  "montpelier-vt|swale_bottom_width_inches": {
    "qualifier": "min",
    "verdict": "ok",
    "value": 24
@@ -5252,11 +5006,6 @@
    "verdict": "ok",
    "value": 24
   },
-  "vt-state|swale_bottom_width_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
   "yonkers-ny|swale_bottom_width_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -5288,11 +5037,6 @@
    "verdict": "ok",
    "value": 0.3,
    "note": "Roadway swales"
-  },
-  "burlington-vt|swale_longitudinal_slope_percent": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 2
   },
   "charleston-wv|swale_longitudinal_slope_percent": {
    "qualifier": "max",
@@ -5366,16 +5110,6 @@
    "qualifier": "max",
    "verdict": "ok",
    "value": 4
-  },
-  "montgomery-al|swale_longitudinal_slope_percent": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 5
-  },
-  "montpelier-vt|swale_longitudinal_slope_percent": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 2
   },
   "murfreesboro-tn|swale_longitudinal_slope_percent": {
    "qualifier": "max",
@@ -5481,11 +5215,6 @@
    "verdict": "removed",
    "value": 0.5,
    "note": "Dec 2026 full review, read against the PDF: 0.5% minimum is for roadside and median ditches (Section 6.2.4), not water-quality swales"
-  },
-  "vt-state|swale_longitudinal_slope_percent": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 2
   },
   "west-virginia-manual|swale_longitudinal_slope_percent": {
    "qualifier": "max",
@@ -9094,6 +8823,418 @@
    "verdict": "ok",
    "value": 72,
    "note": "Dec 2026 gap fill, read against the PDF p. 16: Section 8.F requires dry detention basins to be designed to drain completely within 72 hours; a design requirement, not an example."
+  },
+  "pearland-tx|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 134: Section 5.8.1.A.d, a condition for City approval of privately maintained or dual-use detention facilities, the detention pond should be designed to drain the stormwater within 72 hours; p. 140 Section 5.8.5.D repeats 'shall ... empty the storage volume within 72 hours' for pumped detention. Detention (flood) drawdown, not a water quality drawdown."
+  },
+  "pearland-tx|permanent_pool_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 142: Section 5.8.6.B Wet Detention Pond (Static Water Level), 'The depth of permanent pool shall not be less than 4 feet' (48 in minimum)."
+  },
+  "franklin-tn|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1,
+   "note": "Dec 2026 gap fill, read against the PDF p. 38-39: all media-based GIPs sized for runoff from one inch of rain, P = 1 inch; runoff reduction standard is the first inch of rainfall",
+   "basis": "rainfall"
+  },
+  "franklin-tn|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 104, 109: infiltration trench Tv infiltrates / fully dewaters within 48 hours (design table requirement)"
+  },
+  "franklin-tn|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 57, 104: bioretention shall always have 2 ft separation from water table; infiltration practice min 2 ft to SHWT"
+  },
+  "franklin-tn|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 55: Table 1.2 filter media depth minimum 24 in for Level 1 (36 in Level 2)"
+  },
+  "franklin-tn|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 gap fill, read against the PDF p. 55, 59: maximum ponding depth 12 in for any bioretention area"
+  },
+  "franklin-tn|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 91: minimum acceptable native soil infiltration rate 0.5 in/hr (permeable pavement); same 0.5 in/hr threshold to drop underdrains in bioretention and swale tables"
+  },
+  "franklin-tn|ed_drain_time_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 132: Table 6.2 ED pond criteria, minimum Tv ED time = 24 hours"
+  },
+  "franklin-tn|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF p. 132: Table 6.2 ED pond criteria, length/width ratio or flow path 3:1 or more"
+  },
+  "franklin-tn|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 123: water quality swales should have a bottom width of 2 to 8 ft; lower bound recorded"
+  },
+  "franklin-tn|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 2,
+   "note": "Dec 2026 gap fill, read against the PDF p. 117: Table 5.2 effective swale slope <= 2% for Level 1 (<= 1% Level 2); text p. 123 allows up to 4% for some inflow conditions"
+  },
+  "yuma-az|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 120,
+   "note": "Dec 2026 gap fill, read against the PDF p. 5: Section IV.A.8 requires each retention basin be built so storm water will not stand longer than five (5) days (120 h) after the storm ends; a design requirement for the basin, drained by infiltration or controlled flow."
+  },
+  "montgomery-al|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.1,
+   "basis": "rainfall",
+   "note": "Dec 2026 gap fill, read against the PDF p. 3-4 (memo text layer): Water Quality Requirements state the required WQv is based upon the first 1.10 inches of rainfall on the Additional Impervious Area, WQv = 1.10 in x AIA x 3,630; a design requirement, not an example (the 4-acre example below it is not recorded)."
+  },
+  "asheville-nc|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1,
+   "basis": "rainfall",
+   "note": "Dec 2026 gap fill, read against the PDF p. 7: Section 8C.03 requires the first one (1) inch of rainfall to be detained per the SCM design criteria (Simple Method), the City's water-quality design depth for all quality control devices."
+  },
+  "asheville-nc|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 120,
+   "note": "Dec 2026 gap fill, read against the PDF p. 8: Section 8C.06 Dry Detention Basin Design requires the low-flow channel be built so the basin contains no standing water five days (120 h) after the end of a storm; a design requirement for dry detention basins, not the wet-basin maintenance drain."
+  },
+  "vt-state|wqv_depth_inches": {
+   "qualifier": "design",
+   "basis": "rainfall",
+   "verdict": "ok",
+   "value": 1,
+   "note": "Dec 2026 gap fill, read against the PDF p. 18 and p. 22: Rule Table 2-1 and Section 2.2.4 require treating the runoff from the 90th percentile (1.0 inch) storm; Equation 2-2 sets P = 1.0 inch across Vermont (rainfall depth)."
+  },
+  "vt-state|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 98: Rule Required Element, all infiltration systems shall fully de-water the TV within 48 hours; dry swale ponding time less than 48 hours (p. 89)."
+  },
+  "vt-state|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36,
+   "note": "Dec 2026 gap fill, read against the PDF p. 96: Rule Required Element, infiltration practice bottom at least 3 feet above SHGWT or bedrock (1 ft allowed for small residential-roof dry wells; tiered 2 ft / 1 ft for small-CDA bioretention, dry swale and filters infiltrating more than WQV)."
+  },
+  "vt-state|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 85: Rule Required Element, bioretention planting soil bed 24 to 48 inches deep; 24 is the minimum."
+  },
+  "vt-state|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 gap fill, read against the PDF p. 85: Rule Required Element, maximum ponding depth no more than 12 inches above the filter bed."
+  },
+  "vt-state|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 6,
+   "note": "Dec 2026 gap fill, read against the PDF p. 135: Rule Required Element, base course or reservoir layer shall be a minimum 6 inches (generally 12 to 24 inches)."
+  },
+  "vt-state|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.2,
+   "note": "Dec 2026 gap fill, read against the PDF p. 97: Rule requires a minimum field infiltration rate (fc) of 0.2 in/hr for all infiltration-based practices; it is a minimum qualifying rate, not a design rate (design rate uses a factor of safety of 2, p. 98)."
+  },
+  "vt-state|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 34: Channel Protection Extended Detention Method requires 24 hours of extended detention for warm water fish habitat (12 hours for cold water)."
+  },
+  "vt-state|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF p. 125: Rule Required Element for wet ponds, minimum flow path length to practice width ratio 3:1 (shallow surface wetlands 2:1, gravel wetlands 1:1)."
+  },
+  "vt-state|wetland_detention_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 118: Rule Required Element for shallow surface treatment wetlands (and gravel wetlands), ED storage not more than 50% of WQV and shall drain over 24 hours."
+  },
+  "vt-state|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 91: Rule Required Element for dry swales, bottom width between 2 and 8 feet; 2 ft (24 in) minimum."
+  },
+  "vt-state|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 89: Rule Required Element, dry swales without check dams max longitudinal slope 5% (up to 6% with check dams; p. 90 repeats <= 5.0%)."
+  },
+  "vt-state|green_roof_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 20,
+   "note": "Dec 2026 gap fill, read against the PDF p. 128: Rule Required Element, green roof system maximum slope 20% unless manufacturer retention measures are provided."
+  },
+  "montpelier-vt|wqv_depth_inches": {
+   "qualifier": "design",
+   "basis": "rainfall",
+   "verdict": "ok",
+   "value": 1,
+   "note": "Dec 2026 gap fill, read against the PDF p. 18 and p. 22: Rule Table 2-1 and Section 2.2.4 require treating the runoff from the 90th percentile (1.0 inch) storm; Equation 2-2 sets P = 1.0 inch across Vermont (rainfall depth)."
+  },
+  "montpelier-vt|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 98: Rule Required Element, all infiltration systems shall fully de-water the TV within 48 hours; dry swale ponding time less than 48 hours (p. 89)."
+  },
+  "montpelier-vt|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36,
+   "note": "Dec 2026 gap fill, read against the PDF p. 96: Rule Required Element, infiltration practice bottom at least 3 feet above SHGWT or bedrock (1 ft allowed for small residential-roof dry wells; tiered 2 ft / 1 ft for small-CDA bioretention, dry swale and filters infiltrating more than WQV)."
+  },
+  "montpelier-vt|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 85: Rule Required Element, bioretention planting soil bed 24 to 48 inches deep; 24 is the minimum."
+  },
+  "montpelier-vt|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 gap fill, read against the PDF p. 85: Rule Required Element, maximum ponding depth no more than 12 inches above the filter bed."
+  },
+  "montpelier-vt|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 6,
+   "note": "Dec 2026 gap fill, read against the PDF p. 135: Rule Required Element, base course or reservoir layer shall be a minimum 6 inches (generally 12 to 24 inches)."
+  },
+  "montpelier-vt|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.2,
+   "note": "Dec 2026 gap fill, read against the PDF p. 97: Rule requires a minimum field infiltration rate (fc) of 0.2 in/hr for all infiltration-based practices; it is a minimum qualifying rate, not a design rate (design rate uses a factor of safety of 2, p. 98)."
+  },
+  "montpelier-vt|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 34: Channel Protection Extended Detention Method requires 24 hours of extended detention for warm water fish habitat (12 hours for cold water)."
+  },
+  "montpelier-vt|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF p. 125: Rule Required Element for wet ponds, minimum flow path length to practice width ratio 3:1 (shallow surface wetlands 2:1, gravel wetlands 1:1)."
+  },
+  "montpelier-vt|wetland_detention_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 118: Rule Required Element for shallow surface treatment wetlands (and gravel wetlands), ED storage not more than 50% of WQV and shall drain over 24 hours."
+  },
+  "montpelier-vt|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 91: Rule Required Element for dry swales, bottom width between 2 and 8 feet; 2 ft (24 in) minimum."
+  },
+  "montpelier-vt|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 89: Rule Required Element, dry swales without check dams max longitudinal slope 5% (up to 6% with check dams; p. 90 repeats <= 5.0%)."
+  },
+  "montpelier-vt|green_roof_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 20,
+   "note": "Dec 2026 gap fill, read against the PDF p. 128: Rule Required Element, green roof system maximum slope 20% unless manufacturer retention measures are provided."
+  },
+  "burlington-vt|wqv_depth_inches": {
+   "qualifier": "design",
+   "basis": "rainfall",
+   "verdict": "ok",
+   "value": 1,
+   "note": "Dec 2026 gap fill, read against the PDF p. 18 and p. 22: Rule Table 2-1 and Section 2.2.4 require treating the runoff from the 90th percentile (1.0 inch) storm; Equation 2-2 sets P = 1.0 inch across Vermont (rainfall depth)."
+  },
+  "burlington-vt|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 98: Rule Required Element, all infiltration systems shall fully de-water the TV within 48 hours; dry swale ponding time less than 48 hours (p. 89)."
+  },
+  "burlington-vt|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36,
+   "note": "Dec 2026 gap fill, read against the PDF p. 96: Rule Required Element, infiltration practice bottom at least 3 feet above SHGWT or bedrock (1 ft allowed for small residential-roof dry wells; tiered 2 ft / 1 ft for small-CDA bioretention, dry swale and filters infiltrating more than WQV)."
+  },
+  "burlington-vt|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 85: Rule Required Element, bioretention planting soil bed 24 to 48 inches deep; 24 is the minimum."
+  },
+  "burlington-vt|bioretention_ponding_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 gap fill, read against the PDF p. 85: Rule Required Element, maximum ponding depth no more than 12 inches above the filter bed."
+  },
+  "burlington-vt|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 6,
+   "note": "Dec 2026 gap fill, read against the PDF p. 135: Rule Required Element, base course or reservoir layer shall be a minimum 6 inches (generally 12 to 24 inches)."
+  },
+  "burlington-vt|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.2,
+   "note": "Dec 2026 gap fill, read against the PDF p. 97: Rule requires a minimum field infiltration rate (fc) of 0.2 in/hr for all infiltration-based practices; it is a minimum qualifying rate, not a design rate (design rate uses a factor of safety of 2, p. 98)."
+  },
+  "burlington-vt|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 34: Channel Protection Extended Detention Method requires 24 hours of extended detention for warm water fish habitat (12 hours for cold water)."
+  },
+  "burlington-vt|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF p. 125: Rule Required Element for wet ponds, minimum flow path length to practice width ratio 3:1 (shallow surface wetlands 2:1, gravel wetlands 1:1)."
+  },
+  "burlington-vt|wetland_detention_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 118: Rule Required Element for shallow surface treatment wetlands (and gravel wetlands), ED storage not more than 50% of WQV and shall drain over 24 hours."
+  },
+  "burlington-vt|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 91: Rule Required Element for dry swales, bottom width between 2 and 8 feet; 2 ft (24 in) minimum."
+  },
+  "burlington-vt|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 89: Rule Required Element, dry swales without check dams max longitudinal slope 5% (up to 6% with check dams; p. 90 repeats <= 5.0%)."
+  },
+  "burlington-vt|green_roof_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 20,
+   "note": "Dec 2026 gap fill, read against the PDF p. 128: Rule Required Element, green roof system maximum slope 20% unless manufacturer retention measures are provided."
+  },
+  "evansville-in|wqv_depth_inches": {
+   "qualifier": "min",
+   "verdict": "corrected",
+   "value": 1,
+   "basis": "runoff",
+   "corrected_value": 0.5,
+   "note": "Dec 2026 full review, read against the PDF: treat at least one-half inch of runoff from impervious surfaces"
+  },
+  "evansville-in|max_drawdown_hours": {
+   "qualifier": "typical",
+   "verdict": "ok",
+   "value": 24
+  },
+  "evansville-in|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36
+  },
+  "evansville-in|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48
+  },
+  "evansville-in|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "removed",
+   "value": 2,
+   "note": "Construction sediment trap"
+  },
+  "jefferson-city-mo|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1.37,
+   "basis": "rainfall"
+  },
+  "jefferson-city-mo|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "corrected",
+   "value": 40,
+   "corrected_value": 72,
+   "note": "Dec 2026 full review, read against the PDF: F0160: 40-hr is the bioretention underdrain target drawdown (p. 124), not a maximum; the manual's maximum drain time is 72 hours for infiltration practices (PDF p. 113-117)"
+  },
+  "jefferson-city-mo|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "weak",
+   "value": 36,
+   "note": "Dec 2026 full review, read against the PDF: F0161: 3 ft applies to permeable pavement sub-grade only (Sec. 8.5.5.1). Other practices differ: bioretention unsuitable where wet-season water table is within 1 to 2 feet of the ground surface (p. 122); EDDB bottom 1 to 2 feet above wet-season groundwater (p. 213)."
+  },
+  "jefferson-city-mo|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12
+  },
+  "jefferson-city-mo|design_infiltration_rate_in_per_hr": {
+   "qualifier": "design",
+   "verdict": "removed",
+   "value": 0.0208,
+   "note": "Dec 2026 full review, read against the PDF: 0.0208 in/hr is a pervious concrete design-example floor"
+  },
+  "jefferson-city-mo|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "corrected",
+   "value": 18,
+   "note": "Dec 2026 full review, read against the PDF: EWDB permanent pool no greater than 12 ft; 18 in was the EDW wetland pool",
+   "corrected_value": 144
+  },
+  "jefferson-city-mo|ed_drain_time_hours": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 40
+  },
+  "jefferson-city-mo|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 40
   }
  }
 }

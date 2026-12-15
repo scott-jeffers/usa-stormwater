@@ -3,126 +3,303 @@
     "jurisdiction_name": "City of Franklin",
     "jurisdiction_level": "municipality",
     "state_code": "TN",
-    "document_title": "Metro Nashville Stormwater Management Manual Volume 4 – BMPs (regional reference)",
-    "version_or_edition": "2021",
-    "adoption_or_effective_date": "2021",
-    "last_revised_date": "2021",
-    "relationship_to_state_manual": "unknown"
+    "document_title": "City of Franklin Stormwater Management Manual (BMP Manual 2021)",
+    "version_or_edition": "July 2021",
+    "adoption_or_effective_date": "2021-07",
+    "last_revised_date": "2021-07",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "No durable Franklin city design-manual PDF found (CivicPlus IDs returned newsletters). Using Metro Nashville SWMM Vol 4 as Middle Tennessee urban MS4 BMP reference: 80% TSS reduction of average annual urban pollutant load; small frequent storms typically <1.1 inches drive selection/sizing.",
-    "peak_flow_calculation_method": [],
+    "design_storm_return_periods_years": [
+      2,
+      10,
+      25,
+      50,
+      100
+    ],
+    "water_quality_volume_method": "Runoff Reduction Method (RRM): infiltrate, evapotranspire, harvest and/or use the first 1 inch of rainfall (preceded by 72 hours dry); site meets the standard when the area-weighted volumetric runoff coefficient Rv is 0.18 or less, using land-cover Rv values and Runoff Reduction credits for green infrastructure practices (GIPs). GIPs are sized for the runoff from 1 inch of rain (Tv = P x Rv x CDA, with Level 2 multipliers). Where runoff reduction is limited and the City approves, the remainder of the 1 inch must be treated by BMPs expected to remove 80% TSS (combined RRM / 80% TSS method).",
+    "peak_flow_calculation_method": [
+      "SCS (NRCS) curve number rainfall-runoff equation, with adjusted curve number (CNadj) for runoff volume removed by GIPs"
+    ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Permanent / post-construction treatment practices",
-      "Swales",
-      "Sediment or detention ponds",
-      "Pervious pavers / permeable concrete",
-      "Infiltration BMPs",
-      "Vegetated filters"
+      "Bioretention",
+      "Urban bioretention",
+      "Permeable pavement",
+      "Infiltration trenches",
+      "Water quality swales",
+      "Extended detention ponds",
+      "Sheet flow to conserved open space",
+      "Reforestation",
+      "Green roofs"
     ]
   },
   "evidence": [
     {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "The City of Franklin’s Stormwater Management Ordinance gives authority to this Stormwater Management Manual in its municipal code.",
+      "page_or_section": "PDF p. 3 (printed 1), Section 1, 1.1 Background and Purpose"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "This Stormwater Management Manual has been compiled by the City of Franklin to assist planners, developers, contractors and various businesses and industries in complying with the guidelines set forth by the NPDES Phase II Rule.",
+      "page_or_section": "PDF p. 3 (printed 1), Section 1, 1.1"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Appendix A: Pretreatment Measures July 2021",
+      "page_or_section": "PDF p. 175 (printed A-1), Appendix A footer; fact sheets are dated July 2021"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Therefore, all new development and redevelopment within the City of Franklin must design, install and maintain stormwater quantity and quality controls as set forth within this Stormwater Management Manual as part of the City of Franklin’s stormwater management program.",
+      "page_or_section": "PDF p. 3 (printed 1), Section 1, 1.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Provide peak discharge control of the 2, 10, 25, and 50-year storm event on the stormwater management system, adjacent property, and downstream facilities and property to reduce overbank flooding through detention.",
+      "page_or_section": "PDF p. 26 (printed 24), Section 1, 2.3 Table 3"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The Extreme Flood Protection criterion specifies that all stormwater management facilities be designed to control runoff for the 100-year, 24 hour storm (denoted Qf) so that the rate at which flow is released over the entire runoff discharge period is equal to or less than predevelopment flows.",
+      "page_or_section": "PDF p. 28 (printed 26), Section 1, 2.3.3"
+    },
+    {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "80% TSS reduction of an average annual urban pollutant load",
-      "page_or_section": "Nashville SWMM Vol4"
+      "excerpt": "Infiltrate, evapotranspire, harvest and/or use, at a minimum, the first inch of every rainfall event preceded by 72 hours of no measurable precipitation.",
+      "page_or_section": "PDF p. 26 (printed 24), Section 1, Table 3"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Permanent BMPs may include swales, sediment or detention ponds, and a variety of other features.",
-      "page_or_section": "1.5 Temporary and Permanent BMPs, page 1-7"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "If the weighted Rv for the whole site is 0.18 or less, then the standard has been met.",
+      "page_or_section": "PDF p. 30 (printed 28), Section 1, 3.1.2"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Significant offsite flows (especially concentrated flows) that drain onto disturbed areas or slopes should be controlled through use of continuous berms, earth dikes, drainage swales, and lined ditches",
-      "page_or_section": "1.6.4.3 Site Perimeter, page 1-14"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "For projects that cannot meet 100% of the runoff reduction requirement, the remainder of the stipulated amount of rainfall must be treated prior to discharge with a technology expected to remove 80% TSS in order to comply with the City’s NPDES Phase II MS4 Permit.",
+      "page_or_section": "PDF p. 27 (printed 25), Section 1, 2.3.1"
     },
     {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "Permanent BMPs may include swales, sediment or detention ponds, and a variety of other features.",
-      "page_or_section": "1.5 Temporary and Permanent BMPs, page 1-7"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Equation 6 is the standard SCS rainfall-runoff equation where P is the inches of rainfall for the 24-hour design storm (Table 9), and Q is the total runoff in depth for that storm in inches.",
+      "page_or_section": "PDF p. 40 (printed 38), Section 1, 3.1.9"
     },
     {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "Metro's detention policies address this issue for new development.",
-      "page_or_section": "1.3.1.2 Stream and Channel Erosion, page 1-3"
-    },
-    {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "Excavate permanent stormwater detention ponds early in the project, use them as sedimentation ponds during construction",
-      "page_or_section": "1.6.4.5 Internal Erosion, page 1-15"
-    },
-    {
-      "field": "design_parameters.enrich_notes",
-      "excerpt": "Typically these events are less than 1.1-inches of rainfall and that fact was used in preparing the selection, sizing, approach, and maintenance criteria presented in the BMP fact sheets.",
-      "page_or_section": "1.2 Stormwater Quality and Quantity Management, page 1-2"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "CNadj can then be used in hydrologic calculations and in routing.",
+      "page_or_section": "PDF p. 40 (printed 38), Section 1, 3.1.9"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Permanent BMPs may include swales, sediment or detention ponds, and a variety of other features.",
-      "page_or_section": "PDF p. 7 · found by QA search"
+      "excerpt": "Such engineered practices as infiltration trenches, bioretention, green roofs, permeable pavement, etc. are envisioned.",
+      "page_or_section": "PDF p. 31 (printed 29), Section 1, 3.1.3 Step 3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "ACTIVITY: Extended Detention",
+      "page_or_section": "PDF p. 132, Section 5 GIP-06 fact sheet; other sheets GIP-01 Bioretention p. 53, GIP-02 Urban Bioretention p. 73, GIP-03 Permeable Pavement p. 85, GIP-04 Infiltration Trenches p. 102, GIP-05 Water Quality Swale p. 115, GIP-07 Sheet Flow p. 143, GIP-08 Reforestation p. 158, GIP-09 Green Roof p. 163"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "All media-based GIPs shall be sized to provide storage volume for the complete runoff from one inch of rain over the contributing drainage area (CDA).",
+      "page_or_section": "PDF p. 38 (printed 36), Section 1, 3.1.8"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "P = 1 inch",
+      "page_or_section": "PDF p. 39 (printed 37), Section 1, 3.1.8 Equation 4 variables"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The first inch of rainfall must be 100% managed with no stormwater runoff being discharged from the site.",
+      "page_or_section": "PDF p. 3 (printed 1), Section 1, 1.1"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Bioretention shall always have 2 feet of separation from the water table to ensure that groundwater does not intersect the filter bed.",
+      "page_or_section": "PDF p. 57 (printed GIP-01 p. 5), Section 5.1 Subsurface Constraints"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Minimum of 2 feet between the bottom of the infiltration practice and the seasonal high water table or bedrock (Section 4.1)",
+      "page_or_section": "PDF p. 104 (printed GIP-04 p. 3), Table 4.2"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Filter Media Depth Minimum = 24 inches; Maximum = 6 feet",
+      "page_or_section": "PDF p. 55 (printed GIP-01 p. 3), Table 1.2 Bioretention Design Criteria, Level 1 (Level 2 minimum = 36 inches)"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Maximum Ponding Depth = 12 inches",
+      "page_or_section": "PDF p. 55 (printed GIP-01 p. 3), Table 1.2 Bioretention Design Criteria"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "The ponding maximum ponding depth for any bioretention area is 12 inches from the top of soil elevation.",
+      "page_or_section": "PDF p. 59 (printed GIP-01 p. 7), 6.1.2 Surface Storage"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "The minimum acceptable native soil infiltration rate is 0.5 inches/hr.",
+      "page_or_section": "PDF p. 91 (printed GIP-03 p. 7), Permeable Pavement 6.1 design assumptions"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Min. infiltration rate > 0.5 inch/hour in order to remove the underdrain requirement.",
+      "page_or_section": "PDF p. 55 (printed GIP-01 p. 3), Table 1.2 Bioretention Design Criteria"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Tv infiltrates within 48 hours (Section 4.3)",
+      "page_or_section": "PDF p. 104 (printed GIP-04 p. 3), Table 4.2 Infiltration Design Guidelines"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Infiltration trenches shall fully dewater within 48 hours of the preceding rain event.",
+      "page_or_section": "PDF p. 109 (printed GIP-04 p. 8), Section 6"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "Minimum Tv ED time = 24 hours",
+      "page_or_section": "PDF p. 132 (printed GIP-06 p. 2), Table 6.2 Extended Detention (ED) Pond Criteria"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Length/Width ratio OR flow path = 3:1 or more",
+      "page_or_section": "PDF p. 132 (printed GIP-06 p. 2), Table 6.2 Extended Detention (ED) Pond Criteria"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Swales should have a bottom width of from 2 to 8 feet to ensure that an adequate surface area exists along the bottom of the swale for filtering.",
+      "page_or_section": "PDF p. 123 (printed GIP-05 p. 9), Section 6"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Effective swale slope: ≤ 2%",
+      "page_or_section": "PDF p. 117 (printed GIP-05 p. 3), Table 5.2 Water Quality Swale Design Criteria, Level 1 (Level 2: ≤ 1 %)"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "TSS Removal BMPs such as stormwater wetlands, sand filters, and wet ponds can be used for this purpose.",
+      "page_or_section": "PDF p. 31 (printed 29), Section 1, 3.1.3 Step 4"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Placeholder using Nashville Vol4 — replace when Franklin publishes a local stormwater design standards PDF. Pipeline excerpt repair removed 1 unlocated citation(s).",
+    "review_notes": "City of Franklin TN Stormwater Management Manual, file 'BMP Manual2021.pdf' (209 PDF pages, July 2021, effective July 1, 2021 per the City's landing page). The PDF contains Section 1 Policies and Procedures (PDF pp. 1-50), Section 5 Permanent Stormwater Treatment Controls fact sheets GIP-01 to GIP-09 (PDF pp. 51-174) and Appendices A-D (PDF pp. 175-209); Sections 2-4, 6 and 7 listed in the contents are not in this file, and there are no TSS-BMP fact sheets in it. Single source PDF, so page numbers are continuous. Water quality standard: 1-inch runoff reduction (Rv <= 0.18) with 80% TSS fallback. Design storms: 2/10/25/50-yr overbank peak control and 100-yr extreme flood (Table 3); 2- and 10-yr also used for swale and forebay conveyance. Values: SHWT 2 ft (bioretention, infiltration trench, permeable pavement, swale); bioretention media min 24 in (Level 1; Level 2 36 in), ponding max 12 in; native soil infiltration min 0.5 in/hr (below that an underdrain is required); infiltration trench Tv drains within 48 h (permeable pavement reservoir 24-48 h; ED pond whole feature drains within 72 h); ED min Tv ED time 24 h, L/W 3:1, micropool >= 4 ft; water quality swale bottom width 2-8 ft, effective slope <= 2% (Level 1) / <= 1% (Level 2). Green roof media depth is only given as Level 1 'up to 6 inches' / Level 2 '> 6 inches', so no minimum was recorded. Replaces the previous Metro Nashville stand-in record. Added in the December 2026 gap fill. The extended detention micropool depth (\"should be at least 4 feet\") is advisory and is not recorded.",
     "fields_not_found": [
-      "design_criteria.design_storm_return_periods_years",
-      "document_metadata.jurisdiction_name"
+      "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.nashville.gov/sites/default/files/2021-08/SWMM-Vol4-01_SECTION_1_0_ALL.pdf",
-    "landing_page_url": "https://www.franklintn.gov/",
-    "retrieved_at": "2026-08-10T10:27:43.524Z",
+    "document_url": "https://franklintn.gov/government/departments-a-j/engineering/stormwater/construction-development/2021-bmp-manual",
+    "landing_page_url": "https://franklintn.gov/government/departments-a-j/engineering/stormwater/construction-development/2021-bmp-manual",
+    "retrieved_at": "2026-12-15T22:45:02.000Z",
     "original_filename": "franklin-tn.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "wqv_depth_inches": 1,
+    "max_drawdown_hours": 48,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": 24,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
-    "length_to_width_ratio": null,
+    "ed_drain_time_hours": 24,
+    "length_to_width_ratio": 3,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 2,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "design_infiltration_rate_in_per_hr": "min",
+      "ed_drain_time_hours": "min",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "Provide peak discharge control of the 2, 10, 25, and 50-year storm event on the stormwater management system, adjacent property, and downstream facilities and property to reduce overbank flooding through detention.",
+        "page": 26
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "The swale shall also convey the 2- and 10-year storms at non-erosive velocities with at least 6 inches of freeboard.",
+        "page": 123
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Provide peak discharge control of the 2, 10, 25, and 50-year storm event on the stormwater management system, adjacent property, and downstream facilities and property to reduce overbank flooding through detention.",
+        "page": 26
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Provide peak discharge control of the 2, 10, 25, and 50-year storm event on the stormwater management system, adjacent property, and downstream facilities and property to reduce overbank flooding through detention.",
+        "page": 26
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood",
+          "peak_control"
+        ],
+        "quote": "The Extreme Flood Protection criterion specifies that all stormwater management facilities be designed to control runoff for the 100-year, 24 hour storm (denoted Qf) so that the rate at which flow is released over the entire runoff discharge period is equal to or less than predevelopment flows.",
+        "page": 28
+      }
+    ],
     "practice_mentions": [
-      "extended_detention",
+      "bioretention",
+      "permeable_pavement",
+      "infiltration_trench",
       "swale",
+      "extended_detention",
+      "green_roof",
+      "constructed_wetland",
+      "sand_filter",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T08:21:57.954Z",
-    "enrich_model": "composer-2.5:run-3f981524-fba3-493c-83f1-faa4173a47fc",
-    "enrich_notes": "Provided excerpts cover Metro Nashville SWMM Vol. 4 Section 1 (introduction, stormwater quality context, EP&SC, temporary/permanent BMP overview) only; BMP fact sheets with facility-specific design dimensions are not in the corpus. Franklin placeholder uses Nashville Vol. 4 as regional reference. Small frequent storms described as typically less than 1.1 inches of rainfall for sizing context—not stated as a numeric WQv design depth.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "Dec 2026 gap fill from the City of Franklin July 2021 manual. 1-inch rainfall runoff reduction (Rv <= 0.18), 80% TSS fallback. SHWT 2 ft for GIPs (ED pond 3 ft to bedrock or liner). Bioretention media min 24 in (Level 2: 36 in), max ponding 12 in (6 in recommended). Urban bioretention media min 30 in, drains within 24 h. Infiltration trench drains Tv within 48 h; permeable pavement reservoir 24-48 h; swale filters Tv within 24 h. ED: min 24 h Tv ED time, L/W >= 3:1, micropool >= 4 ft, >= 40% of Tv in permanent pool. Swale bottom 2-8 ft, effective slope <= 2% (L1) / <= 1% (L2). Green roof media Level 1 up to 6 in, Level 2 > 6 in (no minimum).",
     "fields_not_found": [
-      "wqv_depth_inches",
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
-      "length_to_width_ratio",
       "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
-      "mtd_verification_program"
+      "mtd_verification_program",
+      "permanent_pool_depth_inches"
     ]
   }
 }

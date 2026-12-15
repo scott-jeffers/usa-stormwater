@@ -3,190 +3,262 @@
     "jurisdiction_name": "City of Montgomery",
     "jurisdiction_level": "municipality",
     "state_code": "AL",
-    "document_title": "Low Impact Development Handbook for the State of Alabama (capital adopts ADEM LID guidance)",
-    "version_or_edition": "ADEM LID Handbook",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "Post Construction Stormwater Management Technical Memorandum (Montgomery MS4 Program)",
+    "version_or_edition": "Revised 1 January 2026 (program effective 1 October 2015)",
+    "adoption_or_effective_date": "2015-10-01",
+    "last_revised_date": "2026-01-01",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Bioretention and other SCMs sized for the water quality / first-flush volume per ADEM LID Handbook design guidance. Practices include bioretention cells, constructed stormwater wetlands, swales, and related LID SCMs.",
+    "design_storm_return_periods_years": [
+      2,
+      5,
+      10,
+      25,
+      50,
+      100
+    ],
+    "water_quality_volume_method": "WQv = first 1.10 inches of rainfall on the Additional Impervious Area (AIA = proposed minus existing impervious area): WQv (cf) = 1.10 in x AIA (ac) x 3,630. The WQv must be stored and/or treated by BMPs (detention/retention ponds, underground detention, bioretention, proprietary treatment devices, etc.). The Alabama LID Handbook is incorporated by reference as an optional LID/GI path.",
     "peak_flow_calculation_method": [
-      "ADEM LID Handbook hydrology appendix",
-      "SCM-specific design procedures"
+      "NRCS TR-55 (Urban Hydrology for Small Watersheds) or equivalent approved by the City Engineer, with NOAA Atlas 14 Vol. 9 24-hour depths (Table 1)",
+      "1981 Montgomery Stormwater Management Manual (supplemental): Rational Method, SCS curve number / unit hydrograph, flood frequency regression equations"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Bioretention (BRC)",
-      "Constructed stormwater wetlands (CSW)",
-      "Swales",
-      "Other LID SCMs per handbook"
+      "Detention ponds",
+      "Retention ponds",
+      "Underground detention",
+      "Bioretention areas",
+      "Hydrodynamic separators",
+      "Permeable pavement (permeable pavers)"
     ]
   },
   "evidence": [
     {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Montgomery MS4 Program",
+      "page_or_section": "PDF p. 1 (memo page 1 of 13), header"
+    },
+    {
       "field": "document_metadata.document_title",
-      "excerpt": "Low Impact Development Handbook",
-      "page_or_section": "Cover"
+      "excerpt": "Post Construction Stormwater Management",
+      "page_or_section": "PDF p. 1 (memo page 1 of 13), header"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "Conservation Committee. 2009. Alabama Handbook for Erosion Control, Sediment Control, and Stormwater Management on Construction Sites and Urban Areas. Montgomery, AL. Brown, R.A., W.F. Hunt, and S.G. Kennedy. 2009. Designing Bioretention with an Internal Water Storage (IWS) Lay",
-      "page_or_section": "p. 9"
+      "excerpt": "Revised 1 January 2026",
+      "page_or_section": "PDF p. 1 (memo page 1 of 13), header"
+    },
+    {
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "Effective 1 October 2015, all qualifying new development or redevelopment projects shall be designed, constructed, and maintained in accordance with this technical memorandum.",
+      "page_or_section": "PDF p. 2 (memo page 2 of 13), Implementation"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "Revised 1 January 2026",
+      "page_or_section": "PDF p. 1 (memo page 1 of 13), header"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Environmental Services Branch for guidance at 334- 271-7700 or 1-800-533-2336. Trash Removal As needed In high traffiff c areas, frequent trash removal will befi necessary. Mulch removal from outlets As needed Mulch may collect in the outlet or overflrr ow during heavyfl ra",
-      "page_or_section": "p. 9"
+      "excerpt": "All stormwater management facilities and post-construction BMPs shall be designed in accordance with this Technical Memorandum.",
+      "page_or_section": "PDF p. 4 (memo page 4 of 13), Design Standards and Requirements"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The latest version of the Alabama Low Impact Development Handbook is incorporated into this technical memorandum by reference.",
+      "page_or_section": "PDF p. 4 (memo page 4 of 13), Low Impact Development (LID)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "post-development runoff mimics pre-development hydrology for the 2-year, 5-year, 10-year, 25-year, 50-year and 100-year storm events listed in Table 1.",
+      "page_or_section": "PDF p. 5 (memo page 5 of 13), Design Standards item 2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Post-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events shall be less than the pre-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events, respectively.",
+      "page_or_section": "PDF p. 5 (memo page 5 of 13), Design Standards item 3"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Detention and retention ponds shall provide an emergency spillway designed to convey the discharge resulting from a 100-year storm event.",
+      "page_or_section": "PDF p. 6 (memo page 6 of 13), Design Standards item 10"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "bioretention is normally designed for the water quality or first flush",
-      "page_or_section": "Bioretention chapter"
+      "excerpt": "The required WQv is based upon the first 1.10 inches of rainfall that falls on the",
+      "page_or_section": "PDF p. 3 (memo page 3 of 13), Water Quality Requirements"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "WQv = 1.10 inches * AIA acres * Conversion Factor",
+      "page_or_section": "PDF p. 4 (memo page 4 of 13), Water Quality Requirements"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Appendix A: Stormwater Hydrology",
-      "page_or_section": "TOC"
+      "excerpt": "The calculation methodology for hydrologic and hydraulic (H&H) analysis shall utilize the National Resource Conservation Resources (NRCS) Urban Hydrology for Small Watersheds Technical Release 55 (TR-55) or equivalent as approved by the",
+      "page_or_section": "PDF p. 4-5 (memo pages 4-5 of 13), Design Standards item 1"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Bioretention is normally designed for the water quality or \"first flush\" event, typically the first 1\"-1.5\" of rainfall",
-      "page_or_section": "Chapter 4.1 Bioretention, page 7"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "A BRC is designed to hold approximately the first inch of runoff (first flush) from the entire drainage area.",
-      "page_or_section": "Chapter 4.1 Bioretention Design Guidance, page 36"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "A properly designed BRC will drawdown in <96 hours.",
-      "page_or_section": "Chapter 4.1 Bioretention, page 8"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "BRCs should completely drain within 48 - 96 hours for the design rainfall volume captured.",
-      "page_or_section": "Chapter 4.1 Bioretention, page 38"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "the seasonally high water table is at least 2' from the bottom of the cell",
-      "page_or_section": "Chapter 4.1 Bioretention, page 32"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "the seasonally high water table should be a minimum of 2' below the permeable pavement base",
-      "page_or_section": "Chapter 4.3 Permeable Pavement, page 80"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Media depths above the underdrain layer must be at least 3' to use IWS",
-      "page_or_section": "Chapter 4.1 Bioretention, page 35"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Bioretention Media 36 or pollutant dependent",
-      "page_or_section": "Table 4.1.5, page 40"
-    },
-    {
-      "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Ponding depths should be no more than 12\" for safety reasons.",
-      "page_or_section": "Chapter 4.1 Bioretention Design Guidance, page 36"
-    },
-    {
-      "field": "design_parameters.permeable_pavement_storage_depth_inches",
-      "excerpt": "The subbase layer ... typically ranges from 2 – 4' deep, but can be a minimum of 9\".",
-      "page_or_section": "Chapter 4.3 Permeable Pavement (PC Components), page 82"
-    },
-    {
-      "field": "design_parameters.wetland_detention_hours",
-      "excerpt": "still retains stormwater within the wetland for a minimum of 48 hours",
-      "page_or_section": "Chapter 4.2 Constructed Stormwater Wetlands, page 57"
-    },
-    {
-      "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "The longitudinal slope should not exceed 5% where possible.",
-      "page_or_section": "Chapter 4.4 Swales, page 94"
-    },
-    {
-      "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "18 - 36\" Max allowable height (h)",
-      "page_or_section": "Chapter 4.2 CSW Cross Section, page 57"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Hydrologic methods considered in Chapter 5 include the Rational Method, Soil Conservation Services (SCS) curve number approaches, unit hydrograph theory, flood frequency regression equations, and historical high water marks.",
+      "page_or_section": "PDF p. 20 (1981 manual PDF p. 7, printed E-4), Executive Summary, Chapter 5 synopsis (OCR, checked against page image)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "For example, swales and bioretention drain small acreages, while constructed stormwater wetlands drain large acreages.",
-      "page_or_section": "PDF p. 7 · found by QA search"
+      "excerpt": "the primary Best Management Practices (BMPs) that have been used for post-construction stormwater management include but are not limited to detention ponds, retention ponds, underground detention, bioretention areas, hydrodynamic separators, and permeable pavers.",
+      "page_or_section": "PDF p. 2 (memo page 2 of 13)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Form 2D.1",
+      "page_or_section": "PDF p. 13 (memo page 13 of 13), design forms list (Bioretention Area Design Form)"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "The required WQv is based upon the first 1.10 inches of rainfall that falls on the",
+      "page_or_section": "PDF p. 3 (memo page 3 of 13), Water Quality Requirements"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "WQv = 1.10 inches * AIA acres * Conversion Factor",
+      "page_or_section": "PDF p. 4 (memo page 4 of 13), Water Quality Requirements"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The required WQv is based upon the first 1.10 inches of rainfall that falls on the",
+      "page_or_section": "PDF p. 3 (memo page 3 of 13), Water Quality Requirements"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "No durable Birmingham city design-manual PDF; coverage via ADEM LID Handbook. Pipeline excerpt repair removed 1 unlocated citation(s). Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 3 removed because no supporting text was found (jurisdiction_name, jurisdiction_level, approved_bmp_categories).",
+    "review_notes": "Record built from two PDFs concatenated in pages.json: corpus pp. 1-13 = '20260101 FINAL Montgomery Post Const Tech Memo.pdf' (text layer; Post Construction Stormwater Management Technical Memorandum, revised 1 January 2026, program effective 1 October 2015), the document the memo says all qualifying projects shall be designed to; corpus pp. 14-503 = '1981 MGM Stormwater Management Manual.pdf' (CH2M HILL, May 1981; PDF page = corpus page - 13). Text of the 1981 manual from OCR (Tesseract 5.4) of a scanned PDF; every value checked against the page image. The memo does not cite the 1981 manual; it is used here only for the supplemental peak-flow method list (no numeric values taken from it). The memo incorporates the Alabama LID Handbook by reference as an optional LID path, so relationship set to independent (the previous record showed the ADEM LID Handbook as a stand-in). Other memo requirements not in the schema: 1 ft freeboard above max stage and spillway crest; detention pond bottom grade min 2.00%; 100-yr emergency spillway; 2-50 yr through the principal outlet; adjacent-property discharge rule (50/100-yr post < 25-yr pre). Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "document_metadata.adoption_or_effective_date",
-      "document_metadata.last_revised_date",
-      "design_criteria.design_storm_return_periods_years",
       "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.state_code"
+      "design_parameters.max_drawdown_hours",
+      "design_parameters.shwt_separation_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.ed_drain_time_hours",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
     ]
   },
   "source": {
-    "document_url": "https://adem.alabama.gov/programs/water/waterforms/LIDHandbook.pdf",
-    "landing_page_url": "https://adem.alabama.gov/programs/water/nps/lid.cnt",
-    "retrieved_at": "2026-08-10T09:29:55.327Z",
+    "document_url": "https://www.montgomeryal.gov/government/city-government/city-departments/engineering-environmental-services/stormwater-management/post-construction-stormwater-management",
+    "landing_page_url": "https://www.montgomeryal.gov/government/city-government/city-departments/engineering-environmental-services/stormwater-management/post-construction-stormwater-management",
+    "retrieved_at": "2026-12-15T22:45:46.000Z",
     "original_filename": "montgomery-al.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1,
-    "max_drawdown_hours": 96,
-    "shwt_separation_inches": 24,
-    "bioretention_media_depth_min_inches": 36,
-    "bioretention_ponding_depth_inches": 12,
-    "permeable_pavement_storage_depth_inches": 9,
+    "wqv_depth_inches": 1.1,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
-    "wetland_detention_hours": 48,
+    "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": 5,
+    "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events shall be less than the pre-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events, respectively.",
+        "page": 5
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events shall be less than the pre-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events, respectively.",
+        "page": 5
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events shall be less than the pre-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events, respectively.",
+        "page": 5
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events shall be less than the pre-development peak discharges for the 2-year, 5-year, 10-year, and 25-year storm events, respectively.",
+        "page": 5
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "peak_control",
+          "other"
+        ],
+        "quote": "The principal outlet control structure for a post-construction stormwater management BMP shall be sized to convey the 2-year, 5-year, 10-year, 25-year, and 50-year discharges without allowing any discharge from the emergency spillway.",
+        "page": 6
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood",
+          "peak_control"
+        ],
+        "quote": "shall be provided to convey the discharge resulting from a 100-year, 24-hour storm event in a manner that will not adversely impact and/or cause flooding of structures within the development",
+        "page": 6
+      }
+    ],
     "practice_mentions": [
       "bioretention",
-      "constructed_wetland",
-      "green_roof",
+      "wet_pond",
       "permeable_pavement",
-      "swale"
+      "manufactured_treatment"
     ],
-    "enriched_at": "2026-08-13T09:15:59.342Z",
-    "enrich_model": "composer-2.5:run-7ec5d4ee-f70e-4173-9574-afeb5f231e40",
-    "enrich_notes": "Montgomery coverage follows ADEM LID Handbook. WQ treatment references first-flush rainfall (~1–1.5 in) and BRC sizing for ~first inch of runoff. BRC drawdown criteria span 48 h (surface) to 96 h (full cell). CSW temporary-pool drawdown target is 2–5 days (not mapped to ed_drain_time_hours). PP subbase/reservoir minimum depth 9 in; PA subbase often 18–36 in.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gap-fill-dec-2026",
+    "enrich_notes": "WQv = 1.10 in rainfall on Additional Impervious Area (memo p. 3-4). Design storms 2/5/10/25/50/100-yr 24-hr from NOAA Atlas 14 (Table 1, p. 5). No BMP-specific geometric criteria in the memo (they sit in the City's Excel design forms, not in this PDF).",
     "enrich_schema_version": 2,
     "fields_not_found": [
+      "max_drawdown_hours",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
       "ed_drain_time_hours",
       "length_to_width_ratio",
+      "wetland_detention_hours",
       "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "wqv_basis": "runoff",
-    "value_qualifiers": {
-      "bioretention_media_depth_min_inches": "min",
-      "bioretention_ponding_depth_inches": "max",
-      "max_drawdown_hours": "max",
-      "permeable_pavement_storage_depth_inches": "min",
-      "shwt_separation_inches": "min",
-      "swale_longitudinal_slope_percent": "max",
-      "wetland_detention_hours": "min",
-      "wqv_depth_inches": "design"
-    }
+    ]
   }
 }
