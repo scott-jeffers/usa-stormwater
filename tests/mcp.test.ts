@@ -8,10 +8,11 @@ import { AtlasData, handleMcpHttp, parseModelManual, PROTOCOL_VERSIONS, TOOLS } 
 // manual are read from their committed sources so the tests track real data.
 const FILES: Record<string, string> = {
   "/data/manuals.json": JSON.stringify({
-    count: 2,
+    count: 3,
     manuals: [
       { slug: "austin-tx-ecm", jurisdiction_name: "Austin", jurisdiction_level: "municipality", state_code: "TX", document_title: "Environmental Criteria Manual", coverage_basis: "own", design_from: "austin-tx-ecm" },
       { slug: "va-state", jurisdiction_name: "Virginia", jurisdiction_level: "state", state_code: "VA", document_title: "Virginia Stormwater Handbook", coverage_basis: "issuer", design_from: "va-state" },
+      { slug: "stand-x", jurisdiction_name: "Stand X", jurisdiction_level: "municipality", state_code: "TX", document_title: "Environmental Criteria Manual", coverage_basis: "stand_in", design_from: "austin-tx-ecm" },
     ],
   }),
   "/data/manuals/austin-tx-ecm.json": JSON.stringify({ document_metadata: { jurisdiction_name: "Austin" } }),
@@ -19,6 +20,12 @@ const FILES: Record<string, string> = {
     'slug,state,level,coverage_basis,field,label,value,unit,qualifier,basis,hand_review,quote,page_or_section,check,check_page,atlas_url\n' +
     'austin-tx-ecm,TX,municipality,own,design_parameters.max_drawdown_hours,Max drawdown,48,hours,,,,"Ponds shall drain within 48 hours, ""at most""",1.6.2,exact,12,https://www.stormwateratlas.com/austin-tx-ecm/\n' +
     'stand-x,TX,municipality,stand_in,design_parameters.max_drawdown_hours,Max drawdown,72,hours,,,,"Drain within 72 hours",2,exact,3,https://www.stormwateratlas.com/stand-x/\n',
+  "/data/det-checks.csv":
+    "n,criterion,state,slug,level,value,category,verdict,page,quote\n" +
+    '1,det_freeboard_ft,TX,austin-tx-ecm,municipality,1,,ok,40,"Provide one foot of freeboard above the 100-year water surface"\n' +
+    '2,det_freeboard_ft,VA,va-state,state,2,,excluded,9,"Two feet of freeboard for dams"\n' +
+    '3,det_freeboard_ft,TX,stand-x,municipality,1.5,,ok,5,"Freeboard of 1.5 feet"\n',
+  "/data/criteria.json": JSON.stringify({ criteria: [{ key: "det_freeboard_ft", label: "Detention embankment freeboard", short: "Freeboard", unit: "ft", group: "Detention outlets and spillways", clause: "7.8.1" }] }),
   "/data/compare.json": JSON.stringify({ rows: [{ slug: "austin-tx-ecm", storms: [2, 100] }] }),
   "/data/details-catalog.csv":
     "id,publisher,owner,state,number,title,detail_type,model_manual_clause,license_level,formats,owner_page,owner_files,retrieved\n" +
@@ -124,6 +131,22 @@ test("search_requirements leaves out stand-ins unless asked", async () => {
   assert.ok((await call(data, "search_requirements", { state: "Texas" })).isError);
 });
 
+test("search_requirements includes the reviewed criterion tables", async () => {
+  const { data } = atlas();
+  const r = await call(data, "search_requirements", { query: "freeboard" });
+  assert.equal(r.out.total_matches, 1); // excluded and stand-in rows are left out
+  const v = r.out.results[0];
+  assert.equal(v.source, "reviewed:det-checks");
+  assert.equal(v.requirement, "Detention embankment freeboard");
+  assert.equal(v.unit, "ft");
+  assert.equal(v.model_manual_clause, "7.8.1");
+  assert.equal(v.page_or_section, "PDF p. 40");
+  assert.equal(v.coverage_basis, "own");
+  assert.equal(v.text, undefined);
+  assert.equal((await call(data, "search_requirements", { query: "freeboard", include_stand_ins: true })).out.total_matches, 2);
+  assert.equal((await call(data, "search_requirements", { query: "freeboard", state: "VA" })).out.total_matches, 0);
+});
+
 test("compare, details and dataset info", async () => {
   const { data } = atlas();
   const c = await call(data, "compare_jurisdictions", { slugs: ["austin-tx-ecm", "nowhere-x"] });
@@ -167,6 +190,34 @@ test("model manual: contents, clause and search", async () => {
   assert.match(c.out.results[0].text, /^\*\*3\.1 /);
   const q = await call(data, "search_model_manual", { query: "drawdown" });
   assert.ok(q.out.total_matches > 0);
+  assert.equal(q.out.note, undefined);
+  // No provision has every word: fall back to provisions with the most of them.
+  const partial = await call(data, "search_model_manual", { query: "drawdown zzzunmatched" });
+  assert.equal(partial.out.total_matches, q.out.total_matches);
+  assert.match(partial.out.note, /ranked/);
+});
+
+test("tool calls are reported with names only", async () => {
+  const { data } = atlas();
+  const log: { tool: string; args: string[]; ok: boolean }[] = [];
+  const send = (params: unknown) =>
+    handleMcpHttp(
+      new Request("https://www.stormwateratlas.com/mcp", {
+        method: "POST",
+        headers: { "content-type": "application/json", accept: "application/json, text/event-stream" },
+        body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params }),
+      }),
+      data,
+      (e) => log.push(e)
+    );
+  await send({ name: "search_jurisdictions", arguments: { query: "austin", state: "TX" } });
+  await send({ name: "search_requirements", arguments: { state: "Texas" } });
+  await send({ name: "no_such_tool" });
+  assert.deepEqual(log, [
+    { tool: "search_jurisdictions", args: ["query", "state"], ok: true },
+    { tool: "search_requirements", args: ["state"], ok: false },
+    { tool: "unknown", args: [], ok: false },
+  ]);
 });
 
 test("data files are read once and cached", async () => {
