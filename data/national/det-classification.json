@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T22:13:08.231Z",
+ "generated_at": "2026-12-15T12:26:47.722Z",
  "part": "Detention, outlets and spillways (state and local manuals)",
  "method": "One value per state (median of hand-checked state-level records). Agreement = share of states within ±10% of the most common value. Climate = eta² across NOAA U.S. climate regions with a 10,000-shuffle permutation p-value. Classes: insufficient (<8 states), consensus (agreement ≥ 50%), climate-linked (p < 0.10, suggestive), divergent (otherwise).",
  "criteria": [
@@ -9,14 +9,14 @@
    "unit": "years",
    "reads_as": "return period of the storm the emergency (auxiliary) spillway must pass safely",
    "states": 30,
-   "records": 62,
-   "excluded": 0,
+   "records": 59,
+   "excluded": 3,
    "min": 25,
    "median": 100,
    "max": 100,
-   "distinct_values": 3,
+   "distinct_values": 2,
    "most_common": 100,
-   "agreement": 0.93,
+   "agreement": 0.97,
    "climate_eta2": 0.11,
    "climate_p": 1,
    "class": "consensus",
@@ -85,7 +85,7 @@
      "state": "KS",
      "region": "South",
      "value": 100,
-     "records": 2
+     "records": 1
     },
     {
      "state": "KY",
@@ -126,8 +126,8 @@
     {
      "state": "MO",
      "region": "Ohio Valley",
-     "value": 62.5,
-     "records": 2
+     "value": 100,
+     "records": 1
     },
     {
      "state": "MT",
@@ -139,7 +139,7 @@
      "state": "NC",
      "region": "Southeast",
      "value": 100,
-     "records": 2
+     "records": 1
     },
     {
      "state": "NV",
@@ -221,7 +221,7 @@
      "region": "Ohio Valley",
      "states": 4,
      "median": 100,
-     "min": 62.5,
+     "min": 100,
      "max": 100
     },
     {
@@ -281,8 +281,8 @@
    "unit": "ft",
    "reads_as": "minimum height of embankment or berm above the highest design water surface",
    "states": 33,
-   "records": 72,
-   "excluded": 0,
+   "records": 71,
+   "excluded": 1,
    "min": 0.75,
    "median": 1,
    "max": 1,
@@ -489,7 +489,7 @@
      "state": "WA",
      "region": "Northwest",
      "value": 1,
-     "records": 3
+     "records": 2
     }
    ],
    "by_region": [
@@ -570,17 +570,17 @@
    "label": "Minimum orifice diameter",
    "unit": "in",
    "reads_as": "smallest orifice allowed in a detention or pond outlet",
-   "states": 24,
-   "records": 44,
-   "excluded": 0,
+   "states": 23,
+   "records": 43,
+   "excluded": 1,
    "min": 0.5,
    "median": 3,
    "max": 6,
    "distinct_values": 8,
    "most_common": 3,
-   "agreement": 0.38,
-   "climate_eta2": 0.66,
-   "climate_p": 0.0318,
+   "agreement": 0.39,
+   "climate_eta2": 0.69,
+   "climate_p": 0.0336,
    "class": "climate-linked",
    "by_state": [
     {
@@ -658,7 +658,7 @@
     {
      "state": "ND",
      "region": "Northern Rockies & Plains",
-     "value": 3.5,
+     "value": 4,
      "records": 2
     },
     {
@@ -710,12 +710,6 @@
      "records": 1
     },
     {
-     "state": "VA",
-     "region": "Southeast",
-     "value": 0.5,
-     "records": 1
-    },
-    {
      "state": "VT",
      "region": "Northeast",
      "value": 1,
@@ -752,17 +746,17 @@
     },
     {
      "region": "Southeast",
-     "states": 2,
-     "median": 1.75,
-     "min": 0.5,
+     "states": 1,
+     "median": 3,
+     "min": 3,
      "max": 3
     },
     {
      "region": "Northern Rockies & Plains",
      "states": 2,
-     "median": 3.25,
+     "median": 3.5,
      "min": 3,
-     "max": 3.5
+     "max": 4
     },
     {
      "region": "South",
@@ -807,16 +801,16 @@
    "unit": "coefficient",
    "reads_as": "discharge coefficient the manual gives for outlet orifices",
    "states": 22,
-   "records": 40,
-   "excluded": 0,
+   "records": 35,
+   "excluded": 5,
    "min": 0.6,
-   "median": 0.6074999999999999,
+   "median": 0.61,
    "max": 0.66,
-   "distinct_values": 7,
+   "distinct_values": 6,
    "most_common": 0.6,
    "agreement": 1,
-   "climate_eta2": 0.54,
-   "climate_p": 0.0962,
+   "climate_eta2": 0.53,
+   "climate_p": 0.0984,
    "class": "consensus",
    "by_state": [
     {
@@ -829,7 +823,7 @@
      "state": "CA",
      "region": "West",
      "value": 0.6,
-     "records": 4
+     "records": 3
     },
     {
      "state": "CT",
@@ -859,7 +853,7 @@
      "state": "IL",
      "region": "Ohio Valley",
      "value": 0.61,
-     "records": 3
+     "records": 1
     },
     {
      "state": "KY",
@@ -906,14 +900,14 @@
     {
      "state": "NY",
      "region": "Northeast",
-     "value": 0.605,
-     "records": 2
+     "value": 0.61,
+     "records": 1
     },
     {
      "state": "OH",
      "region": "Ohio Valley",
      "value": 0.66,
-     "records": 3
+     "records": 2
     },
     {
      "state": "OR",
@@ -1026,7 +1020,7 @@
    "most_common": 10,
    "agreement": 0.75,
    "climate_eta2": 0.6,
-   "climate_p": 0.0786,
+   "climate_p": 0.0792,
    "class": "consensus",
    "by_state": [
     {
@@ -1186,7 +1180,7 @@
    "most_common": 0.5,
    "agreement": 0.64,
    "climate_eta2": 0.93,
-   "climate_p": 0.083,
+   "climate_p": 0.0836,
    "class": "consensus",
    "by_state": [
     {
@@ -1313,16 +1307,16 @@
    "label": "Maximum detention depth",
    "unit": "ft",
    "reads_as": "deepest design water allowed in a surface detention or retention basin",
-   "states": 3,
-   "records": 9,
-   "excluded": 0,
+   "states": 2,
+   "records": 8,
+   "excluded": 1,
    "min": 3,
-   "median": 4,
+   "median": 6.5,
    "max": 10,
-   "distinct_values": 3,
+   "distinct_values": 2,
    "most_common": 3,
-   "agreement": 0.33,
-   "climate_eta2": 1,
+   "agreement": 0.5,
+   "climate_eta2": 0,
    "climate_p": 1,
    "class": "insufficient",
    "by_state": [
@@ -1337,12 +1331,6 @@
      "region": "Northern Rockies & Plains",
      "value": 10,
      "records": 1
-    },
-    {
-     "state": "TX",
-     "region": "South",
-     "value": 4,
-     "records": 1
     }
    ],
    "by_region": [
@@ -1352,13 +1340,6 @@
      "median": 10,
      "min": 10,
      "max": 10
-    },
-    {
-     "region": "South",
-     "states": 1,
-     "median": 4,
-     "min": 4,
-     "max": 4
     },
     {
      "region": "Southwest",

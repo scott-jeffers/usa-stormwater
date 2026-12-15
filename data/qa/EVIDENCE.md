@@ -1,6 +1,6 @@
 # Evidence QA report
 
-Generated: 2026-12-15T11:42:35.130Z by `npm run qa:evidence`
+Generated: 2026-12-15T12:36:37.689Z by `npm run qa:evidence`
 
 Strict check: each excerpt must appear in the source manual (exact, or a close
 in-order match with **every number identical**), and each extracted number must
