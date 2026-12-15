@@ -1,0 +1,260 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "City of Little Rock",
+    "jurisdiction_level": "municipality",
+    "state_code": "AR",
+    "document_title": "Little Rock Stormwater Management and Drainage Manual",
+    "version_or_edition": "March 2025",
+    "adoption_or_effective_date": "2025-03",
+    "last_revised_date": "2025-03",
+    "relationship_to_state_manual": "independent"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      2,
+      25,
+      100
+    ],
+    "water_quality_volume_method": "No city water quality volume beyond the ADEE MS4 and General Stormwater Permit requirements (Chapter 8); a goal of 80% TSS removal where practicable. Appendix C SCM sizing equations use WQv = (1.05 in)(Rv)(A)/12 with Rv = 0.05 + 0.009(I).",
+    "peak_flow_calculation_method": [
+      "Rational Method (less than 40 acres)",
+      "Unit Hydrograph (SCS / TR-55) Method (up to 200 acres)",
+      "Runoff Routing (HEC-HMS) Method (greater than 200 acres)",
+      "Modified Rational Method (detention, sites up to 40 acres)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS",
+      "HEC-RAS",
+      "EPA-SWMM",
+      "XPSWMM",
+      "InfoWorks ICM",
+      "Bentley StormCAD",
+      "HydroCAD",
+      "Bentley PondPack",
+      "Autodesk Storm and Sanitary Analysis"
+    ],
+    "approved_bmp_categories": [
+      "Floatables BMPs",
+      "Stormwater Ponds",
+      "Stormwater Wetlands",
+      "Bioretention",
+      "Urban Bioretention",
+      "Sand Filters",
+      "Organic Filter",
+      "Underground Sand Filter",
+      "Submerged Gravel Wetlands",
+      "Gravity (oil-grit) Separator",
+      "Proprietary Structural Controls",
+      "Permeable Pavement",
+      "Infiltration Devices",
+      "Water Quality Swale",
+      "Downspout Disconnection",
+      "Grass Channel",
+      "Vegetated Filter Strips",
+      "Green Roof"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "STORMWATER MANAGEMENT AND DRAINAGE MANUAL March 2025",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Recognizing that properly designed stormwater management systems are essential to the general public's health and welfare within a metropolitan area as the City of Little Rock, the City hereby adopts the following criteria for standard procedures in stormwater management.",
+      "page_or_section": "PDF p. 7 (printed 6), Section 1.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Downstream overbank flood protection shall be provided by controlling the post-development peak discharge rate to not exceed the pre-development rate for the 2-, 25-, and 100-year, 24-hour return frequency storm event.",
+      "page_or_section": "PDF p. 15 (printed 14), Section 2.1.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The design storm for the storm drainage system is the 25-year event.",
+      "page_or_section": "PDF p. 30 (printed 29), Section 4.2.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The City of Little Rock does not require any additional water quality requirements other than the water quality requirements of the current ADEE NPDES Municipal Separate Storm Sewer System (MS4) permit and ADEE NPDES General Stormwater Permit.",
+      "page_or_section": "PDF p. 74 (printed 73), Section 8.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "A goal of at least eighty percent 80% removal of total suspended solids from these flows which exceed predevelopment levels should be used in designing and installing stormwater management controls (where practicable).",
+      "page_or_section": "PDF p. 15 (printed 14), Section 2.1.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "WQv = Water Quality Volume (cu. ft.) = [(1.05 in.) (Rv)(A)*43560/12]",
+      "page_or_section": "PDF p. 296 (printed C-44), Appendix C WQ-04 Eq. C-2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Rational Method (3.3) Less than 40 acres. Unit Hydrograph (SCS) Method (3.4) Up to 200 acres. Runoff Routing (HEC-HMS) Method (3.5) Greater than 200 acres.",
+      "page_or_section": "PDF p. 17 (printed 16), Table 3.1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Software such as HEC-HMS, HEC-RAS, EPA-SWMM, XPSWMM, Infoworks ICM, Bentley StormCAD, HydroCAD, Bentley Pond-Pack, Autodesk Storm and Sanitary Analysis or comparable may be used for runoff analyses.",
+      "page_or_section": "PDF p. 27 (printed 26), Section 3.8"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "WQ-01 Floatables BMPs",
+      "page_or_section": "PDF p. 6 (printed 5), List of Appendices"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "WQ-04 Bioretention",
+      "page_or_section": "PDF p. 6 (printed 5), List of Appendices"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "WQ-12 Permeable Pavement",
+      "page_or_section": "PDF p. 6 (printed 5), List of Appendices"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "WQ-18 Green Roof",
+      "page_or_section": "PDF p. 6 (printed 5), List of Appendices"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "A minimum vertical distance of 2 ft must be provided between the bottom of the infiltration practice and the seasonal high-water table or bedrock layer.",
+      "page_or_section": "PDF p. 379 (printed C-127), Appendix C WQ-13 Infiltration Devices"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Filter Media Depth minimum: recommended maximum: 24 inches 6 ft.",
+      "page_or_section": "PDF p. 293 (printed C-41), Appendix C WQ-04 Table C-6 Bioretention design criteria"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Maximum Ponding Depth: Maximum Ponding Elevation: 6 to 12 inches3",
+      "page_or_section": "PDF p. 293 (printed C-41), Appendix C WQ-04 Table C-6"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Native soils in proposed infiltration areas must have a minimum infiltration rate of 0.5 inch per hour",
+      "page_or_section": "PDF p. 379 (printed C-127), Appendix C WQ-13 Infiltration Devices"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "Flow will first pass through this orifice, which is sized to release the water quality ED volume in 24 hours.",
+      "page_or_section": "PDF p. 270 (printed C-18), Appendix C WQ-02 Stormwater Ponds"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "The minimum length-to-width ratio for the permanent pool shape is 1.5:1 and should ideally be greater than 3:1 to avoid short-circuiting.",
+      "page_or_section": "PDF p. 268 (printed C-16), Appendix C WQ-02 Stormwater Ponds"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Swales should have a bottom width of from 2 to 8 ft to ensure that an adequate surface area",
+      "page_or_section": "PDF p. 397 (printed C-145), Appendix C WQ-14 Water Quality Swale"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "The longitudinal slope of the channel shall be no greater than 4 %.",
+      "page_or_section": "PDF p. 412 (printed C-160), Appendix C WQ-16 Table C-49 Grass Channel Design Guidance"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "high",
+    "needs_human_review": true,
+    "review_notes": "March 2025 Little Rock Stormwater Management and Drainage Manual (478 PDF pages, single file 2025-stormwater-management-and-drainage-manual.pdf from the Public Works applications/details/manuals page). PDF page = printed page + 1 in the chapters; Appendix C (Stormwater BMPs & SCMs) PDF pp. 252-449 where printed C-n = PDF p. 252+n. Supersedes the September 2016 update (scanned) and the November 2024 Board exhibit draft. Added in the December 2026 gap fill.",
+    "fields_not_found": []
+  },
+  "source": {
+    "document_url": "https://littlerock.gov/wp-content/uploads/2025-stormwater-management-and-drainage-manual.pdf",
+    "landing_page_url": "https://littlerock.gov/government/city-departments/public-works/applications-details-and-manuals/",
+    "retrieved_at": "2026-12-15T21:04:19.000Z",
+    "original_filename": "little-rock-ar.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": 24,
+    "bioretention_ponding_depth_inches": 12,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": 24,
+    "length_to_width_ratio": 1.5,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 4,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "design_infiltration_rate_in_per_hr": "min",
+      "ed_drain_time_hours": "design",
+      "length_to_width_ratio": "min",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max"
+    },
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Downstream overbank flood protection shall be provided by controlling the post-development peak discharge rate to not exceed the pre-development rate for the 2-, 25-, and 100-year, 24-hour return frequency storm event.",
+        "page": 15
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "The design storm for the storm drainage system is the 25-year event.",
+        "page": 30
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "As a final check, the 100-year, 24-hour storm event shall be routed through the drainage system and stormwater management facilities to determine the effects on the facilities, adjacent property, and downstream, and to confirm adequacy of finished floor elevations for structures.",
+        "page": 16
+      }
+    ],
+    "practice_mentions": [
+      "wet_pond",
+      "extended_detention",
+      "constructed_wetland",
+      "bioretention",
+      "sand_filter",
+      "manufactured_treatment",
+      "permeable_pavement",
+      "infiltration_trench",
+      "swale",
+      "green_roof"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "wqv_depth_inches left null: the March 2025 manual dropped the November 2024 draft's 1.05-inch WQv criterion (Table 2.1 now says treatment as required by ADEE); Appendix C sizing equations still use 1.05 in. Urban bioretention: media min 30 in, max ponding 6 in, drain within 24 hr. Pond max pool depth generally not over 8 ft; bottom 3-4 ft min (should). Wetland L:W min 2:1; WQ ED volume released over 24 hr. Grass channel bottom width 4-8 ft (Table C-49) vs 2-6 ft in text. Green roof media only typical (4-6 in extensive), not recorded.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "permeable_pavement_storage_depth_inches",
+      "permanent_pool_depth_inches",
+      "wetland_detention_hours",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ]
+  }
+}

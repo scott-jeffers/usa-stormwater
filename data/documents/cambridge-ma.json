@@ -3,213 +3,231 @@
     "jurisdiction_name": "City of Cambridge",
     "jurisdiction_level": "municipality",
     "state_code": "MA",
-    "document_title": "Massachusetts Stormwater Management Handbook (city follows MassDEP Standards)",
-    "version_or_edition": "Third Edition / 2023 draft handbook mirror",
-    "adoption_or_effective_date": null,
-    "last_revised_date": "2023-12",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Cambridge DPW Land Disturbance Regulations and Wastewater and Stormwater Management Guidance (September 2026 Supplemental Directive; Appendix A Best Management Practices)",
+    "version_or_edition": "Land Disturbance Regulations rev. September 23, 2026; September 2026 Supplemental Directive to the May 2008 Draft Guidance; Appendix A DRAFT BMP fact sheets (2008)",
+    "adoption_or_effective_date": "2026-09-23",
+    "last_revised_date": "2026-09-23",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       2,
       10,
-      100
+      25
     ],
-    "water_quality_volume_method": "Required runoff depth multiplied by total post-construction impervious site area (MassDEP Stormwater Management Standards / Handbook).",
+    "water_quality_volume_method": "Load-based standard: no net increase in average annual total phosphorus (TP) or TSS from the site, remove 65% of average annual TP and 90% (new development) / 80% (redevelopment) of TSS from post-construction impervious area, calculated with EPA MS4 Permit Appendix F performance curves; alternatively retain 1.0 in of runoff over post-construction impervious area (0.8 in for redevelopment), or combine SCMs, retention and offsite mitigation in the same HUC12. Recharge standard: retain the runoff depth needed for the TP standard over the post-construction impervious area. Stormwater Control Permit projects must fully comply; DPW Site Plan Review projects comply to the maximum extent practicable.",
     "peak_flow_calculation_method": [
-      "NRCS WinTR20",
-      "WinTR55 Small Watershed Hydrology Method"
+      "24-hour design storm runoff hydrographs using projected Cambridge 2070 rainfall depths (NOAA Type D distribution)"
     ],
     "required_hydrologic_hydraulic_software": [
-      "WinTR-20",
-      "WinTR-55"
+      "EPA Region 1 BMP Accounting and Tracking Tool (BATT, 2016)"
     ],
     "approved_bmp_categories": [
-      "Non-Structural",
-      "Structural Pretreatment",
-      "Structural Treatment",
-      "Structural Conveyance",
-      "Structural Infiltration",
-      "Structural Other"
+      "Reduction in impervious cover",
+      "Change in land use",
+      "Retention/infiltration (subsurface galleys or chambers, dry wells, unlined swales)",
+      "Porous pavement with underdrain",
+      "Rainwater harvesting",
+      "Bioretention (including rain gardens)",
+      "Detention",
+      "Infiltration basins",
+      "Infiltration trenches",
+      "Water quality swales"
     ]
   },
   "evidence": [
     {
+      "field": "document_metadata.document_title",
+      "excerpt": "September 2026 Supplemental Directive to: City of Cambridge, Massachusetts Department of Public Works 147 Hampshire Street Cambridge, MA 02139 Wastewater and Stormwater Management Guidance May 2008 (Draft Version)",
+      "page_or_section": "PDF p. 16, Supplemental Directive cover"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "September 23, 2026 (rev) City of Cambridge Land Disturbance Regulations",
+      "page_or_section": "PDF p. 1, Land Disturbance Regulations header"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "September 23, 2026 (rev) City of Cambridge Land Disturbance Regulations",
+      "page_or_section": "PDF p. 1, Land Disturbance Regulations header"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "This information will be integrated fully into the final Wastewater and Stormwater Guidance Manual when published and supersedes the previously issued June 2021 Supplemental Directive.",
+      "page_or_section": "PDF p. 18 (Directive p. 1), Introduction"
+    },
+    {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Performance Removal Curves and the MassDEP pollutant removal credits – i.e., the EPA-PRCs and MassDEP pollutant removal credits assume that the SCM has been designed with proper pretreatment in accordance with the Appendix A Structural SCM Specifications and the Massachusett",
-      "page_or_section": "p. 30"
-    },
-    {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "calculated as the required runoff depth multiplied by the total post-construction impervious site area",
-      "page_or_section": "MassDEP Handbook"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Required WQv is at least 1.0 inch times the total impervious area of the post-development site.",
-      "page_or_section": "PDF p. 47 (Table 2-4d); same requirement also on PDF pp. 37, 42, 43, 45"
-    },
-    {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Media Filters must be sized to treat the water quality volume (1.0 inch)",
-      "page_or_section": "Appendix A Media Filters, page A-102 area (~341)"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "At the maximum storage volume, conduct drawdown analysis to ensure the design volume from impervious area will infiltrate over 3-days based on Step 3 “Drawdown within 72 Hours”.",
-      "page_or_section": "PDF p. 187"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Computations must reflect drawdown within the 72-hour period for whatever volume is directed to the recharge practice.",
-      "page_or_section": "Chapter 6 Step 3, page 6-36"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "It must be designed to fully dewater within 72-hours of a storm.",
-      "page_or_section": "Appendix A Sediment Forebay, page A-58 (~297)"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Distance from bottom of SCM to SHGW9 2-ft",
-      "page_or_section": "PDF p. 69"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Grass channels and dry water quality swales must be at least 2 feet above seasonal high groundwater.",
-      "page_or_section": "Table 2-4d Cold-Water Fisheries, page 2-33 (~47)"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "The depth of the soil media must be between 2 to 4 feet.",
-      "page_or_section": "PDF p. 311"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "The minimum acceptable final soil infiltration rate is 0.01 inches per hour.",
-      "page_or_section": "Appendix A Infiltration Basin, page A-142 (~381)"
+      "excerpt": "Note the Cambridge stormwater management standards are separate from the MassDEP Stormwater Management Standards.",
+      "page_or_section": "PDF p. 21 (Directive p. 4), Section 2"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The post- development peak discharge rate must be designed to be equal to or less than the pre-development rate from the 2-year, 10-year, and 100-year 24-hour storms",
-      "page_or_section": "PDF p. 19 (printed 2-5)"
+      "excerpt": "Store the difference in volume between the 2-year pre-construction and 25-year post- construction conditions on site.",
+      "page_or_section": "PDF p. 36 (Directive p. 19), Section 2.3 Peak Rate Standard"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For peak rate control, if site constraints exist, provide analysis of 2070 10-year storm or maximum extent possible.",
+      "page_or_section": "PDF p. 39 (Directive p. 22), Section 3B"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Remove 65% of the average annual Total Phosphorus load generated from post- construction impervious area on the site, and 3. Remove 90% of the average annual TSS load for new development and 80% of the average annual TSS load for redevelopment generated from post-construction impervious area on the site.",
+      "page_or_section": "PDF p. 23 (Directive p. 6), Section 2.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Retaining the volume of runoff equivalent to, or greater than, one (1.0) inch multiplied by the total post-construction impervious surface area on the new development site (0.8 inch for redevelopment site); or",
+      "page_or_section": "PDF p. 23 (Directive p. 6), Section 2.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The peak discharge rate computations must be conducted using the NRCS Technical Release WinTR20 Project Formulation Method (Version 3.20 or later versions are permissible) or WinTR55 Small Watershed Hydrology Method (Version 1.00.10 or later versions are permissible).",
-      "page_or_section": "PDF p. 19 · found by QA search"
+      "excerpt": "The Peak Rate Standard requires that sites store the difference between the 2-year 24-hour pre-construction runoff hydrograph from the site and the post construction 25-year 24-hour runoff hydrograph from the site utilizing the City’s projected rainfall data for the 2070 storm event as shown in Table 1 and storm type NOAA 10 Type D5.",
+      "page_or_section": "PDF p. 36 (Directive p. 19), Section 2.3"
     },
     {
       "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "Using the WinTR20/WinTR55 computer model confirm adequate Storage Volume. e.",
-      "page_or_section": "PDF p. 183 · found by QA search"
+      "excerpt": "Installing SCMs that meet the pollutant removal percentages based on calculations consistent with EPA’s MS4 Permit Appendix F and EPA Region 1’s BMP Accounting and Tracking Tool (2016), or",
+      "page_or_section": "PDF p. 23 (Directive p. 6), Section 2.1"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Non-Structural Street Cleaning ... ESSD Credits ... Structural Pretreatment Deep Sump Catch Basin ... Structural Treatment Bioretention Area ... Structural Conveyance Drainage Channel ... Structural Infiltration Dry well ... Structural Other Dry Detention Basin ... Green Roof ... Rain Barrels & Cisterns",
-      "page_or_section": "PDF p. 32-33 (Table 2-2) and PDF p. 64-65 (Table 2-7, printed 2-50)"
+      "excerpt": "SCM types eligible to meet the Water Quality Standard include: • Reduction in impervious cover • Change in land use • Retention/infiltration (subsurface galleys or chambers, dry wells, unlined swales) • Porous pavement with underdrain (minimum 12” filter course depth) • Rainwater harvesting • Bioretention3 • Detention3",
+      "page_or_section": "PDF p. 23 (Directive p. 6), Section 2.1"
     },
     {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Extended dry detention basins provide a minimum 24-hour detention time and incorporate in their design additional features aimed at enhancing pollutant removal, such as a sediment forebay, micropool, or shallow marsh.",
-      "page_or_section": "PDF p. 407 (printed A-168, Appendix A Dry Detention Basins)"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Refer to the Draft Wastewater and Stormwater Guidance Manual and Appendix A of the Guidance Manual for stormwater control selection and design criteria.",
+      "page_or_section": "PDF p. 18 (Directive p. 1), Introduction"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Retaining the volume of runoff equivalent to, or greater than, one (1.0) inch multiplied by the total post-construction impervious surface area on the new development site (0.8 inch for redevelopment site); or",
+      "page_or_section": "PDF p. 23 (Directive p. 6), Section 2.1 Water Quality Standards"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "Retaining the volume of runoff equivalent to, or greater than, one (1.0) inch multiplied by the total post-construction impervious surface area",
+      "page_or_section": "PDF p. 23 (Directive p. 6), Section 2.1"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Exfiltrating bioretention systems must be designed to drain within 72 hours.",
+      "page_or_section": "PDF p. 134 (Appendix A p. 4-3), Section 4.1 Bioretention Areas"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Exfiltrating bioretention designs must ensure vertical separation of at least 2 ft. from the seasonal high water table to the bottom of the bioretention cell.",
+      "page_or_section": "PDF p. 134 (Appendix A p. 4-3), Section 4.1 Bioretention Areas"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Grade the area to allow a ponding depth of 6 to 8 in.",
+      "page_or_section": "PDF p. 133 (Appendix A p. 4-2), Section 4.1 Bioretention Areas"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "The flat bottom of the trench should be between 2 ft and 8 ft wide.",
+      "page_or_section": "PDF p. 175 (Appendix A p. 6-9), water quality swales"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "The longitudinal slope in the water quality swale is generally between 1% and 2% and should not exceed 4%.",
+      "page_or_section": "PDF p. 175 (Appendix A p. 6-9), water quality swales"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via MassDEP handbook. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": [
-      "document_metadata.adoption_or_effective_date"
-    ]
+    "review_notes": "Three cambridgema.gov files concatenated: DPW Land Disturbance Regulations rev. September 23, 2026 (PDF p. 1-15); September 2026 Supplemental Directive to the Wastewater and Stormwater Management Guidance (PDF p. 16-40, Directive pages 1-23); Guidance Appendix A DRAFT Best Management Practices fact sheets, versions dated 3/6/08-4/23/08 (PDF p. 41-215). The 2008 Guidance Document body itself is not posted (the city says it is being updated), so the Directive and Appendix A are the design sources it points to. Practice-level values are from the 2008 draft Appendix A, which the 2026 Directive still names for SCM design criteria. Replaces the earlier stand-in record that pointed to a MassDEP Handbook mirror; Cambridge says its standards are separate from MassDEP's. Added in the December 2026 gap fill.",
+    "fields_not_found": []
   },
   "source": {
-    "document_url": "https://www.ashlandmass.com/DocumentCenter/View/13272/MassDEP-Handbook_DRAFT-6_2023-12-14_withAppendices-2",
-    "landing_page_url": "https://www.mass.gov/guides/massachusetts-stormwater-handbook-and-stormwater-standards",
-    "retrieved_at": "2026-08-10T09:54:53.530Z",
+    "document_url": "https://www.cambridgema.gov/-/media/Files/publicworksdepartment/stormwatermanagement/filesfromseptember30,2026/Sept2026_SWGuidance_SupplementalDirective_Final.pdf",
+    "landing_page_url": "https://www.cambridgema.gov/Departments/publicworks/Initiatives/stormwatermanagement/wastewaterandstormwatermanagementguidance",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
     "original_filename": "cambridge-ma.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": 1,
     "max_drawdown_hours": 72,
     "shwt_separation_inches": 24,
-    "bioretention_media_depth_min_inches": 24,
-    "bioretention_ponding_depth_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": 8,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.01,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": 24,
+    "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 4,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "infiltration_basin",
-      "infiltration_trench",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
-      "swale"
-    ],
-    "enriched_at": "2026-08-13T07:45:07.810Z",
-    "enrich_model": "composer-2.5:run-6294f35c-d054-48c3-a4da-a5a601c1e8f1",
-    "enrich_notes": "Cambridge follows MassDEP Massachusetts Stormwater Handbook. WQv is 1.0 inch × post-development impervious area. Infiltration and many SCM bottoms require 2 ft (24 in) separation from seasonal high groundwater (Table 2.5 / Appendix A setbacks). Recharge and infiltration drawdown is evaluated for full design volume within 72 hours. Bioretention filter media depth is 2–4 ft (24–48 in), with 30 in minimum where nitrogen TMDL anoxic media is required. Minimum acceptable soil infiltration rate for infiltration basins is 0.01 in/hr. Extended detention wetlands may rise up to ~3 ft after storms and return toward normal within 24 hours. Grass channels and dry water quality swales must be at least 2 ft above seasonal high groundwater near cold-water fisheries context.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "bioretention_ponding_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "permanent_pool_depth_inches",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
-    "wqv_basis": "runoff",
     "value_qualifiers": {
-      "bioretention_media_depth_min_inches": "min",
-      "design_infiltration_rate_in_per_hr": "min",
-      "ed_drain_time_hours": "min",
+      "bioretention_ponding_depth_inches": "range",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
       "wqv_depth_inches": "design"
     },
+    "wqv_basis": "runoff",
     "design_storms": [
       {
         "years": 2,
         "purposes": [
           "peak_control"
         ],
-        "quote": "The middle stage is designed to regulate peak flow from the 2-year storm.",
-        "page": 335
+        "quote": "Store the difference in volume between the 2-year pre-construction and 25-year post- construction conditions on site.",
+        "page": 36
       },
       {
         "years": 10,
         "purposes": [
-          "peak_control",
-          "conveyance"
+          "peak_control"
         ],
-        "quote": "Design Criteria Capacity - Peak runoff from 10-year storm.",
-        "page": 594
+        "quote": "For peak rate control, if site constraints exist, provide analysis of 2070 10-year storm or maximum extent possible.",
+        "page": 39
       },
       {
-        "years": 100,
+        "years": 25,
         "purposes": [
           "peak_control",
           "flood"
         ],
-        "quote": "The system must attenuate peak discharge for the 2-, 10-, and 100-year storms in accordance with Standard 2.",
-        "page": 402
+        "quote": "Store the difference in volume between the 2-year pre-construction and 25-year post- construction conditions on site.",
+        "page": 36
       }
+    ],
+    "practice_mentions": [
+      "bioretention",
+      "infiltration_trench",
+      "infiltration_basin",
+      "permeable_pavement",
+      "swale",
+      "extended_detention",
+      "sand_filter",
+      "constructed_wetland",
+      "green_roof"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gapfill-mb-4",
+    "enrich_notes": "Water quality is a pollutant-load standard (no net increase in TP/TSS; remove 65% TP and 90%/80% TSS from post-construction impervious area via EPA MS4 Appendix F curves); the volume alternative is retention of 1.0 in of runoff over post-construction impervious area for new development (0.8 in for redevelopment). Recharge: retain the runoff depth needed to meet the TP standard (0.16-0.53 in by HSG for 65% via subsurface infiltration). Peak rate: store the difference between the 2-yr pre and 25-yr post 24-h hydrographs using projected 2070 rainfall (2-yr 3.65 in, 25-yr 8.22 in). Practice values come from Appendix A (DRAFT BMP fact sheets, March-April 2008), which the 2026 Directive still names for design criteria: exfiltrating bioretention drains within 72 h, 2 ft SHWT separation, ponding 6-8 in; swale bottom 2-8 ft, slope <= 4%. Porous pavement needs a minimum 12 in filter course (a filter layer, not reservoir storage, so permeable_pavement_storage_depth_inches left null). Infiltration systems set back 5 ft from property lines and 10 ft from adjacent buildings. Proprietary structures are not credited for phosphorus.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "bioretention_media_depth_min_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
     ]
   }
 }

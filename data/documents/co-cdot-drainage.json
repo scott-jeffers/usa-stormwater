@@ -1,0 +1,331 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "Colorado Department of Transportation",
+    "jurisdiction_level": "state",
+    "state_code": "CO",
+    "document_title": "CDOT Drainage Design Manual (Chapters 3 Policy, 7 Hydrology, 12 Storage Facilities, 13 Storm Drains, 16 Permanent Water Quality)",
+    "version_or_edition": "2019 Drainage Design Manual (edition as named on the CDOT landing page; not printed in the chapter text). Chapter PDFs created January 2020; Chapter 16 PDF created June 2021",
+    "adoption_or_effective_date": null,
+    "last_revised_date": "2021-06",
+    "relationship_to_state_manual": "independent",
+    "issuing_agency_category": "dot"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      1.25,
+      2,
+      5,
+      10,
+      25,
+      50,
+      100,
+      500
+    ],
+    "water_quality_volume_method": "Permanent water quality control measures must meet one of three CDOT MS4 permit design standards: WQCV standard (treat runoff from impervious area equal to at least 90% of new impervious area, WQCV drain time at least 12 hours), runoff reduction (infiltrate at least 60% of the WQCV), or pollutant removal (treat the 80th percentile storm / 1.25-year peak flow to 30 mg/L TSS). WQCV = A*a*(0.91I^3 - 1.19I^2 + 0.78I)/12 (MHFD USDCM equation, drain-time coefficient a; 40-hour drain time recommended), scaled outside the Denver metro area by d6/0.43 using the average runoff-producing storm depth map.",
+    "peak_flow_calculation_method": [
+      "Rational Method / Modified Rational Method (urban areas under 200 acres)",
+      "Regional regression equations (USGS)",
+      "NRCS Graphical Peak Discharge Method",
+      "Log-Pearson Type III flood-frequency analysis (gaged sites)",
+      "Colorado Urban Hydrograph Procedure (CUHP)",
+      "NRCS and other unit-hydrograph methods"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "USGS PeakFQ (required for gauged-site estimates, with NWISWeb data)",
+      "USACE HEC-SSP",
+      "FHWA Hydraulic Toolbox",
+      "WMS",
+      "StormCAD"
+    ],
+    "approved_bmp_categories": [
+      "Extended detention basins",
+      "Sand filters (no-, partial- and full-infiltration)",
+      "Media filter drains",
+      "Proprietary structures (separation and filtration)",
+      "Detention storage facilities"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "Only the Transportation Commission can set CDOT policy.",
+      "page_or_section": "PDF p. 2 (printed 3-2), Chapter 3 Section 3.1.2"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "Drainage concerns are one of the most important aspects of highway design and construction. The purpose of this chapter is to outline specific policies which, when carried out, will provide an appropriate level of consideration of the many variables that influence drainage design.",
+      "page_or_section": "PDF p. 2 (printed 3-2), Chapter 3 Section 3.1.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The frequencies in this table shall be used unless site conditions warrant an economic analysis to determine a different frequency. However, do not use less than a 50-year flood frequency for drainage design for through-lanes on interstate highways.",
+      "page_or_section": "PDF p. 19 (printed 7-8), Chapter 7 Section 7.3.5"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Culvert Outlet Scour Protection 10-yr Pedestrian Walkways and Bikeways 2-yr to 5-yr Bridge Foundation Scour 100-yr and 500-yr",
+      "page_or_section": "PDF p. 20 (printed 7-9), Chapter 7 Table 7.2 Suggested Design Frequencies"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Q50 > 4000 cfs 50-yr Q50 < 4000 cfs Temporary Culverts (Rural)** 25-yr",
+      "page_or_section": "PDF p. 20 (printed 7-9), Chapter 7 Table 7.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The standard is interpreted to mean that a CM must fully treat a design flow rate equal to the 1.25- year peak flow (WQCV event) from an impervious area as described for the WQCV standard.",
+      "page_or_section": "PDF p. 106 (printed 16-13), Chapter 16 Section 16.2.2.4.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The MS4 permit establishes three design standards: the WQCV design standard, the runoff reduction (infiltration) design standard, and the pollutant removal (TSS) design standard.",
+      "page_or_section": "PDF p. 105 (printed 16-12), Chapter 16 Section 16.2.2.4.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "WQCV = Aa(0.91I 3 – 1.19I 2 + 0.78 I)/12",
+      "page_or_section": "PDF p. 112 (printed 16-19), Chapter 16 Section 16.3.1.1, Equation 16.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Equation 1 is appropriate for use in the Denver metropolitan area. For other portions of Colorado, the WQCV can be adjusted using the following relationship:",
+      "page_or_section": "PDF p. 112 (printed 16-19), Chapter 16 Section 16.3.1.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The control measure(s) is designed to treat at a minimum the 80th percentile storm event.",
+      "page_or_section": "PDF p. 106 (printed 16-13), Chapter 16 Section 16.2.2.4.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational and Modified Rational Methods are used for routine urban designs for drainage areas under 200 acres.",
+      "page_or_section": "PDF p. 22 (printed 7-11), Chapter 7 Section 7.4.1"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Methods for determining peak flow or runoff at ungauged sites include use of regression equations, the Rational Method, and the NRCS Graphical Peak Discharge Method.",
+      "page_or_section": "PDF p. 23 (printed 7-12), Chapter 7 Section 7.4.3"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Where at least 10 years of continuous or synthesized stream gage data is available, the log-Pearson Type III flood-frequency distribution can be used.",
+      "page_or_section": "PDF p. 22 (printed 7-11), Chapter 7 Section 7.4.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Colorado Urban Hydrograph Procedure – This method was developed by UDFCD for urban basins with areas greater than 90 acres.",
+      "page_or_section": "PDF p. 27 (printed 7-16), Chapter 7 Section 7.5.7"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "PeakFQ and data from the USGS NWISWeb must be used to make current estimates for gauged sites.",
+      "page_or_section": "PDF p. 33 (printed 7-22), Chapter 7 Table 7.8"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The USGS PeakFQ or USACE HEC-SSP software are commonly used for this method",
+      "page_or_section": "PDF p. 23 (printed 7-12), Chapter 7 Section 7.4.2"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Current software for designing storm-drainage facilities is listed in Table 13.4. The software listed is public domain software, or software CDOT has purchased.",
+      "page_or_section": "PDF p. 85 (printed 13-11), Chapter 13 Section 13.4; Table 13.4 (FHWA Hydraulic Toolbox, WMS, StormCAD) PDF p. 86"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "EDBs shall be designed to meet the MS4 permit WQCV design standard by using the design guidance contained herein.",
+      "page_or_section": "PDF p. 111 (printed 16-18), Chapter 16 Section 16.3.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "A media filter drain shall be designed to meet the MS4 permit TSS design standard by using the design guidance contained herein.",
+      "page_or_section": "PDF p. 121 (printed 16-28), Chapter 16 Section 16.3.3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The sizing and design of sand filters for water quality treatment shall be in accordance with the most recent version of the USDCM, with exceptions as noted.",
+      "page_or_section": "PDF p. 118 (printed 16-25), Chapter 16 Section 16.3.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Proprietary structures that have been tested and approved by programs from New Jersey and Washington are acceptable for use on CDOT projects.",
+      "page_or_section": "PDF p. 127 (printed 16-34), Chapter 16 Section 16.4.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Storage facility release rates must ensure that the 100-year post developed flood is detained to the 100-year pre-developed peak runoff rate.",
+      "page_or_section": "PDF p. 44 (printed 12-8), Chapter 12 Section 12.4.2"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "For detention basins, all detention volume must be drained within 72 hr to prevent excessive saturation of embankment material.",
+      "page_or_section": "PDF p. 45 (printed 12-9), Chapter 12 Section 12.4.3"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "CDOT water quality EDBs should be designed to drain in 40 hours.",
+      "page_or_section": "PDF p. 115 (printed 16-22), Chapter 16 Section 16.3.1.2.4"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "A design drain time of 40 hours is recommended for all PWQ CMs for CDOT.",
+      "page_or_section": "PDF p. 112 (printed 16-19), Chapter 16 Section 16.3.1.1"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "An EDB shall be at least three times longer from the inlet to the outlet than it is wide.",
+      "page_or_section": "PDF p. 113 (printed 16-20), Chapter 16 Section 16.3.1.2.1"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Side slopes should be 4H:1V (3H:1V max); basin length is 3 times basin width.",
+      "page_or_section": "PDF p. 117 (printed 16-24), Chapter 16 Table 3 General EDB Design Criteria"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "A proprietary structure must be certified by the NJDEP to have a TSS removal rate of at least 80% to be acceptable for use as a CDOT CM.",
+      "page_or_section": "PDF p. 128 (printed 16-35), Chapter 16 Section 16.4.1"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "Proprietary structures with a general use level designation (GULD) or higher for basic or enhanced treatment are acceptable for use as a CDOT CM.",
+      "page_or_section": "PDF p. 128 (printed 16-35), Chapter 16 Section 16.4.1"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "Added in the December 2026 gap fill. Source: CDOT Drainage Design Manual chapter PDFs as previously posted at https://www.codot.gov/business/hydraulics/drainage-design-manual/ (retrieved as Internet Archive id_ copies of those agency URLs, captures 2022-04 and 2023-11, because the current landing page links only to an OnBase docpop viewer that cannot be fetched without a browser). pages.json page ranges: PDF pp. 1-11 chapter3_policy.pdf; 12-36 chapter7_hydrology.pdf; 37-74 chapter12_storagefacilities.pdf; 75-93 chapter13_stormdrains.pdf; 94-145 chapter16_permanentwaterquality.pdf. Other chapters (culverts, channels, bridges, etc.) not ingested. The chapter text does not print an edition; the 2019 label comes from the landing page, and Chapter 16 (PDF created 2021-06) may be a later revision than the other chapters. Design frequencies from Table 7.2 (shall be used unless an economic analysis warrants otherwise). Chapter 12 BMP summary tables (infiltration 2-5 ft to SHWT, 1 in/hr minimum infiltration, wet pond 3:1 L:W) are 'considerations' and were not recorded as requirements. Sand filter 18-in filter layer is a sand-filter value, not bioretention. Bioretention, constructed wetlands, permeable pavement and retention ponds require Region/MPC approval with no CDOT design values.",
+    "fields_not_found": [
+      "document_metadata.adoption_or_effective_date",
+      "design_parameters.wqv_depth_inches"
+    ]
+  },
+  "source": {
+    "document_url": "https://www.codot.gov/business/hydraulics/drainage-design-manual/chapter16_permanentwaterquality.pdf",
+    "landing_page_url": "https://www.codot.gov/programs/hydraulics/2019-drainage-design-manual",
+    "retrieved_at": "2026-12-15T21:10:09.000Z",
+    "original_filename": "co-cdot-drainage.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": 40,
+    "length_to_width_ratio": 3,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": "NJDEP certification (at least 80% TSS removal) or Washington Ecology TAPE GULD (basic or enhanced)",
+    "value_qualifiers": {
+      "ed_drain_time_hours": "design",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max"
+    },
+    "design_storms": [
+      {
+        "years": 1.25,
+        "purposes": [
+          "water_quality"
+        ],
+        "quote": "The standard is interpreted to mean that a CM must fully treat a design flow rate equal to the 1.25- year peak flow (WQCV event) from an impervious area as described for the WQCV standard.",
+        "page": 106
+      },
+      {
+        "years": 2,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Pedestrian Walkways and Bikeways 2-yr to 5-yr",
+        "page": 20
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Pedestrian Walkways and Bikeways 2-yr to 5-yr",
+        "page": 20
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Culvert Outlet Scour Protection 10-yr",
+        "page": 20
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Q50 < 4000 cfs Temporary Culverts (Rural)** 25-yr",
+        "page": 20
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "However, do not use less than a 50-year flood frequency for drainage design for through-lanes on interstate highways.",
+        "page": 19
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "conveyance",
+          "flood"
+        ],
+        "quote": "Storage facility release rates must ensure that the 100-year post developed flood is detained to the 100-year pre-developed peak runoff rate.",
+        "page": 44
+      },
+      {
+        "years": 500,
+        "purposes": [
+          "other"
+        ],
+        "quote": "Bridge Foundation Scour 100-yr and 500-yr",
+        "page": 20
+      }
+    ],
+    "practice_mentions": [
+      "extended_detention",
+      "sand_filter",
+      "manufactured_treatment",
+      "swale",
+      "bioretention",
+      "constructed_wetland",
+      "permeable_pavement",
+      "wet_pond",
+      "infiltration_trench",
+      "infiltration_basin"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": null,
+    "enrich_notes": "WQCV depth not a single value (formula plus d6 map). EDB drain time 40 h design (WQCV standard minimum 12 h). Detention volume (Chapter 12) must drain within 72 h. EDB length at least 3x width. Forebay/micropool details per Table 3.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent"
+    ]
+  }
+}

@@ -9,25 +9,6 @@
   },
   "groups": [
     {
-      "id": "ak-storm-water-guide",
-      "issuer": "Alaska DEC",
-      "representative": "ak-state",
-      "document_urls": [
-        "https://plants.alaska.gov/pdf/akswguide.pdf"
-      ],
-      "members": [
-        {
-          "slug": "ak-state",
-          "basis": "issuer"
-        },
-        {
-          "slug": "juneau-ak",
-          "basis": "stand_in",
-          "note": "Placeholder only: juneau-ak has its own manual, City and Borough of Juneau Manual of Stormwater Best Management Practices (August 2010 (update of June 2009 manual)), not yet in the atlas (December 2026 review)."
-        }
-      ]
-    },
-    {
       "id": "bernalillo-gsi",
       "issuer": "Bernalillo County",
       "representative": "bernalillo-county-nm",
@@ -45,52 +26,9 @@
           "note": "Placeholder only: City of Albuquerque has its own manual, City of Albuquerque Development Process Manual (DPM), Chapter 6 - Drainage, Flood Control, and Erosion Control (DPM signed June 2, 2020), https://documents.cabq.gov/planning/development-process-manual/DPM-2020-06-02_signed.pdf, not yet in the atlas (December 2026 gap fill)."
         },
         {
-          "slug": "las-cruces-nm",
-          "basis": "stand_in",
-          "note": "Placeholder only: las-cruces-nm has its own manual, City of Las Cruces and Five-Mile Planning and Platting Jurisdiction Design Standards (Municipal Code Ch. 32), Article III Drainage, Division 2 Urban Drainage Criteria (Secs. 32-101 to 32-108) (Version 4-4-2005 (Ord. 949, 1987, as amended); PDF posted 2021), not yet in the atlas (December 2026 review)."
-        },
-        {
           "slug": "santa-fe-nm",
           "basis": "stand_in",
           "note": "Bernalillo County guidance used as a placeholder for Santa Fe."
-        }
-      ]
-    },
-    {
-      "id": "arkansas-swppp",
-      "issuer": "Arkansas",
-      "representative": "arkansas-manual",
-      "document_urls": [
-        "https://cityoflittleflock.com/wp-content/uploads/2024/06/BMP-Manual-1-17-ALL.pdf"
-      ],
-      "members": [
-        {
-          "slug": "arkansas-manual",
-          "basis": "issuer"
-        },
-        {
-          "slug": "fayetteville-ar",
-          "basis": "stand_in",
-          "note": "Placeholder only: fayetteville-ar has its own manual, City of Fayetteville Drainage Criteria Manual (July 1, 2014 (first edition, effective Sept 5, 2014; Ord. 5702; amended by City Engineer)), not yet in the atlas (December 2026 review)."
-        }
-      ]
-    },
-    {
-      "id": "columbia-sc-bmp",
-      "issuer": "City of Columbia, SC",
-      "representative": "columbia-sc",
-      "document_urls": [
-        "https://columbiascwater.net/wp-content/uploads/2018/08/bmpmanual.pdf"
-      ],
-      "members": [
-        {
-          "slug": "columbia-sc",
-          "basis": "issuer"
-        },
-        {
-          "slug": "greenville-sc",
-          "basis": "stand_in",
-          "note": "Placeholder only: greenville-sc has its own manual, City of Greenville Design and Specifications Manual (DSM), Chapter 8 Stormwater Standards (Revision June 2025 (revision history 2010-2025)), not yet in the atlas (December 2026 review)."
         }
       ]
     },
@@ -134,20 +72,14 @@
     {
       "id": "nctcog-iswm",
       "issuer": "North Central Texas Council of Governments (iSWM)",
-      "representative": "dallas-tx",
+      "representative": "nctcog-iswm-tx",
       "document_urls": [
         "https://iswm.nctcog.org/Documents/iSWM_Criteria_Manual_01142015.pdf"
       ],
       "members": [
         {
-          "slug": "dallas-tx",
-          "basis": "stand_in",
-          "note": "Placeholder only: dallas-tx has its own manual, City of Dallas Drainage Design Manual (September 2019 (adopted by City Council Sept 11, 2019)), not yet in the atlas (December 2026 review)."
-        },
-        {
-          "slug": "grand-prairie-tx",
-          "basis": "stand_in",
-          "note": "Placeholder only: grand-prairie-tx has its own manual, City of Grand Prairie Drainage Design Manual, Volumes 1 and 2 (with UDC Article 14 Drainage) (2017), not yet in the atlas (December 2026 review)."
+          "slug": "nctcog-iswm-tx",
+          "basis": "issuer"
         },
         {
           "slug": "college-station-tx",
@@ -218,11 +150,6 @@
           "note": "Placeholder only: fort-collins-co has its own manual, Fort Collins Stormwater Criteria Manual (December 2018 (adopted by Ordinance No. 159, 2018)), not yet in the atlas (December 2026 review)."
         },
         {
-          "slug": "colorado-springs-co",
-          "basis": "stand_in",
-          "note": "Placeholder only: colorado-springs-co has its own manual, City of Colorado Springs Drainage Criteria Manual, Volume I and Volume II (stormwater quality) (Vol. I Rev. January 2021 (Table 8-2 Aug 2025); Vol. II Rev. December 2020; update in progress), not yet in the atlas (December 2026 review)."
-        },
-        {
           "slug": "arapahoe-county-co",
           "basis": "regional_manual",
           "note": "Adoption confirmed in the December 2026 gap fill: \"Storm drainage system planning, analysis, and design that require policies and technical criteria not specifically addressed in these Criteria shall follow the provisions of the Urban Drainage and Flood Control District's (UDFCD) Urban Storm Drainage Criteria Manual, Volumes 1, 2, and 3, as amended \" (https://www.cherryhillsvillage.com/DocumentCenter/View/1940/Arapahoe-County-Stormwater-Management-Manual-PDF?bidId=). The place also has its own Arapahoe County Stormwater Management Manual (Stormwater Management Criteria) (Revised July 5, 2011), http://www.arapahoeco.gov/Your-County/County-Departments/Public-Works-and-Development/PWD-Divisions/Engineering-Services/Land-Use-Development/Stormwater-Management-Manual."
@@ -250,11 +177,6 @@
         {
           "slug": "cedar-rapids-ia",
           "basis": "regional_manual"
-        },
-        {
-          "slug": "davenport-ia",
-          "basis": "stand_in",
-          "note": "Placeholder only: davenport-ia has its own manual, Davenport Stormwater Manual (June 2021 (staff may update); plus City of Davenport Supplemental Design Specifications to SUDAS (2023/2024)), not yet in the atlas (December 2026 review)."
         }
       ]
     },
@@ -338,11 +260,6 @@
           "basis": "state_manual"
         },
         {
-          "slug": "gwinnett-county-ga",
-          "basis": "stand_in",
-          "note": "Placeholder only: gwinnett-county-ga has its own manual, Gwinnett County Stormwater Management Manual (GCSMM) (effective December 10, 2020 (earlier 2017 edition)), not yet in the atlas (December 2026 review)."
-        },
-        {
           "slug": "macon-ga",
           "basis": "state_manual"
         },
@@ -409,20 +326,14 @@
     {
       "id": "adem-lid-handbook",
       "issuer": "Alabama DEM (ADEM)",
-      "representative": "huntsville-al",
+      "representative": "al-adem-lid-handbook",
       "document_urls": [
         "https://adem.alabama.gov/programs/water/waterforms/LIDHandbook.pdf"
       ],
       "members": [
         {
-          "slug": "huntsville-al",
-          "basis": "stand_in",
-          "note": "Placeholder only: huntsville-al has its own manual, City of Huntsville Stormwater Management Manual (2020), not yet in the atlas (December 2026 review)."
-        },
-        {
-          "slug": "birmingham-al",
-          "basis": "stand_in",
-          "note": "Placeholder only: birmingham-al has its own manual, City of Birmingham Post Construction Storm Water Design Manual (March 2019 (FINAL)), not yet in the atlas (December 2026 review)."
+          "slug": "al-adem-lid-handbook",
+          "basis": "issuer"
         },
         {
           "slug": "montgomery-al",
@@ -480,11 +391,6 @@
           "basis": "state_manual"
         },
         {
-          "slug": "indianapolis-in",
-          "basis": "stand_in",
-          "note": "Placeholder only: the place has its own manual, Stormwater Design and Construction Specifications Manual (City of Indianapolis, DPW) (current edition not confirmed (indy.gov page is JS-rendered; not readable by fetch)), https://www.indy.gov/activity/public-works-specifications-and-manuals, not yet in the atlas (December 2026 gap fill)."
-        },
-        {
           "slug": "gary-in",
           "basis": "stand_in",
           "note": "Placeholder only: the place has its own manual, City of Gary Stormwater Technical Standards Manual (Gary Storm Water Management District) (unknown (not posted online; referenced in GSWMD MCM plans posted 2024-06)), not yet in the atlas (December 2026 gap fill)."
@@ -529,11 +435,6 @@
         {
           "slug": "springfield-ma",
           "basis": "state_manual"
-        },
-        {
-          "slug": "cambridge-ma",
-          "basis": "stand_in",
-          "note": "Placeholder only: cambridge-ma has its own manual, City of Cambridge DPW Land Disturbance Regulations + Wastewater and Stormwater Management Guidance Document (with Sept 2026 Supplemental Directive) (Regulations rev. June 30, 2021 (2026 threshold amendments); Guidance Doc v1 2008, being updated), not yet in the atlas (December 2026 review)."
         }
       ]
     },
@@ -575,16 +476,6 @@
           "slug": "yuma-az",
           "basis": "stand_in",
           "note": "Maricopa County's manual used as a placeholder for Yuma (Yuma County)."
-        },
-        {
-          "slug": "tempe-az",
-          "basis": "stand_in",
-          "note": "Placeholder only: the place has its own manual, City of Tempe Engineering Design Criteria (Drainage and Stormwater Retention section) (July 19, 2024 (per search snippet of the Standards & Details page)), https://tempe.gov/home/showpublisheddocument/108904/638569794309100000, not yet in the atlas (December 2026 gap fill)."
-        },
-        {
-          "slug": "glendale-az",
-          "basis": "stand_in",
-          "note": "Placeholder only: the place has its own manual, City of Glendale Engineering Design and Construction Standards (2015), https://www.glendaleaz.gov/files/assets/city/v/1/engineering/documents/design-standards/2015-engineering-design-standards.pdf, not yet in the atlas (December 2026 gap fill)."
         },
         {
           "slug": "gilbert-az",
@@ -749,30 +640,6 @@
         {
           "slug": "gulfport-ms",
           "basis": "state_manual"
-        }
-      ]
-    },
-    {
-      "id": "mt-deq8",
-      "issuer": "Montana DEQ",
-      "representative": "mt-deq8",
-      "document_urls": [
-        "https://deq.mt.gov/files/Water/Forms/DEQ_8_2024_FINAL_2024_09_20.pdf"
-      ],
-      "members": [
-        {
-          "slug": "mt-deq8",
-          "basis": "issuer"
-        },
-        {
-          "slug": "helena-mt",
-          "basis": "stand_in",
-          "note": "Placeholder only: helena-mt has its own manual, City of Helena Engineering Standards (incl. storm water) + Montana Post-Construction Storm Water BMP Design Guidance Manual (Engineering Standards approved June 10, 2013; BMP Design Guidance Manual 2017), not yet in the atlas (December 2026 review)."
-        },
-        {
-          "slug": "missoula-mt",
-          "basis": "stand_in",
-          "note": "Placeholder only: missoula-mt has its own manual, City of Missoula Standards and Specifications Manual (COMSSM), Chapter 6 Stormwater System (2026), not yet in the atlas (December 2026 review)."
         }
       ]
     },
@@ -994,25 +861,6 @@
       ]
     },
     {
-      "id": "san-diego-sws",
-      "issuer": "City of San Diego",
-      "representative": "san-diego-ca",
-      "document_urls": [
-        "https://www.sandiego.gov/sites/default/files/2024-08/sws_manual_august_2024_update.pdf"
-      ],
-      "members": [
-        {
-          "slug": "san-diego-ca",
-          "basis": "issuer"
-        },
-        {
-          "slug": "chula-vista-ca",
-          "basis": "stand_in",
-          "note": "Placeholder only: chula-vista-ca has its own manual, City of Chula Vista BMP Design Manual (BMPDM) (March 2019 update (replaces December 2015)), not yet in the atlas (December 2026 review)."
-        }
-      ]
-    },
-    {
       "id": "sddot-esc-course",
       "issuer": "South Dakota DOT",
       "representative": "sd-dot-esc",
@@ -1028,30 +876,6 @@
           "slug": "pierre-sd",
           "basis": "stand_in",
           "note": "Placeholder only. Pierre Code 4-6-603 requires the SDDOT Water Quality Enhancement Program Design Manual (not yet in the atlas), and Pierre adopted its own Engineering Design Standards in 2026 (December 2026 review)."
-        },
-        {
-          "slug": "sioux-falls-sd",
-          "basis": "stand_in",
-          "note": "Placeholder only: sioux-falls-sd has its own manual, City of Sioux Falls Engineering Design Standards, Chapter 11 Drainage Improvements (with Appendix) (January 2022), not yet in the atlas (December 2026 review)."
-        }
-      ]
-    },
-    {
-      "id": "shreveport-dds",
-      "issuer": "City of Shreveport",
-      "representative": "shreveport-la",
-      "document_urls": [
-        "https://www.shreveportla.gov/DocumentCenter/View/29000"
-      ],
-      "members": [
-        {
-          "slug": "shreveport-la",
-          "basis": "issuer"
-        },
-        {
-          "slug": "lafayette-la",
-          "basis": "stand_in",
-          "note": "Placeholder only: lafayette-la has its own manual, LCG Public Infrastructure Design Standards (with Lafayette Development Code drainage chapter) (Lafayette Development Code master combined May 2026; Design Standards edition not found), not yet in the atlas (December 2026 review)."
         }
       ]
     },
@@ -1066,11 +890,6 @@
         {
           "slug": "fl-swfwmd-erp-ah2",
           "basis": "issuer"
-        },
-        {
-          "slug": "tampa-fl",
-          "basis": "stand_in",
-          "note": "Placeholder only: tampa-fl has its own manual, City of Tampa Stormwater Technical Standards Manual (plus Stormwater Standard Details) (posted 10/07/2022 (edition not stated)), not yet in the atlas (December 2026 review)."
         },
         {
           "slug": "lakeland-fl",
@@ -1148,23 +967,8 @@
           "basis": "state_manual"
         },
         {
-          "slug": "olympia-wa",
-          "basis": "stand_in",
-          "note": "Placeholder only: olympia-wa has its own manual, City of Olympia Drainage Design and Erosion Control Manual (DDECM) (2022 (2027 update underway; 2016 edition also posted)), not yet in the atlas (December 2026 review)."
-        },
-        {
           "slug": "bellingham-wa",
           "basis": "state_manual"
-        },
-        {
-          "slug": "pierce-county-wa",
-          "basis": "stand_in",
-          "note": "Placeholder only: the place has its own manual, Pierce County Stormwater and Site Development Manual (2026 edition, effective July 1, 2026 (approved by County Council June 23, 2026; 2021 edition still applies to vested applications)), https://www.piercecountywa.gov/swmmanual, not yet in the atlas (December 2026 gap fill)."
-        },
-        {
-          "slug": "snohomish-county-wa",
-          "basis": "stand_in",
-          "note": "Placeholder only: the place has its own manual, Snohomish County Drainage Manual, Volumes I-VI (Effective July 1, 2026 (prior editions 2016, 2021)), https://snohomishcountywa.gov/1130/Drainage-Manual, not yet in the atlas (December 2026 gap fill)."
         }
       ]
     },
@@ -1528,30 +1332,6 @@
       ]
     },
     {
-      "id": "south-carolina-manual-shared",
-      "issuer": "South Carolina",
-      "representative": "south-carolina-manual",
-      "document_urls": [
-        "https://www.des.sc.gov/sites/des/files/Documents/BOW/Stormwater/BMP/BMPFieldManual.pdf"
-      ],
-      "members": [
-        {
-          "slug": "south-carolina-manual",
-          "basis": "issuer"
-        },
-        {
-          "slug": "greenville-county-sc",
-          "basis": "stand_in",
-          "note": "Placeholder only: the place has its own manual, Greenville County Stormwater Management Design Manual (January 2018 (chapter revisions 'revJan2018')), https://greenvillecountysc.gov/LandDevelopment/DesignManual.aspx, not yet in the atlas (December 2026 gap fill)."
-        },
-        {
-          "slug": "richland-county-sc",
-          "basis": "stand_in",
-          "note": "Placeholder only: the place has its own manual, Richland County Land Development Manual (stormwater design standards; successor to the County Stormwater Design Manual) (2024 Update), https://richlandcountysc.gov/Portals/0/Departments/PublicWorks/Engineering/RichlandCountyLDM_2024Update_FINAL.pdf, not yet in the atlas (December 2026 gap fill)."
-        }
-      ]
-    },
-    {
       "id": "wayne-county-mi-shared",
       "issuer": "Wayne County",
       "representative": "wayne-county-mi",
@@ -1605,6 +1385,74 @@
           "slug": "bakersfield-ca",
           "basis": "stand_in",
           "note": "Placeholder only: Bakersfield has its own manual, City of Bakersfield Subdivision & Engineering Design Manual, Division Three - Standards for Drainage (Adopted March 8, 2021 (pages dated January 8, 2021); pages 3-1 to 3-25, details D-1 to D-21, Appendix A Channels), https://content.civicplus.com/api/assets/54d8943b-b023-4f1b-9bf7-67ec66ccbe96; the Kern County standards are not adopted by the city as far as could be found (December 2026 gap fill)."
+        }
+      ]
+    },
+    {
+      "id": "orange-county-ca-tgd-shared",
+      "issuer": "County of Orange (Orange County Stormwater Program)",
+      "representative": "orange-county-ca-tgd",
+      "document_urls": [
+        "https://pwws.oc.gov/sites/ocpwocerws/files/2021-01/SantaAnaRegion-TechnicalGuidance-December2013.pdf"
+      ],
+      "members": [
+        {
+          "slug": "orange-county-ca-tgd",
+          "basis": "issuer"
+        },
+        {
+          "slug": "irvine-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Model WQMP and TGD were prepared as guidance for 'priority' new development and significant redevelopment projects within the jurisdiction of Orange County cities, unincorporated Orange County ... Prepared for proposed projects located in north and central Orange County (areas north of El Toro R\" (https://pwws.oc.gov/service-areas/oc-environmental-resources/regional-stormwater-program/water-quality-requirements)."
+        },
+        {
+          "slug": "santa-ana-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Model WQMP and TGD were prepared as guidance for 'priority' new development and significant redevelopment projects within the jurisdiction of Orange County cities, unincorporated Orange County ... Prepared for proposed projects located in north and central Orange County (areas north of El Toro R\" (https://pwws.oc.gov/service-areas/oc-environmental-resources/regional-stormwater-program/water-quality-requirements)."
+        },
+        {
+          "slug": "fullerton-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Model WQMP and TGD were prepared as guidance for 'priority' new development and significant redevelopment projects within the jurisdiction of Orange County cities, unincorporated Orange County ... Prepared for proposed projects located in north and central Orange County (areas north of El Toro R\" (https://pwws.oc.gov/service-areas/oc-environmental-resources/regional-stormwater-program/water-quality-requirements)."
+        },
+        {
+          "slug": "garden-grove-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Model WQMP and TGD were prepared as guidance for 'priority' new development and significant redevelopment projects within the jurisdiction of Orange County cities, unincorporated Orange County ... Prepared for proposed projects located in north and central Orange County (areas north of El Toro R\" (https://pwws.oc.gov/service-areas/oc-environmental-resources/regional-stormwater-program/water-quality-requirements)."
+        },
+        {
+          "slug": "huntington-beach-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Model WQMP and TGD were prepared as guidance for 'priority' new development and significant redevelopment projects within the jurisdiction of Orange County cities, unincorporated Orange County ... Prepared for proposed projects located in north and central Orange County (areas north of El Toro R\" (https://pwws.oc.gov/service-areas/oc-environmental-resources/regional-stormwater-program/water-quality-requirements)."
+        },
+        {
+          "slug": "orange-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"The Model WQMP and TGD were prepared as guidance for 'priority' new development and significant redevelopment projects within the jurisdiction of Orange County cities, unincorporated Orange County ... Prepared for proposed projects located in north and central Orange County (areas north of El Toro R\" (https://pwws.oc.gov/service-areas/oc-environmental-resources/regional-stormwater-program/water-quality-requirements)."
+        }
+      ]
+    },
+    {
+      "id": "contra-costa-c3-shared",
+      "issuer": "Contra Costa Clean Water Program",
+      "representative": "contra-costa-c3",
+      "document_urls": [
+        "https://cccleanwater.org/wp-content/uploads/2024/08/2024_0719_HAI_StormwaterGuidebook_9th_Edition_Final_rev1.pdf"
+      ],
+      "members": [
+        {
+          "slug": "contra-costa-c3",
+          "basis": "issuer"
+        },
+        {
+          "slug": "concord-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"This Guidebook is referenced in stormwater ordinances adopted by Antioch Brentwood Clayton Concord Danville ... Walnut Creek Contra Costa County Contra Costa County Flood Control and Water Conservation District\" (https://cccleanwater.org/wp-content/uploads/2024/08/2024_0719_HAI_StormwaterGuidebook_9th_Edition_Final_rev1.pdf)."
+        },
+        {
+          "slug": "contra-costa-county-ca",
+          "basis": "regional_manual",
+          "note": "Adoption confirmed in the December 2026 gap fill: \"This Guidebook is referenced in stormwater ordinances adopted by Antioch Brentwood Clayton Concord ... Contra Costa County Contra Costa County Flood Control and Water Conservation District\" (https://cccleanwater.org/wp-content/uploads/2024/08/2024_0719_HAI_StormwaterGuidebook_9th_Edition_Final_rev1.pdf)."
         }
       ]
     }
