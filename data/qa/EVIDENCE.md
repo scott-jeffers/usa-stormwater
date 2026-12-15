@@ -1,25 +1,25 @@
 # Evidence QA report
 
-Generated: 2026-12-15T21:15:32.013Z by `npm run qa:evidence`
+Generated: 2026-12-15T21:53:41.911Z by `npm run qa:evidence`
 
 Strict check: each excerpt must appear in the source manual (exact, or a close
 in-order match with **every number identical**), and each extracted number must
 be stated in its own excerpt.
 
-## Records (438)
+## Records (440)
 
 | Status | Count |
 |--------|------:|
-| Passed | 310 |
-| Warnings only | 128 |
+| Passed | 316 |
+| Warnings only | 124 |
 | Failed (excerpt not in source) | 0 |
 
-## Excerpts (7594)
+## Excerpts (7746)
 
 | Result | Count | Share |
 |--------|------:|------:|
-| Exact | 7210 | 94.9% |
-| Close match, numbers identical | 366 | 4.8% |
+| Exact | 7362 | 95.0% |
+| Close match, numbers identical | 366 | 4.7% |
 | Can't check: PDF text lost the numbers | 18 | 0.2% |
 | … of which checked by eye on the page image (`data/qa/visual-checks.json`) | 5 | 0.1% |
 | Not found in source / different number | 0 | 0.0% |
@@ -28,7 +28,7 @@ be stated in its own excerpt.
 
 | Kind | Count |
 |------|------:|
-| no_evidence | 105 |
+| no_evidence | 97 |
 | value_not_in_excerpt | 75 |
 
 ## National drafts and practice pages
@@ -169,14 +169,12 @@ Not found in source:
 | `erie-pa` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `harrisburg-pa` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `independence-mo` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.design_storm_return_periods_years |
-| `laredo-tx` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories, design_criteria.design_storm_return_periods_years |
 | `reading-pa` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `scranton-pa` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `toledo-oh` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `wilmington-de` | 0 | 3 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method, design_criteria.approved_bmp_categories |
 | `asheville-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
 | `bellingham-wa` | 0 | 2 | design_criteria.water_quality_volume_method, design_parameters.max_drawdown_hours |
-| `bend-or` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
 | `berkeley-ca` | 0 | 2 | design_parameters.max_drawdown_hours, design_parameters.shwt_separation_inches |
 | `cedar-rapids-ia` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
 | `concord-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
@@ -186,7 +184,6 @@ Not found in source:
 | `flint-mi` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.approved_bmp_categories |
 | `fremont-ca` | 0 | 2 | design_parameters.max_drawdown_hours, design_parameters.shwt_separation_inches |
 | `gastonia-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
-| `greensboro-nc` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
 | `hayward-ca` | 0 | 2 | design_parameters.max_drawdown_hours, design_parameters.shwt_separation_inches |
 | `ms-state-vol2` | 0 | 2 | design_parameters.max_drawdown_hours, design_parameters.design_infiltration_rate_in_per_hr |
 | `newark-nj` | 0 | 2 | design_criteria.water_quality_volume_method, design_criteria.peak_flow_calculation_method |
@@ -209,7 +206,6 @@ Not found in source:
 | `cheyenne-wy` | 0 | 1 | design_criteria.approved_bmp_categories |
 | `chicago-il` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `clarksville-tn` | 0 | 1 | design_criteria.design_storm_return_periods_years |
-| `college-station-tx` | 0 | 1 | design_criteria.water_quality_volume_method |
 | `corpus-christi-tx` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `ct-ctdot-drainage` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `daytona-beach-fl` | 0 | 1 | design_criteria.approved_bmp_categories |
@@ -219,3 +215,7 @@ Not found in source:
 | `eugene-or` | 0 | 1 | design_criteria.approved_bmp_categories |
 | `fairfax-county-va` | 0 | 1 | design_criteria.design_storm_return_periods_years |
 | `fhwa-hec-22` | 0 | 1 | design_criteria.design_storm_return_periods_years |
+| `fl-sfwmd-erp-ah2` | 0 | 1 | design_criteria.design_storm_return_periods_years |
+| `flagstaff-az` | 0 | 1 | design_criteria.design_storm_return_periods_years |
+| `fort-lauderdale-fl` | 0 | 1 | design_criteria.design_storm_return_periods_years |
+| `fort-wayne-in` | 0 | 1 | design_parameters.bioretention_media_depth_min_inches |

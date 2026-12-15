@@ -3,170 +3,170 @@
     "jurisdiction_name": "City of Port St. Lucie",
     "jurisdiction_level": "municipality",
     "state_code": "FL",
-    "document_title": "Environmental Resource Permit Applicant's Handbook Volume II For Use Within the Geographic Limits of the South Florida Water Management District",
-    "version_or_edition": "AH Vol. II (6/28/24)",
-    "adoption_or_effective_date": "2024-06-28",
-    "last_revised_date": "2024-06-28",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "Engineering Standards for Land Development: Commercial, Residential Subdivisions and Capital Improvement Projects",
+    "version_or_edition": "2nd Edition (September 2026)",
+    "adoption_or_effective_date": "2026-09",
+    "last_revised_date": "2026-09",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      5,
+      3,
+      10,
       25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Water quality treatment volumes and pollutant load-reduction requirements are set forth in ERP Applicant's Handbook Volume I; Volume II adds SFWMD-specific retention/detention criteria (e.g., commercial/industrial projects provide a minimum of 20% of the AH Vol. I load reduction in a retention BMP; exfiltration trenches sized for AH Vol. I water quality requirements exfiltrated over one hour prior to overflow; treatment volume in retention/exfiltration systems is not discharged to surface waters).",
+    "water_quality_volume_method": "Wet detention treats the greater of the first 1 in of runoff from the developed project or 2.5 in times the percent impervious; dry detention provides 75% and retention (only where approved) 50% of the wet detention volume. At least 0.5 in of dry pretreatment is required for commercial and industrial projects and certain Savannas discharges. Exfiltration trench credit is limited to the 0.5 in dry pretreatment plus up to 3.2 in in trench and voids; the rest must be treated in an above-ground detention area. Otherwise permitting follows SFWMD ERP criteria, with added nutrient analysis for the St. Lucie River Basin TMDL/BMAP.",
     "peak_flow_calculation_method": [
-      "Pre- and post-development runoff hydrographs with detention routing (stage-storage-discharge)",
-      "SCS Peak Rate Factor (K') method",
-      "NRCS National Engineering Handbook Section 4, Part 630, Chapter 10 (peak factors)",
-      "Rational method (for water quality retention/detention)"
+      "Pre- and post-development runoff hydrographs routed through detention (25-year, 3-day design storm)",
+      "Rational Method (storm pipes; open channels up to 600 acres)",
+      "USGS regional regression equations",
+      "Frequency analysis of observed gage data"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Retention systems (depressional areas, shallow landscaped areas, vegetated swales)",
-      "Dry retention/detention",
+      "Exfiltration trench",
+      "On-site retention (only where no positive legal outfall)",
       "Wet detention",
-      "Exfiltration trench (underground)",
-      "Above Ground Impoundment (AGI)",
-      "Grassed waterways / spreader swales"
+      "Dry detention"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.state_code",
-      "excerpt": "South Florida Water Management District Clerk's Office, 3301 Gun Club Road, West Palm Beach, FL 33406",
-      "page_or_section": "Section 4.1.1 / references"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "CITY OF PORT ST LUCIE ENGINEERING STANDARDS FOR LAND DEVELOPMENT",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "ENVIRONMENTAL RESOURCE PERMIT APPLICANT'S HANDBOOK VOLUME II FOR USE WITHIN THE GEOGRAPHIC LIMITS OF THE SOUTH FLORIDA WATER MANAGEMENT DISTRICT",
-      "page_or_section": "Title Page"
+      "excerpt": "Engineering Standards for Land Development 2nd Edition",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "AH VOL. II (6/28/24)",
-      "page_or_section": "Header / Title Page"
-    },
-    {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "EFFECTIVE JUNE 28, 2024",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.last_revised_date",
-      "excerpt": "EFFECTIVE JUNE 28, 2024",
-      "page_or_section": "Title Page"
+      "excerpt": "2nd Edition – September 2026",
+      "page_or_section": "PDF p. 1 (cover), List of Revisions"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "This Volume provides specific, detailed stormwater quality and quantity design and performance criteria for SWM systems regulated by the District through the ERP program authorized under Part IV of Chapter 373, F.S.",
-      "page_or_section": "Section 1.0 Introduction"
+      "excerpt": "Except as identified below, permitting of stormwater management systems within the City shall follow the requirements set forth by SFWMD.",
+      "page_or_section": "PDF p. 31 (printed 20), Section 5.4(b)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Unless otherwise specified by previous Agency permits, criteria, or Appendix A to this Volume, a 25-year, 3-day storm event shall be used in computing off-site discharge rates.",
-      "page_or_section": "PDF p. 12 (printed 12), 3.2; 100-yr PDF p. 14 (3.3); 5-yr PDF p. 14-15 (3.4)"
+      "excerpt": "Unless indicated otherwise by an existing permit, the twenty-five (25)-year, three (3)-day storm event shall be used as the design storm.",
+      "page_or_section": "PDF p. 36 (printed 25), Section 5.11.1 Design Storm"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Building floors shall be at or above the 100-year flood elevations... Both tidal flooding and the 100-year, 3-day storm event shall be considered in determining elevations.",
-      "page_or_section": "Section 3.3 Flood Protection of Building Floors"
+      "excerpt": "Design shall be based upon a three (3) year frequency for new work.",
+      "page_or_section": "PDF p. 42 (printed 31), Section 6.7(a)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Shall have sufficient capacity to convey the ten-year storm event without damage to the end treatments, approaches, road, or adjacent areas.",
+      "page_or_section": "PDF p. 44 (printed 33), Section 6.8(a)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Bridges.  Fifty-year three-day stage.",
+      "page_or_section": "PDF p. 33 (printed 22), Section 5.6(a)(3)e"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The SFWMD criteria is the one-hundred-year three-day event with zero discharge and the one-hundred-year flood elevation per FEMA FIRMs.",
+      "page_or_section": "PDF p. 33 (printed 22), Section 5.6(a)(1)b"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Commercial or industrial zoned projects shall provide a minimum of 20% of the load reduction required by AH Vol. I in a retention BMP or a separate containment system designed to prevent discharge.",
-      "page_or_section": "PDF p. 19 (printed 19), 4.1.1(a); exfiltration PDF p. 21 (4.3(a)); retention PDF p. 28, 32"
+      "excerpt": "Wet Detention – Volume shall be provided for the first inch of runoff from the developed project or the total runoff of 2.5 inches times the percent impervious, whichever is greater.",
+      "page_or_section": "PDF p. 34 (printed 23), Section 5.7(a)(1)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Systems shall be designed for the water quality requirements set forth in AH Vol. I, exfiltrated over one hour for retention purposes, prior to overflow, and based on test data for the site.",
-      "page_or_section": "Section 4.3 Underground Exfiltration Trench Systems"
+      "excerpt": "Dry Detention – Volume shall be equal to seventy-five percent (75%) of the wet detention volume.",
+      "page_or_section": "PDF p. 34 (printed 23), Section 5.7(a)(2)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Unlike detention basins, the treatment volume for retention systems is not discharged to surface waters.",
-      "page_or_section": "Section 5.2.1 Retention System Description"
+      "excerpt": "Retention (if approved) – Volume shall be equal to fifty percent (50%) of the amount computed for a wet detention system.",
+      "page_or_section": "PDF p. 34 (printed 23), Section 5.7(a)(3)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "As part of the required water quality volume, at least 0.5 inch of dry pretreatment, as required by SFWMD, shall be provided for:",
+      "page_or_section": "PDF p. 34 (printed 23), Section 5.7(b)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Historic peak discharge calculations must make proper use of the SCS Peak Rate Factor or K’ Factor.",
-      "page_or_section": "PDF p. 12-13 (3.2.1); PDF p. 35 (printed 35), 5.6.6 Runoff"
+      "excerpt": "Stormwater management system calculations include, but are not limited to, the generation of pre- and post-development runoff hydrographs, routing the post-development hydrograph through a detention system",
+      "page_or_section": "PDF p. 36 (printed 25), Section 5.10(a)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Historic peak discharge calculations must make proper use of the SCS Peak Rate Factor or K' Factor.",
-      "page_or_section": "Section 3.2.1 Methodologies"
+      "excerpt": "Be based on the Rational Method.",
+      "page_or_section": "PDF p. 42 (printed 31), Section 6.7(c)(1)"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The usual methods of computation are as follows: (a) Rainfall minus losses and storage. (b) U.S. Department of Agriculture, Natural Resources Conservation Service, \"National Engineering Handbook, Section 4, Part 630, Chapter 10 – 2004.\" ... (c) Rational method, for water quality retention/detention purposes.",
-      "page_or_section": "Section 5.6.6 Runoff"
+      "excerpt": "Regional or local regression equation developed by the USGS calibrated with available observed data for the basin or nearby basins;",
+      "page_or_section": "PDF p. 46 (printed 35), Section 6.12(a)(2)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Frequency analysis of observed gage data;",
+      "page_or_section": "PDF p. 46 (printed 35), Section 6.12(a)(1)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Examples of retention systems include: (a) Man-made or natural depressional areas where the basin bottom is graded flat and vegetation is established to promote infiltration and stabilize the basin slopes. (b) Sha[llow landscaped areas...]",
-      "page_or_section": "PDF p. 28 (printed 28), 5.2.1"
+      "excerpt": "Exfiltration Trench",
+      "page_or_section": "PDF p. 36 (printed 25), Section 5.11.2"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Wet detention systems... Dry retention/detention areas... Exfiltration trench systems",
-      "page_or_section": "Sections 5.2.3, 5.3, 5.5"
+      "excerpt": "A retention system shall only be allowed in cases where positive legal outfall is not possible and the system strictly complies with the SFWMD requirements for a dry retention system.",
+      "page_or_section": "PDF p. 37 (printed 26), Section 5.11.3 On-Site Retention"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "\"Above Ground Impoundment (AGI)\" – a type of dam... Appendix B AGIs... Appendix C Exfiltration System Trench Design",
-      "page_or_section": "Section 2.1.1; Appendices"
+      "excerpt": "The requirements for wet detention (lakes) and dry detention are provided below in Sections 5.11.4.1 and 5.11.4.2.",
+      "page_or_section": "PDF p. 37 (printed 26), Section 5.11.4 On-Site Detention"
     },
     {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "\"Retention/detention area (dry)\" – Water storage area with bottom elevation at least 1.0-feet above the control elevation",
-      "page_or_section": "2.1.13, page 8"
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Wet Detention – Volume shall be provided for the first inch of runoff from the developed project or the total runoff of 2.5 inches times the percent impervious, whichever is greater.",
+      "page_or_section": "PDF p. 34 (printed 23), Section 5.7(a)(1)"
     },
     {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "\"Wet detention systems\" – Permanently wet ponds which are designed to slowly release collected stormwater runoff through an outlet structure.",
-      "page_or_section": "2.1.17, page 8"
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "Volume shall be provided for the first inch of runoff from the developed project",
+      "page_or_section": "PDF p. 34 (printed 23), Section 5.7(a)(1)"
     },
     {
-      "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "Man-made or natural depressional areas where the basin bottom is graded flat and vegetation is established to promote infiltration",
-      "page_or_section": "5.2.1(a), page 28"
-    },
-    {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Shallow landscaped areas designed to store stormwater",
-      "page_or_section": "5.2.1(b), page 28"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Vegetated swales with swale blocks or raised inlets.",
-      "page_or_section": "5.2.1(c), page 28"
-    },
-    {
-      "field": "design_parameters.practice_mentions.infiltration_trench",
-      "excerpt": "Minimum pipe diameter: 12.0-inch diameter. (b) Minimum trench width: 3.0 feet.",
-      "page_or_section": "5.5.2, pages 32-33"
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "A pond bottom elevation that is, at a minimum, one foot above the wet season water table or project control elevation, whichever is higher;",
+      "page_or_section": "PDF p. 38 (printed 27), Section 5.11.4.2(b) Dry Detention"
     }
   ],
   "extraction_quality": {
-    "confidence": "high",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Coverage via the SFWMD ERP Applicant's Handbook Volume II (6/28/24), which applies within the district under F.A.C. 62-330. Moved from a 2010 draft of the handbook to the adopted 2024 edition in the December 2026 gap fill; values copied from fl-sfwmd-erp-ah2.",
+    "review_notes": "City of Port St. Lucie Engineering Standards for Land Development, 2nd Edition (September 2026; 1st Edition December 2020). Single PDF of 365 pages (downloaded as engineering_standards_for_land_development_final_2026.pdf); printed page = PDF page - 11. Stormwater criteria are in Chapter 5 (PDF pp. 31-40) and drainage in Chapter 6 (PDF pp. 41-47). Added in the December 2026 gap fill, replacing the SFWMD ERP Applicant's Handbook Vol. II placeholder. Relationship set to independent: the city sets its own criteria and otherwise defers to SFWMD (a water management district), not a direct adoption of a state manual. Retention basins and flood storage must recover within 12 days of the design storm, and bleeders discharge at most 0.5 in in 24 h; neither is mapped to max_drawdown_hours or ed_drain_time_hours. Roadside swale minimum grade 0.15% is a conveyance criterion and was not recorded as swale_longitudinal_slope_percent. SHWT 12 in is the dry detention pond-bottom separation; roads and parking need 2 ft above the average wet season water table.",
     "fields_not_found": [
       "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.sfwmd.gov/sites/default/files/documents/swerp_applicants_handbook_vol_ii.pdf",
-    "landing_page_url": "https://www.sfwmd.gov/",
-    "retrieved_at": "2026-12-15T20:29:01.000Z",
+    "document_url": "https://cityofpsl.com/files/assets/public/v/1/departments/public-works/documents/engineering-standards-for.pdf",
+    "landing_page_url": null,
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "port-st-lucie-fl.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
+    "wqv_depth_inches": 1,
     "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
+    "shwt_separation_inches": 12,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
@@ -180,21 +180,68 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "extended_detention",
-      "infiltration_basin",
-      "infiltration_trench",
-      "swale",
-      "wet_pond"
+    "value_qualifiers": {
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "min"
+    },
+    "wqv_basis": "runoff",
+    "design_storms": [
+      {
+        "years": 3,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Design shall be based upon a three (3) year frequency for new work.",
+        "page": 42
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance",
+          "flood"
+        ],
+        "quote": "Shall have sufficient capacity to convey the ten-year storm event without damage to the end treatments, approaches, road, or adjacent areas.",
+        "page": 44
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "water_quality",
+          "flood"
+        ],
+        "quote": "The stormwater management system shall be designed to provide the required water quality treatment and attenuation for the design storm event (twenty-five-year three-day event unless indicated otherwise) prior to discharge.",
+        "page": 35
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "Bridges.  Fifty-year three-day stage.",
+        "page": 33
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "The SFWMD criteria is the one-hundred-year three-day event with zero discharge and the one-hundred-year flood elevation per FEMA FIRMs.",
+        "page": 33
+      }
     ],
-    "enriched_at": "2026-08-13T08:16:07.188Z",
-    "enrich_model": "composer-2.5:run-62a051a5-bcc0-49a3-8d7d-fe6fddf3935f",
-    "enrich_notes": "Volume II defines dry vs wet retention/detention (dry bottom ≥1.0 ft above control elevation; wet bottom lower than 1.0 ft above control). Retention and exfiltration trench treatment volumes are not discharged to surface waters. Exfiltration trenches: minimum 12-inch pipe, 3.0-ft trench width, filter wrap, inlet sumps. Residential minimum drainage cites 0.375 in/day discharge capability and lowering SWM stages within 12 days (not mapped to schema hour fields). Parking lots with exfiltration trenches use 5-year, 1-hour flood criteria; other parking lots use 1-day duration. Subsurface infiltration reviewed from applicant test data only; no universal design in/hr rate in excerpts. WQ treatment volumes referenced to AH Vol I, not numerically stated here.",
+    "practice_mentions": [
+      "infiltration_trench",
+      "infiltration_basin",
+      "wet_pond",
+      "swale"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": null,
+    "enrich_notes": "WQV first 1 in of runoff or 2.5 in x percent impervious, whichever greater (wet detention); dry detention 75%, retention 50%. 0.5 in dry pretreatment for commercial/industrial. Dry detention bottom 1 ft above wet season water table. Wet detention: 0.5 ac min area, 100 ft min average width, 4:1 slopes to 2 ft below control. Bleeder max 0.5 in/24 h; recovery within 12 days.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
       "max_drawdown_hours",
-      "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
@@ -208,32 +255,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "design_storms": [
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "3.2 Design Storm Unless otherwise specified by previous Agency permits, criteria, or Appendix A to this Volume, a 25-year, 3-day storm event shall be used in computing off-site discharge rates.",
-        "page": 12
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "Both tidal flooding and the 100-year, 3-day storm event shall be considered in determining elevations.",
-        "page": 14
-      }
     ]
   }
 }

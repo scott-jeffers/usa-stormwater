@@ -3,78 +3,194 @@
     "jurisdiction_name": "City of Fort Collins",
     "jurisdiction_level": "municipality",
     "state_code": "CO",
-    "document_title": "Urban Storm Drainage Criteria Manual Volume 3 (MHFD/UDFCD) — regional Front Range reference",
-    "version_or_edition": "November 2015 (Vol.3 Ch.1)",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "Fort Collins Stormwater Criteria Manual",
+    "version_or_edition": "November 2026 (chapters and appendices)",
+    "adoption_or_effective_date": "2026-11",
+    "last_revised_date": "2026-11",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      2
+      2,
+      100
     ],
-    "water_quality_volume_method": "Water Quality Capture Volume (WQCV) based on runoff from 0.6 inches of precipitation within the MHFD/UDFCD boundary (≈80th percentile storm); remaining runoff after volume reduction treated through capture and slow release of the WQCV. City drainage portals often HTML/403 — Front Range MS4s commonly apply USDCM Volume 3.",
-    "peak_flow_calculation_method": [],
-    "required_hydrologic_hydraulic_software": [],
+    "water_quality_volume_method": "Water quality capture volume (WQCV) from the 80th percentile water quality storm, computed with the MHFD WQCV equation as a function of imperviousness and BMP drain time (coefficient a = 1.0 for 40-hour standard water quality, 0.8 for 12-hour LID systems); standard systems add 20% for sediment storage. Sites must treat 100% of the site, with 50% (or 75%) of the site treated by LID and the remainder by standard water quality (extended detention).",
+    "peak_flow_calculation_method": [
+      "Rational Method (required < 5 acres)",
+      "EPA SWMM (required >= 20 acres)",
+      "Modified FAA Procedure (detention sizing)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "EPA SWMM (Stormwater Management Model)",
+      "MHFD UD-BMP spreadsheet (may be used for WQCV)"
+    ],
     "approved_bmp_categories": [
-      "Grass Buffers / Swales",
-      "Bioretention",
-      "Permeable Pavement",
-      "Extended Detention Basins",
-      "Sand Filters",
-      "Constructed Wetland / Retention Ponds",
-      "Underground / Source Control BMPs"
+      "Extended detention basin (water quality detention)",
+      "Permeable pavement (pavers)",
+      "Bioretention (rain gardens)",
+      "Sand filter",
+      "Linear bioretention",
+      "Underground filtration",
+      "Vegetated buffer",
+      "Constructed wetland channel / pond",
+      "Underground detention"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Within the UDFCD boundary, the WQCV is based on runoff from 0.6 inches of precipitation.",
-      "page_or_section": "Chapter 1, Common Stormwater Management Terms (page 11)"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "As adopted by the City Council of the City of Fort Collins, as referenced in Section 26-500 of the Code of the City of Fort Collins",
+      "page_or_section": "PDF p. 2 (cover)"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Bioretention (rain gardens): The use of distributed on-site vegetated features such as rain gardens",
-      "page_or_section": "Chapter 1, Step 1 (page 17)"
+      "field": "document_metadata.document_title",
+      "excerpt": "November 2026 Fort Collins Stormwater Criteria Manual",
+      "page_or_section": "PDF p. 2 (cover)"
     },
     {
-      "field": "design_parameters.practice_mentions.wqv_depth_inches",
-      "excerpt": "Water Quality Capture Volume (WQCV): This volume represents runoff from frequent storm events such as the 80th percentile storm.",
-      "page_or_section": "Chapter 1 (page 11)"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "November 2026 Fort Collins Stormwater Criteria Manual",
+      "page_or_section": "PDF p. 2 (cover)"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This Manual serves as the governing criteria for all stormwater improvements, public or private, that are designed and installed within Fort Collins and its Growth Management Area (GMA).",
+      "page_or_section": "PDF p. 7 (printed Preface p. 1), Preface 2.0 Purpose"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This Manual also changes from a format making “amendments” to the Urban Drainage and Flood Control District Criteria Manual to a stand-alone document that incorporates all key design guidance and more effectively communicates the criteria for Fort Collins and its GMA.",
+      "page_or_section": "PDF p. 7 (printed Preface p. 1), Preface 2.0 Purpose"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Excess Urban Runoff Volume (EURV): EURV represents the difference between the developed and pre-developed runoff volume for the range of storms that produce runoff from pervious land surfaces (generally greater than the 2-year event).",
-      "page_or_section": "PDF p. 11 · found by QA search"
+      "excerpt": "The second is the “minor storm” or “initial storm”, which is the 2-year storm in the City of Fort Collins.",
+      "page_or_section": "PDF p. 139 (printed Ch. 5 p. 1), Ch. 5 Section 1.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All new public and private improvements must plan, design, and construct drainage systems that account for the 2-year storm event as well as the 100-year storm.",
+      "page_or_section": "PDF p. 140 (printed Ch. 5 p. 2), Ch. 5 Section 1.4"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The water quality storm shall be used in calculating the water quality capture volume (WQCV) for standard water quality and volume-based Low Impact Development (LID) systems.",
+      "page_or_section": "PDF p. 140 (printed Ch. 5 p. 2), Ch. 5 Section 1.3"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The WQCV is calculated as a function of imperviousness and BMP drain time using the following equation and as shown in Figure 5.4-1:",
+      "page_or_section": "PDF p. 187 (printed Ch. 7 p. 11), Ch. 7 Section 5.4"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "50% SITE TREATED WITH “STANDARD” WATER QUALITY + 50% SITE TREATED WITH LID (INCLUDING PAVERS)",
+      "page_or_section": "PDF p. 190 (printed Ch. 7 p. 14), Ch. 7 Section 6.0 sidebar"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "There are two runoff analysis methodologies that are approved by the City: the Rational Method and the Stormwater Management Model (SWMM).",
+      "page_or_section": "PDF p. 141 (printed Ch. 5 p. 3), Ch. 5 Section 2.0"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "There are two detention basin sizing methodologies approved by FCU: the Rational Formula-based “Modified Federal Aviation Administration (FAA) Procedure” and the Stormwater Management Model (SWMM).",
+      "page_or_section": "PDF p. 158 (printed Ch. 6 p. 5), Ch. 6 Section 2.1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "For project sites equal to or greater than 20 acres, the use of a Stormwater Management Model (SWMM) is required.",
+      "page_or_section": "PDF p. 159 (printed Ch. 6 p. 6), Ch. 6 Section 2.2"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Reference: The UD-BMP excel-based spreadsheet, RG and EDB tabs may be used to aid in calculating WQCV.",
+      "page_or_section": "PDF p. 188 (printed Ch. 7 p. 12), Ch. 7 Section 5.4"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "This manual provides design guidance for BMPs providing treatment of the WQCV, including permeable pavement systems with subsurface storage, bioretention, extended detention basins, sand filters, constructed wetland ponds, and retention ponds.",
-      "page_or_section": "PDF p. 19 · found by QA search"
+      "excerpt": "The LID Implementation Manual provides design guidance for BMPs providing treatment of the WQCV, including permeable pavement systems with subsurface water quality treatment or detention, bioretention, extended detention basins, sand filters and constructed wetland ponds.",
+      "page_or_section": "PDF p. 182 (printed Ch. 7 p. 6), Ch. 7 Section 2.0 Step 2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "6.5 Linear Bioretention 18 6.6 Underground Filtration 19 6.7 Vegetated Buffer 20 6.8 Constructed Wetland Channel / Pond 21",
+      "page_or_section": "PDF p. 176 (Ch. 7 contents)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "4.1 Underground Detention Facilities",
+      "page_or_section": "PDF p. 171 (printed Ch. 6 p. 18), Ch. 6 Section 4.1"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Continuously releases or infiltrates at least 97% of all runoff from a rainfall event that is less than or equal to the 5-year storm within 72 hours after the end of the event;",
+      "page_or_section": "PDF p. 155 (printed Ch. 6 p. 2), Ch. 6 Section 1.2 Drain Time Criteria"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "With drain time requirements in mind, the outlet works for an extended detention basin shall be designed to release the WQCV over a 40-hour period.",
+      "page_or_section": "PDF p. 164 (printed Ch. 6 p. 11), Ch. 6 Section 3.3.1"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "STANDARD WATER QUALITY 40-HOUR DRAIN TIME REQUIRED",
+      "page_or_section": "PDF p. 187 (printed Ch. 7 p. 11), Ch. 7 Section 5.4 sidebar"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Detention basin bottom must be a minimum of twenty four inches (24”) above the groundwater elevation. (Groundwater elevation data must be determined from piezometer data taken during high groundwater months.)",
+      "page_or_section": "PDF p. 210 (printed Ch. 8 p. 9), Ch. 8 Section 3.1"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Groundwater level must be documented to be at least two foot (2’) below reservoir bottom during the high groundwater period of the calendar year.",
+      "page_or_section": "PDF p. 172 (printed Ch. 6 p. 19), Ch. 6 Section 4.1.2 (underground detention incl. PICP reservoirs)"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Maximum depth is 12\" for Rain Gardens",
+      "page_or_section": "PDF p. 194 (printed Ch. 7 p. 18), Figure 6.4-1 Design Criteria for Rain Gardens and Sand Filters"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The WQCV is calculated as a function of imperviousness and BMP drain time using the following equation",
+      "page_or_section": "PDF p. 187 (printed Ch. 7 p. 11), Ch. 7 Section 5.4"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Regional MHFD criteria — prefer city-specific drainage criteria manual when a durable public PDF is available. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 2 removed because no supporting text was found (jurisdiction_name, water_quality_volume_method).",
-    "fields_not_found": []
+    "review_notes": "Fort Collins Stormwater Criteria Manual, November 2026, two PDFs from the Fort Collins Utilities development page: chapters (PDF pp. 1-270 of pages.json) and appendices (PDF pp. 271-601; Appendix C LID Implementation Manual at pp. ~301-353). Chapter 5 Hydrology pp. 139-151, Chapter 6 Detention pp. 152-175, Chapter 7 Water Quality pp. 176-200, Chapter 8 Grading pp. 201-219. The WQCV is an equation (MHFD), no single rainfall depth is required, so wqv_depth_inches is null (the 0.6 in Denver 80th percentile figure is background only). max_drawdown_hours is the CRS 37-92-602(8) criterion (97% of runoff from storms up to the 5-year within 72 hours). Swale fields come from the linear bioretention criteria (Figure 6.5-1). SHWT separation is the 24 in detention basin bottom-to-groundwater rule. Document URL is the landing page given by the owner (PDFs downloaded from it). Added in the December 2026 gap fill. Linear bioretention width and slope (Figure 6.5-1) are not recorded as swale values.",
+    "fields_not_found": [
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
+    ]
   },
   "source": {
-    "document_url": "https://www.mhfd.org/files/7af5d4c2f/03_Chapter-1-Stormwater-Management.pdf",
-    "landing_page_url": "https://www.fcgov.com/",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://www.fortcollins.gov/Services/Utilities/Other-Utilities-Pages/Utilities-Development",
+    "landing_page_url": "https://www.fortcollins.gov/Services/Utilities/Other-Utilities-Pages/Utilities-Development",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "fort-collins-co.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 0.6,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 24,
     "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
+    "ed_drain_time_hours": 40,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
@@ -82,50 +198,60 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "bioretention_ponding_depth_inches": "max",
+      "ed_drain_time_hours": "design",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min"
+    },
+    "wqv_basis": "runoff",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "The 2-year drainage system, as a minimum, must be designed to transport stormwater runoff from the 2-year recurrence interval storm event with minimal disruption to the urban environment.",
+        "page": 140
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood",
+          "peak_control"
+        ],
+        "quote": "The required minimum detention volume and maximum release rate(s) for the developed condition 100-year recurrence interval storm must be determined in accordance with the conditions and regulations established in the appropriate Master Drainage Plan(s)",
+        "page": 154
+      }
+    ],
     "practice_mentions": [
       "bioretention",
       "constructed_wetland",
       "extended_detention",
       "green_roof",
+      "manufactured_treatment",
       "permeable_pavement",
       "sand_filter",
-      "swale",
-      "wet_pond"
+      "swale"
     ],
-    "enriched_at": "2026-08-13T08:19:54.656Z",
-    "enrich_model": "composer-2.5:run-56c6dffb-441d-4b28-839d-ba8dd2bff39a",
-    "enrich_notes": "Corpus is USDCM Vol. 3 Chapter 1 (planning/regulatory). WQCV within UDFCD boundary is explicitly tied to 0.6 in precipitation (≈80th percentile); detailed BMP sizing is referenced in Chapters 3–5, not in these excerpts.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gap-fill-2026-12",
     "enrich_schema_version": 2,
+    "enrich_notes": "Extended detention releases the WQCV over 40 hours; LID systems use a 12-hour drain time. All detention must meet CRS 37-92-602(8): 97% of runoff from storms up to the 5-year released within 72 hours, 99% of larger storms within 120 hours. Rain garden max depth 12 in; forebay 1% of WQCV, 12 in min depth. Linear bioretention: 0.5-1.0% longitudinal slope, 24 in min bottom width, 4:1 max side slopes. Detention basin bottom 24 in above groundwater; underground detention 2 ft above high groundwater. Permeable pavers: max 30% void space, max 1 ac-ft detention, max 3:1 run-on. Vegetated buffer for LID credit min 14 ft wide.",
     "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
+      "wqv_depth_inches",
       "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
-    "wqv_basis": "rainfall",
-    "value_qualifiers": {
-      "wqv_depth_inches": "design"
-    },
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
+      "mtd_verification_program",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent"
     ]
   }
 }

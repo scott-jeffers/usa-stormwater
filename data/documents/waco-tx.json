@@ -3,177 +3,279 @@
     "jurisdiction_name": "City of Waco",
     "jurisdiction_level": "municipality",
     "state_code": "TX",
-    "document_title": "iSWM Criteria Manual for Site Development and Construction",
-    "version_or_edition": "Revised January 2015",
-    "adoption_or_effective_date": "2015-01",
-    "last_revised_date": "2015-01",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Waco Stormwater Design Criteria",
+    "version_or_edition": "January 22, 2025 (Exhibit B)",
+    "adoption_or_effective_date": "2025-01-22",
+    "last_revised_date": "2025-01-22",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
+      2,
       25,
       100
     ],
-    "water_quality_volume_method": "Water Quality Protection Volume (WQv) based on 1.5 inches of rainfall (85th percentile storm). Streambank Protection: control 1-year, 24-hour storm; Conveyance: 25-year; Flood Mitigation: 100-year.",
+    "water_quality_volume_method": "Structural SCMs are required when impervious cover increases more than 10% (redevelopment) or 20% (new development) after non-structural SCMs; goal is 80% TSS removal (90% for high-risk land uses). WQV = net impervious cover x first-flush runoff depth / 12, with first flush 0.5 in (typical), 0.75 in (enhanced SCMs) or 1.0 in (high-risk uses) (Table 12-2, Eq. 12-1).",
     "peak_flow_calculation_method": [
-      "Rational Method",
-      "SCS Unit Hydrograph Method",
-      "Streambank Protection Volume (SPV)",
-      "25-year conveyance / 100-year flood mitigation"
+      "Rational Method (drainage areas under 100 acres)",
+      "NRCS Unit Hydrograph Method (required over 100 acres)",
+      "Variable Rainfall Intensity Method (VRIM)",
+      "Modified Rational Method (detention, basins under 10 acres)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-HMS",
+      "PondPack (Bentley)",
+      "OpenRoads Designer (Bentley)",
+      "CivilStorm (Bentley)",
+      "FlowMaster (Bentley)",
+      "HEC-RAS",
+      "HY-8"
+    ],
     "approved_bmp_categories": [
-      "Bioretention",
-      "Enhanced swales",
-      "Detention",
-      "Sand filters / filter boxes",
-      "Infiltration wells and trenches"
+      "Vegetated filter strips",
+      "Vegetated swales",
+      "Rain gardens",
+      "Bioretention facilities",
+      "Sedimentation basins",
+      "Enhanced and extended sedimentation basins",
+      "Sedimentation/filtration basins",
+      "Retention ponds",
+      "Proprietary systems",
+      "Stormwater detention facilities"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The Water Quality Protection Volume (WQv) is the runoff from the first 1.5 inches of rainfall.",
-      "page_or_section": "3.2.3 Option 2, page 29"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "CITY OF WACO STORMWATER DESIGN CRITERIA JANUARY 22, 2025",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Treat the Water Quality Protection Volume ... for runoff resulting from rainfall of 1.5 inches (85th percentile storm).",
-      "page_or_section": "3.2.3 Option 2, page 28"
+      "field": "document_metadata.document_title",
+      "excerpt": "CITY OF WACO STORMWATER DESIGN CRITERIA JANUARY 22, 2025",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Infiltration Trenches Infiltration rate > 0.5 inch/hr",
-      "page_or_section": "Table 3.20 Soils, page 62"
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "CITY OF WACO STORMWATER DESIGN CRITERIA JANUARY 22, 2025",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.mtd_verification_program",
-      "excerpt": "Third-party sources could include Technology Acceptance Reciprocity Partnership, Technology Assessment Protocol – Ecology, or others.",
-      "page_or_section": "Table 3.2 footnote, TriSWM Appendix page 112"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The Stormwater Design Criteria (Criteria) outlined herein is required by the City of Waco to implement the goals and strategies of the Stormwater Management Policy (Policy).",
+      "page_or_section": "PDF p. 15 (printed 8), Section 2.1"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event Throughout the manual the storms will be referred to by their storm event names.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "Post-development peak stormwater flowrates shall not be increased at any point downstream from the development of land for the 2-year, 25-year, and 100-year storm frequencies.",
+      "page_or_section": "PDF p. 10 (printed 3), Section 1.7.B.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Inlets; Storm Drains; and Street Curbs and Gutters 25-year (4%)",
+      "page_or_section": "PDF p. 20 (printed 13), Section 3.3, Table 3-1"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event Throughout the manual the storms will be referred to by their storm event names.",
-      "page_or_section": "PDF p. 10 · found by QA search"
+      "excerpt": "The “first flush” for “typical” site development projects shall be the first one-half inch of stormwater runoff unless the engineer elects to utilize “enhanced” SCMs, in which case the “first flush” shall be the first three-quarters of an inch of stormwater runoff.",
+      "page_or_section": "PDF p. 113 (printed 106), Section 12.6.C"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The City of Waco’s Post-Construction Stormwater Quality Goal is to reduce at least 80% of the TSS from the runoff from the impervious cover of a land development project.",
+      "page_or_section": "PDF p. 107 (printed 100), Section 12.4"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "SCS Unit Hydrograph Method",
-      "page_or_section": "PDF p. 20 · found by QA search"
+      "excerpt": "The Rational Method and the NRCS Unit Hydrograph Method are standard to the industry and are acceptable methodologies when applied as follows:",
+      "page_or_section": "PDF p. 19 (printed 12), Section 3.2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The required volume for extended detention is referred to as the Streambank Protection Volume (denoted SPv).",
-      "page_or_section": "PDF p. 34 · found by QA search"
+      "excerpt": "the City offers two other hydrograph methods for small drainage basins which are modifications and variants of the Rational Method and thereby which produce consistent peak flow results: the Variable Rainfall Intensity Method and the Modified Rational Method.",
+      "page_or_section": "PDF p. 19 (printed 12), Section 3.2.C"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Modified Rational2 0 – 200 acres Method can be used for estimating runoff volumes for storage design.",
-      "page_or_section": "PDF p. 22 · found by QA search"
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "PondPack (Bentley) Any other computer software used for hydrologic modeling must be approved by the Director.",
+      "page_or_section": "PDF p. 34 (printed 27), Section 3.11 (preapproved: HEC-HMS, PondPack)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Computer methods for calculating peak flowrates and runoff hydrographs shall be calculated based on preapproved software including the following:",
+      "page_or_section": "PDF p. 34 (printed 27), Section 3.11"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "CivilStorm (Bentley) Any other computer software used for storm drain calculations must be approved by the Director.",
+      "page_or_section": "PDF p. 46 (printed 39), Section 6.6 (preapproved: OpenRoads Designer, CivilStorm)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "FlowMaster (Bentley) Any other computer software used for open channel calculations must be approved by the Director.",
+      "page_or_section": "PDF p. 66 (printed 59), Section 7.15 (preapproved: HEC-RAS, FlowMaster)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "HY-8 Culvert Hydraulic Analysis Program (U.S. Department of Transportation, Federal Highway Administration)",
+      "page_or_section": "PDF p. 74 (printed 67), Section 8.9"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "HEC-RAS (Hydrologic Engineering Center’s River Analysis System) Any other computer software used for culvert calculations must be approved by the Director.",
+      "page_or_section": "PDF p. 74 (printed 67), Section 8.9"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Bioretention Enhanced swales (dry, wet, wetland) Alum treatment Detention Filter strips Sand filters, filter boxes, etc Infiltration wells and trenches",
-      "page_or_section": "PDF p. 29 · found by QA search"
+      "excerpt": "Structural Stormwater Control Measures which include the conveyance, filtration, and treatment of stormwater runoff such as vegetated filter strips, vegetated swales, bioretention, rain gardens, dual purpose detention facilities, sedimentation/filtration basins, and retention ponds.",
+      "page_or_section": "PDF p. 107 (printed 100), Section 12.5"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Typical Site Development 0.5 Typical Site Development with Enhanced SCMs 0.75 High Risk 1.0",
+      "page_or_section": "PDF p. 113 (printed 106), Section 12.6.C, Table 12-2 First Flush Depths"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The water quality volume (WQV) that is to be treated by structural SCMs shall be equal to the volume of the “first flush” of runoff over the net impervious cover of the subject drainage area or sub-area.",
+      "page_or_section": "PDF p. 113 (printed 106), Section 12.6.C"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "iii. The retention time shall be greater than 24 hours but less than 48 hours;",
+      "page_or_section": "PDF p. 116 (printed 109), Section 12.6.D.3 (rain gardens; bioretention designed similarly)"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "These enhanced modifications include increasing the WQV by capturing a greater “first flush” depth (0.75 inches in lieu of 0.5 inches) and extending the drawdown time to 48 hours.",
+      "page_or_section": "PDF p. 119 (printed 112), Section 12.6.E.2"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "“First Flush” Depth 0.75 Inches Table 12-2 Drawdown Time 48 Hours",
+      "page_or_section": "PDF p. 119 (printed 112), Section 12.6.E.2, Table 12-5"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "vii. The minimum depth of the “planting medium” shall be eighteen (18) inches.",
+      "page_or_section": "PDF p. 116 (printed 109), Section 12.6.D.3 (rain gardens); D.4 bioretention designed similarly"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "vi. The maximum allowable “head,” or depth of water over the “growing medium” shall be twelve (12) inches.",
+      "page_or_section": "PDF p. 116 (printed 109), Section 12.6.D.3"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "b. The minimum bottom width shall be six (6) feet;",
+      "page_or_section": "PDF p. 114 (printed 107), Section 12.6.D.2 (vegetated swales)"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "d. The minimum channel slope shall be 0.5% and the maximum channel slope shall be 2.5%.",
+      "page_or_section": "PDF p. 114 (printed 107), Section 12.6.D.2 (vegetated swales)"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "vii. Basin Geometry. The retention pond shall have a minimum length to width ratio of 2:1.",
+      "page_or_section": "PDF p. 121 (printed 114), Section 12.6.E.3.a (retention ponds); sedimentation basins also 2:1 minimum (Tables 12-3, 12-5)"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "vi. Main Pool. The main pool must store the remaining volume of the permanent pool and shall have a maximum depth of eight (8) feet.",
+      "page_or_section": "PDF p. 121 (printed 114), Section 12.6.E.3.a (retention ponds)"
     }
   ],
   "extraction_quality": {
-    "confidence": "low",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "NCTCOG iSWM regional criteria — confirm city adoption / local amendments. Pipeline excerpt repair removed 1 unlocated citation(s).",
-    "fields_not_found": [
-      "document_metadata.jurisdiction_name"
-    ]
+    "review_notes": "Source: City of Waco Stormwater Design Criteria dated January 22, 2025 (Exhibit B; file 'storm-drainage-design-manual.pdf', 194 PDF pages, PDF modified 2026-03-20). Criteria body PDF pp. 8-127 (printed 1-120; printed = PDF - 7); glossary, bibliography and appendices A-F follow from PDF p. 128. Stormwater quality Section 12 is PDF pp. 106-127. max_drawdown_hours 48 is the rain garden/bioretention retention-time ceiling; sedimentation basins without enhancement drain in 24 h. Replaces the earlier NCTCOG iSWM stand-in; Waco's criteria cite iSWM only as a TSS-removal reference. Added in the December 2026 gap fill.",
+    "fields_not_found": []
   },
   "source": {
-    "document_url": "https://iswm.nctcog.org/Documents/iSWM_Criteria_Manual_01142015.pdf",
-    "landing_page_url": "https://iswm.nctcog.org/criteria-manual.html",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://www.waco-texas.com/files/sharedassets/public/v/4/departments/engineering/documents/storm-drainage-design-manual.pdf",
+    "landing_page_url": null,
+    "retrieved_at": "2026-12-15T17:00:00.000Z",
     "original_filename": "waco-tx.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.5,
-    "max_drawdown_hours": null,
+    "wqv_depth_inches": 0.5,
+    "max_drawdown_hours": 48,
     "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "bioretention_media_depth_min_inches": 18,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.5,
-    "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
-    "length_to_width_ratio": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": 96,
+    "ed_drain_time_hours": 48,
+    "length_to_width_ratio": 2,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_bottom_width_inches": 72,
+    "swale_longitudinal_slope_percent": 2.5,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": "Technology Acceptance Reciprocity Partnership; Technology Assessment Protocol – Ecology",
-    "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "infiltration_trench",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
-    ],
-    "enriched_at": "2026-08-13T10:31:22.258Z",
-    "enrich_model": "composer-2.5:run-d06cbbd4-6d13-460b-b964-95f170b55a9a",
-    "enrich_notes": "Criteria Manual defers facility-specific design dimensions to the Site Development Controls Technical Manual. Table 3.17/3.4 list practice-specific depth-to-water-table values (often 2 ft; infiltration trenches 4 ft in site applicability; enhanced swales 1 ft below WT; reservoir/aquifer notes 2–4 ft). Minimum soil infiltration >0.5 in/hr applies to infiltration trenches, drywells, soakage trenches, and modular porous pavers.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "ed_drain_time_hours",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent"
-    ],
-    "wqv_basis": "rainfall",
+    "mtd_verification_program": null,
     "value_qualifiers": {
-      "design_infiltration_rate_in_per_hr": "min",
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "ed_drain_time_hours": "design",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "max",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
       "wqv_depth_inches": "design"
     },
+    "wqv_basis": "runoff",
     "design_storms": [
       {
-        "years": 1,
+        "years": 2,
         "purposes": [
-          "channel_protection"
+          "peak_control"
         ],
-        "quote": "Local Provisions: Option 3: Control the Release of the 1-yr, 24-hour Storm Event Twenty-four hours of extended detention shall be provided for on-site, post-developed runoff generated by the 1-year, 24-hour rainfall event to protect downstream channels.",
-        "page": 34
+        "quote": "Stormwater Detention Facilities 2-year (50%), 25-year (4%), and 100-year (1%)",
+        "page": 20
       },
       {
         "years": 25,
         "purposes": [
-          "conveyance"
+          "conveyance",
+          "peak_control"
         ],
-        "quote": "Table 1.2 Storm Events Storm Event Name Storm Event Description “Water Quality” Criteria based on a volume of 1.5 inches of rainfall, not a storm frequency “Streambank Protection” 1-year, 24-hour storm event “Conveyance” 25-year, 24-hour storm event “Flood Mitigation” 100-year, 24-hour storm event T",
-        "page": 10
+        "quote": "Inlets; Storm Drains; and Street Curbs and Gutters 25-year (4%)",
+        "page": 20
       },
       {
         "years": 100,
         "purposes": [
-          "flood"
+          "conveyance",
+          "flood",
+          "peak_control"
         ],
-        "quote": "iSWMTM Criteria Manual TriSWM Appendix Ideally, riparian buffers should be sized to include the 100-year floodplain as well as steep banks and wetlands.",
-        "page": 103
+        "quote": "Watercourses and Floodplains 100-year (1%)",
+        "page": 20
       }
+    ],
+    "practice_mentions": [
+      "bioretention",
+      "extended_detention",
+      "manufactured_treatment",
+      "sand_filter",
+      "swale",
+      "wet_pond"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gapfill-2026-12",
+    "enrich_notes": "First-flush WQV runoff depth 0.5 in typical, 0.75 in with enhanced SCMs, 1.0 in high-risk (Table 12-2). Sedimentation basin drawdown 24 h (65% TSS); enhanced/extended sedimentation basin 48 h (80% TSS); sedimentation chamber of sed/filtration basin 48 h. Rain gardens: retention time >24 h and <48 h, max head 12 in, min planting medium 18 in, max drainage area 2 ac; bioretention same with engineered media (75-90% sand). Swales: min bottom width 6 ft, slope 0.5-2.5%, min residence 5 min, max depth 4 in at 0.6 in/hr. Retention ponds: L:W >= 2:1, main pool max 8 ft (12 ft with aeration), forebay 5-7 ft deep holding 15-25% of permanent pool, 20-320 ac drainage area, 3 ft clay liner. Sand filter bed min 18 in. Proprietary SCMs: Director's approved list, 15+ field storm events with third-party verification (no named program). Detention for 2-, 25-, 100-yr; secondary drainage 25-yr; 100-yr conveyance flowpaths and watercourses.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "shwt_separation_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "wetland_detention_hours",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
     ]
   }
 }

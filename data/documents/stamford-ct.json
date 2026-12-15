@@ -3,156 +3,255 @@
     "jurisdiction_name": "City of Stamford",
     "jurisdiction_level": "municipality",
     "state_code": "CT",
-    "document_title": "Connecticut Stormwater Quality Manual (city follows CT DEEP 2024 Manual)",
-    "version_or_edition": "2024 Edition",
-    "adoption_or_effective_date": "2024-03-30",
-    "last_revised_date": "2024-03-26",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Stamford Stormwater Drainage Manual",
+    "version_or_edition": "Effective June 10, 2020",
+    "adoption_or_effective_date": "2020-06-10",
+    "last_revised_date": "2020-06-10",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      1,
       2,
+      5,
       10,
+      25,
+      50,
       100
     ],
-    "water_quality_volume_method": "WQV = (P)(R)(A)/12 where P = 1.3 inches (90th percentile rainfall event), R = volumetric runoff coefficient = 0.05 + 0.009(I).",
+    "water_quality_volume_method": "WQV = runoff from 1 inch of rainfall (as defined in the CT Stormwater Quality Manual). Standard 1 (sites disturbing more than 1/2 acre or on sensitive receiving waters): new development and redevelopment of sites with less than 40% DCIA retain the full WQV on site; redevelopment with 40% or more DCIA retains 1/2 WQV; linear redevelopment without added DCIA treats the WQV. Where full retention is infeasible, retain to the maximum extent achievable and treat the rest up to the WQV. Parking lots of 6 or more spaces must remove 80% TSS for flows up to the 25-year, 24-hour storm.",
     "peak_flow_calculation_method": [
-      "NRCS Curve Number method",
-      "Graphical Peak Discharge Method",
-      "TR-20"
+      "NRCS TR-55 SCS Runoff Curve Number Method",
+      "Hydrograph routing (stage-discharge analysis or computer modeling)"
     ],
-    "required_hydrologic_hydraulic_software": [
-      "WinTR-55",
-      "HydroCAD",
-      "TR-20"
-    ],
+    "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Pretreatment BMPs",
-      "Infiltration BMPs",
-      "Filtering BMPs",
-      "Stormwater Pond BMPs",
-      "Stormwater Wetland BMPs",
-      "Water Quality Conveyance BMPs",
-      "Stormwater Reuse BMPs",
-      "Proprietary BMPs"
+      "Deep sump catch basins",
+      "Oil grit separators",
+      "Proprietary devices",
+      "Sediment forebays",
+      "Vegetated filter strips",
+      "Bioretention / rain gardens / tree filters / stormwater planters",
+      "Proprietary media filters",
+      "Sand filters / organic filters",
+      "Extended dry detention basins",
+      "Wet basins",
+      "Constructed stormwater wetlands",
+      "Gravel wetlands",
+      "Grass channels",
+      "Wet and dry water quality swales",
+      "Dry wells and subsurface infiltration",
+      "Infiltration basins",
+      "Infiltration trenches",
+      "Green roofs",
+      "Permeable pavement",
+      "Dry detention basins"
     ]
   },
   "evidence": [
     {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "𝑊𝑊𝑊𝑊𝑊𝑊 = (𝑃𝑃)(𝑅𝑅)(𝐴𝐴) 12 where: WQV = water quality volume (cubic feet) P = 1.3 inches (90th percentile rainfall event) R = volumetric runoff coefficient = 0.05+0.009( I) I = post- development impervious area (percent) after application of non-structural LID site p",
-      "page_or_section": "p. 53"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "City of Stamford Stormwater Drainage Manual Effective Date: June 10, 2020",
+      "page_or_section": "PDF p. 2, title page"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "WQV = water quality volume (cubic feet) P = 1.3 inches (90th percentile rainfall event)",
-      "page_or_section": "PDF p. 53"
+      "field": "document_metadata.document_title",
+      "excerpt": "City of Stamford Stormwater Drainage Manual Effective Date: June 10, 2020",
+      "page_or_section": "PDF p. 2, title page"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Bioretention system should completely drain in 48 hours or less after the end of the design storm as described in Chapter 10",
-      "page_or_section": "PDF p. 320"
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "Effective Date: June 10, 2020",
+      "page_or_section": "PDF p. 2, title page"
     },
     {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "For infiltration systems, at least 3 feet of separation is recommended to provide adequate treatment of stormwater within the unsaturated zone and prior to entry into the groundwater system.",
-      "page_or_section": "PDF p. 194"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Bioretention Soil Depth o Engineered bioretention soil media should have a depth of 24 to 48 inches as necessary to accommodate the required sizing, vegetation species and root establishment, and subsurface conditions.",
-      "page_or_section": "PDF p. 320"
-    },
-    {
-      "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Ponding Depth o Maximum for water quality storm: 12 inches",
-      "page_or_section": "PDF p. 320"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "the design infiltration rate used for system sizing and drain time analysis should be equal to 50% of the slowest observed field infiltration rate of the underlying soils or 0.5 inches per hour (1.0 feet per day) for the bioretention soil media, whichever value is lower.",
-      "page_or_section": "PDF p. 320 (printed 313, Chapter 13 - Bioretention)"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "The detention basin should completely drain within 48 hours after the end of a storm.",
-      "page_or_section": "PDF p. 467"
-    },
-    {
-      "field": "design_parameters.swale_bottom_width_inches",
-      "excerpt": "Bottom Width o Minimum: 2 feet o Maximum: 8 feet",
-      "page_or_section": "PDF p. 407 (printed 400), Dry Water Quality Swale"
-    },
-    {
-      "field": "design_parameters.green_roof_slope_percent",
-      "excerpt": "Green Roof Ground Slope Not Applicable (max 20% roof slope)",
-      "page_or_section": "PDF p. 140 (printed 133), Table 8-3"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "This manual is intended to be used in conjunction with other existing design guidance, including the Connecticut Department of Energy and Environmental Protection (CTDEEP) 2004 Connecticut Stormwater Quality Manual (as amended) and the Connecticut Department of Transportation (CTDOT) Drainage Manual (as amended).",
+      "page_or_section": "PDF p. 10 (printed 1), Section 1.3"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Control the 2-year, 24-hour post-development peak flow rate to 50% of the 2-year, 24-hour pre-development peak flow ... Control the 10-year, 24-hour post-development peak flow rate to the 10-year, 24-hour pre-development peak flow rate ... Potentially control the 100-year, 24-hour post-development peak flow rate",
-      "page_or_section": "PDF p. 41-42 (printed 34-35), Table 4-1"
+      "excerpt": "Peak Flow Control – The post-development peak flow rates from the 1-year, 2-year, 5-year, 10-year, 25-year, and 50-year, 24-hour storms shall be controlled to the corresponding pre-development peak discharge rates.",
+      "page_or_section": "PDF p. 15 (printed 6), Section 2.4, Standard 2C"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "D. Emergency Outlets shall be sized to safely pass the post-development peak runoff from the 100-year, 24-hour storm at a minimum in a controlled manner without eroding the outlet works and downstream drainages.",
+      "page_or_section": "PDF p. 16 (printed 7), Section 2.4, Standard 2D"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Local Streets and Parking Lots 25-Year 10-Year Collector and Major Roads 25-Year 25-Year Watercourse Channels 50-Year 50-Year Major Culverts 50-Year 50-Year Bridges 100-Year 100-Year",
+      "page_or_section": "PDF p. 17 (printed 8), Section 3.2, Table 3-1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "WQV (Water Quality Volume) – The volume of runoff generated by one inch of rainfall on a site as defined in the 2004 Connecticut Stormwater Quality Manual, as amended.",
+      "page_or_section": "PDF p. 14 (printed 5), Section 2.4, Standard 1 flowchart notes"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Stormwater treatment practices shall be designed to meet the retention and treatment requirements in the flow chart below.",
+      "page_or_section": "PDF p. 13 (printed 4), Section 2.4, Standard 1A"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "either follow the remaining steps in the Graphical Peak Discharge Method in Appendix D or use a stormwater hydrologic/hydraulic routing model based on the NRCS Curve Number method (e.g., HydroCAD or similar software) to calculate peak discharge rates for each design storm event.",
-      "page_or_section": "PDF p. 66 (printed 59)"
+      "excerpt": "Hydrologic models shall be prepared utilizing the SCS Runoff Curve Number Method from NRCS TR-55 unless otherwise approved by the Engineering Bureau.",
+      "page_or_section": "PDF p. 17 (printed 8), Section 3.3"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The analysis should use an appropriate hydrograph routing method, such as routing employed by TR-20, to route the pre- and post-development runoff hydrographs",
-      "page_or_section": "PDF p. 66 (printed 59)"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "NOAA_D may be created as a user-defined rainfall distribution in HydroCAD.",
-      "page_or_section": "PDF p. 62 · found by QA search"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The NRCS NOAA_D rainfall distribution is available as a standard rainfall distribution in hydrologic analysis software such as WinTR-55.",
-      "page_or_section": "PDF p. 62 · found by QA search"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The analysis should use an appropriate hydrograph routing method, such as routing employed by TR-20, to route the pre- and post-development runoff hydrographs from the project site to the downstream critical locations.",
-      "page_or_section": "PDF p. 66 · found by QA search"
+      "excerpt": "Hydrograph routing calculations shall be used, including stage-discharge manual analysis or computer modeling methods.",
+      "page_or_section": "PDF p. 17 (printed 8), Section 3.3"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Source: Eastern CT Conservation District, nianticriverwatershed.org Stormwater BMP Type Pretreatment BMP □ Infiltration BMP □ Filtering BMP ■ Stormwater Pond BMP □ Stormwater Wetland BMP □ Water Quality Conveyance BMP □ Stormwater Reuse BMP □ Proprietary BMP □ Other BMPs and Accessories □ Stormwater Management Suitability Retention* ■ Treatment ■ Pretreatment □ Peak Runoff Attenuation □",
-      "page_or_section": "PDF p. 333 · found by QA search"
+      "excerpt": "Common stormwater treatment basins include: o Extended dry detention basins o Wet basins",
+      "page_or_section": "PDF p. 26 (printed 17), Section 5.3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Stormwater infiltration BMPs include dry wells, infiltration basins, infiltration chambers and galleys, infiltration trenches, permeable pavement, and bioretention systems (including rain gardens, tree filters, stormwater planters, and curb extensions) when specifically designed for infiltration.",
+      "page_or_section": "PDF p. 28 (printed 19), Section 5.5"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "WATER QUALITY VOLUME OR “WQV”: The volume of runoff generated by one inch of rainfall on a site as defined in the 2004 Connecticut Stormwater Quality Manual, as amended.",
+      "page_or_section": "PDF p. 8, Definitions"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "WQV (Water Quality Volume) – The volume of runoff generated by one inch of rainfall on a site",
+      "page_or_section": "PDF p. 14 (printed 5), Section 2.4, Standard 1 flowchart notes"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Maximum Draining Time: Infiltration practices must be designed to completely drain the design volume within 72 hours after the end of the storm event.",
+      "page_or_section": "PDF p. 29 (printed 20), Section 5.5"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Separation: There must be at least a 12-inch separation distance from the bottom of the infiltration structure to mottling, seasonal high groundwater or bedrock/ledge (this separation requirement may be waived or reduced by the Engineering Bureau on a case-by-case basis).",
+      "page_or_section": "PDF p. 29 (printed 20), Section 5.5"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Required Infiltration Rate: Native soils shall have a minimum field infiltration rate of 0.2 inches per hour at the actual location and soil layer where infiltration is proposed.",
+      "page_or_section": "PDF p. 28 (printed 19), Section 5.5"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "the applicant shall demonstrate that the proprietary BMP has been reviewed, approved, and has a TSS removal efficiency of at least 80% as verified by one of the states or programs listed above.",
+      "page_or_section": "PDF p. 27 (printed 18), Section 5.4"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "Other states, such as New York, New Jersey, and Massachusetts, have verified proprietary stormwater BMPs based upon accepted stormwater BMP performance monitoring protocols including the Technology Acceptance Reciprocity Partnership (TARP), the New Jersey Corporation for Advanced Technology protocol, the Massachusetts Stormwater Technologies Clearinghouse, EPA’s Environmental Technology Verification (ETV) program, and the State of Washington Department of Ecology Technology Assessment Protocol – Ecology (TAPE).",
+      "page_or_section": "PDF p. 27 (printed 18), Section 5.4"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via CT Stormwater Quality Manual 2024 (same pattern as other CT cities without local manuals). Citation QA 2026-11-18: 1 quote(s) replaced with verbatim source text; 2 removed because no supporting text was found (jurisdiction_name, relationship_to_state_manual).",
-    "fields_not_found": []
+    "review_notes": "Source: City of Stamford Stormwater Drainage Manual, effective June 10, 2020 (file 'Stamford Drainage Manual.pdf', 85 PDF pages; manual body PDF pp. 2-37, printed 1-28 on PDF pp. 10-37; appendices A-K PDF pp. 38-85, some appendix headers carry 'June 2018'). Standard 1 retention flowchart (PDF p. 14) is an image, so its 1/2 WQV redevelopment value is described in notes only. The manual is used in conjunction with, but does not adopt, the CT Stormwater Quality Manual, so relationship is independent. Replaces the earlier stand-in that pointed to the CT DEEP 2024 state manual. Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_criteria.required_hydrologic_hydraulic_software"
+    ]
   },
   "source": {
-    "document_url": "https://portal.ct.gov/-/media/deep/water/water_quality_management/guidance/swm_mar_2024.pdf",
-    "landing_page_url": "https://portal.ct.gov/DEEP/Water-Regulating-and-Discharges/Stormwater/Stormwater-Manual",
-    "retrieved_at": "2026-08-10T09:45:18.921Z",
+    "document_url": "https://www.stamfordct.gov/home/showpublisheddocument/4571/637540965906770000",
+    "landing_page_url": null,
+    "retrieved_at": "2026-12-15T17:00:00.000Z",
     "original_filename": "stamford-ct.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": 1.3,
-    "max_drawdown_hours": 48,
-    "shwt_separation_inches": 36,
-    "bioretention_media_depth_min_inches": 24,
-    "bioretention_ponding_depth_inches": 12,
+    "wqv_depth_inches": 1,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 12,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.5,
+    "design_infiltration_rate_in_per_hr": 0.2,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": 48,
+    "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": 24,
+    "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
-    "green_roof_slope_percent": 20,
-    "mtd_verification_program": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": "TARP, NJCAT (New Jersey Corporation for Advanced Technology), Massachusetts Stormwater Technologies Clearinghouse, EPA ETV, or Washington TAPE verification of at least 80% TSS removal",
+    "value_qualifiers": {
+      "design_infiltration_rate_in_per_hr": "min",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "channel_protection",
+          "peak_control"
+        ],
+        "quote": "Stream Channel Protection – The 2-year, 24-hour post-development peak flow rate shall be: (a) less than or equal to 50 percent of the 2-year, 24-hour storm pre-development peak flow rate, or (b) less than or equal to the 1-year, 24-hour storm pre-development peak flow rate.",
+        "page": 15
+      },
+      {
+        "years": 2,
+        "purposes": [
+          "channel_protection",
+          "peak_control"
+        ],
+        "quote": "Stream Channel Protection – The 2-year, 24-hour post-development peak flow rate shall be: (a) less than or equal to 50 percent of the 2-year, 24-hour storm pre-development peak flow rate, or (b) less than or equal to the 1-year, 24-hour storm pre-development peak flow rate.",
+        "page": 15
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Peak Flow Control – The post-development peak flow rates from the 1-year, 2-year, 5-year, 10-year, 25-year, and 50-year, 24-hour storms shall be controlled to the corresponding pre-development peak discharge rates.",
+        "page": 15
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Peak Flow Control – The post-development peak flow rates from the 1-year, 2-year, 5-year, 10-year, 25-year, and 50-year, 24-hour storms shall be controlled to the corresponding pre-development peak discharge rates.",
+        "page": 15
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Local Streets and Parking Lots 25-Year 10-Year Collector and Major Roads 25-Year 25-Year",
+        "page": 17
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Watercourse Channels 50-Year 50-Year Major Culverts 50-Year 50-Year",
+        "page": 17
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood",
+          "conveyance"
+        ],
+        "quote": "D. Emergency Outlets shall be sized to safely pass the post-development peak runoff from the 100-year, 24-hour storm at a minimum in a controlled manner without eroding the outlet works and downstream drainages.",
+        "page": 16
+      }
+    ],
     "practice_mentions": [
       "bioretention",
       "constructed_wetland",
@@ -166,60 +265,22 @@
       "swale",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T10:15:59.697Z",
-    "enrich_model": "composer-2.5:run-96ddf50e-b742-48e3-a73c-f24cf9cf8aa1",
-    "enrich_notes": "Stamford follows CT DEEP 2024 Manual; WQV uses P=1.3 in and R=0.05+0.009(I). SHGT separation: 36 in (3 ft) recommended for infiltration bottoms; filtering systems may use 12 in (1 ft) above SHGT per Table 8-5 note. Bioretention trees require min 30 in soil depth. QPA requires ≥18 in depth to SHGT. Infiltration suitability threshold 0.3 in/hr; high-rate soils >8.3 in/hr need pretreatment.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:gapfill-2026-12",
+    "enrich_notes": "WQV = runoff from 1 in of rainfall. Standard 1 flowchart (image, PDF p. 14): retain full WQV (new development; redevelopment with DCIA < 40%), retain 1/2 WQV (redevelopment with DCIA >= 40%), treat WQV (linear redevelopment without added DCIA). Infiltration: min field rate 0.2 in/hr, drain within 72 h, 12 in separation to SHGW/ledge (3 ft for high-load areas), design rate = slowest field rate / 2 or Rawls default. Storage facilities 12 in above ledge/SHGW and 12 in freeboard. Proprietary BMPs need 80% TSS verified by TARP/NJCAT/MASTEP/ETV/TAPE. Peak control 1-50 yr 24-h; 2-yr post <= 50% of 2-yr pre or <= 1-yr pre; 100-yr emergency outlet. BMP design itself is by reference to Appendix B design references and the CT Stormwater Quality Manual.",
     "enrich_schema_version": 2,
     "fields_not_found": [
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
+      "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
-      "mtd_verification_program"
-    ],
-    "wqv_basis": "rainfall",
-    "value_qualifiers": {
-      "bioretention_media_depth_min_inches": "min",
-      "bioretention_ponding_depth_inches": "max",
-      "design_infiltration_rate_in_per_hr": "max",
-      "ed_drain_time_hours": "max",
-      "green_roof_slope_percent": "max",
-      "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min",
-      "swale_bottom_width_inches": "min",
-      "wqv_depth_inches": "design"
-    },
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "channel_protection",
-          "peak_control"
-        ],
-        "quote": "For extended detention shallow wetland and pond/wetland systems, the upper stages of the wetland should provide temporary storage of larger storms (2-year, 10-year, and 100- year, 24-hour events) to control peak discharge rates.",
-        "page": 394
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "peak_control",
-          "conveyance"
-        ],
-        "quote": "Dry water quality swales should have an outlet sized to convey the 10-year, 24-hour storm event, at a minimum.",
-        "page": 408
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "peak_control",
-          "flood",
-          "conveyance"
-        ],
-        "quote": "An emergency spillway is required to convey the 100-year storm event if the outlet structure is not designed to pass the 100-year storm event.",
-        "page": 368
-      }
+      "green_roof_slope_percent"
     ]
   }
 }

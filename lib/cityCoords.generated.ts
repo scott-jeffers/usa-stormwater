@@ -557,4 +557,6 @@ export const GENERATED_CITY_CENTERS: Record<string, [number, number]> = {
   "orange-county-ca-tgd": [-117.7772, 33.6757],
   "contra-costa-c3": [-121.9515, 37.9195],
   "nctcog-iswm-tx": [-97.1081, 32.7357],
+  "oceanside-ca": [-117.3063, 33.2246],
+  "central-oregon-cosm": [-121.2256, 43.9151],
 };
