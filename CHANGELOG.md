@@ -2,6 +2,15 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.49 — 2026-12-15: Coverage gaps, batch D (scanned manuals, Gilbert, Bridgeport, 27 coverage rechecks)
+
+- **Scanned manuals, read with OCR (Tesseract 5.4):** ARDOT Drainage Manual (1982, new state record; design storms and methods only, its stormwater-management chapter was never issued), City of Cincinnati Stormwater Management Design Manual (1990) and City of Casper Stormwater Management Design Manual. Quotes are copied from the OCR text and every number was checked against the page image.
+- **Gilbert** now shows its own Public Works and Engineering Standards (January 2026, Chapter 3 Storm Drainage) instead of the Maricopa County stand-in, and **Bridgeport** its own Stormwater Management Manual (revised June 2022) instead of the Connecticut manual.
+- **27 places whose adoption could not be checked before were rechecked** against their own codes and sites:
+  - Confirmed as adopting the state manual, with the adopting text: Scranton, Harrisburg, Newark, Paterson, Nashua, Portland ME, Cary, Youngstown and Burlington.
+  - Now stand-ins, because the place has its own manual not yet in the Atlas: Montgomery, Asheville, Augusta, Concord NH and Tarrant County (Franklin, Yuma, Pearland and Brownsville were already stand-ins).
+  - Now stand-ins, because adoption could not be confirmed: Akron, Cleveland, Evansville, Gastonia, Jackson MS and Jefferson City (Flint and Springfield IL stay stand-ins).
+
 ## 2026.12.48 — 2026-12-15: Coverage gaps, batch C (manuals that block scripted downloads)
 
 10 manuals that the agencies' sites block from scripts were downloaded by hand from the official sites and added the same way as batch B: verbatim quote and PDF page for every value, checked against the page text and re-read against the PDF (47 values, all in `data/qa/value-review.json`; every record has `needs_human_review`).

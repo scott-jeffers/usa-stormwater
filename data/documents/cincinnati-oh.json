@@ -3,15 +3,14 @@
     "jurisdiction_name": "City of Cincinnati",
     "jurisdiction_level": "municipality",
     "state_code": "OH",
-    "document_title": "Rainwater and Land Development (Ohio EPA) - current separately issued chapters",
-    "version_or_edition": "Ch 2.16 Water Quality Volume Oct 2021; Ch 2.9 Bioretention Apr 2026; Ch 2.0 Oct 2021; App. 2.A.3 May 2022",
-    "adoption_or_effective_date": "2026-04",
-    "last_revised_date": "2026-04",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "City of Cincinnati Stormwater Management Rules and Regulations, Part 2: Stormwater Management Design Manual",
+    "version_or_edition": "December 1990 (prepared by Burgess & Niple, Limited); scanned copy containing Chapters 6, 7, 8, 9 and 12",
+    "adoption_or_effective_date": "1990-12",
+    "last_revised_date": "1990-12",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
       2,
       5,
       10,
@@ -19,51 +18,150 @@
       50,
       100
     ],
-    "water_quality_volume_method": "WQv (ac-ft) = C × 0.75 × A / 12 (treat runoff from 0.75 inch of precipitation); Ohio EPA NPDES requires 20% additional WQv for sediment; extended detention drawdown 24–48 hours. Used where no durable city design-manual PDF was found (or prior extract was empty/scanned).",
+    "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "NRCS TR-55",
-      "USGS empirical equations for small urban streams in Ohio",
-      "Manning's Equation"
+      "Rational Method",
+      "SCS TR-55 Graphical Peak Discharge Method",
+      "SCS TR-20 Method (NEH-4 dimensionless unit hydrograph)",
+      "Modified Rational Method"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "HEC-1",
+      "SCS TR-20"
+    ],
     "approved_bmp_categories": [
-      "Water Quality Ponds",
-      "Infiltration / Filtration practices",
-      "LID / Conservation Development",
-      "Wetland / Stream setbacks"
+      "Detention (dry) basins",
+      "Detention (wet) ponds",
+      "Underground storage tanks",
+      "Parking lot storage",
+      "Conduit storage (oversized storm sewer pipes)"
     ]
   },
   "evidence": [
     {
+      "field": "document_metadata.document_title",
+      "excerpt": "STORMWATER MANAGEMENT RULES AND REGULATIONS _ PART 2 STORMWATER MANAGEMENT DESIGN MANUAL - DECEMBER 1990",
+      "page_or_section": "PDF p. 1 (printed cover), Cover"
+    },
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "CITY OF CINCINNATI DEPARTMENT OF PUBLIC WORKS DIVISION OF STORMWATER MANAGEMENT UTILITY",
+      "page_or_section": "PDF p. 1 (printed cover), Cover"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "When ; stormwater design involves agencies other than the Stormwater Management Utility and the design standards of the other agency differ from those of the Stormwater Management Utility, the Utility's criteria shall govern unless expressly agreed otherwise.",
+      "page_or_section": "PDF p. 3 (printed 6-1), Section 6.1"
+    },
+    {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "matching the peak rate of runoff for the 1-, 2-, 5-, 10-, 25-, 50-, and 100-year storms is considered adequate",
-      "page_or_section": "Corpus p. 60 (App. 2.A.3 printed Page 1)"
+      "excerpt": "Detention shall be provided to assure that the peak rate of runoff from the area after development does not exceed the peak rate of runoff from the same area before development for the 2-, 10-, 25-, and 100-year frequency, 24-hour storms.",
+      "page_or_section": "PDF p. 93 (printed 12-1), Section 12.2 Design Criteria for Runoff Control"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For street and inlet design the design storm is the 5-year rainfall.",
+      "page_or_section": "PDF p. 53 (printed 8-1), Section 8.2.1 Design Storms"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Roadside ditches shall be designed for the 10-year storm.",
+      "page_or_section": "PDF p. 28 (printed 7-2), Section 7.2.1 Design Storm"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All other open ( channels, except major channels as defined herein, shall be designed for the 25-year storm.",
+      "page_or_section": "PDF p. 28 (printed 7-2), Section 7.2.1 Design Storm"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Major channels shall be designed for the 100-year storm.",
+      "page_or_section": "PDF p. 28 (printed 7-2), Section 7.2.1 Design Storm"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The depth of flow (discharge computation on open channel worksheet) shall be computed for the 50- and 100-year frequency storms for all open channels except roadside ditches and major channels.",
+      "page_or_section": "PDF p. 28 (printed 7-2), Section 7.2.2 Bankful Depth of Flow"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Storm sewer sizing shall be based on the just full capacity for a 10-year | frequency rainfall.",
+      "page_or_section": "PDF p. 75 (printed 9-1), Section 9.2.1 Design Frequency"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational Method is the preferred method for determining peak rates of runoff from areas less than 10 acres.",
+      "page_or_section": "PDF p. 3 (printed 6-1), Section 6.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Rational Method or the Soil Conservation Service method may be used for so drainage areas less than 10 acres to determine peak discharge. For areas ( between 10 and 200 acres, the Graphical Peak Discharge method of calculations shall be used as presented in Soil Conservation Service, Technical Release No. 55. For areas greater than 200 acres, the hydrograph method of calculation shall be used as presented in Soil Conservation Service, Technical Release No. 20.",
+      "page_or_section": "PDF p. 76 (printed 9-2), Section 9.2.5 Design Discharge Method"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The Modified Rational Method (MRM), an extension of the Rational Method, provides the peak discharge and a hydrograph of the runoff.",
+      "page_or_section": "PDF p. 10 (printed 6-8), Section 6.4.2 Modified Rational Method"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Other computer programs such as the U.S. Army Corps of Engineers HEC-1 Flood | Hydrography Package and the Soil Conservation Service TR20 program may be used to compute stormwater runoff hydrographs for pre- and post-development | conditions.",
+      "page_or_section": "PDF p. 10 (printed 6-8), Section 6.4.4 Computer Models"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The use of a computer program for system design must be approved by the Stormwater Management Utility prior to its use.",
+      "page_or_section": "PDF p. 10 (printed 6-8), Section 6.4.4 Computer Models"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Table 12-1 Summary of Design Criteria For On-Site Detention Structures Maximum Maximum/ Top Width Permanent Side Minimum of Easement Control Method Slope Water Depth Embankment Width Detention (Dry) © 431 Maximum B feet 10 feet Basin 4-6 feet Detention (Wet) 431 Minimum 10 feet 10 feet ( : Pond Pool 10 feet , ae Parking Lot -- Maximum -- -- Storage ‘7 inches",
+      "page_or_section": "PDF p. 102 (printed 12-10), Table 12-1 Summary of Design Criteria For On-Site Detention Structures"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Underground storage tanks may be constructed in lieu of surface storage facilities.",
+      "page_or_section": "PDF p. 100 (printed 12-8), Section 12.7.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Conduit structures (oversized or enlarged storm sewer pipes) shall be designed | in accordance with the criteria specified for underground storage tanks",
+      "page_or_section": "PDF p. 103 (printed 12-11), Section 12.8 Conduit Structures"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "The bottom of a dry detention pond shall be at least 3 feet above the seasonal high water table.",
+      "page_or_section": "PDF p. 99 (printed 12-7), Section 12.7.1 item 3 Surface Slope"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "Detention (Wet) 431 Minimum 10 feet 10 feet ( : Pond Pool 10 feet",
+      "page_or_section": "PDF p. 102 (printed 12-10), Table 12-1, Detention (Wet) Pond, Maximum/Minimum Water Depth column"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Statewide Ohio manual used as MS4 post-construction reference when city PDF unavailable/empty. Pipeline excerpt repair removed 2 unlocated citation(s).",
+    "review_notes": "Replaces the earlier Ohio EPA Rainwater and Land Development stand-in with the City's own Stormwater Management Design Manual (Rules and Regulations Part 2, December 1990), single scanned PDF of 136 pages: PDF pp. 3-26 Chapter 6 Stormwater Runoff, pp. 27-52 Chapter 7 Open Channels, pp. 53-74 Chapter 8 Streets and Inlets, pp. 75-92 Chapter 9 Storm Sewers, pp. 93-136 Chapter 12 Runoff Control Methods; Chapter 5 (rainfall Table 5-1) and other chapters are not in this file. Text from OCR (Tesseract 5.4) of a scanned PDF; every value checked against the page image. The manual is a 1990 quantity-control (detention/conveyance) manual with no water-quality volume criteria; current City practice may rely on later rules or the Ohio EPA Rainwater and Land Development manual, so check currency. Computer programs (HEC-1, TR-20) 'may be used' but any program must be approved by the Utility. Added in the December 2026 gap fill. The 1% minimum grade is for roadside conveyance ditches, not treatment swales, so it is not recorded as a swale value.",
     "fields_not_found": [
-      "document_metadata.jurisdiction_name",
       "design_criteria.water_quality_volume_method"
     ]
   },
   "source": {
-    "document_url": "https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/35/storm/technical_assistance/2.16_Water_Quality_Volume.pdf",
-    "landing_page_url": "https://epa.ohio.gov/divisions-and-offices/surface-water/guides-manuals/rainwater-and-land-development",
-    "retrieved_at": "2026-12-15T00:00:00.000Z",
+    "document_url": "https://www.cincinnati-oh.gov/sites/stormwater/assets/File/SMU_Rules_Regs_Part_2.pdf",
+    "landing_page_url": "https://www.cincinnati-oh.gov/sites/stormwater/",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
     "original_filename": "cincinnati-oh.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
     "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
+    "shwt_separation_inches": 36,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": null,
+    "permanent_pool_depth_inches": 120,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
@@ -72,91 +170,88 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "constructed_wetland",
-      "extended_detention",
-      "infiltration_basin",
-      "wet_pond"
-    ],
-    "enriched_at": "2026-08-13T07:53:31.933Z",
-    "enrich_model": "composer-2.5:run-7c517b5f-00dd-42b8-b52e-6fa300d8e3a9",
-    "enrich_notes": "Corpus pages 1–136 contain no extractable text (empty OCR). Atlas notes Ohio WQv uses 0.75 in precipitation (C×0.75×A/12), 20% additional WQv for sediment per Ohio EPA NPDES, and extended-detention drawdown 24–48 hours; those values are not in the source excerpts and are not reported as numeric fields. Approved BMP categories: Water Quality Ponds, Infiltration/Filtration, LID/Conservation Development, Wetland/Stream setbacks.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "wqv_depth_inches",
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
-      "length_to_width_ratio",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
+    "value_qualifiers": {
+      "permanent_pool_depth_inches": "min",
+      "shwt_separation_inches": "min"
+    },
     "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
       {
         "years": 2,
         "purposes": [
-          "other"
+          "peak_control"
         ],
-        "quote": null,
-        "page": null
+        "quote": "Detention shall be provided to assure that the peak rate of runoff from the area after development does not exceed the peak rate of runoff from the same area before development for the 2-, 10-, 25-, and 100-year frequency, 24-hour storms.",
+        "page": 93
       },
       {
         "years": 5,
         "purposes": [
-          "other"
+          "conveyance"
         ],
-        "quote": null,
-        "page": null
+        "quote": "For street and inlet design the design storm is the 5-year rainfall.",
+        "page": 53
       },
       {
         "years": 10,
         "purposes": [
-          "other"
+          "conveyance"
         ],
-        "quote": null,
-        "page": null
+        "quote": "Roadside ditches shall be designed for the 10-year storm.",
+        "page": 28
       },
       {
         "years": 25,
         "purposes": [
-          "other"
+          "conveyance",
+          "peak_control"
         ],
-        "quote": null,
-        "page": null
+        "quote": "All other open ( channels, except major channels as defined herein, shall be designed for the 25-year storm.",
+        "page": 28
       },
       {
         "years": 50,
         "purposes": [
-          "other"
+          "conveyance"
         ],
-        "quote": null,
-        "page": null
+        "quote": "The depth of flow (discharge computation on open channel worksheet) shall be computed for the 50- and 100-year frequency storms for all open channels except roadside ditches and major channels.",
+        "page": 28
       },
       {
         "years": 100,
         "purposes": [
-          "other"
+          "conveyance",
+          "flood",
+          "peak_control"
         ],
-        "quote": null,
-        "page": null
+        "quote": "Major channels shall be designed for the 100-year storm.",
+        "page": 28
       }
+    ],
+    "practice_mentions": [
+      "infiltration_trench",
+      "permeable_pavement",
+      "swale",
+      "wet_pond"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5 (Dec 2026 gap fill, shard md-3)",
+    "enrich_notes": "1990 quantity-control manual; no water-quality volume or LID practice standards. Dry detention basin bottom at least 3 ft above SHWT (Sec. 12.7.1). Wet pond minimum permanent pool depth 10 ft (Table 12-1). Side ditch swale minimum bottom slope 1.00% grass / 0.50% paved (Sec. 8.2.6; conveyance swales). Detention drawdown: at least 50% of storage recovered within 24 h and the remaining 50% within an additional 72 h (Sec. 12.7.1 item 2); total 96 h is not stated as one number, so max_drawdown_hours is left null. Dry basin maximum depth 4-6 ft; parking lot storage maximum 7 in; side slopes 4:1 maximum. Infiltration methods 'not generally recommended' (Sec. 12.5.2).",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program",
+      "swale_longitudinal_slope_percent"
     ]
   }
 }

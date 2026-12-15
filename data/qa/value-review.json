@@ -101,12 +101,6 @@
    "value": 0.6,
    "basis": "rainfall"
   },
-  "bridgeport-ct|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 1.3,
-   "basis": "rainfall"
-  },
   "burlington-vt|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "weak",
@@ -933,11 +927,6 @@
    "value": 72
   },
   "boise-id|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 48
-  },
-  "bridgeport-ct|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "ok",
    "value": 48
@@ -1775,11 +1764,6 @@
    "verdict": "ok",
    "value": 36
   },
-  "bridgeport-ct|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 36
-  },
   "ca-caltrans-project-planning|shwt_separation_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -2493,11 +2477,6 @@
    "verdict": "ok",
    "value": 18
   },
-  "bridgeport-ct|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
   "burlington-vt|bioretention_media_depth_min_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -2988,11 +2967,6 @@
    "verdict": "ok",
    "value": 6
   },
-  "bridgeport-ct|bioretention_ponding_depth_inches": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 12
-  },
   "burlington-vt|bioretention_ponding_depth_inches": {
    "qualifier": "max",
    "verdict": "ok",
@@ -3434,12 +3408,6 @@
    "qualifier": "min",
    "verdict": "ok",
    "value": 1
-  },
-  "bridgeport-ct|design_infiltration_rate_in_per_hr": {
-   "qualifier": "max",
-   "verdict": "weak",
-   "value": 0.5,
-   "note": "Dec 2026 full review, read against the PDF: follows ct-state: 0.5 in/hr is the bioretention sizing cap (lower of 50% of the slowest field rate or 0.5 in/hr for the media), not a native-soil minimum; general suitability threshold is 0.3 in/hr (PDF p. 188)"
   },
   "burlington-vt|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -4112,11 +4080,6 @@
   },
   "billings-mt|ed_drain_time_hours": {
    "qualifier": "min",
-   "verdict": "ok",
-   "value": 48
-  },
-  "bridgeport-ct|ed_drain_time_hours": {
-   "qualifier": "max",
    "verdict": "ok",
    "value": 48
   },
@@ -5138,11 +5101,6 @@
    "verdict": "ok",
    "value": 24
   },
-  "bridgeport-ct|swale_bottom_width_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
-  },
   "burlington-vt|swale_bottom_width_inches": {
    "qualifier": "min",
    "verdict": "ok",
@@ -5636,11 +5594,6 @@
    "qualifier": "min",
    "verdict": "ok",
    "value": 2
-  },
-  "bridgeport-ct|green_roof_slope_percent": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 20
   },
   "chattanooga-tn|green_roof_slope_percent": {
    "qualifier": "max",
@@ -6529,17 +6482,6 @@
    "qualifier": "max",
    "verdict": "ok",
    "value": 1
-  },
-  "gilbert-az|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 0.5,
-   "basis": "runoff"
-  },
-  "gilbert-az|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 36
   },
   "irving-tx|wqv_depth_inches": {
    "qualifier": "design",
@@ -9115,6 +9057,43 @@
    "verdict": "ok",
    "value": 12,
    "note": "Dec 2026 gap fill, read against the PDF p. 38: Section 5.11.4.2(b) requires dry detention pond bottoms at a minimum one foot above the wet season water table or control elevation, whichever is higher."
+  },
+  "gilbert-az|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 36,
+   "note": "Dec 2026 gap fill, read against the PDF p. 78: Section 3.6.2 requires the final drainage report to show each retention basin will drain within 36 hours; Section 3.5.5 (PDF p. 72-73) requires basins ponding less than one foot to drain naturally within 36 hours and Section 3.3.2 (PDF p. 69) requires drywells that stop draining a basin within 36 hours to be replaced. A design requirement for retention basins, not an example."
+  },
+  "cincinnati-oh|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36,
+   "note": "Dec 2026 gap fill, read against the page image, PDF p. 99 (printed 12-7), Sec. 12.7.1 item 3: 'The bottom of a dry detention pond shall be at least 3 feet above the seasonal high water table' - a design requirement for dry detention basins (3 ft = 36 in)."
+  },
+  "cincinnati-oh|permanent_pool_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 120,
+   "note": "Dec 2026 gap fill, read against the page image, PDF p. 102 (printed 12-10), Table 12-1: Detention (Wet) Pond, Maximum/Minimum Water Depth column reads 'Minimum Pool 10 feet' (10 ft = 120 in); a design criterion, not an example."
+  },
+  "casper-wy|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the page image of PDF p. 279 (printed 9-6, Sec. 9.20 Retention of Stormwater): 'All storage areas shall be drained within 72 hours of the end of the storm by gravity flow through the principal outlet' - a mandatory maximum drain time for all detention storage areas (retention prohibited)."
+  },
+  "bridgeport-ct|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1,
+   "basis": "rainfall",
+   "note": "Dec 2026 gap fill, read against the PDF p. 9: Section 5.A Water Quality Requirement addresses the first one inch of precipitation over directly connected impervious area; a rainfall depth that must be infiltrated or treated."
+  },
+  "bridgeport-ct|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 16: Section 8.F requires dry detention basins to be designed to drain completely within 72 hours; a design requirement, not an example."
   }
  }
 }
