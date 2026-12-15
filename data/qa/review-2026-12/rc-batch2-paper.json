@@ -645,6 +645,243 @@
    }
   ]
  },
+ "kansas-city-marc-bmp": {
+  "slug": "kansas-city-marc-bmp",
+  "new_title": "KC Metro Chapter APWA / MARC Division V Section 5600 Storm Drainage Systems & Facilities (2025 Stormwater Standards Manual)",
+  "new_edition": "Version 2025.01, December 10, 2025",
+  "new_date": "2025-12-10",
+  "pdf_url": "https://kcmetro.apwa.org/wp-content/uploads/sites/23/2026/01/APWA-Section-5600_Storm-Drainage-Systems-Facilities.pdf",
+  "landing_url": "https://www.marc.org/environment/environment-plans/stormwater-management",
+  "note": "The 2025 APWA 5600 (760 pp incl. specifications; WORK/pdfs-extra/batch2/kansas-city-marc-bmp__new.json; printed page = PDF page - 16 in the 5602-5606 chapters) is a full rewrite that merges the 2012 BMP Manual into a retention/detention framework. The WQv/BMP-specific 40-hour extended-detention approach is replaced by a Required Retention Volume (RRV) sized from the 1.37-inch water quality storm, plus 2/10/100-yr release-rate detention. The phrase '40 hour' does not appear anywhere in the new text. PAPER-FIELD CHANGES: max_drawdown 40 -> 72 h (entire bioretention volume; surface ponding must dewater in 48 h; permeable pavement 48 h); shwt_separation 36 -> 24 in ('2 feet is recommended' for bioretention, permeable pavement, infiltration trench and dry basin); ed_drain_time 40 -> 72 h (dry detention); design_infiltration_rate 0.0208 in/hr is no longer stated. wqv_depth 1.37 is unchanged. Non-paper: permeable_pavement_storage 12 in is no longer stated; wetland drawdown is 72 h (24-72 h for the 2-yr storm when used for retention); wetland main pool is 'generally ... 18-36 inches'. Adoption caveat: the MARC page still calls the 2012 BMP manual the one 'currently adopted by regional governments', so local adoption of 5600 may lag. Scott should decide whether this record should move to the new document at all, since it is a different publication (APWA 5600), not a new edition of the BMP manual.",
+  "values": [
+   {
+    "field": "design_storm_return_periods_years",
+    "old_value": [
+     100
+    ],
+    "new_value": [
+     2,
+     10,
+     100
+    ],
+    "qualifier": "detention peak outflow control storms",
+    "quote": "Peak outflow control for the maxi­ mum allowable release rates per Table 5602-7 shall be provided for the follow­ ing design storms: Æ 2-year Æ 10-year Æ 100-year",
+    "page": "PDF p. 35 (printed 19), 5602",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "water_quality_volume_method",
+    "old_value": "Water Quality Volume (WQv) captures 90% of average annual runoff using the 1.37-inch Water Quality Storm for the Kansas City metropolitan area; WQv = P × Rv (Short-Cut Method) or P × weighted Rv (Small Storm Hydrology Method).",
+    "new_value": "Required Retention Volume (RRV) for retention practices, from the water quality storm (PWQ = 1.37 in, 90th-percentile 24-hour storm) x runoff coefficients x project-type percentage (PT%); no Short-Cut/Small Storm Hydrology WQv methods.",
+    "qualifier": "changed framework",
+    "quote": "The water quality storm (PWQ) is defined as the storm event that produces less than or equal to 90 percent volume of all 24-hour storms on an annual basis. The water quality storm event shall be used for design of all retention practices.",
+    "page": "PDF p. 56 (printed 40), 5603.2.A.1; RRV Equation 5602-9 at PDF p. 34 (printed 18)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "peak_flow_calculation_method",
+    "old_value": [
+     "Rational Method",
+     "SCS Curve Number Approach (TR-55)",
+     "Short-Cut Method",
+     "Small Storm Hydrology Method"
+    ],
+    "new_value": [
+     "NRCS Curve Number loss / NRCS Unit Hydrograph (preferred)",
+     "Clark Unit Hydrograph (gauged basins only)",
+     "Snyder (gauged basins only)",
+     "Non-Linear Reservoir Routing (SWMM Runoff)",
+     "Rational Method (< 40 acres, conveyance only)",
+     "2D modeling"
+    ],
+    "qualifier": "Table 5603-4 transform methods; Short-Cut and Small Storm Hydrology methods not found",
+    "quote": "The Rational Method may only be used to calculate a peak runoff rate to collection and conveyance components of the storm drainage system when all of the following circumstances are met: Æ The total upstream area tributary to the point of analysis is less than 40 acres.",
+    "page": "PDF p. 65 (printed 49), 5603.4; Table 5603-4 at PDF p. 61 (printed 45)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "approved_bmp_categories",
+    "old_value": [
+     "Stream Buffers",
+     "Soil Preservation and Restoration",
+     "Bioretention",
+     "Rain Gardens",
+     "Filtration Basins",
+     "Infiltration Trenches",
+     "Permeable Pavement",
+     "Extended Detention Wetland",
+     "Sand Filter",
+     "Extended Wet Detention Basin",
+     "Native Vegetation Swale",
+     "Extended Dry Detention Basin",
+     "Proprietary Media Filtration",
+     "Hydro Dynamic Separation",
+     "Catch Basin Inserts",
+     "Baffle Boxes and Oil/Grit..."
+    ],
+    "new_value": [
+     "Preserved Natural Area / Stream Preservation and Setbacks",
+     "Tree Preservation",
+     "Restored Natural Area",
+     "Tree Planting",
+     "Bioretention (incl. rain garden, bioswale, bioretention planter)",
+     "Permeable Pavement System",
+     "Infiltration Trench",
+     "Wetland",
+     "Wet Detention Basin",
+     "Dry Detention Basin",
+     "Subsurface Storage",
+     "Green Roof",
+     "Blue Roof",
+     "Cistern",
+     "Stormwater Tree Planter",
+     "Bioretention Planter",
+     "Roadside Infiltration Trench",
+     "Roadside Ditch Sections"
+    ],
+    "qualifier": "5604/5605 table of contents",
+    "quote": "5605. 2 RETENTION & DETENTION PRACTICES 68 A. Bioretention 68 B. Permeable Pavement System 72 C. Infiltration Trench 77 D. Wetland 81 E. Wet Detention Basin 87 F. Dry Detention Basin 92 G. Subsurface Storage 96 H. Green Roof 100 I. Blue Roof 103 J. Cistern 106",
+    "page": "PDF p. 9 (printed ix), Table of Contents",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_depth_inches",
+    "old_value": 1.37,
+    "new_value": "unchanged",
+    "qualifier": "design (now the PWQ for RRV sizing)",
+    "quote": "Rainfall for Water Quality Storm Event (in), 1.37 for the Kansas City Metropolitan Area",
+    "page": "PDF p. 56 (printed 40), 5603.2; also glossary PDF p. 313 'In the Kansas City metropolitan area this is the 1.37” storm.'",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "max_drawdown_hours",
+    "old_value": 40,
+    "new_value": 72,
+    "qualifier": "max; entire bioretention stored volume; surface ponding must dewater within 48 h; permeable pavement 48 h",
+    "quote": "Maximum ponding depth must be specified such that the maximum ponding depth can be dewatered with­ in 48 hours after the rainfall event, based on the sat­ urated hydraulic conductivity of the subgrade, unless an underdrain is utilized. The entire volume of water stored in the bioretention must be drawn down over 72 hours.",
+    "page": "PDF p. 85 (printed 69), 5605.2.A Bioretention",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "shwt_separation_inches",
+    "old_value": 36,
+    "new_value": 24,
+    "qualifier": "min (recommended); to observed groundwater or bedrock; same 2 ft for bioretention, infiltration trench, dry detention basin",
+    "quote": "A separa­ tion distance of 2 feet is recommended between the bottom of the excavated permeable pave­ ment area and the observed groundwater level or bedrock elevation.",
+    "page": "PDF p. 89 (printed 73), 5605.2.B Permeable Pavement System",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "permeable_pavement_storage_depth_inches",
+    "old_value": 12,
+    "new_value": null,
+    "qualifier": "no minimum aggregate depth stated for permeable pavement; depth must suit traffic loads and storage",
+    "quote": "Depth of the permeable surface and aggregate layer must be sufficient to handle expected traffic volumes and vehicle loads.",
+    "page": "PDF p. 89 (printed 73)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_infiltration_rate_in_per_hr",
+    "old_value": 0.0208,
+    "new_value": null,
+    "qualifier": "the 0.50 in/day default is not stated (searched 'inches/day', '0.0208', 'in/day'); in-situ testing per Spec 02956 required instead",
+    "quote": "Designer must specify pre-construction infiltration testing per Specification Section 02956 to verify that in-situ subgrade saturated hydraulic conductivity re­ flects design assumptions.",
+    "page": "PDF p. 89 (printed 73)",
+    "paper_field": true,
+    "in_paper": false
+   },
+   {
+    "field": "permanent_pool_depth_inches",
+    "old_value": 18,
+    "new_value": "18-36",
+    "qualifier": "wetland main pool, general design range (was ~18 in max)",
+    "quote": "Permanent pool: main pool depth must exceed the total loss calculated by the water bud­ get and generally be designed for a depth of 18-36 inches to ensure sufficient water depth during drought conditions.",
+    "page": "PDF p. 100 (printed 84), 5605.2.D Wetland",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "ed_drain_time_hours",
+    "old_value": 40,
+    "new_value": 72,
+    "qualifier": "max; dry detention basin storage above primary outlet; retention volume also within 72 h",
+    "quote": "The maximum temporary ponding depth above the primary outlet structure shall be specified such that this storage volume can be dewatered within 72 hours after the end of the rainfall event, based on the outlet configuration.",
+    "page": "PDF p. 109 (printed 93), 5605.2.F Dry Detention Basin",
+    "paper_field": true,
+    "in_paper": true
+   },
+   {
+    "field": "wetland_detention_hours",
+    "old_value": 40,
+    "new_value": 72,
+    "qualifier": "max dewatering of storage above permanent pool; 2-yr storm drawn down over 24-72 h if used for retention",
+    "quote": "The maximum temporary ponding depth of the stor­ age above the permanent pool elevation must be limited to 4 feet and must be specified such that this storage volume can be dewatered within 72 hours after the end of the rainfall event, based on the out­ let configuration. If wetland is used to meet retention requirements, the 2-year storm must be drawn down over 24-72 hours.",
+    "page": "PDF p. 98 (printed 82), 5605.2.D Wetland",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "wqv_basis",
+    "old_value": "rainfall",
+    "new_value": "unchanged",
+    "qualifier": null,
+    "quote": "Rainfall for Water Quality Storm Event (in), 1.37 for the Kansas City Metropolitan Area",
+    "page": "PDF p. 56 (printed 40)",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "design_storms[years=100] (water_quality)",
+    "old_value": 100,
+    "new_value": "unchanged",
+    "qualifier": "100-yr is now a detention release-rate storm (3.00 cfs/acre), not water quality",
+    "quote": "100-Year 3.00 Secondary control structure + overflow spillway",
+    "page": "PDF p. 36 (printed 20), Table 5602-7",
+    "paper_field": false,
+    "in_paper": false
+   },
+   {
+    "field": "practice_mentions",
+    "old_value": [
+     "bioretention",
+     "constructed_wetland",
+     "extended_detention",
+     "green_roof",
+     "infiltration_basin",
+     "infiltration_trench",
+     "manufactured_treatment",
+     "permeable_pavement",
+     "sand_filter",
+     "swale",
+     "wet_pond"
+    ],
+    "new_value": [
+     "bioretention",
+     "constructed_wetland",
+     "green_roof",
+     "infiltration_trench",
+     "manufactured_treatment",
+     "permeable_pavement",
+     "sand_filter",
+     "swale",
+     "wet_pond"
+    ],
+    "qualifier": "'extended detention' and 'infiltration basin' no longer appear (0 hits); dry/wet detention basins instead",
+    "quote": "Sand Filters: sand media depth varies per contributing drain­ age area, plan area of sand filter, and designed storage vol­ ume for the GSI Practice. Recommended minimum depth of 18 inches.",
+    "page": "PDF p. 174 (printed 158)",
+    "paper_field": false,
+    "in_paper": false
+   }
+  ]
+ },
  "memphis-tn": {
   "slug": "memphis-tn",
   "new_title": "Memphis/Shelby County Stormwater Management Manual, Third Edition (SWMM 3.0)",
@@ -1521,8 +1758,42 @@
   "new_date": "2027-01-01",
   "pdf_url": null,
   "landing_url": "https://msdprojectclear.org/doing-business/development-review/rules-regulations-design-requirements/",
-  "note": "blocked: the 2027 Final Rules (COMPLETE DOCUMENT) is only linked as a Laserfiche WebLink viewer (https://portal.laserfiche.com/Portal/DocView.aspx?id=9683628&repo=r-a96260ce). Plain curl hit a 50-redirect loop; the viewer page is a JavaScript app and ElectronicFile.aspx?docid=9683628 returned HTTP 403. Needs a browser (export to PDF from the viewer). Also the Atlas record cites a different document (Site Design Guidance / Maryland SWM Manual, no pdf_url), not the 2018 Rules, so rc-currency newer is a re-pointing rather than a later edition of the same document. Values to recheck once obtained: design_parameters.wqv_depth_inches 1.14 in (paper field, in_paper True), water_quality_volume_method (1.14 in rainfall; Maryland manual Ch. 3/5), design storms 2-yr and 100-yr 24-hour detention (TR-55), BMP categories. Related: MSD 2027 DRAFT redline (id=9591989) and Responses to Comments 10/15/2026 (id=9676505), same viewer.",
-  "values": []
+  "note": "Read 2026-12-15 in the Claude app's browser in the Laserfiche viewer (https://portal.laserfiche.com/Portal/DocView.aspx?id=9683628&repo=r-a96260ce, 136 pages); quotes transcribed from the rendered page. Earlier scripted attempts were blocked: the 2027 Final Rules (COMPLETE DOCUMENT) is only linked as a Laserfiche WebLink viewer (https://portal.laserfiche.com/Portal/DocView.aspx?id=9683628&repo=r-a96260ce). Plain curl hit a 50-redirect loop; the viewer page is a JavaScript app and ElectronicFile.aspx?docid=9683628 returned HTTP 403. Needs a browser (export to PDF from the viewer). Also the Atlas record cites a different document (Site Design Guidance / Maryland SWM Manual, no pdf_url), not the 2018 Rules, so rc-currency newer is a re-pointing rather than a later edition of the same document. Values to recheck once obtained: design_parameters.wqv_depth_inches 1.14 in (paper field, in_paper True), water_quality_volume_method (1.14 in rainfall; Maryland manual Ch. 3/5), design storms 2-yr and 100-yr 24-hour detention (TR-55), BMP categories. Related: MSD 2027 DRAFT redline (id=9591989) and Responses to Comments 10/15/2026 (id=9676505), same viewer.",
+  "values": [
+   {
+    "field": "design_parameters.wqv_depth_inches",
+    "old_value": "1.14",
+    "new_value": "1.25",
+    "qualifier": "design",
+    "paper_field": true,
+    "in_paper": true,
+    "quote": "In numerical terms, it is equivalent to 1.25 inches of rainfall multiplied by the volumetric runoff coefficient (Rv) and BMP tributary area.",
+    "page": "Laserfiche viewer p. 74 of 136 (printed 73), Section 2 'Water Quality Volume (WQv)'",
+    "note": "Also: 'WQv = [(P)(Rv)(A)]/12 P = 1.25 inches of rainfall' and 'A minimum WQv of 0.2 inches per acre shall be met at all sites where WQv is required.' Definitions (p. 22): 'The storage needed to capture and treat runoff from the 90th percentile rainfall event'. Applies to plans submitted on/after 2027-01-01."
+   },
+   {
+    "field": "design_criteria.water_quality_volume_method",
+    "old_value": "1.14 in rainfall (Maryland manual)",
+    "new_value": "WQv = (P)(Rv)(A)/12 with P = 1.25 in (90th percentile), Rv = 0.05 + 0.009(I); minimum 0.2 in per acre",
+    "qualifier": null,
+    "paper_field": false,
+    "in_paper": false,
+    "quote": "WQv = [(P)(Rv)(A)]/12 P = 1.25 inches of rainfall",
+    "page": "Laserfiche viewer p. 74 of 136 (printed 73), Section 2 'Water Quality Volume (WQv)'",
+    "note": "Rv = 0.05 + 0.009 (I) where I is percent impervious cover (p. 75)."
+   },
+   {
+    "field": "design_criteria.design_storm_return_periods_years",
+    "old_value": "2; 100",
+    "new_value": "unchanged (plus 1-yr 24-h channel protection ED)",
+    "qualifier": null,
+    "paper_field": false,
+    "in_paper": false,
+    "quote": "The post-developed routed peak flow from the site may not exceed the existing routed peak flow for the 2-year and 100-year, 24-hour events",
+    "page": "Laserfiche viewer p. 74 (printed 73), sizing table, Flood Protection Volume",
+    "note": "Same table: 'Cpv = 24 hour extended detention of post-developed one-year, 24 hour storm event'."
+   }
+  ]
  },
  "va-state": {
   "slug": "va-state",
