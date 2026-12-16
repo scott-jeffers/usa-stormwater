@@ -25,7 +25,7 @@ export const INSTRUCTIONS = [
   "Stormwater Atlas is an open research database of U.S. stormwater design manuals: numeric design requirements with the source quote and PDF page, a state-by-state map of stormwater inspector and SWPPP credentials, a library of agency standard detail sheets (linked, not redistributed), and a draft national model manual.",
   "How to use the data:",
   "- Before quoting a jurisdiction, check coverage_basis. 'stand_in' means the page shows another jurisdiction's manual as a placeholder; those values are NOT that place's requirements. 'state_manual' or 'regional_manual' means the place adopts a shared manual.",
-  "- Check the 'check' / citation_check field: 'exact' or 'fuzzy' means the quote was found in the source PDF text. That proves the text exists, not that it was read correctly. 'hand_review' holds the verdict of a second AI review pass that re-read the value against its quote (no person has checked it).",
+  "- Check the 'check' / citation_check field: 'exact' or 'fuzzy' means the quote was found in the source PDF text. That proves the text exists, not that it was read correctly. 'ai_review' holds the verdict of a second AI review pass that re-read the value against its quote (no person has checked it); 'hand_review' is the same verdict under its old name.",
   "- The model manual is a public review draft for discussion, not an adopted regulation.",
   "- Always tell users to verify against the current official agency document linked in each record before design use.",
   "- Cite as: Stormwater Atlas (dataset version), https://www.stormwateratlas.com/data/ (data CC BY 4.0).",
@@ -402,7 +402,8 @@ export const TOOLS: ToolDef[] = [
           page_or_section: r.page_or_section || undefined,
           check: r.check || undefined,
           check_page: r.check_page || undefined,
-          hand_review: r.hand_review || undefined,
+          ai_review: r.hand_review || undefined,
+          hand_review: r.hand_review || undefined, // deprecated: old name of ai_review (AI, not a person)
           atlas_page: r.atlas_url,
         }));
       const fromReviewed = reviewed

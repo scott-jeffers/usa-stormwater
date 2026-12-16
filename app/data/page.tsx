@@ -51,7 +51,7 @@ const FILES = [
 ];
 
 export default function DataPage() {
-  const dict = readJson<{ records_with_own_rules: number; fields: Array<{ field: string; filled: number; fill_rate: number }> }>("dictionary.json");
+  const dict = readJson<{ records_with_own_rules: number; records_excluding_stand_ins?: number; fields: Array<{ field: string; filled: number; fill_rate: number }> }>("dictionary.json");
   const ds = readJson<{ records: number; values: number; ai_reviewed_values?: number; hand_checked_values?: number; citation: string }>("dataset.json");
   const fill = new Map((dict?.fields ?? []).map((f) => [f.field, f]));
   return (
@@ -138,7 +138,7 @@ export default function DataPage() {
       <section className="space-y-3">
         <h2 className="text-xl font-semibold text-ink">Data dictionary</h2>
         <p className="max-w-3xl text-sm text-fg-secondary">
-          Fill rate is the share of the {dict?.records_with_own_rules ?? "—"} records with their own rules (stand-ins excluded) that state the field.
+          Fill rate is the share of the {dict?.records_excluding_stand_ins ?? "—"} records that are not stand-ins (an agency&rsquo;s own manual, or a state or regional manual it adopts) that state the field; {dict?.records_with_own_rules ?? "—"} of them set their own rules.
           Each numeric value carries a qualifier (min, max, design, typical, range or average) in values.csv and in the API (design_parameters.value_qualifiers).
         </p>
         <div className="overflow-x-auto">

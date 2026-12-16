@@ -50,7 +50,9 @@ function main() {
   const sRows = [row(["slug", "state", "level", "coverage_basis", "years", "main_purpose", "purposes", "quote", "page", "atlas_url"])];
   const vRows = [row(vHead)];
   const fill: Record<string, number> = Object.fromEntries(Object.keys(FIELDS).map((k) => [k, 0]));
-  let own = 0;
+  let own = 0; // records that are not stand-ins (own, issuer, state or regional manual): base of fill rates
+  let ownRules = 0; // records with their own rules (coverage basis own or issuer)
+  let aiReviewed = 0; // values with a second-AI-pass verdict
 
   for (const r of recs) {
     const md = r.document_metadata ?? {};
@@ -58,6 +60,7 @@ function main() {
     const counts = cc.counts ?? {};
     const isOwn = r.coverage_basis !== "stand_in";
     if (isOwn) own++;
+    if (r.coverage_basis === "own" || r.coverage_basis === "issuer") ownRules++;
     let filled = 0;
     for (const [field, meta] of Object.entries(FIELDS)) {
       let v = get(r, field);
@@ -68,6 +71,7 @@ function main() {
       if (isOwn) fill[field]!++;
       const ev = (r.evidence ?? []).find((e: Rec) => e.field === field);
       const chk = (cc.excerpts ?? []).find((e: Rec) => e.field === field);
+      if (field.startsWith("design_parameters.") && review[`${r.slug}|${field.slice(18)}`]?.verdict) aiReviewed++;
       vRows.push(
         row([r.slug, md.state_code, md.jurisdiction_level, r.coverage_basis, field, meta.label, v, meta.unit,
           field.startsWith("design_parameters.") ? r.design_parameters?.value_qualifiers?.[field.slice(18)] : undefined,
@@ -218,8 +222,9 @@ function main() {
 
   const dictionary = {
     dataset_version: DATASET_VERSION,
-    note: "fill_rate is the share of records with their own rules (stand-ins excluded) that state the field.",
-    records_with_own_rules: own,
+    note: "fill_rate is the share of the records that are not stand-ins (own, issuer, and those adopting a state or regional manual) that state the field.",
+    records_excluding_stand_ins: own,
+    records_with_own_rules: ownRules,
     fields: Object.entries(FIELDS).map(([field, m]) => ({ field, ...m, filled: fill[field], fill_rate: own ? Math.round((fill[field]! / own) * 1000) / 1000 : 0 })),
   };
   writeFileSync(path.join(PUB, "dictionary.json"), JSON.stringify(dictionary, null, 2) + "\n");
@@ -229,10 +234,12 @@ function main() {
     version: DATASET_VERSION,
     generated_at: new Date().toISOString(),
     records: recs.length,
-    records_with_own_rules: own,
+    records_with_own_rules: ownRules,
+    records_excluding_stand_ins: own,
     values: vRows.length - 1,
-    ai_reviewed_values: hcN,
-    hand_checked_values: hcN, // deprecated alias of ai_reviewed_values (AI review, not a person)
+    ai_reviewed_values: aiReviewed, // values in values.csv with a verdict from the second AI review pass
+    model_manual_evidence_values: hcN, // rows of ai-reviews.csv (state-level values reviewed by AI for the model manual)
+    hand_checked_values: hcN, // deprecated: old name of model_manual_evidence_values (AI review, not a person)
     license: "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for the original structured data and the draft model manual; code is MIT. Quoted excerpts and the source manuals remain the copyright of their issuing agencies (see NOTICE).",
     license_spdx: "CC-BY-4.0",
     citation: `Stormwater Atlas (${DATASET_VERSION}). U.S. stormwater design manual database. https://www.stormwateratlas.com/data/`,
