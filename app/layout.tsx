@@ -92,8 +92,8 @@ function Footer() {
         </p>
         <p className="w-full max-w-[70ch] leading-relaxed">
           Found an error, a missing manual or an idea that would help? Email{" "}
-          <a href="mailto:scott@stormwateratlas.com" className="text-water-link">
-            scott@stormwateratlas.com
+          <a href="mailto:contact@stormwateratlas.com" className="text-water-link">
+            contact@stormwateratlas.com
           </a>
           . We read everything.
         </p>
