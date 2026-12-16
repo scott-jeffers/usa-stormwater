@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.58 — 2026-12-16: counts in dataset.json labeled correctly
+
+- **`records_with_own_rules`** in `dataset.json` and `dictionary.json` now counts records with their own rules (coverage basis `own` or `issuer`). It used to count every record except stand-ins; that number is now `records_excluding_stand_ins`, and it stays the base of the dictionary's fill rates.
+- **`ai_reviewed_values`** now counts the values in `values.csv` that carry a verdict from the second AI review pass. The 249 rows of `ai-reviews.csv` (state-level values reviewed by AI for the model manual) are now `model_manual_evidence_values`; `hand_checked_values` keeps that old number as a deprecated alias.
+- **MCP `search_requirements`** results now carry the AI review verdict as `ai_review`; `hand_review` stays as a deprecated alias with the same value.
+- No values changed.
+
 ## 2026.12.57 — 2026-12-16: clearer names for AI-reviewed values
 
 - **`ai_reviewed_only` replaces `hand_checked_only`** in the MCP tool `search_requirements`. The filter returns values that a second AI pass re-read against their source quote; no person checked them, so the old name misled. `hand_checked_only` still works as an alias.
