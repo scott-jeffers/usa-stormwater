@@ -3,150 +3,222 @@
     "jurisdiction_name": "City of Warren",
     "jurisdiction_level": "municipality",
     "state_code": "MI",
-    "document_title": "Michigan Nonpoint Source Best Management Practices Manual",
-    "version_or_edition": "Rev 2017.6.27",
-    "adoption_or_effective_date": "2017-06-27",
-    "last_revised_date": "2017-06-27",
-    "relationship_to_state_manual": "unknown",
-    "issuing_agency_category": null
+    "document_title": "Procedures and Design Standards Manual for Stormwater Management (Macomb County Public Works Commissioner)",
+    "version_or_edition": "Rev. March 1st, 2024",
+    "adoption_or_effective_date": null,
+    "last_revised_date": "2024-03-01",
+    "relationship_to_state_manual": "adopts_state_manual_directly"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       1,
       2,
-      5,
       10,
-      25,
-      50,
       100
     ],
-    "water_quality_volume_method": "Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event (first flush volume); statewide 10% exceedance precipitation values range from 0.77 to 1.00 inches. A conservative alternative is treatment of 1.0 inches of runoff over the entire site.",
+    "water_quality_volume_method": "Unified sizing criteria (Table VI-1): Water Quality Control treats the runoff from a 1.0-inch rainfall (90% non-exceedance storm), VWQ = 3,630 x P x C10yr x A with P = 1.0 in, to 80% TSS reduction or 80 mg/l; flow-based MTDs sized on the 1-year water quality peak flow (I = 2 in/hr). Channel Protection Volume Control: post-development runoff from a 1.20-inch rainfall, infiltrated where soils allow. Channel Protection Rate Control: extended detention of runoff from a 1.9-inch rainfall released over at least 48 hours. Detention and flood control for the 100-year storm with release rates from Table VI-10.",
     "peak_flow_calculation_method": [
-      "Presettlement hydrology unified sizing criteria",
-      "NOAA Precipitation Frequency Data Server (PFDS)"
+      "Rational Method",
+      "SCS (NRCS) Curve Number Method",
+      "TR-55"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "WinTR-55",
+      "WinTR-20",
+      "HEC-HMS",
+      "EPA SWMM",
+      "HEC-RAS",
+      "FHWA HY-8"
+    ],
     "approved_bmp_categories": [
-      "Prevention/Minimization/Infiltration",
-      "Treatment",
-      "Mitigation",
-      "Conveyance",
-      "Storage",
-      "Physical",
-      "Vegetative",
-      "Managerial",
-      "Porous pavement",
-      "Bio-retention cells",
-      "Rain gardens",
-      "Infiltration trench",
-      "Infiltration basin",
-      "Retention or detention basins",
-      "Constructed wetlands"
+      "Bioretention",
+      "Vegetated swales (wet and dry)",
+      "Infiltration basins and trenches",
+      "Permeable pavement",
+      "Dry detention basins",
+      "Wet (permanent pool) detention basins",
+      "Sediment forebays",
+      "Media filtering systems (sand filters)",
+      "Manufactured treatment devices",
+      "Retention basins"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "Michigan Nonpoint Source Best Management Practices Manual",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Michigan Department of Environmental Quality",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "Michigan Nonpoint Source Best Management Practices Manual",
-      "page_or_section": "Title Page"
+      "excerpt": "The MCPWO will use the “Rational Method”, the SCS (NRCS) Method, or other prior approved method",
+      "page_or_section": "PDF p. 35 (printed Part V-2); the manual is Macomb County's, applied in the City of Warren (see review_notes)"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "Michigan Nonpoint Source Best Management Practices Manual ('BMP Manual')",
-      "page_or_section": "Page 3, Foreword"
+      "excerpt": "PROCEDURES AND DESIGN STANDARDS MANUAL FOR STORMWATER MANAGEMENT (Rev. March 1st, 2024) MACOMB COUNTY PUBLIC WORKS COMMISSIONER",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "Rev 2017.6.27",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "Rev 2017.6.27",
-      "page_or_section": "Title Page"
+      "excerpt": "(Rev. March 1st, 2024)",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "BMPs developed specifically for use in Michigan",
-      "page_or_section": "Page 11"
+      "excerpt": "The following section outlines the design criteria that shall be used on projects that require MCPWO review and/or permit.",
+      "page_or_section": "PDF p. 34 (printed Part V-1), Part V"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The design specifications in this manual utilize storms of 24-hour duration, with AEPs of 99.9%, 50%, 20%, 10%, 4%, 2%, and 1%; the corresponding average recurrence intervals of these AEPs are one (1), two (2), five (5), 10, 25, 50, and 100 years.",
-      "page_or_section": "PDF p. 13 (Page 13 of 31)"
+      "excerpt": "An enclosed storm drain system must be designed to accommodate the stormwater runoff from a 10-year, 24-hr storm from the entire contributing watershed.",
+      "page_or_section": "PDF p. 38 (printed Part V-5), Section V.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The DFC is intended to manage the runoff from a 100-year storm event.",
+      "page_or_section": "PDF p. 51 (printed Part VI-3), Table VI-1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "the CPRC requirement effectively maintains the 2-year pre-development peak flow rates, to the MEP, for new developments",
+      "page_or_section": "PDF p. 66 (printed Part VI-18), Section VI.2.E"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "MTDs shall be sized to provide treatment of the 1-year recurrence interval water quality peak flow rate (QWQ)",
+      "page_or_section": "PDF p. 52 (printed Part VI-4), Section VI.2.A"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume - Also referred to as the \"first flush\" volume. Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event ... A conservative alternative is treatment of 1.0 inches of runoff over the entire site.",
-      "page_or_section": "PDF p. 17 (Page 17 of 31)"
+      "excerpt": "The Water Quality Control Volume (VWQ) is intended to treat the first flush runoff volume from a site, based on post-development site conditions of a 1.0-inch rainfall.",
+      "page_or_section": "PDF p. 52 (printed Part VI-4), Section VI.2.A.1, Table VI-2"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The recommended hydrologic baseline condition used in this manual is the presettlement hydrology of the site.",
-      "page_or_section": "PDF p. 13 (Page 13 of 31); PFDS PDF p. 13-14; channel protection PDF p. 17"
+      "excerpt": "This office will use the “Rational Method”, the SCS (NRCS) Method, or other prior approved method, to determine the flow contributing to the culvert or pipe.",
+      "page_or_section": "PDF p. 34 (printed Part V-1), Section V.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "recommended that such values be obtained from a published, recognized source, such as the National Oceanic and Atmospheric Administration's (NOAA) Precipitation Frequency Data Server (PFDS)",
-      "page_or_section": "Page 13, Hydrology"
+      "excerpt": "Curve Number Method (a/k/a SCS/NRCS Curve Number Method);",
+      "page_or_section": "PDF p. 35 (printed Part V-2), Hydrology Calculation Methods"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Additional pre-approved hydrology calculation methods include",
+      "page_or_section": "PDF p. 35 (printed Part V-2), list: WinTR-55, WinTR-20, HEC-HMS, EPA-SWMM"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Hydraulics for the drain must be determined using Manning’s equation or with MCPWO pre-approved models such as HEC-RAS or EPA SWMM",
+      "page_or_section": "PDF p. 45 (printed Part V-12), Section V.3"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "For culverts, the FHWA’s HY8 Culvert Analysis will be used to check the culvert design",
+      "page_or_section": "PDF p. 34 (printed Part V-1), Section V.1"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The preferred steps in storm water management, in descending order, are: 1. Prevention/Minimization/Infiltration 2. Treatment 3. Mitigation ... 4. Conveyance 5. Storage",
-      "page_or_section": "PDF p. 9 (Page 9 of 31); types PDF p. 11; example practices PDF p. 10; Table 1 note PDF p. 28"
+      "excerpt": "VI.2.C.1 Bioretention Unit Design Guidelines",
+      "page_or_section": "PDF p. 63 (printed Part VI-15)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "VI.2.C.2 – Vegetated Swales Design Guidance",
+      "page_or_section": "PDF p. 65 (printed Part VI-17)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "VI.3.A.1 Dry Detention Basin Specific Guidelines",
+      "page_or_section": "PDF p. 73 (printed Part VI-25)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "VI.3.A.2 Wet/Permanent Pool Detention Basins Specific Guidelines",
+      "page_or_section": "PDF p. 73 (printed Part VI-25)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Infiltration facilities such as infiltration basins, infiltration trenches, dry wells, and permeable pavements may be considered where site conditions allow.",
+      "page_or_section": "PDF p. 62 (printed Part VI-14), Infiltration BMPs / Facilities"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Filtering systems include sand filters, compost or peat/sand filters, and manufactured filtering devices.",
+      "page_or_section": "PDF p. 54 (printed Part VI-6), Section VI.2.A.4"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event, as described in the following section, titled “10 Percent Exceedance Precipitation Events”. A conservative alternative is treatment of 1.0 inches of runoff over the entire site.",
-      "page_or_section": "PDF p. 17 (printed Page 17 of 31)"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "mitigation (by interception, detention, retention, treatment, and/or controlled release) of runoff from 90 percent of all runoff producing events",
-      "page_or_section": "Page 17, 10 Percent Exceedance Precipitation Events"
+      "excerpt": "The Water Quality Control Volume (VWQ) is intended to treat the first flush runoff volume from a site, based on post-development site conditions of a 1.0-inch rainfall.",
+      "page_or_section": "PDF p. 52 (printed Part VI-4), Section VI.2.A.1"
     },
     {
       "field": "design_parameters.wqv_basis",
-      "excerpt": "Water Quality Volume - Also referred to as the \"first flush\" volume. Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event, as described in the following section, titled “10 Percent Exceedance Precipitation",
-      "page_or_section": "PDF p. 17"
+      "excerpt": "Precipitation depth (1.0 inch)",
+      "page_or_section": "PDF p. 52 (printed Part VI-4), Table VI-2"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "The entire detention practice, including the Detention Flood Control volume (DFC) [see Section VI.2.F], must drain within a maximum of 72 hours.",
+      "page_or_section": "PDF p. 66 (printed Part VI-18), Section VI.2.E"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Infiltration BMPs shall completely dewater in less than 72 hours.",
+      "page_or_section": "PDF p. 61 (printed Part VI-13), Section VI.2.B.3.f"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "The Extended Detention Volume (VED) shall be dewatered over a minimum period of 48 hours .",
+      "page_or_section": "PDF p. 66 (printed Part VI-18), Section VI.2.E"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "high groundwater (less than 2 feet from bottom of infiltration bed to the seasonally high groundwater table)",
+      "page_or_section": "PDF p. 57 (printed Part VI-9), Section VI.2.B.1"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "The minimum allowable soil thickness is 18 inches",
+      "page_or_section": "PDF p. 64 (printed Part VI-16), Section VI.2.C.1"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Surface ponding depth shall not exceed 24 inches",
+      "page_or_section": "PDF p. 63 (printed Part VI-15), Section VI.2.C.1"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Maximum Allowable Design Infiltration Rate: A maximum design infiltration rate of 4 inches per hour can be used in stormwater system and/or BMP design.",
+      "page_or_section": "PDF p. 61 (printed Part VI-13), Section VI.2.B.3.g"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "Permanent pool depth must be a minimum of 4 feet",
+      "page_or_section": "PDF p. 73 (printed Part VI-25), Section VI.3.A.2"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "City of Warren coverage via Michigan Nonpoint Source Best Management Practices Manual (Rev 2017.6.27); values copied from michigan-manual. Basis: stand_in. Placeholder only: the place has its own manual, Macomb County Public Works Office Procedures and Design Standards for Storm Water Management (PDSSM) (most recent version (adopted by reference in Warren Code Sec. 41-155(d); Ord. 80-796, Dec 2021)), not yet in the atlas (December 2026 gap fill).",
+    "review_notes": "City of Warren coverage via Procedures and Design Standards Manual for Stormwater Management (Macomb County Public Works Commissioner); values copied from macomb-county-mi. Basis: regional_manual. Warren Code Sec. 41-155(d) (Ord. 80-796, Dec 2021) adopts by reference the Macomb County Public Works Office Procedures and Design Standards for Storm Water Management, most recent version (https://library.municode.com/mi/warren/codes/code_of_ordinances).",
     "fields_not_found": [
-      "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.last_revised_date",
-      "design_criteria.approved_bmp_categories"
+      "document_metadata.adoption_or_effective_date"
     ]
   },
   "source": {
-    "document_url": "https://www.kalcounty.gov/DocumentCenter/View/2059/EGLE-Nonpoint-Source-Best-Management-Practices-Manual-PDF",
-    "landing_page_url": "https://www.michigan.gov/egle/about/organization/water-resources/stormwater/municipal",
-    "retrieved_at": "2026-12-15T20:42:39.000Z",
+    "document_url": "https://www.macombgov.org/sites/default/files/files/2024-03/3124%20March%201st%202024%20-%20Macomb%20County%20Stormwater%20Standards%20Manual.pdf",
+    "landing_page_url": "https://www.macombgov.org/departments/public-works/storm-water-services",
+    "retrieved_at": "2026-12-16T00:41:31.000Z",
     "original_filename": "warren-mi.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": 1,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": 18,
+    "bioretention_ponding_depth_inches": 24,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
+    "design_infiltration_rate_in_per_hr": 4,
+    "permanent_pool_depth_inches": 48,
+    "ed_drain_time_hours": 48,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
@@ -156,25 +228,23 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "constructed_wetland",
+      "swale",
+      "wet_pond",
+      "extended_detention",
       "infiltration_basin",
       "infiltration_trench",
       "permeable_pavement",
-      "wet_pond"
+      "constructed_wetland",
+      "sand_filter",
+      "manufactured_treatment",
+      "green_roof"
     ],
-    "enriched_at": "2026-08-13T09:11:35.984Z",
-    "enrich_model": "composer-2.5:run-fee8cab6-858b-4bfa-9fd3-77e8f4383cf1",
-    "enrich_notes": "Document is Part 1 (introductory, 31 pages); individual BMP design specifications are published separately on the MDEQ BMP web page. Unified sizing uses five criteria (infiltration, water quality volume, channel protection, overbank flooding, extreme flooding). Primary WQv is runoff from storms through the 10% exceedance runoff-generating event; Figure 9 gage 10% exceedance precipitation depths range 0.77–1.00 inches. Channel protection targets presettlement volume/rate through the 2-year, 24-hour event; if full volume control is infeasible, capture and release the 1-year, 24-hour storm over 24 hours.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill-mg-5",
+    "enrich_notes": "WQv 1.0 in rainfall (VI.2.A.1); CPVC 1.20 in; CPRC/extended detention 1.9 in dewatered over minimum 48 h; whole detention practice drains within 72 h; infiltration BMPs dewater <72 h (surface + soil voids in 48 h). Infiltration prohibited where seasonal high groundwater <2 ft below bed. Design infiltration rate = measured/2, capped at 4 in/hr; bioretention amended soil min Ksat 0.5 in/hr, max design 0.5 in/hr. Bioretention ponding <=24 in, soil >=18 in. Wet pond permanent pool >=4 ft and >=25% of V100DET. Retention basins: max 5 ft storage depth, min design infiltration 1.0 in/hr, groundwater >=4 ft below bottom.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
@@ -183,66 +253,52 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
-    "wqv_basis": "runoff",
+    "wqv_basis": "rainfall",
     "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "design_infiltration_rate_in_per_hr": "max",
+      "ed_drain_time_hours": "min",
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "min",
+      "shwt_separation_inches": "min",
       "wqv_depth_inches": "design"
     },
     "design_storms": [
       {
         "years": 1,
         "purposes": [
-          "channel_protection"
+          "water_quality"
         ],
-        "quote": "In cases where site constraints prevent control of the full channel protection volume, volume control should still be maximized, and the 1-year, 24-hour storm should be captured and released over a 24-hour period.",
-        "page": 17
+        "quote": "MTDs shall be sized to provide treatment of the 1-year recurrence interval water quality peak flow rate (QWQ)",
+        "page": 52
       },
       {
         "years": 2,
         "purposes": [
-          "other"
+          "channel_protection",
+          "conveyance"
         ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
+        "quote": "Swales shall be designed to safely convey the 2-yr storm at non-erosive conditions and have adequate capacity for the 10-yr, 24-hr storm with at least 0.5ft of freeboard.",
+        "page": 65
       },
       {
         "years": 10,
         "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 25,
-        "purposes": [
           "conveyance"
         ],
-        "quote": "Over bank Flooding - The design storm for overbank flooding is based on local design standards and storm sewer or drain capacity, and is typically a 10- to 25-year, 24-hour event.",
-        "page": 17
-      },
-      {
-        "years": 50,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
+        "quote": "An enclosed storm drain system must be designed to accommodate the stormwater runoff from a 10-year, 24-hr storm from the entire contributing watershed.",
+        "page": 38
       },
       {
         "years": 100,
         "purposes": [
-          "other"
+          "peak_control",
+          "flood",
+          "conveyance"
         ],
-        "quote": null,
-        "page": null
+        "quote": "Safe conveyance of the 100-year, 24-hr storm must be provided from the site or through the detention basin with 1 foot of freeboard.",
+        "page": 66
       }
     ]
   }

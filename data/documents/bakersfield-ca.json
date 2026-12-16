@@ -3,108 +3,141 @@
     "jurisdiction_name": "City of Bakersfield",
     "jurisdiction_level": "municipality",
     "state_code": "CA",
-    "document_title": "Kern County Development Standards — Division Four: Standards for Drainage (metro co-permittee basis)",
-    "version_or_edition": "Division Four",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "unknown"
+    "document_title": "City of Bakersfield Subdivision and Engineering Design Manual, Division Three: Standards for Drainage",
+    "version_or_edition": "Adoption Date: March 8, 2021 (page footers dated January 8, 2021)",
+    "adoption_or_effective_date": "2021-03-08",
+    "last_revised_date": "2021-03-08",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      5,
       10,
+      25,
       100
     ],
-    "water_quality_volume_method": null,
+    "water_quality_volume_method": "Applies only to priority development projects (Section 3.1.10.1) that do not drain to a terminal (retention) basin. Structural treatment BMPs are sized collectively by volume or flow: volume-based BMPs infiltrate or treat the runoff from the 85th percentile 24-hour storm (local rainfall record), or the WEF MOP 23/ASCE MOP 87 maximized capture volume, or 80 percent or more of annual runoff by the CASQA (1993) unit basin storage method; flow-based BMPs treat the flow from the 85th percentile hourly rainfall intensity times two (or an equivalent load-reduction flow). No inch depth is stated.",
     "peak_flow_calculation_method": [
-      "Kern County Hydrology Manual methods"
+      "Rational Method (Q=CiA) for local and secondary waterways",
+      "SCS TR-55 (Urban Hydrology for Small Watersheds) for watersheds of 4 square miles or more"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Retention basins (sumps)",
-      "Detention / retardation basins",
-      "Closed conduit systems and catch basins",
-      "Culverts, bridges, at-grade crossings",
-      "Constructed channels",
-      "Street drainage"
+      "Retention basins",
+      "Detention basins",
+      "Temporary drainage basins",
+      "Constructed channels"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "refers to the Department of the County of Kern with jurisdiction. 402.1.02 ALLUVIAL FAN: is a landform originating at an apex and characterized by high-velocity flows; active processes of erosion, sediment transport, and deposition; and unpredictable flow paths. 402-1.03",
-      "page_or_section": "p. 2"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "County of Kern",
-      "page_or_section": "§402 definitions"
+      "excerpt": "City of Bakersfield Public Works Department",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "STANDARDS FOR DRAINAGE",
-      "page_or_section": "Division Four header"
+      "excerpt": "SUBDIVISION AND ENGINEERING DESIGN MANUAL DIVISION THREE STANDARDS FOR DRAINAGE",
+      "page_or_section": "PDF p. 2 (printed 3-1), contents heading"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "Division Four",
-      "page_or_section": "Header"
+      "excerpt": "Approved by City of Bakersfield Public Works Director",
+      "page_or_section": "PDF p. 1, cover (adoption date March 8, 2021 read from the page image; OCR garbled); page footers dated January 8, 2021"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The design standards in this Division are to be deemed minimal, and alternates are permissible which are determined by the City Engineer to be of equal or higher quality.",
+      "page_or_section": "PDF p. 5 (printed 3-4), Section 3.1.5"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "402-1.04 CAPITAL STORM DESIGN DISCHARGE (CSDD): is that flow determined based upon a precipitation event having a one percent probability ... commonly referred to as the 100-year storm. ... 402-1.17 INTERMEDIATE STORM DESIGN DISCHARGE (ISDD): ... commonly referred to as the ten-year storm.",
-      "page_or_section": "PDF p. 2-3, Sec. 402-1.04 / 402-1.17"
+      "excerpt": "Major waterways have drainage areas of over four square miles and shall be designed for an average recurrence interval of 100 years.",
+      "page_or_section": "PDF p. 10 (printed 3-9), Section 3.3.1.4(a)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Secondary waterways have drainage areas between one and four square miles and shall be designed for an average recurrence interval of 25 years.",
+      "page_or_section": "PDF p. 10 (printed 3-9), Section 3.3.1.4(b)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Local waterways have drainage areas of less than one square mile and shall be designed for an average recurrence interval of 10 years.",
+      "page_or_section": "PDF p. 10 (printed 3-9), Section 3.3.1.4(c)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For the 5-year flow, design depth of flow in gutters shall not exceed the top of a 6-inch curb for local streets nor the water spreading area exceed more than 10 feet from the flow line for Arterial and Collector Streets.",
+      "page_or_section": "PDF p. 12 (printed 3-11), Section 3.4.1.6"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Volume-based BMPs shall be designed to mitigate (infiltrate or treat) either:",
+      "page_or_section": "PDF p. 7 (printed 3-6), Section 3.1.10.4"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The volume of runoff produced from an 85th percentile, 24- hour storm event, as determined from the local historical rainfall record; or",
+      "page_or_section": "PDF p. 7 (printed 3-6), Section 3.1.10.4(a)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The maximum flow rate of runoff produced by the 85th percentile hourly rainfall intensity, as determined from the local historical rainfall record, multiplied by a factor of two; or",
+      "page_or_section": "PDF p. 8 (printed 3-7), Section 3.1.10.5(a)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "All new development and significant redevelopment projects falling under the priority project categories listed below and not draining to terminal basins must meet the minimum Post Development Standards",
+      "page_or_section": "PDF p. 6 (printed 3-5), Section 3.1.10"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The CSDD and ISDD flows shall be calculated in accordance with the current Kern County Hydrology Manual.",
-      "page_or_section": "PDF p. 5 (Sec. 402-4)"
+      "excerpt": "Compute Q=CiA",
+      "page_or_section": "PDF p. 11 (printed 3-10), Section 3.3.2.1(f), local and secondary waterways"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "408-8.01 Retention basins shall not be permitted unless it can be demonstrated, to the satisfaction of the Director, that the basin will completely drain the design volume within seven (7) days.",
-      "page_or_section": "PDF p. 16"
-    },
-    {
-      "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "RETENTION BASIN: is a terminal storm water facility for the storage of runoff. Commonly referred to as a sump.",
-      "page_or_section": "Sec. 402-1.24 Definitions (page 4)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "DETENTION BASIN: is a storm water facility designed to affect flood hydrograph peak attenuation.",
-      "page_or_section": "Sec. 402-1.11 Definitions (page 3)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "The design flow into the basin shall be the ISDD five-day runoff hydrograph.",
-      "page_or_section": "Sec. 409-1, CHAPTER IX (page 17)"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "For all watersheds of four square miles or more, the runoff shall be determined using Soil Conservation Methods as detailed in Technical Release No. 55",
+      "page_or_section": "PDF p. 12 (printed 3-11), Section 3.3.2.2"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "CHAPTER V. STREET DRAINAGE ... CHAPTER VI. CULVERTS, BRIDGES AND AT-GRADE-CROSSINGS ... CHAPTER VII. CLOSED CONDUIT SYSTEMS, CATCH BASINS ... CHAPTER VIII. RETENTION BASIN DESIGN ... CHAPTER IX. DETENTION BASIN DESIGN ... CHAPTER X. CONSTRUCTED CHANNEL DESIGN CRITERIA",
-      "page_or_section": "PDF pp. 8-21 (printed 211-224), chapter headings"
+      "excerpt": "Retention Basin",
+      "page_or_section": "PDF p. 17 (printed 3-16), Section 3.7.1.1"
     },
     {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "402-1.11 DETENTION BASIN: is a storm water facility designed to affect flood hydrograph peak attenuation.",
-      "page_or_section": "PDF p. 3 (printed 206)"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Detention Basin",
+      "page_or_section": "PDF p. 17 (printed 3-16), Section 3.7.1.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Temporary Drainage Basin",
+      "page_or_section": "PDF p. 17 (printed 3-16), Section 3.7.1.3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "All waterways which cannot be classified under Section 3.2.2 or 3.2.3 are to be classified as constructed channels.",
+      "page_or_section": "PDF p. 9 (printed 3-8), Section 3.2.4; criteria in Appendix A"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "basin will completely drain within seven days.",
+      "page_or_section": "PDF p. 19 (printed 3-18), Section 3.7.5.2"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Placeholder only: Bakersfield has its own manual, City of Bakersfield Subdivision & Engineering Design Manual, Division Three - Standards for Drainage (Adopted March 8, 2021 (pages dated January 8, 2021); pages 3-1 to 3-25, details D-1 to D-21, Appendix A Channels), https://content.civicplus.com/api/assets/54d8943b-b023-4f1b-9bf7-67ec66ccbe96; the Kern County standards are not adopted by the city as far as could be found (December 2026 gap fill). Kern County Division Four drainage standards used for Bakersfield metro / co-permittee coverage. City of Bakersfield may publish a separate Subdivision/Engineering Design Manual — prefer swapping if a durable city PDF is found. Pipeline excerpt repair removed 1 unlocated citation(s). Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 2 removed because no supporting text was found (relationship_to_state_manual, approved_bmp_categories).",
+    "review_notes": "City of Bakersfield Subdivision & Engineering Design Manual, Division Three Drainage (cover: Adoption Date March 8, 2021, approved by the Public Works Director 3/8/21; page footers January 8, 2021), single PDF div3.pdf, 56 pages: text chapters 3.1-3.10 PDF pp. 2-25 (printed 3-1 to 3-24), standard details D-1 to D-21 PDF pp. 26-47, Appendix A Channels PDF pp. 48-56. The PDF is a scan with no text layer; pages.json was built by Tesseract 5.4 OCR, and every number recorded (design storms 5/10/25/100-yr, 85th percentile, Q=CiA, 4 sq mi TR-55 threshold, seven-day basin drain time, adoption date) was verified against the rendered page image (PyMuPDF) of div3.pdf. Water quality sizing (Sec. 3.1.10) applies only where the site does not drain to a terminal retention basin. Retention basins are sized V=0.15 x sum(CxA) acre-feet for the 24-hr 100-yr storm (OCR of that formula is garbled, so it is not used as an evidence value). Practice-level BMP design values are not in this document (it refers to the City Storm Water Management Plan). Added in the December 2026 gap fill; replaces the Kern County Division Four stand-in.",
     "fields_not_found": [
-      "document_metadata.adoption_or_effective_date",
-      "document_metadata.last_revised_date",
-      "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.jurisdiction_level"
+      "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.kernpublicworks.com/home/showpublisheddocument/10468/638385981778770000",
-    "landing_page_url": "https://www.kernpublicworks.com/services/development/services/engineering-resources/development-standards/div-4-drainage",
-    "retrieved_at": "2026-08-10T09:20:00.000Z",
+    "document_url": "https://content.civicplus.com/api/assets/54d8943b-b023-4f1b-9bf7-67ec66ccbe96",
+    "landing_page_url": "https://www.bakersfieldcity.us/subdivision-engineering-design-manual-0",
+    "retrieved_at": "2026-12-15T20:00:00.000Z",
     "original_filename": "bakersfield-ca.pdf"
   },
   "design_parameters": {
@@ -124,14 +157,51 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "extended_detention",
-      "infiltration_basin"
+    "value_qualifiers": {
+      "max_drawdown_hours": "max"
+    },
+    "design_storms": [
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "For the 5-year flow, design depth of flow in gutters shall not exceed the top of a 6-inch curb for local streets",
+        "page": 12
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Local waterways have drainage areas of less than one square mile and shall be designed for an average recurrence interval of 10 years.",
+        "page": 10
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Secondary waterways have drainage areas between one and four square miles and shall be designed for an average recurrence interval of 25 years.",
+        "page": 10
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "conveyance",
+          "flood"
+        ],
+        "quote": "Major waterways have drainage areas of over four square miles and shall be designed for an average recurrence interval of 100 years.",
+        "page": 10
+      }
     ],
-    "enriched_at": "2026-08-13T07:32:08.064Z",
-    "enrich_model": "composer-2.5:run-cb9b975c-43cb-497d-b296-1fef7d7645a0",
-    "enrich_notes": "Kern County Division Four focuses on flood/quantity (ISDD ≈ 10-year, CSDD ≈ 100-year). Retention (sump) volume uses ISDD five-day rainfall from NOAA Atlas 14 Vol. 6 per Engineering Bulletin 11-02, not a separate WQv depth in inches. Detention/retardation basins follow ISDD five-day hydrograph; LID BMPs and manufactured treatment are not addressed in the provided excerpts.",
+    "practice_mentions": [
+      "infiltration_basin",
+      "manufactured_treatment"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "Retention/detention basins must completely drain within seven days (168 h), shown by flooding-type infiltrometer tests. WQ sizing by 85th percentile 24-hr storm runoff volume or 2x 85th percentile hourly intensity flow, no inch depth stated. Conveyance: 10-yr local, 25-yr secondary, 100-yr major waterways; 5-yr gutter flow; retention basins sized for 24-hr 100-yr storm. Values verified against page images (OCR corpus).",
     "fields_not_found": [
       "wqv_depth_inches",
       "shwt_separation_inches",
@@ -148,27 +218,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "max_drawdown_hours": "max"
-    },
-    "design_storms": [
-      {
-        "years": 10,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
     ]
   }
 }

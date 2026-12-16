@@ -3,136 +3,160 @@
     "jurisdiction_name": "City of Albuquerque",
     "jurisdiction_level": "municipality",
     "state_code": "NM",
-    "document_title": "Bernalillo County Green Stormwater Infrastructure Low Impact Design Strategies for Desert Communities",
-    "version_or_edition": "March 2025",
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "unknown"
+    "document_title": "Development Process Manual (DPM), Chapter 6 Drainage, Flood Control, and Erosion Control",
+    "version_or_edition": "DPM Update 2020 (effective as of June 8, 2020; last printed September 4, 2020)",
+    "adoption_or_effective_date": "2020-06-08",
+    "last_revised_date": "2020-09-04",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Treatment volume for the 90th-percentile storm (new development) or 80th-percentile storm (redevelopment), managed within the site under the Bernalillo County stormwater quality ordinance; Design Process Manual for detailed sizing.",
-    "peak_flow_calculation_method": [],
-    "required_hydrologic_hydraulic_software": [],
+    "design_storm_return_periods_years": [
+      10,
+      100
+    ],
+    "water_quality_volume_method": "All new development and redevelopment must manage the stormwater quality volume (SWQV) on site, by payment-in-lieu, or by private off-site mitigation. SWQV is the runoff from a 0.62 inch storm for new development (0.48 inch for redevelopment); computed as impervious area draining to the BMP x 0.42 in (new development) or 0.26 in (redevelopment). BMPs capture the SWQV and infiltrate, reuse, or filter it; BMP bypass designed for the peak 100-year flow.",
+    "peak_flow_calculation_method": [
+      "AHYMO (Arid-lands Hydrologic Model, AHYMO-S4)",
+      "Simplified procedure for basins 40 acres and smaller (initial abstraction/uniform infiltration with Rational Method)",
+      "Rational Method",
+      "SCS Curve Number unit hydrograph method (NOAA Atlas 14 distribution)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "AHYMO-S4",
+      "TR-20",
+      "HEC-HMS"
+    ],
     "approved_bmp_categories": [
-      "Bioswale",
-      "Infiltration Trench",
-      "Stormwater Curb Extension",
-      "Raised Median",
-      "Stormwater Tree Pit with Grate",
-      "Stormwater Planter Box",
-      "Pervious Pavement",
-      "Permeable Check Dam",
-      "Stacked Stone Erosion Control Basin (Zuni Bowl)",
-      "Stone Channel Plating",
-      "Contour Swale",
-      "Media Luna Flow Spreader"
+      "Depressed parking islands or planters with curb cuts",
+      "Depressed landscape/bioretention areas",
+      "Landscape conveyance-bioswale",
+      "Infiltration trench",
+      "Pervious pavers, concrete, or asphalt",
+      "Open-cell structure with gravel",
+      "Gravel parking lots",
+      "Underground cisterns",
+      "Planter boxes",
+      "Cisterns",
+      "Green/brown roofs",
+      "Streetscape landscape areas and street medians",
+      "Flood control facilities (retention/wet ponds and detention/dry ponds)"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "BERNALILLO COUNTY GREEN STORMWATER INFRASTRUCTURE LOW IMPACT DESIGN STRATEGIES FOR DESERT COMMUNITIES",
-      "page_or_section": "Cover"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Bernalillo County approved and implemented Ordinance 2107-8 to address requirements specified in the Watershed Based MS4 permit",
-      "page_or_section": "Recap of BernCo Stormwater Quality Ordinance, Page 9"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "Bernalillo County location within New Mexico state",
-      "page_or_section": "Context, Page 9"
+      "excerpt": "DEVELOPMENT PROCESS MANUAL C I T Y O F A L B U Q U E R Q U E LAST PRINTED: September 4, 2020 EFFECTIVE AS OF JUNE 8, 2020",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "BERNALILLO COUNTY GREEN STORMWATER INFRASTRUCTURE LOW IMPACT DESIGN STRATEGIES FOR DESERT COMMUNITIES",
-      "page_or_section": "Cover"
+      "excerpt": "Article 6-12 STORMWATER QUALITY AND LOW-IMPACT DEVELOPMENT",
+      "page_or_section": "PDF p. 294 (printed 6-108), Chapter 6 Drainage, Flood Control, and Erosion Control"
     },
     {
-      "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "This document and others like it, while containing useful information regarding the implementation and the benefits of GI/LID interventions, are highly technical and cumbersome making them inaccessible to the general public.",
-      "page_or_section": "Introduction and Purpose, Page 6"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "DEVELOPMENT PROCESS MANUAL C I T Y O F A L B U Q U E R Q U E LAST PRINTED: September 4, 2020 EFFECTIVE AS OF JUNE 8, 2020",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The principal design storm for peak flow determination is the 100-year 24-hour event defined by the NOAA Atlas 14, Precipitation - Frequency Atlas of the United States, Vol. 1 Version 5 Semiarid Southwest or the most current version.",
+      "page_or_section": "PDF p. 218 (printed 6-32), Section 6-2(C)(3) Design Storm"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The product of depth times velocity shall not exceed 6.5 in any location in any street in the event of a 10-year design storm",
+      "page_or_section": "PDF p. 251 (printed 6-65), Article 6-9 street hydraulics"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Specifically storm water treatment volumes (90% storm for new development, 80% storm for redevelopment) must be addressed within the boundaries of a proposed site development/redevelopment plan.",
-      "page_or_section": "PDF p. 5 (Recap of BernCo Stormwater Quality Ordinance)"
+      "excerpt": "To calculate the required SWQV, multiply the impervious area draining to the BMP by 0.42 inches for new development sites and 0.26 inches for redevelopment sites.",
+      "page_or_section": "PDF p. 294 (printed 6-108), Article 6-12"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "All new development and redevelopment projects shall apply best Management Practices (BMPs) to manage the stormwater quality volume (SWQV) by management on-site, or payment-in-lieu, or private off-site mitigation.",
+      "page_or_section": "PDF p. 294 (printed 6-108), Article 6-12"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "One method is the AHYMO method, and the other method is the SCS Curve Number method. The AHYMO-S4 program is used for the AHYMO method, and TR-20 and HEC-HMS are two of the programs that can be used for the SCS Curve Number method and the Atlas 14 precipitation distribution.",
+      "page_or_section": "PDF p. 195 (printed 6-9), Article 6-2 Hydrology"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Part 6-2(A) describes a simplified procedure for smaller watersheds based on the Rational Method and initial abstraction/uniform infiltration precipitation losses.",
+      "page_or_section": "PDF p. 195 (printed 6-9), Article 6-2 Hydrology"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The AHYMO-S4 program is used for the AHYMO method, and TR-20 and HEC-HMS are two of the programs that can be used for the SCS Curve Number method and the Atlas 14 precipitation distribution.",
+      "page_or_section": "PDF p. 195 (printed 6-9), Article 6-2 Hydrology"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "GREEN INFRASTRUCTURE DETAILS AND INFORMATION Bioswale Infiltration Trench Stormwater Curb Extension Raised Median Stormwater Tree Pit with Grate Stormwater Planter Box Pervious Pavement Permeable Check Dam Stacked Stone Erosion Control Basin “Zuni Bowl” Stone Channel Plating Contour Swale Media Luna Flow Spreader",
-      "page_or_section": "PDF p. 3 (printed 4-5)"
+      "excerpt": "Section 6-12(B)(2) Paving Category 1. Pervious pavers, concrete, or asphalt 2. Open-cell structure with gravel 3. Gravel parking lots 4. Underground cisterns",
+      "page_or_section": "PDF p. 299 (printed 6-113), Part 6-12(B)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Section 6-12(B)(3) Elevated Category 1. Planter boxes 2. Cisterns 3. Green/brown roofs",
+      "page_or_section": "PDF p. 300 (printed 6-114), Part 6-12(B)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Section 6-12(B)(1) Landscape Category 1. Depressed parking islands or planters with curb cut(s)",
+      "page_or_section": "PDF p. 296 (printed 6-110), Part 6-12(B)"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "The stormwater quality volume new development sites are required to manage is the runoff from a 0.62 inch storm.",
+      "page_or_section": "PDF p. 294 (printed 6-108), Article 6-12"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The stormwater quality volume new development sites are required to manage is the runoff from a 0.62 inch storm.",
+      "page_or_section": "PDF p. 294 (printed 6-108), Article 6-12"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Requires permeable soils for infiltration in under 96 hours.",
-      "page_or_section": "PDF p. 26"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Intended to release water into the soil within 96 hours.",
-      "page_or_section": "Glossary / Passive Rainwater Harvesting, page 26"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Bottom of trench should be at least 3' above seasonal high water table",
-      "page_or_section": "PDF p. 9"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "If native soils have a minimum infiltration rate of < 0.1 inches per hour, supplemental drainage systems may be required.",
-      "page_or_section": "Pervious Pavement DPM DETAIL 9.0, page 18"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Bioswales are linear stormwater management features used to convey, slow, and treat runoff",
-      "page_or_section": "Bioswale 1.0, page 7"
-    },
-    {
-      "field": "design_parameters.practice_mentions.infiltration_trench",
-      "excerpt": "TYPE 2 INFILTRATION TRENCH CONCENTRATED INLET",
-      "page_or_section": "Infiltration Trench 3.0, page 9"
-    },
-    {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "Pervious pavement refers to a wide variety of surfaces... that effectively treat, detains, and infiltrates stormwater runoff",
-      "page_or_section": "Pervious Pavement 9.0, page 18"
-    },
-    {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Bioretention See 'Bioinfiltration.' which is more accurate for a New Mexico context.",
-      "page_or_section": "Glossary DPM DETAIL 14.0, page 25"
+      "excerpt": "Depending on soil characteristics, the soil on the pond bottom may have to be amended or an infiltration system designed to evacuate the pond within 96 hours.",
+      "page_or_section": "PDF p. 289 (printed 6-103), Section 6-11(A)(2) Retention Ponds"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "This page shows Bernalillo County's manual (bernalillo-county-nm) as a stand-in. Placeholder only: City of Albuquerque has its own manual, City of Albuquerque Development Process Manual (DPM), Chapter 6 - Drainage, Flood Control, and Erosion Control (DPM signed June 2, 2020), https://documents.cabq.gov/planning/development-process-manual/DPM-2020-06-02_signed.pdf, not yet in the atlas (December 2026 gap fill). Abbreviated GSI/LID digest for arid-climate implementation; references Bernalillo County Ordinance 2107-8 and DPM for quantitative design but does not include peak-flow methods, hydrologic software, or detailed storm sizing equations. Edition inferred from source PDF URL (March 2025). Pipeline excerpt repair removed 1 unlocated citation(s).",
+    "review_notes": "Replaces the Bernalillo County GSI guide stand-in. Source: City of Albuquerque Development Process Manual, signed DPM 2020 update (DPM-2020-06-02_signed.pdf, effective June 8, 2020, last printed September 4, 2020), whole manual PDF pp. 1-558; Chapter 6 Drainage, Flood Control, and Erosion Control is PDF pp. 187-335 (printed 6-1 to 6-149). Water quality is Article 6-12 (PDF pp. 294-305). Later administrative DPM amendments, if any, were not checked. Infiltration trench SHWT (3 ft) and BMP dry pond drain time (48 h or more) are stated with 'should'. Bioretention/planter details in Part 6-12(B) are figures only (amended soil 18 in in a parking-island diagram) and were not recorded as requirements. Added in the December 2026 gap fill. The infiltration-trench groundwater separation and BMP dry-pond drain time are worded \"should\" and are not recorded as requirements.",
     "fields_not_found": [
-      "document_metadata.adoption_or_effective_date",
-      "document_metadata.last_revised_date",
-      "design_criteria.design_storm_return_periods_years",
-      "design_criteria.peak_flow_calculation_method",
-      "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.version_or_edition"
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.design_infiltration_rate_in_per_hr",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program"
     ]
   },
   "source": {
-    "document_url": "https://swefc.unm.edu/gardb/wp-content/uploads/2025/03/61-Green_Infrastructure_and_Low_Impact_Design_Guide_1-1.pdf",
-    "landing_page_url": "https://www.bernco.gov/",
-    "retrieved_at": "2026-08-08T01:05:00.000Z",
+    "document_url": "https://documents.cabq.gov/planning/development-process-manual/DPM-2020-06-02_signed.pdf",
+    "landing_page_url": "https://www.cabq.gov/planning/codes-policies-regulations",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
     "original_filename": "albuquerque-nm-gsi.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
+    "wqv_depth_inches": 0.62,
     "max_drawdown_hours": 96,
-    "shwt_separation_inches": 36,
+    "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.1,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
@@ -144,33 +168,56 @@
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
+      "swale",
       "infiltration_trench",
       "permeable_pavement",
-      "swale"
+      "green_roof",
+      "wet_pond",
+      "extended_detention"
     ],
-    "enriched_at": "2026-08-13T07:22:26.204Z",
-    "enrich_model": "composer-2.5:run-85904939-74e1-4cc6-9008-a89d215ceb5b",
-    "enrich_notes": "Bernalillo County GSI digest emphasizes desert bioinfiltration (bioswales/rain gardens) with supplemental irrigation; quantitative WQV sizing deferred to Ordinance 2107-8 and DPM. Infiltration practices reference 96-hour drawdown/infiltration timing and 3 ft SHWT clearance for trenches. Permeable pavement cites 0.1 in/hr native soil threshold for supplemental drainage; base/sub-base layer mins (4 in, 6 in) are separate components, not a single storage depth.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "SWQV = runoff from 0.62 in storm (new development; 0.48 in redevelopment), computed as impervious area x 0.42 in runoff (0.26 in redevelopment). Retention ponds evacuate within 96 h; flood detention ponds within 24 h excluding SWQV. BMP dry pond drains SWQV over 48 h or more. Infiltration trench bottom 3 ft above seasonal high groundwater; max porosity 30%.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
-      "mtd_verification_program"
+      "mtd_verification_program",
+      "shwt_separation_inches",
+      "ed_drain_time_hours"
     ],
+    "wqv_basis": "rainfall",
     "value_qualifiers": {
-      "design_infiltration_rate_in_per_hr": "min",
       "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min"
-    }
+      "wqv_depth_inches": "design"
+    },
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "The product of depth times velocity shall not exceed 6.5 in any location in any street in the event of a 10-year design storm",
+        "page": 251
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "The principal design storm for peak flow determination is the 100-year 24-hour event defined by the NOAA Atlas 14, Precipitation - Frequency Atlas of the United States, Vol. 1 Version 5 Semiarid Southwest or the most current version.",
+        "page": 218
+      }
+    ]
   }
 }

@@ -184,6 +184,31 @@
       "field": "design_parameters.mtd_verification_program",
       "excerpt": "In general, only those technologies that have received a General Use Level or Conditional Use Level designation should be considered.",
       "page_or_section": "PDF p. 167 (printed 6-34), Section 6.5.8"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For projects proposing infiltration, the facilities shall be capable of providing service for a 25-year, 24-hour design storm.",
+      "page_or_section": "PDF p. 571 (printed 2-11), Chapter 2, Section 2.2.4 Basic Requirement #4 Flow Control, Design Criteria"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The design shall provide a safe overflow path with the capacity to convey the 100-year storm event.",
+      "page_or_section": "PDF p. 571 (printed 2-11), Chapter 2, Section 2.2.4 Design Criteria"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "New culverts shall be designed with sufficient capacity to convey the 50-year design storm assuming developed conditions for the onsite basin and existing conditions for the offsite basin.",
+      "page_or_section": "PDF p. 573 (printed 2-13), Chapter 2, Section 2.2.5 Basic Requirement #5, Culverts"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The 6 month National Resource Conservation Service (NRCS) Type I 24-hour storm event is the designated water quality design storm to be utilized for both volume-based and flow rate-based water quality BMPs.",
+      "page_or_section": "PDF p. 567 (printed 2-7), Chapter 2, Section 2.2.3 Basic Requirement #3 Water Quality Treatment, Design Criteria"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "All collected stormwater must drain from the facility within 72 hours.",
+      "page_or_section": "PDF p. 571 (printed 2-11), Chapter 2, Section 2.2.4 Flow Control, Design Criteria (Infiltration Facilities)"
     }
   ],
   "extraction_quality": {
@@ -197,7 +222,7 @@
   "source": {
     "document_url": "https://www.coic.org/stormwater/",
     "landing_page_url": "https://www.coic.org/stormwater/",
-    "retrieved_at": "2026-12-15T21:53:10.000Z",
+    "retrieved_at": "2026-12-16T00:41:31.000Z",
     "original_filename": "bend-or.pdf"
   },
   "design_parameters": {
@@ -278,7 +303,7 @@
     ],
     "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
-    "enrich_notes": "WQ storm = 6-month 24-h NRCS Type I (2/3 of 2-yr depth, floor 0.5 in). SHWT: 3 ft minimum for non-UIC infiltration swales/ponds (5 ft generally for ponds; UICs 5 ft or 10 ft depending on depth). Infiltration facilities drain within 72 h; ED dry ponds drain WQ storm in ~48 h. Wetpond second cell >=2.5 ft deep (first cell >=4 ft), flow path L:W >=3:1 (single-cell >=4:1). Grassy swale bottom width >=2 ft private / 4 ft public, slope 1-5%. Infiltration swale subgrade >=0.15 in/hr; 18-in compost-amended treatment zone (not entered as bioretention media).",
+    "enrich_notes": "WQ storm = 6-month 24-h NRCS Type I (2/3 of 2-yr depth, floor 0.5 in). SHWT: 3 ft minimum for non-UIC infiltration swales/ponds (5 ft generally for ponds; UICs 5 ft or 10 ft depending on depth). Infiltration facilities drain within 72 h; ED dry ponds drain WQ storm in ~48 h. Wetpond second cell >=2.5 ft deep (first cell >=4 ft), flow path L:W >=3:1 (single-cell >=4:1). Grassy swale bottom width >=2 ft private / 4 ft public, slope 1-5%. Infiltration swale subgrade >=0.15 in/hr; 18-in compost-amended treatment zone (not entered as bioretention media). Chapter 2 (Basic Requirements, added Dec 2026) restates: infiltration facilities serve the 25-yr 24-h storm and drain within 72 h; detention post-developed rates <= pre-developed for 2- and 25-yr (Table 2-1) with 100-yr safe overflow; channels 50-yr +30%; culverts 50-yr; enclosed systems/inlets 25-yr; thresholds 5,000 sq ft impervious or 1 acre disturbed.",
     "fields_not_found": [
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",

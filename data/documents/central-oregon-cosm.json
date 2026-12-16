@@ -184,12 +184,37 @@
       "field": "design_parameters.mtd_verification_program",
       "excerpt": "In general, only those technologies that have received a General Use Level or Conditional Use Level designation should be considered.",
       "page_or_section": "PDF p. 167 (printed 6-34), Section 6.5.8"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "For projects proposing infiltration, the facilities shall be capable of providing service for a 25-year, 24-hour design storm.",
+      "page_or_section": "PDF p. 571 (printed 2-11), Chapter 2, Section 2.2.4 Basic Requirement #4 Flow Control, Design Criteria"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The design shall provide a safe overflow path with the capacity to convey the 100-year storm event.",
+      "page_or_section": "PDF p. 571 (printed 2-11), Chapter 2, Section 2.2.4 Design Criteria"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "New culverts shall be designed with sufficient capacity to convey the 50-year design storm assuming developed conditions for the onsite basin and existing conditions for the offsite basin.",
+      "page_or_section": "PDF p. 573 (printed 2-13), Chapter 2, Section 2.2.5 Basic Requirement #5, Culverts"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The 6 month National Resource Conservation Service (NRCS) Type I 24-hour storm event is the designated water quality design storm to be utilized for both volume-based and flow rate-based water quality BMPs.",
+      "page_or_section": "PDF p. 567 (printed 2-7), Chapter 2, Section 2.2.3 Basic Requirement #3 Water Quality Treatment, Design Criteria"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "All collected stormwater must drain from the facility within 72 hours.",
+      "page_or_section": "PDF p. 571 (printed 2-11), Chapter 2, Section 2.2.4 Flow Control, Design Criteria (Infiltration Facilities)"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Central Oregon Stormwater Manual, updated August 2010, published by COIC (www.coic.org/stormwater) as separate chapter PDFs, concatenated into one corpus in chapter order: Ch 0 cover/TOC/foreword PDF pp. 1-17; Ch 1 pp. 18-25; Ch 3 pp. 26-47; Ch 4 pp. 48-73; Ch 5 pp. 74-131; Ch 6 pp. 132-177; Ch 7 pp. 178-235; Ch 8 pp. 236-285; Ch 9 pp. 286-309; Ch 10 pp. 310-331; Ch 11 pp. 332-346; Ch 12 pp. 347-365; App 7A rain garden/xeriscaping pp. 366-379; App 9B pp. 380-436; App 9C pp. 437-439; App 11A pp. 440-457; App 11B (Truckee Meadows LID Handbook excerpt) pp. 458-529; App 12B pp. 530-558. Chapter 2 (Basic Requirements) was not among the downloaded files, so thresholds stated only there are not captured. Numeric values taken from COSM's own Chapters 6-8; the reproduced Truckee Meadows LID handbook (App 11B) was not used for numeric values. Regional manual: applies within jurisdictions that adopt it (Bend, Madras, Prineville, Redmond, Sisters, Crook and Deschutes Counties sponsored it). Added in the December 2026 gap fill.",
+    "review_notes": "Central Oregon Stormwater Manual, updated August 2010, published by COIC (www.coic.org/stormwater) as separate chapter PDFs, concatenated into one corpus in chapter order: Ch 0 cover/TOC/foreword PDF pp. 1-17; Ch 1 pp. 18-25; Ch 3 pp. 26-47; Ch 4 pp. 48-73; Ch 5 pp. 74-131; Ch 6 pp. 132-177; Ch 7 pp. 178-235; Ch 8 pp. 236-285; Ch 9 pp. 286-309; Ch 10 pp. 310-331; Ch 11 pp. 332-346; Ch 12 pp. 347-365; App 7A rain garden/xeriscaping pp. 366-379; App 9B pp. 380-436; App 9C pp. 437-439; App 11A pp. 440-457; App 11B (Truckee Meadows LID Handbook excerpt) pp. 458-529; App 12B pp. 530-558. Chapter 2 (Basic Requirements, 2010rev-chapter-2-basic-requirements.pdf, August 2010) was added in the December 2026 gap fill (batch G) as PDF pp. 559-584, appended after App 12B; it restates the design storms, the 72-hour drain time and the 5,000 sq ft / 1 acre thresholds, and its values agree with Chapters 6-8 (no value changed). Numeric values taken from COSM's own Chapters 6-8; the reproduced Truckee Meadows LID handbook (App 11B) was not used for numeric values. Regional manual: applies within jurisdictions that adopt it (Bend, Madras, Prineville, Redmond, Sisters, Crook and Deschutes Counties sponsored it). Added in the December 2026 gap fill.",
     "fields_not_found": [
       "design_criteria.required_hydrologic_hydraulic_software"
     ]
@@ -197,7 +222,7 @@
   "source": {
     "document_url": "https://www.coic.org/stormwater/",
     "landing_page_url": "https://www.coic.org/stormwater/",
-    "retrieved_at": "2026-12-15T00:00:00.000Z",
+    "retrieved_at": "2026-12-16T00:33:46.000Z",
     "original_filename": "central-oregon-cosm.pdf"
   },
   "design_parameters": {
@@ -278,7 +303,7 @@
     ],
     "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
-    "enrich_notes": "WQ storm = 6-month 24-h NRCS Type I (2/3 of 2-yr depth, floor 0.5 in). SHWT: 3 ft minimum for non-UIC infiltration swales/ponds (5 ft generally for ponds; UICs 5 ft or 10 ft depending on depth). Infiltration facilities drain within 72 h; ED dry ponds drain WQ storm in ~48 h. Wetpond second cell >=2.5 ft deep (first cell >=4 ft), flow path L:W >=3:1 (single-cell >=4:1). Grassy swale bottom width >=2 ft private / 4 ft public, slope 1-5%. Infiltration swale subgrade >=0.15 in/hr; 18-in compost-amended treatment zone (not entered as bioretention media).",
+    "enrich_notes": "WQ storm = 6-month 24-h NRCS Type I (2/3 of 2-yr depth, floor 0.5 in). SHWT: 3 ft minimum for non-UIC infiltration swales/ponds (5 ft generally for ponds; UICs 5 ft or 10 ft depending on depth). Infiltration facilities drain within 72 h; ED dry ponds drain WQ storm in ~48 h. Wetpond second cell >=2.5 ft deep (first cell >=4 ft), flow path L:W >=3:1 (single-cell >=4:1). Grassy swale bottom width >=2 ft private / 4 ft public, slope 1-5%. Infiltration swale subgrade >=0.15 in/hr; 18-in compost-amended treatment zone (not entered as bioretention media). Chapter 2 (Basic Requirements, added Dec 2026) restates: infiltration facilities serve the 25-yr 24-h storm and drain within 72 h; detention post-developed rates <= pre-developed for 2- and 25-yr (Table 2-1) with 100-yr safe overflow; channels 50-yr +30%; culverts 50-yr; enclosed systems/inlets 25-yr; thresholds 5,000 sq ft impervious or 1 acre disturbed.",
     "fields_not_found": [
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",

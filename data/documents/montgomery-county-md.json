@@ -3,259 +3,265 @@
     "jurisdiction_name": "Montgomery County",
     "jurisdiction_level": "county",
     "state_code": "MD",
-    "document_title": "Maryland Stormwater Design Manual",
-    "version_or_edition": "Volume One",
+    "document_title": "Montgomery County DPS Stormwater Management Facility Design Specifications and Water Resources Technical Policies (Micro-Bioretention, Rain Garden, Permeable Pavements, Grassed Swale, Bio Swale, Montgomery County Sand Filter, Separator Sand Filter, Soil Testing Guidelines, Flow Splitting Criteria, WRTP-1/5/6)",
+    "version_or_edition": "Separately issued DPS documents, January 2005 to May 2017 (Permeable Pavements effective 05/01/2017; Micro-Bioretention rev. 8/5/2014; WRTP-5 rev. 1/20/2016)",
     "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "unknown",
+    "last_revised_date": "2017-05-01",
+    "relationship_to_state_manual": "adopts_state_manual_directly",
     "issuing_agency_category": null
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
       1,
-      2,
-      10,
-      100
+      10
     ],
-    "water_quality_volume_method": "WQv is calculated as (P)(Rv)(A)/12, where P is the rainfall depth (1.0 inch in the Eastern Rainfall Zone, 0.9 inch in the Western Rainfall Zone), Rv is the volumetric runoff coefficient (0.05 + 0.009 * I), and A is the site area in acres.",
-    "peak_flow_calculation_method": [
-      "TR-55",
-      "TR-20"
-    ],
-    "required_hydrologic_hydraulic_software": [
-      "TR-20",
-      "TR-55"
-    ],
+    "water_quality_volume_method": "Environmental Site Design per the Maryland Stormwater Design Manual as modified by DPS: a target rainfall P_E is set from the developed imperviousness of the whole property and applied to the disturbed area, ESDv = P_E x Rv x A / 12 with Rv = 0.05 + 0.009 I (WRTP-5). Each ESD practice must store 100% of its target treatment volume (at least 1.0 inch over its drainage area); storage beyond the 1-year 24-hour storm (2.6 in) is not credited. Where full ESDv cannot be provided, the remaining volume is treated with structural practices as outlined in the MDE manual (WRTP-6).",
+    "peak_flow_calculation_method": [],
+    "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Stormwater Ponds",
-      "Stormwater Wetlands",
-      "Infiltration Practices",
-      "Filtering Systems",
-      "Open Channel Practices",
-      "Non-structural Practices"
+      "Micro-bioretention",
+      "Rain gardens",
+      "Permeable pavements",
+      "Grassed swales",
+      "Bio swales",
+      "Montgomery County sand filter",
+      "Separator sand filter"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "Maryland Stormwater Design Manual",
-      "page_or_section": "TOC-1"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "State of Maryland",
-      "page_or_section": "TOC-3"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "State of Maryland",
-      "page_or_section": "TOC-3"
+      "excerpt": "The Micro-Bioretention methods described in the following section are based on the Micro-Bioretention design found in Chapter 5 of the Maryland Storm Water Design Manual and the ESD Process & Computations Supplement dated July 2010. Where deemed appropriate, the design specifications have been modified by the Montgomery County Department of Permitting Services (DPS).",
+      "page_or_section": "PDF p. 6, Micro-Bioretention spec (rev. 8/5/2014), intro"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "Maryland Stormwater Design Manual",
-      "page_or_section": "TOC-1"
+      "excerpt": "WATER RESOURCES TECHNICAL POLICY WRTP-5 COMPUTATION OF REQUIRED ESD VOLUME",
+      "page_or_section": "PDF p. 1, WRTP-5 Computation of Required ESD Volume (rev. 1/20/2016)"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "PERMEABLE PAVEMENTS Effective: 05/01/2017",
+      "page_or_section": "PDF p. 16, Permeable Pavements spec (eff. 5/1/2017)"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "When full ESDv can not be provided for a project, the project must be re analyzed to determine the remaining CPv that must be treated via structural methods as outlined in the MDE manual.",
+      "page_or_section": "PDF p. 2, WRTP-6 Implementation of Structural Stormwater Controls (2/13/2013)"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "The Rain Garden methods described in the following section are based on the rain garden design found in Chapter 5 of the Maryland Storm Water Design Manual and the ESD Process & Computations Supplement dated July 2010.",
+      "page_or_section": "PDF p. 12, Rain Garden spec (eff. 10/6/2012)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 2.2 Rainfall Depths Associated with the 1,2,10 and 100-year, 24-hour Storm Events",
-      "page_or_section": "PDF p. 49 (printed 2.11)"
+      "excerpt": "Storage provided in excess of that required to treat the runoff for the 1 year, 24-hour design storm shall not be counted towards the total ESDv provided.",
+      "page_or_section": "PDF p. 7, Micro-Bioretention spec (rev. 8/5/2014), C.1 Sizing"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Safe conveyance of the developed 10-year storm through the facility must be demonstrated.",
+      "page_or_section": "PDF p. 7, Micro-Bioretention spec (rev. 8/5/2014), C.3 Overflow Design Criteria"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All swales shall be sized to safely convey runoff from a 10-year storm event in a non erosive fashion to an acceptable outfall.",
+      "page_or_section": "PDF p. 26, Grassed Swale spec (11/30/2012), B.2 Conveyance"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "WQv = (1.0) (Rv)(A) Eastern Rainfall Zone P = 1.0 inches of rainfall 12 WQv = (0.9) (Rv)(A) Western Rainfall Zone P = 0.9 inches of rainfall 12 where: WQv = water quality volume (in acre-feet) Rv = 0.05 + 0.009(I) where I is percent impervious cover A = area in acres",
-      "page_or_section": "PDF p. 40 (printed 2.2)"
+      "excerpt": "When analyzing a project to determine the required ESD target volume, a P E must first be determined. P E is based on the developed impervious area, including existing and proposed imperviousness.",
+      "page_or_section": "PDF p. 1, WRTP-5 Computation of Required ESD Volume (rev. 1/20/2016)"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The models TR-55 and TR-20 (or approved equivalent) shall be used for determining peak discharge rates.",
-      "page_or_section": "PDF p. 48 (printed 2.10); also PDF p. 50"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Apply this average P E to the proposed disturbed area to arrive at the total required ESD volume for the new improvements.",
+      "page_or_section": "PDF p. 1, WRTP-5 Computation of Required ESD Volume (rev. 1/20/2016)"
     },
     {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "The models TR-55 and TR-20 (or approved equivalent) shall be used for determining peak discharge rates.",
-      "page_or_section": "PDF p. 48 (printed 2.10); acronym Table 1.3 PDF p. 36"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "The maximum treatment storage volume that can be credited towards the ESD requirement, ESDv, is equivalent to the runoff from a 1-year 24-hour rainfall or 2.6”.",
+      "page_or_section": "PDF p. 21, Permeable Pavements spec (eff. 5/1/2017), D"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The dozens of different BMP designs currently used in the State of Maryland are assigned into six general categories for stormwater quality control (WQv and/or Rev): BMP Group 1 stormwater ponds BMP Group 2 stormwater wetlands BMP Group 3 infiltration practices BMP Group 4 filtering practices BMP Group 5 open channel practices BMP Group 6 non-structural practices",
-      "page_or_section": "PDF p. 31 (printed 1.16) and Section 2.7.1, printed 2.37"
+      "excerpt": "MICRO-BIORETENTION",
+      "page_or_section": "PDF p. 6, Micro-Bioretention spec (rev. 8/5/2014)"
     },
     {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Extended Detention for Water Quality Volume: The water quality requirement can be met by providing a 24 hour drawdown of a portion of the water quality volume (WQv) in conjunction with a stormwater pond or wetland system as described in Chapter 3.",
-      "page_or_section": "PDF p. 42"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "RAIN GARDEN (RG)",
+      "page_or_section": "PDF p. 12, Rain Garden spec (eff. 10/6/2012)"
     },
     {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Cpv = 24 hour (12 hour in USE III and IV watersheds) extended detention of post-developed one-year, 24 hour storm event.",
-      "page_or_section": "Table 2.1, Chapter 2 (page 39)"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "PERMEABLE PAVEMENTS",
+      "page_or_section": "PDF p. 16, Permeable Pavements spec (eff. 5/1/2017)"
     },
     {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Filter beds shall not intercept groundwater. If designed as infiltration practices, filter bed inverts shall be separated at least four feet vertically (two feet on the lower Eastern shore) from the seasonal high water table.",
-      "page_or_section": "PDF p. 245 (printed 5.98)"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "GRASSED SWALE (GS)",
+      "page_or_section": "PDF p. 26, Grassed Swale spec (11/30/2012)"
     },
     {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Bioretention systems (F-6) shall consist of the following treatment components: A 2½ to 4 foot deep planting soil bed, a surface mulch layer, and a 12\" deep surface ponding area.",
-      "page_or_section": "PDF p. 121"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "BIO SWALE (BS)",
+      "page_or_section": "PDF p. 28, Bio Swale spec (11/30/2012)"
     },
     {
-      "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "A 2½ to 4 foot deep planting soil bed, a surface mulch layer, and a 12\" deep surface ponding area.",
-      "page_or_section": "PDF p. 121"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "MONTGOMERY COUNTY SAND FILTER (MCSF)",
+      "page_or_section": "PDF p. 32, Montgomery County Sand Filter spec (Jan 2009)"
     },
     {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Flowpaths from inflow points to outlets shall be maximized. Flowpaths of 1.5:1 (length relative to width) and irregular shapes are recommended.",
-      "page_or_section": "PDF p. 92 (printed 3.11), Section 3.1.4 Pond Treatment Criteria"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "SEPARATOR SAND FILTER (SEPSF)",
+      "page_or_section": "PDF p. 37, Separator Sand Filter spec (rev. Jan 2009)"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "P= rainfall depth in inches and is equal to 1.0\" in the Eastern Rainfall Zone and 0.9\" in the Western Rainfall Zone",
-      "page_or_section": "Table 2.1, Chapter 2 (page 39)"
+      "excerpt": "The practice must be sized to capture and store 100% of the target treatment volume, 1.0” over contributing drainage area.",
+      "page_or_section": "PDF p. 21, Permeable Pavements spec (eff. 5/1/2017), D. Sizing Examples"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "Appendix B contains detailed specifications for constructing infiltration practices, filters, bioretention areas and open channels.",
-      "page_or_section": "PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "When sized per the criteria below, the Grassed Swale may be credited as providing treatment volume for a Pe of 1.0 inch for the impervious area draining to it.",
+      "page_or_section": "PDF p. 27, Grassed Swale spec (11/30/2012), C.1 Sizing"
     },
     {
-      "field": "design_parameters.practice_mentions.constructed_wetland",
-      "excerpt": "¾ Stormwater Ponds ¾ Stormwater Wetlands ¾ Infiltration Practices ¾ Filtering Systems ¾ Open Channel Practices ¾ Non-structural Practices Lastly, the chapter presents a",
-      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "If the measured infiltration rate is less than 0.52 in/hr, the design must demonstrate that the facility will dewater in 48 hours or less.",
+      "page_or_section": "PDF p. 12, Rain Garden spec (eff. 10/6/2012), B.3 Soil Suitability"
     },
     {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "practice qp water quality peak discharge cfs cubic feet per second Rev recharge volume Cpv channel protection storage volume (extended detention of the 1-year post development runoff) Rv volumetric runoff coefficient CMP corrugated metal pipe R/W right of way CN curve",
-      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Draw down must occur within 48 hours.",
+      "page_or_section": "PDF p. 4, Soil Testing Guidelines for Stormwater Management Practices (eff. 10/6/2012), B. Drawdown Testing"
     },
     {
-      "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "I-1 infiltration trench I-2 infiltration basin BMP Group 4.",
-      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Soil boring depth shall extend at least 4 feet below the bottom of the proposed facility in order to ensure the facility is separated from seasonal high groundwater or bedrock by at least 4 feet.",
+      "page_or_section": "PDF p. 5, Soil Testing Guidelines, C.1.d Infiltration Testing"
     },
     {
-      "field": "design_parameters.practice_mentions.infiltration_trench",
-      "excerpt": "Step-by-step design examples are provided for a pond, a sand filter, an infiltration trench, a dry swale, and a bioretention area.",
-      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "The bottom of the sub-base reservoir shall be at least four (4) feet above the seasonal high water table.",
+      "page_or_section": "PDF p. 17, Permeable Pavements spec (eff. 5/1/2017), B.3 Groundwater"
     },
     {
-      "field": "design_parameters.practice_mentions.sand_filter",
-      "excerpt": "Step-by-step design examples are provided for a pond, a sand filter, an infiltration trench, a dry swale, and a bioretention area.",
-      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Planting media shall be between 24 and 48 inches deep.",
+      "page_or_section": "PDF p. 7, Micro-Bioretention spec (rev. 8/5/2014), C.1 Sizing"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "This prevents costly damage or maintenance for culverts, drainage structures, and swales.",
-      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "A minimum of 6” and maximum of 12” of surface ponding must be provided above the filter media.",
+      "page_or_section": "PDF p. 7, Micro-Bioretention spec (rev. 8/5/2014), C.1 Sizing"
     },
     {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "P-1 micropool extended detention pond P-2 wet pond P-3 wet extended detention",
-      "page_or_section": "[bioretention] PDF p. 33 || [constructed_wetland] PDF p. 31 || [extended_detention] PDF p. 36 || [infiltration_basin] PDF p. 76 || [infiltration_trench] PDF p. 33 || [sand_filter] PDF p. 33 || [swale] PDF p. 25 || [wet_pond] PDF p. 75"
+      "field": "design_parameters.permeable_pavement_storage_depth_inches",
+      "excerpt": "The maximum average creditable depth of storage is 12”; in slopped applications the maximum depth of water ponding against a lateral flow barrier if 24”.",
+      "page_or_section": "PDF p. 20, Permeable Pavements spec (eff. 5/1/2017), C.11 Lateral Flow Barriers"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "In applications exceeding 10,000 ft. 2 of treated area (area of permeable paving plus any other areas draining to it), underlying soils shall have a measured infiltration rate (f) of 0.52 in/hr. or greater.",
+      "page_or_section": "PDF p. 18, Permeable Pavements spec (eff. 5/1/2017), C.3 Soils"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "The surface of the Grassed Swale shall be 2 to 8 feet in width.",
+      "page_or_section": "PDF p. 27, Grassed Swale spec (11/30/2012), C.1 Sizing"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "The channel slope shall be between 1% and 4.0%.",
+      "page_or_section": "PDF p. 26, Grassed Swale spec (11/30/2012), B.1 Applicability"
     }
   ],
   "extraction_quality": {
-    "confidence": "high",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Montgomery County coverage via Maryland Stormwater Design Manual (Volume One); values copied from md-state. Basis: stand_in. Placeholder only: adoption of this manual could not be confirmed on the place's own site (December 2026 gap fill). Adoption of this manual is likely (https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md/0-0-0-127320) but the place's own text could not be read; marked stand_in until it is.",
+    "review_notes": "Montgomery County does not publish a single stormwater design manual: DPS applies the Maryland Stormwater Design Manual (MDE) with its own facility design specifications and Water Resources Technical Policies, posted on the DPS Land Development Division page. This record replaces the stand-in (MDE manual Volume One) with those county documents, concatenated: WRTP-5 ESD volume PDF p. 1; WRTP-6 p. 2; WRTP-1 p. 3; Soil Testing Guidelines pp. 4-5; Micro-Bioretention pp. 6-11; Rain Garden pp. 12-15; Permeable Pavements pp. 16-25; Grassed Swale pp. 26-27; Bio Swale pp. 28-31; Montgomery County Sand Filter pp. 32-36; Separator Sand Filter pp. 37-40; Flow Splitting Design Criteria pp. 41-42 (several pages are drawing sheets with no text). Not included: maintenance guideline, inspection checklists, approved proprietary products tables, and the MCDOT Drainage Design Criteria. The 10-year storm in WRTP-1 (sediment basin safety storm) is a construction item and was not used. SHWT: 4 ft for infiltration practices and permeable pavement (recorded); 2 ft for underdrained micro-bioretention, grassed and bio swales. Relationship coded adopts_state_manual_directly because every spec is the MDE Chapter 5 design as modified by DPS. Added in the December 2026 gap fill.",
     "fields_not_found": [
       "document_metadata.adoption_or_effective_date",
-      "document_metadata.last_revised_date",
-      "document_metadata.version_or_edition"
+      "design_criteria.peak_flow_calculation_method",
+      "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://mde.maryland.gov/programs/water/StormwaterManagementProgram/Documents/www.mde.state.md.us/assets/document/sedimentstormwater/MD%20SWM%20Volume%201.pdf",
-    "landing_page_url": "https://mde.maryland.gov/programs/water/stormwatermanagementprogram/pages/stormwater_design.aspx",
-    "retrieved_at": "2026-12-15T20:42:39.000Z",
+    "document_url": "https://assets.montgomerycountymd.gov/files/2026-04/MicroBioretention.pdf",
+    "landing_page_url": "https://www.montgomerycountymd.gov/department-permitting-services/about-us/divisions/land-development-division",
+    "retrieved_at": "2026-12-16T00:38:37.000Z",
     "original_filename": "montgomery-county-md.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
+    "wqv_depth_inches": 1,
+    "max_drawdown_hours": 48,
     "shwt_separation_inches": 48,
-    "bioretention_media_depth_min_inches": 30,
+    "bioretention_media_depth_min_inches": 24,
     "bioretention_ponding_depth_inches": 12,
-    "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
+    "permeable_pavement_storage_depth_inches": 12,
+    "design_infiltration_rate_in_per_hr": 0.52,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": 24,
-    "length_to_width_ratio": 1.5,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
     "wetland_detention_hours": null,
-    "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_bottom_width_inches": 24,
+    "swale_longitudinal_slope_percent": 4,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "infiltration_basin",
-      "infiltration_trench",
-      "sand_filter",
-      "swale",
-      "wet_pond"
-    ],
-    "enriched_at": "2026-08-13T09:07:22.073Z",
-    "enrich_model": "composer-2.5:run-378c926d-4065-4b00-a279-303cdf84a659",
-    "enrich_notes": "WQv rainfall P is zone-specific (1.0 in Eastern Rainfall Zone, 0.9 in Western); no single wqv_depth_inches reported. SHWT separation also stated as 24 in (2 ft) on lower Eastern Shore for micro-bioretention and enhanced filters. Cpv extended detention is 12 h in USE III and IV watersheds vs 24 h elsewhere. F-6 filter drain times: 1.67 days (sand), 2.0 days (bioretention)—not converted to hours here. Infiltration BMPs (I-1, I-2) require WQv to infiltrate over a two-day period (48 h) but not mapped to max_drawdown_hours without inference.",
-    "enrich_schema_version": 2,
-    "fields_not_found": [
-      "wqv_depth_inches",
-      "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
-      "permanent_pool_depth_inches",
-      "wetland_detention_hours",
-      "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
       "bioretention_ponding_depth_inches": "max",
-      "ed_drain_time_hours": "design",
-      "length_to_width_ratio": "min",
-      "shwt_separation_inches": "min"
+      "design_infiltration_rate_in_per_hr": "min",
+      "max_drawdown_hours": "max",
+      "permeable_pavement_storage_depth_inches": "max",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
+      "wqv_depth_inches": "min"
     },
+    "wqv_basis": "rainfall",
     "design_storms": [
       {
         "years": 1,
         "purposes": [
+          "water_quality",
           "channel_protection"
         ],
-        "quote": "Cpv shall be based on the runoff from the 1-year 24-hour design storm calculated using the reduced RCN (see Table 5.3).",
-        "page": 166
-      },
-      {
-        "years": 2,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "DIAPHRAGM POND DRAIN REVERSE PIPE 100 YEAR LEVEL INFLOW PLAN VIEW PROFILE SAFETY BENCH SAFETY BENCH Cpv or 2 YEAR LEVEL OUTFALL EMERGENCY SPILLWAY Multiple pond systems provide WQv storage in two or more cells that create longer pollutant removal pathways.",
-        "page": 87
+        "quote": "Storage provided in excess of that required to treat the runoff for the 1 year, 24-hour design storm shall not be counted towards the total ESDv provided.",
+        "page": 7
       },
       {
         "years": 10,
         "purposes": [
-          "peak_control"
+          "conveyance"
         ],
-        "quote": "4) one (1) foot of freeboard shall be provided above the design high water for the 10 year storm.",
-        "page": 89
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "5 Extreme Flood Volume (Qf) N/A N/A provide safe passage for the 100-year event in final design.",
-        "page": 72
+        "quote": "Safe conveyance of the developed 10-year storm through the facility must be demonstrated.",
+        "page": 7
       }
+    ],
+    "practice_mentions": [
+      "bioretention",
+      "permeable_pavement",
+      "swale",
+      "sand_filter",
+      "infiltration_trench"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_schema_version": 2,
+    "enrich_notes": "ESD practices store 100% of target volume, min P_E 1.0 in, credit capped at 1-yr 24-h storm (2.6 in). Micro-bioretention: ponding 6-12 in, media 24-48 in, Af >= 2% of DA, DA <= 20,000 sf, groundwater >= 2 ft below bottom. Rain garden: ponding 2-6 in, media 6-12 in, dewater <= 48 h if f < 0.52 in/hr. Permeable pavement: groundwater >= 4 ft below sub-base, f >= 0.52 in/hr where treated area > 10,000 sf, max creditable average storage depth 12 in, n = 0.30, surface slope < 5%. Grassed swale 2-8 ft wide, slope 1-4%, ESD velocity <= 1 fps. Sand filters: 18 in sand, Af = 0.1 x WQV (min 200 sf), storage depth <= 4 ft. Infiltration testing: >= 4 ft separation to SHWT or bedrock. 10-yr storm safely conveyed through or around facilities.",
+    "fields_not_found": [
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
     ]
   }
 }

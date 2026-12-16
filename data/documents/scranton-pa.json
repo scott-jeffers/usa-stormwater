@@ -3,118 +3,186 @@
     "jurisdiction_name": "City of Scranton",
     "jurisdiction_level": "municipality",
     "state_code": "PA",
-    "document_title": "Pennsylvania Post-Construction Stormwater Management (PCSM) Manual / Act 167",
-    "version_or_edition": null,
-    "adoption_or_effective_date": null,
+    "document_title": "Pennsylvania Stormwater Best Management Practices Manual",
+    "version_or_edition": "363-0300-002 / December 30, 2006",
+    "adoption_or_effective_date": "2006-12-30",
     "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "relationship_to_state_manual": "adopts_state_manual_directly",
+    "issuing_agency_category": null
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "PA PCSM Manual pollutant-load approach coupling volume and water quality management; Act 167 / MS4 ordinances require BMPs consistent with Pennsylvania Stormwater BMP / PCSM Manual.",
-    "peak_flow_calculation_method": [
-      "PA PCSM / Stormwater BMP Manual methods",
-      "Act 167 stormwater management ordinance criteria"
+    "design_storm_return_periods_years": [
+      1,
+      2,
+      100
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "water_quality_volume_method": "Volume Control Guideline 1 (CG-1): do not increase post-development total runoff volume for storms ≤ 2-year/24-hour. Volume Control Guideline 2 (CG-2, sites ≤1 ac without storage facilities): capture first 2 inches from new impervious; permanently remove first 1.0 inch (reuse, evaporation, transpiration, infiltration), with at least 0.5 inch infiltrated where possible. Water quality performance goal: 85% reduction in TSS and total phosphorus loads and 50% reduction in NO3-N solute loads vs. post-development land use.",
+    "peak_flow_calculation_method": [
+      "Rational Method",
+      "SCS (NRCS) Unit Hydrograph Method",
+      "Runoff Curve Number Method",
+      "Small Storm Hydrology Method"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "WIN TR-20",
+      "WIN TR-55",
+      "Storm Water Management Model (SWMM)"
+    ],
     "approved_bmp_categories": [
-      "Volume-reducing SCMs",
-      "Water quality SCMs",
-      "Post-construction BMPs per PA Manual"
+      "Non-Structural Site Design BMPs",
+      "Pervious Pavement with Infiltration Bed",
+      "Infiltration Basin",
+      "Subsurface Infiltration Bed",
+      "Infiltration Trench",
+      "Rain Garden / Bioretention",
+      "Dry Well / Seepage Pit",
+      "Constructed Filter",
+      "Vegetated Swale",
+      "Vegetated Filter Strip",
+      "Infiltration Berm & Retentive Grading",
+      "Vegetated Roof",
+      "Runoff Capture & Reuse",
+      "Constructed Wetland",
+      "Wet Pond / Retention Basin",
+      "Dry Extended Detention Basin",
+      "Water Quality Filters & Hydrodynamic Devices",
+      "Riparian Buffer Restoration",
+      "Landscape Restoration",
+      "Floodplain Restoration",
+      "Level Spreader"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "DRAFT / Page 1-3 1.1 OVERVIEW OF PCSM MANUAL This PCSM Manual establishes DEP-approved procedures for conducting PCSM stormwater analyses and provides SCM standards that can be used for regulatory compliance under Chapter 102. These procedures and standards may be applied to he",
-      "page_or_section": "p. 12"
+      "field": "document_metadata.document_title",
+      "excerpt": "TITLE: Pennsylvania Stormwater Best Management Practices Manual",
+      "page_or_section": "Page i"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "363-0300-002 / December 30, 2006",
+      "page_or_section": "Title Page"
+    },
+    {
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "EFFECTIVE DATE: December 30, 2006",
+      "page_or_section": "Page i"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Do not increase the peak rate of discharge for the 1-year through 100-year events (at minimum); as necessary, provide additional peak rate control as required by applicable and approved Act 167 plans.",
+      "page_or_section": "PDF p. 51 (printed Ch. 3 p. 8), 3.4"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Do not increase the peak rate of discharge for the 1-year through 100-year events (at minimum)",
+      "page_or_section": "Chapter 3, Section 3.4 Peak Rate Control Guideline"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Stormwater facilities shall be sized to capture at least the first two inches (2\") of runoff from all contributing impervious surfaces. At least the first one inch (1.0\") of runoff from new impervious surfaces shall be permanently removed from the runoff flow",
+      "page_or_section": "PDF p. 50 (printed Ch. 3 p. 7), 3.3.4"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Achieve an 85 percent reduction in post-development particulate associated pollutant load (as represented by Total Suspended Solids), an 85 percent reduction in post-development total phosphorus loads, and a 50 percent reduction in post-development solute loads (as represented by NO3-N)",
+      "page_or_section": "Chapter 3, Section 3.5 Water Quality Control Guideline"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "8.2.1 Runoff Curve Number Method ... 8.2.2 Small Storm Hydrology Method ... 8.3.1 The Rational Method ... 8.3.2 SCS (NRCS) Unit Hydrograph Method",
+      "page_or_section": "PDF p. 7 (Chapter 8 TOC)"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "8.4.2 SCS/NRCS Models: WIN TR-20 and WIN TR-55 ... 8.4.4 Storm Water Management Model (SWMM)",
+      "page_or_section": "PDF p. 7 (Chapter 8 TOC)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "BMP 6.4.1 Pervious Pavement with Infiltration Bed ... BMP 6.4.2 Infiltration Basin ... BMP 6.4.3 Subsurface Infiltration Bed ... BMP 6.4.4 Infiltration Trench ... BMP 6.4.5 Rain Garden/Bioretention ... BMP 6.4.6 Dry Well / Seepage Pit",
+      "page_or_section": "PDF pp. 5-6 (Chapter 6 TOC)"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "At least the first one inch (1.0”) of runoff from new impervious surfaces shall be permanently removed from the runoff flow",
+      "page_or_section": "PDF p. 50 (printed Chapter 3, Page 7 of 9, CG-1/CG-2); worksheet PDF p. 490 (Chapter 8, Page 37 of 46)"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Surface Ponding depth should not exceed 6 inches in most cases and should empty within 72 hours.",
+      "page_or_section": "PDF p. 221"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "A minimum two-foot separation distance from an infiltration SCM bottom to a limiting zone, including the SHWT, is generally necessary.",
-      "page_or_section": "PDF p. 446 (printed B-31)"
+      "excerpt": "Allow 2 ft buffer between bed bottom and seasonal high groundwater table and 2 ft buffer for rock.",
+      "page_or_section": "PDF p. 191"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Distance Above SHWT 2 ft",
-      "page_or_section": "Table 3-90 / page 388"
+      "excerpt": "It is desirable to maintain a 2-foot clearance above regularly occurring seasonally high water table.",
+      "page_or_section": "Appendix C Protocol 2, Site Conditions, page 14"
     },
     {
       "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Soil Media Depth Min. ... Min. 18 in",
-      "page_or_section": "Table 3-90 (3.5.1 Bioinfiltration, 3.6.1 Bioretention) / page 388"
-    },
-    {
-      "field": "design_parameters.bioretention_media_depth_min_inches",
-      "excerpt": "Soil media depth should be at least 18 inches.",
-      "page_or_section": "Section 3.4.6 Vegetated Conveyance / page 174"
+      "excerpt": "Planting soil depth should generally be at least 18” where only herbaceous plant species will be utilized. If trees and woody shrubs will be used, soil media depth may be increased, depending on plant species.",
+      "page_or_section": "PDF p. 221"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "Table 3-90 ... Maximum Ponding/Storage Depth 2 ft 2 ft - 1 ft / 6 ft 1 ft 2 ft ...",
-      "page_or_section": "PDF p. 388 (printed 3-310)"
+      "excerpt": "Surface Ponding depth should not exceed 6 inches in most cases and should empty within 72 hours.",
+      "page_or_section": "PDF p. 221"
     },
     {
-      "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "Permanent pool should be a minimum of five feet deep.",
-      "page_or_section": "PDF p. 364 (printed 3-286)"
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Infiltration BMPs must have an infiltration of at least 0.5 in/hr.",
+      "page_or_section": "Chapter 8, Worksheet 6, page 35"
     },
     {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Temporary pool should draw down to the permanent pool elevation within three days.",
-      "page_or_section": "Section 3.8.1 Wet Basin / page 364"
-    },
-    {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "Length to width ratio should be at least two to one.",
-      "page_or_section": "Section 3.6.6 Engineered Stormwater Treatment Wetland / page 283"
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "bioretention areas are not to be confused with constructed wetlands or wet ponds which permanently pond water. Bioretention is best suited for areas with at least moderate infiltration rates (more than 0.1 inches per hour).",
+      "page_or_section": "BMP 6.4.5, page 57"
     },
     {
       "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "The length to width ratio of the basin should be a minimum of 2:1 to avoid short circuiting.",
-      "page_or_section": "PDF p. 364 (printed 3-286)"
+      "excerpt": "Basins should have a minimum width of 10 feet. A minimum length-to-width ratio of 2:1 is recommended to maximize sedimentation.",
+      "page_or_section": "PDF p. 340 (printed Page 176 of 257), BMP 6.6.3 Dry Extended Detention Basin"
     },
     {
-      "field": "design_parameters.green_roof_media_depth_inches",
-      "excerpt": "Table 3-90: Summary of select SCM guidance by SCM ... 3.6.2 Green Roof ... Soil Media Depth Min. 3 in 7",
-      "page_or_section": "PDF p. 388 (printed 3-310)"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "Maximum Ponding Time ... 72 hrs",
-      "page_or_section": "Table 3-90 (3.8.2 Naturalized Detention Basin) / page 388"
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "Do not increase the post-development total runoff volume for all storms equal to or less than the 2-year/24-hour event.",
+      "page_or_section": "PDF p. 49"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Municipality coverage via PA PCSM Manual (Allentown/Harrisburg pattern). Pipeline excerpt repair removed 1 unlocated citation(s). Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
+    "review_notes": "City of Scranton coverage via Pennsylvania Stormwater Best Management Practices Manual; values copied from pa-bmp-2006. Basis: state_manual. The city ordinance names the 2006 Pennsylvania Stormwater BMP Manual. Adoption confirmed in the December 2026 recheck: \"PA BMP Manual - Pennsylvania Stormwater Best Management Practices Manual, PA DEP DOCUMENT NUMBER: 363-0300-002, as amended and updated. ... L. Various BMPs and their design standards are listed in the PA BMP Manual.\" (https://www.scrantonpa.gov/docs/lips/City%20of%20Scranton%20Stormwater%20Management%20Ordinance.pdf). City of Scranton Stormwater Management Ordinance, File of Council No. 76, 2012, effective 12/15/2012 (city PDF). References list cites DEP No. 363-0300-002 (2006). Codified as Part 3 on ecode360 (that page returned an eCode360 error page to script). State basis confirmed, but the manual named is the",
     "fields_not_found": [
-      "design_criteria.design_storm_return_periods_years",
-      "design_parameters.shwt_separation_inches"
+      "document_metadata.last_revised_date"
     ]
   },
   "source": {
-    "document_url": "https://franklinccd.org/wp-content/uploads/PENNSYLVANIA_POST-CONSTRUCTION_STORMWATER_MANAGEMENT_PCSM_MANUAL.pdf",
-    "landing_page_url": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/stormwater-management/construction-stormwater/eands-resources",
-    "retrieved_at": "2026-08-10T10:10:49.504Z",
+    "document_url": "https://www.wrightstownpa.org/media/1993/pennsylvania_stormwater_best_management_practices_manual.pdf",
+    "landing_page_url": "https://greenport.pa.gov/elibrary/GetFolder?FolderID=1368916",
+    "retrieved_at": "2026-12-16T00:41:31.000Z",
     "original_filename": "scranton-pa.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
+    "wqv_depth_inches": 1,
+    "max_drawdown_hours": 72,
     "shwt_separation_inches": 24,
     "bioretention_media_depth_min_inches": 18,
-    "bioretention_ponding_depth_inches": 24,
+    "bioretention_ponding_depth_inches": 6,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": 60,
-    "ed_drain_time_hours": 72,
+    "design_infiltration_rate_in_per_hr": 0.5,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
     "length_to_width_ratio": 2,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
-    "green_roof_media_depth_inches": 3,
+    "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
@@ -129,28 +197,56 @@
       "swale",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T10:08:08.374Z",
-    "enrich_model": "composer-2.5:run-08b3b1f7-90d5-47ce-ad13-95211ad59e52",
-    "enrich_notes": "PA PCSM Manual (Act 167); Scranton follows state PCSM guidance. WQ sizing uses 1.2-inch/2-hour rainfall for permanent pool and MRC examples; infiltration suitability thresholds cite 0.25 and 0.4 in/hr (classification, not a single design rate). Table 3-90 consolidates ponding times (often 72–96 hr), media mins, and 2 ft SHWT separation for infiltration SCMs.",
+    "enriched_at": "2026-08-13T09:37:03.451Z",
+    "enrich_model": "composer-2.5:run-ccc34f31-31b0-490b-9c77-ab30ae7a2f86",
+    "enrich_notes": "PA DEP 363-0300-002 (2006): CG-2 worksheets size 2 in capture from impervious and 1 in depths for PRV/EDV; infiltration BMPs need ≥0.5 in/hr for small-site peak-rate exemption; Protocol 2 requires 2 ft (24 in) clearance to seasonally high water table and bedrock; bioretention ponding ≤6 in and drawdown within 72 h with ≥18 in planting soil; extended detention basins recommend minimum L:W 2:1; acceptable underlying soil infiltration discussed as 0.1–10 in/hr in Protocol 2.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
-      "max_drawdown_hours",
-      "design_infiltration_rate_in_per_hr",
+      "permeable_pavement_storage_depth_inches",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
+    "wqv_basis": "runoff",
     "value_qualifiers": {
       "bioretention_media_depth_min_inches": "min",
       "bioretention_ponding_depth_inches": "max",
-      "ed_drain_time_hours": "max",
-      "green_roof_media_depth_inches": "min",
+      "design_infiltration_rate_in_per_hr": "min",
       "length_to_width_ratio": "min",
-      "permanent_pool_depth_inches": "min",
-      "shwt_separation_inches": "min"
-    }
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "design"
+    },
+    "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Detention basins should be designed to control runoff peak flow rates of discharge for the 1 year through 100 year events.",
+        "page": 338
+      },
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Step 6: Provide detailed routing analysis to demonstrate peak rate control for the 2-year through 100-year storm events.",
+        "page": 468
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "At least one foot of freeboard above the 100-year storm water elevation should be maintained.",
+        "page": 194
+      }
+    ]
   }
 }

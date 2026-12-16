@@ -3,254 +3,269 @@
     "jurisdiction_name": "City of Jersey City",
     "jurisdiction_level": "municipality",
     "state_code": "NJ",
-    "document_title": "Stormwater Management Plan",
-    "version_or_edition": null,
-    "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "New Jersey Stormwater Best Management Practices Manual — Chapter 5 (Quantity and Quality Standards and Computations) and Chapter 9.7 (Small-Scale Bioretention Systems)",
+    "version_or_edition": "Chapter 5: July 2023; Chapter 9.7: January 2026",
+    "adoption_or_effective_date": "2023-07",
+    "last_revised_date": "2026-01",
+    "relationship_to_state_manual": "adopts_state_manual_directly",
+    "issuing_agency_category": null
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "Adopts N.J.A.C. 7:8 design and performance standards for stormwater management measures (groundwater recharge, stormwater quality, and quantity), emphasizing nonstructural strategies and green infrastructure before structural BMPs.",
+    "design_storm_return_periods_years": [
+      2,
+      10,
+      100
+    ],
+    "water_quality_volume_method": "NJDEP Water Quality Design Storm (WQDS): 1.25 inches of rain falling nonuniformly over 2 hours (N.J.A.C. 7:8-5.5). NRCS methodology is used to compute WQDS runoff volume, peak rate, and hydrograph; BMPs such as small-scale bioretention must store/treat the entire WQDS volume.",
     "peak_flow_calculation_method": [
-      "SWMM 5",
-      "XP-SWMM",
-      "TR-55 (NRCS)",
-      "Rational Method"
+      "USDA NRCS methodology (NRCS Runoff Equation and Dimensionless Unit Hydrograph; NEH Part 630 Hydrology Chapters 7, 9, 10, 15, and 16)",
+      "NRCS Curve Number (CN) method"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Nonstructural / green infrastructure strategies",
-      "Bioretention basins",
-      "Constructed stormwater wetlands",
-      "Dry wells",
-      "Extended detention basins",
-      "Infiltration basins",
-      "Manufactured treatment devices",
+      "Small-scale green infrastructure BMPs (N.J.A.C. 7:8-5.2 Table 5-1 / 5-2)",
+      "Small-scale bioretention systems (rain gardens, stormwater planters, bioswales, tree pits)",
+      "Small-scale infiltration basins",
+      "Green roofs",
       "Pervious paving systems",
-      "Sand filters",
-      "Vegetative filters",
-      "Wet ponds",
-      "NJ BMP Manual practices"
+      "Grass swales",
+      "Cisterns",
+      "Green Infrastructure Manufactured Treatment Devices (Chapter 9.5)",
+      "Manufactured Treatment Devices (non-GI; Chapter 11.3)"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "City of Jersey City",
-      "page_or_section": "Title"
+      "excerpt": "New Jersey Stormwater Best Management Practices Manual July 2023",
+      "page_or_section": "Chapter 5 header"
+    },
+    {
+      "field": "document_metadata.jurisdiction_level",
+      "excerpt": "specifically required by the NJDEP Stormwater Management rules at N.J.A.C. 7:8 et seq.",
+      "page_or_section": "Chapter 5, Page 1"
     },
     {
       "field": "document_metadata.state_code",
-      "excerpt": "N.J.A.C. 7:8",
-      "page_or_section": "Standards"
+      "excerpt": "New Jersey Stormwater Best Management Practices Manual",
+      "page_or_section": "Chapter 5 header"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "Stormwater Management Plan",
-      "page_or_section": "Title"
+      "excerpt": "Chapter 5: Stormwater Management Quantity and Quality Standards and Computations... Green Infrastructure BMPs, Chapter 9.7: Small-Scale Bioretention Systems",
+      "page_or_section": "Chapter 5 title; Chapter 9.7 title"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "New Jersey Stormwater Best Management Practices Manual July 2023... New Jersey Stormwater Best Management Practices Manual January 2026",
+      "page_or_section": "Chapter 5 header; Chapter 9.7 header"
+    },
+    {
+      "field": "document_metadata.adoption_or_effective_date",
+      "excerpt": "New Jersey Stormwater Best Management Practices Manual July 2023",
+      "page_or_section": "Chapter 5 header"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "New Jersey Stormwater Best Management Practices Manual January 2026",
+      "page_or_section": "Chapter 9.7 header"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "design and performance standards for stormwater management measures presented in N.J.A.C 7:8-5",
-      "page_or_section": "Section 3"
+      "excerpt": "New Jersey Stormwater Best Management Practices Manual... NJDEP Stormwater Management rules at N.J.A.C. 7:8 et seq.",
+      "page_or_section": "Chapter 5, Page 1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "A detailed method entails the calculation of hydrographs for the watercourse during the 2-, 10- and 100-year events using NRCS hydrologic methodology.",
+      "page_or_section": "PDF p. 11 (Chapter 9.7, Page 11)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "calculations involving the rainfall depths and intensities for the 2-, 10- and 100-year storm events",
+      "page_or_section": "Chapter 5, Page 3"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "The SWMP is required by the N.J.A.C 7:14A-25 Municipal Stormwater Regulations and has been created in accordance with N.J.A.C. 7:8, Stormwater Management Rules. The SWMP addresses groundwater recharge, stormwater quantity, and stormwater quality",
-      "page_or_section": "PDF p. 8"
+      "excerpt": "Settling Minimum Storage Volume Entire Water Quality Design Storm Volume",
+      "page_or_section": "PDF p. 1 (Chapter 9.7, Page 1); NRCS WQDS runoff example PDF p. 23"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Minimum Storage Volume Entire Water Quality Design Storm Volume",
+      "page_or_section": "Chapter 9.7, Water Quality Mechanisms and Corresponding Criteria"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The engineer must provide proof that these criteria can be met by using SWMM 5, XP-SWMM, TR-55 or the Rational Method model in order to provide adequate proof that these criteria can be met.",
-      "page_or_section": "PDF p. 33 (Section 3.2.3)"
+      "excerpt": "Using the NRCS method described in National Engineering Handbook, Part 630 (NEH) and discussed in Chapter 5: Stormwater Runoff Water Quantity Standards and Computations, the volume of runoff produced by the WQDS was calculated to be 660 cf, based upon an NRCS Curve Number (CN) of 98 for impervious surfaces",
+      "page_or_section": "PDF p. 23 (Chapter 9.7, Page 23)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The key component of the NRCS runoff equation is the NRCS Curve Number (CN), which is based on soil permeability, surface cover, hydrologic condition and antecedent moisture.",
+      "page_or_section": "Chapter 5, NRCS Methodology section"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "4.2 Low Impact Development or Nonstructural BMPS 4-1",
-      "page_or_section": "PDF p. 2 (printed i)"
+      "excerpt": "Many versions of small- scale bioretention systems exist, such as rain gardens, stormwater planters, stormwater islands, downspout planter boxes, street trenches, bioswales, enhanced and continuous tree pits",
+      "page_or_section": "PDF p. 2 (Chapter 9.7, Page 2)"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "4.3 Structural Best Management Practices BMPs 4-6 4.3.1 Bioretention Basins 4-6 4.3.2 Constructed Stormwater Wetlands 4-7 4.3.3 Dry Wells 4-9 4.3.4 Extended Detention Basins 4-11 4.3.5 Infiltration Basins 4-13 4.3.6 Manufactured Treatment Devices 4-15 4.3.6.1 Vortechnics 4-16 4.3.6.2 CDS 4-16 4.3.7 Pervious Paving Systems 4-16 4.3.8 Sand Filters 4-17 4.3.9 Vegetative Filters 4-19 4.3.10 Wet Ponds 4-20",
-      "page_or_section": "PDF p. 3 (printed ii)"
+      "excerpt": "9.7 SMALL-SCALE BIORETENTION SYSTEMS... The total suspended solids (TSS) removal rate is 80 - 90%",
+      "page_or_section": "Chapter 9.7 introduction"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Detailed information for designing bioretention systems is provided in Chapter 9.1 of the New Jersey Stormwater Best Management Practices Manual.",
-      "page_or_section": "PDF p. 45 (printed 4-6)"
+      "excerpt": "Chapter 9.6: Pervious Paving Systems... Chapter 9.4: Green Roofs... Chapter 9.5 for Green Infrastructure MTDs... Chapter 9.1: Cisterns... small-scale infiltration basin... Grass swales are one of the green infrastructure BMPs listed in Table 5-1 of N.J.A.C. 7:8-5.2",
+      "page_or_section": "Chapter 5 cross-references; Chapter 9.7"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The hydraulics of the soil bed and the sand underdrain should be such that the entire volume of a stormwater quality design storm can be drained within 72 hours.",
-      "page_or_section": "PDF p. 45 (printed 4-6)"
+      "excerpt": "the drain time for standing water present on the surface of soil bed, in the overflow structure, or in the underdrain pipe system must not exceed 72 hours after any rain event.",
+      "page_or_section": "PDF p. 7 (Ch. 9.7)"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "the entire runoff volume from the maximum design storm will be drained within 72 hours",
-      "page_or_section": "4.3.3 Dry Wells, page 4-10"
+      "excerpt": "If the small-scale bioretention system with underdrain is installed in an area subject to pedestrian traffic, the drain time should be reduced to 24 hours",
+      "page_or_section": "Ch 9.7, page 74"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Bioretention basins are appropriate when the SHWT is at least 1 foot below the bottom of the bioretention basin‘s underdrain during non-drought conditions.",
-      "page_or_section": "PDF p. 46 (printed 4-7)"
+      "excerpt": "The seasonal high water table (SHWT) must be at least 1 foot below the bottom of the gravel layer. For small-scale bioretention systems located entirely at or above-grade and situated on impervious structures, such as those made of concrete, asphalt, or wood, this groundwater separation requirement is not applicable.",
+      "page_or_section": "Ch. 9.7 (January 2026) PDF p. 14, 'Small-Scale Bioretention Systems with Underdrains'"
     },
     {
       "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "Extended detention basins are appropriate only when the SHWT is at least one foot below the lowest elevation in the basin",
-      "page_or_section": "4.3.4 Extended Detention Basins, page 4-12"
+      "excerpt": "the elevation difference between the basin bottom and the SHWT is 5 ft, which is greater than the 2 ft mimimum separation requirement",
+      "page_or_section": "Ch 9.7 Example 3, page 34"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Desired TSS Removal Rate Design Parameters Minimum Depth of Soil Bed Small-scale Bioretention Vegetation 80% 18 Inches Terrestrial Forested Community 80% 24 inches Site-Tolerant Grasses 90% 24 inches",
+      "page_or_section": "PDF p. 5 (Ch. 9.7)"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Bioretention Swale In sloped-bottom systems, the maximum longitudinal slope is 10%.",
+      "page_or_section": "PDF p. 21 (printed 21), Chapter 9.7 Small-Scale Bioretention Systems"
     },
     {
       "field": "design_parameters.bioretention_ponding_depth_inches",
-      "excerpt": "The surface area should be large enough such that the maximum water depth during treatment is 12 inches in a basin and 18 inches in a swale.",
-      "page_or_section": "PDF p. 45 (printed 4-6)"
+      "excerpt": "For the WQDS, the maximum depth of runoff is 18 inches at the down-gradient end of a sloped-bottom system",
+      "page_or_section": "Ch 9.7, page 22"
     },
     {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "Stormwater Quality 0.5",
-      "page_or_section": "Table 4-1, page 4-11"
-    },
-    {
-      "field": "design_parameters.design_infiltration_rate_in_per_hr",
-      "excerpt": "soil permeability must be greater than 0.5 inches/hour",
-      "page_or_section": "4.3.1 Bioretention Basins, page 4-7"
-    },
-    {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "To increase the degree of sedimentation, narrow basin configurations with length to width ratios from 2:1 to 3:1 should be designed.",
-      "page_or_section": "PDF p. 51 (printed 4-12), 4.3.4 Extended Detention Basins"
-    },
-    {
-      "field": "design_parameters.wetland_detention_hours",
-      "excerpt": "a minimum of 10 percent of the runoff volume generated by the stormwater quality design storm remains in the basin 24 hours after the peak basin water surface",
-      "page_or_section": "4.3.2 Constructed Stormwater Wetlands, page 4-8"
-    },
-    {
-      "field": "design_parameters.mtd_verification_program",
-      "excerpt": "provided the pollutant removal rates are verified by the New Jersey Corporation for Advanced Technology and certified by the Department",
-      "page_or_section": "Section 6.C Manufactured treatment devices, page 90-91"
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "The water depth above the soil bed should not exceed the maximum design depth of 12 inches",
+      "page_or_section": "Ch 9.7 Example 1, page 23"
     },
     {
       "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "4.3.1 Bioretention Basins Bioretention systems filter stormwater runoff through vegetative layer planted on a soil layer and convey the water",
-      "page_or_section": "PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
-    },
-    {
-      "field": "design_parameters.practice_mentions.constructed_wetland",
-      "excerpt": "4.3.2 Constructed Stormwater Wetlands Constructed stormwater wetlands use vegetation to maximize the removal of pollutants from runoff through settling, uptake, and",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "These requirements apply to all best management practices involving basins, such as wet ponds and detention basins.",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
-    },
-    {
-      "field": "design_parameters.practice_mentions.green_roof",
-      "excerpt": "The vegetated roof will retain stormwater and aid in the reduction of stormwater runoff.",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+      "excerpt": "Small-scale bioretention systems are stormwater management",
+      "page_or_section": "Ch 9.7, page 64"
     },
     {
       "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "an underdrain, soil permeability must be greater than 0.5 inches/hour to ensure proper functioning (based on design criteria for Infiltration Basins, another BMP described in Chapter 9.5 of the New Jersey Stormwater Best Management Practices Manual).",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
-    },
-    {
-      "field": "design_parameters.practice_mentions.manufactured_treatment",
-      "excerpt": "4.3.6 Manufactured Treatment Devices Manufactured treatment devices (MTDs) are pre-fabricated stormwater treatment structures used to remove pollutants from",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
-    },
-    {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "4.2.5 Permeable Pavement Driveways and Access Ways The ordinance will describe the procedure for construction of any new driveway or access way to",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
-    },
-    {
-      "field": "design_parameters.practice_mentions.sand_filter",
-      "excerpt": "filters, bioretention systems (in which case the standard underdrain can be replaced by the infiltration basin), and certain sand filters.",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+      "excerpt": "proposed small-scale infiltration basin",
+      "page_or_section": "Ch 5, page 54"
     },
     {
       "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "4-3 4.2.3 Vegetated Swale Curbs and Gutters The ordinance will require that concrete curb and gutter, concrete curb, or Belgian block curb be installed",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+      "excerpt": "Bioretention Swale",
+      "page_or_section": "Ch 9.7, page 22"
     },
     {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "These requirements apply to all best management practices involving basins, such as wet ponds and detention basins.",
-      "page_or_section": "[bioretention] PDF p. 45 || [constructed_wetland] PDF p. 46 || [extended_detention] PDF p. 36 || [green_roof] PDF p. 42 || [infiltration_basin] PDF p. 46 || [manufactured_treatment] PDF p. 54 || [permeable_pavement] PDF p. 42 || [sand_filter] PDF p. 54 || [swale] PDF p. 42 || [wet_pond] PDF p. 36"
+      "field": "design_parameters.practice_mentions.manufactured_treatment",
+      "excerpt": "Note that an MTD is used for pretreatment so that exfiltration may be used",
+      "page_or_section": "Ch 9.7, page 19"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Municipal SWMP adopting NJAC 7:8; numeric sizing primarily in state BMP manual / local ordinance. Pipeline excerpt repair removed 1 unlocated citation(s).",
+    "review_notes": "City of Jersey City coverage via New Jersey Stormwater Best Management Practices Manual — Chapter 5 (Quantity and Quality Standards and Computations) and Chapter 9.7 (Small-Scale Bioretention Systems); values copied from nj-state. Basis: state_manual. Adoption confirmed (Dec 2026): \"Guidelines for stormwater management measures are contained in the New Jersey Stormwater Best Management Practices Manual, as amended.\" (https://jcmua.com/wp-content/uploads/2025/04/Jersey-City-Stormwater-Management-Plan.pdf).",
     "fields_not_found": [
-      "document_metadata.version_or_edition",
-      "document_metadata.adoption_or_effective_date",
-      "document_metadata.last_revised_date",
-      "design_criteria.design_storm_return_periods_years",
       "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.jurisdiction_level"
+      "design_criteria.approved_bmp_categories (complete Chapter 9 GI catalog beyond practices named in this Ch5/9.7 excerpt)"
     ]
   },
   "source": {
-    "document_url": "https://jcmua.com/wp-content/uploads/2025/04/Jersey-City-Stormwater-Management-Plan.pdf",
-    "landing_page_url": "https://jcmua.com/",
-    "retrieved_at": "2026-08-10T08:41:07.399Z",
+    "document_url": "https://dep.nj.gov/wp-content/uploads/stormwater/bmp/njswbmp-chapter-9.7-small-scale-bioretention-systems-january-2026.pdf",
+    "landing_page_url": "https://dep.nj.gov/stormwater/stormwater-management/bmp-manual/",
+    "retrieved_at": "2026-12-16T00:41:31.000Z",
     "original_filename": "jersey-city-nj.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
     "max_drawdown_hours": 72,
     "shwt_separation_inches": 12,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": 12,
+    "bioretention_media_depth_min_inches": 18,
+    "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": 0.5,
+    "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
-    "length_to_width_ratio": 2,
-    "wetland_detention_hours": 24,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": null,
+    "swale_longitudinal_slope_percent": 10,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": "New Jersey Corporation for Advanced Technology (NJCAT)",
+    "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
-      "constructed_wetland",
-      "extended_detention",
-      "green_roof",
-      "infiltration_basin",
-      "manufactured_treatment",
-      "permeable_pavement",
-      "sand_filter",
-      "swale",
-      "wet_pond"
+      "swale"
     ],
-    "enriched_at": "2026-08-13T08:43:48.842Z",
-    "enrich_model": "composer-2.5:run-56ce3e3c-4191-4010-8551-1cfdaed26f2c",
-    "enrich_notes": "Numeric sizing for WQv volume defers to NJ Stormwater BMP Manual Chapter 5; local plan summarizes NJ BMP Manual Ch. 9 criteria. Bioretention max ponding 18 in applies to swale configuration per same paragraph. Table 4-1 also lists 0.2 in/hr for groundwater-recharge storm permeability. Dry wells require bottom at least 2 ft (24 in) above SHWT—stricter than 1 ft cited for bioretention underdrain and ED basin invert. ED length:width stated as 2:1 to 3:1. Constructed wetland semi-wet zone uses same 24 h / 10% volume rule as extended detention.",
+    "enriched_at": "2026-08-13T09:25:36.022Z",
+    "enrich_model": "composer-2.5:run-7e4c60e5-7efa-4db1-b6b1-535216dde8a2",
+    "enrich_notes": "WQDS is referenced throughout Ch. 5 and 9.7 but the 1.25-inch rainfall depth appears only in atlas/regulatory summary, not in the supplied excerpts. Underdrain bioretention must drain within 72 hours (24 hours where subject to pedestrian traffic). SHWT must be at least 1 ft below the gravel layer (underdrain systems); Example 3 cites a separate 2 ft minimum separation between basin bottom and SHWT for infiltration-type bioretention. Design infiltration uses half of tested saturated hydraulic conductivity in Hantush examples (e.g., 1 in/hr from 2 in/hr), not a single manual-wide rate. Bioretention swale WQDS allows up to 18 in runoff depth at the down-gradient end; planter examples cap surface ponding at 12 in above the soil bed.",
     "enrich_schema_version": 2,
     "fields_not_found": [
       "wqv_depth_inches",
-      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
       "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
       "swale_bottom_width_inches",
-      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
-      "green_roof_slope_percent"
+      "green_roof_slope_percent",
+      "mtd_verification_program"
     ],
     "value_qualifiers": {
-      "bioretention_ponding_depth_inches": "max",
-      "design_infiltration_rate_in_per_hr": "min",
-      "length_to_width_ratio": "min",
+      "bioretention_media_depth_min_inches": "min",
       "max_drawdown_hours": "max",
       "shwt_separation_inches": "min",
-      "wetland_detention_hours": "min"
-    }
+      "swale_longitudinal_slope_percent": "max"
+    },
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "other"
+        ],
+        "quote": null,
+        "page": null
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Standards and Computations Page 43 Step 3: Calculate the peak flow rates for the projected 100-year storm for the pre- and post construction conditions using the future precipitation change factor and compare the hydrographs.",
+        "page": 33
+      }
+    ]
   }
 }

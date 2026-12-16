@@ -3,247 +3,260 @@
     "jurisdiction_name": "City of Sterling Heights",
     "jurisdiction_level": "municipality",
     "state_code": "MI",
-    "document_title": "Michigan Nonpoint Source Best Management Practices Manual",
-    "version_or_edition": "Rev 2017.6.27",
-    "adoption_or_effective_date": "2017-06-27",
-    "last_revised_date": "2017-06-27",
-    "relationship_to_state_manual": "unknown",
-    "issuing_agency_category": null
+    "document_title": "City of Sterling Heights Stormwater Management Standards",
+    "version_or_edition": "Effective May 17, 2023",
+    "adoption_or_effective_date": "2023-05-17",
+    "last_revised_date": "2023-05-17",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
       2,
-      5,
       10,
-      25,
-      50,
       100
     ],
-    "water_quality_volume_method": "Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event (first flush volume); statewide 10% exceedance precipitation values range from 0.77 to 1.00 inches. A conservative alternative is treatment of 1.0 inches of runoff over the entire site.",
+    "water_quality_volume_method": "Water Quality Volume VWQ = 3,630 x 1.0 x C x A (post-development runoff from a 1.0-inch rainfall), treated to 80 mg/l TSS or 80% TSS reduction; Channel Protection Volume VCP-R = 3,630 x 1.2 x C x A (1.20-inch rainfall) retained by infiltration/reuse BMPs to the MEP; Extended Detention Volume VED = 3,630 x 1.9 x C x A (1.9-inch rainfall) dewatered in 48 hours; mechanical separators sized for the water quality peak flow.",
     "peak_flow_calculation_method": [
-      "Presettlement hydrology unified sizing criteria",
-      "NOAA Precipitation Frequency Data Server (PFDS)"
+      "Rational Method",
+      "MDEQ modified TR-55 method (Computing Flood Discharges for Small Ungaged Watersheds)",
+      "Statistical analysis of gauge station data",
+      "TR-55 modified storage curve factor (detention volume)",
+      "Variable Release Rate (100-year allowable release)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "PC-SWMM",
+      "HEC-1",
+      "HEC-RAS"
+    ],
     "approved_bmp_categories": [
-      "Prevention/Minimization/Infiltration",
-      "Treatment",
-      "Mitigation",
-      "Conveyance",
-      "Storage",
-      "Physical",
-      "Vegetative",
-      "Managerial",
-      "Porous pavement",
-      "Bio-retention cells",
-      "Rain gardens",
-      "Infiltration trench",
-      "Infiltration basin",
-      "Retention or detention basins",
-      "Constructed wetlands"
+      "Wet extended detention basins",
+      "Dry extended detention basins",
+      "Infiltration basins",
+      "Infiltration trenches",
+      "Dry wells",
+      "Permeable pavement",
+      "Enhanced vegetated swales (wet swales, dry swales, grass channels)",
+      "Bioretention",
+      "Media filtering systems (sand, compost or peat/sand filters)",
+      "Mechanical separators / manufactured treatment devices",
+      "Forebays"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_name",
-      "excerpt": "Michigan Nonpoint Source Best Management Practices Manual",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Michigan Department of Environmental Quality",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "Michigan Nonpoint Source Best Management Practices Manual",
-      "page_or_section": "Title Page"
-    },
-    {
       "field": "document_metadata.document_title",
-      "excerpt": "Michigan Nonpoint Source Best Management Practices Manual ('BMP Manual')",
-      "page_or_section": "Page 3, Foreword"
-    },
-    {
-      "field": "document_metadata.version_or_edition",
-      "excerpt": "Rev 2017.6.27",
-      "page_or_section": "Title Page"
+      "excerpt": "Per City Code - Chapter 53, Article VIII",
+      "page_or_section": "PDF p. 1 (cover; the cover image carries no title text, title as listed on the City Engineering Documents page: \"City of Sterling Heights Stormwater Management Standards (eff. 5-17-2023)\")"
     },
     {
       "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "Rev 2017.6.27",
-      "page_or_section": "Title Page"
+      "excerpt": "MAY 17, 2023",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "BMPs developed specifically for use in Michigan",
-      "page_or_section": "Page 11"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The design specifications in this manual utilize storms of 24-hour duration, with AEPs of 99.9%, 50%, 20%, 10%, 4%, 2%, and 1%; the corresponding average recurrence intervals of these AEPs are one (1), two (2), five (5), 10, 25, 50, and 100 years.",
-      "page_or_section": "PDF p. 13 (Page 13 of 31)"
+      "excerpt": "This section sets forth design and construction standards to be used by the City of Sterling Heights in review of proposed stormwater management systems within its jurisdiction.",
+      "page_or_section": "PDF p. 3 (printed 2), Section 1.1"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Water Quality Volume - Also referred to as the \"first flush\" volume. Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event ... A conservative alternative is treatment of 1.0 inches of runoff over the entire site.",
-      "page_or_section": "PDF p. 17 (Page 17 of 31)"
+      "excerpt": "The Water Quality Volume (VWQ) is the runoff volume from a site, based on post-development site conditions of a 1.0-inch rainfall event.",
+      "page_or_section": "PDF p. 11 (printed 10), Section H.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Extended Detention is required for the site’s post-development runoff volume from a 1.9-inch rainfall event. This Extended Detention Volume (VED) shall be dewatered in 48-hours.",
+      "page_or_section": "PDF p. 14 (printed 13), Section H.3"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The recommended hydrologic baseline condition used in this manual is the presettlement hydrology of the site.",
-      "page_or_section": "PDF p. 13 (Page 13 of 31); PFDS PDF p. 13-14; channel protection PDF p. 17"
+      "excerpt": "Preferable approaches include statistical analysis of measure gauge station data, MDEQ’s modified TR-55 Method, or the Rational Method, and computer models (PC-SWMM, HEC-1, HEC-RAS).",
+      "page_or_section": "PDF p. 28 (printed 27), Appendix C"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "recommended that such values be obtained from a published, recognized source, such as the National Oceanic and Atmospheric Administration's (NOAA) Precipitation Frequency Data Server (PFDS)",
-      "page_or_section": "Page 13, Hydrology"
+      "excerpt": "The storage curve factor from the TR-55 modified curve using the following equation:",
+      "page_or_section": "PDF p. 16 (printed 15), Section H.4"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Preferable approaches include statistical analysis of measure gauge station data, MDEQ’s modified TR-55 Method, or the Rational Method, and computer models (PC-SWMM, HEC-1, HEC-RAS).",
+      "page_or_section": "PDF p. 28 (printed 27), Appendix C"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The preferred steps in storm water management, in descending order, are: 1. Prevention/Minimization/Infiltration 2. Treatment 3. Mitigation ... 4. Conveyance 5. Storage",
-      "page_or_section": "PDF p. 9 (Page 9 of 31); types PDF p. 11; example practices PDF p. 10; Table 1 note PDF p. 28"
+      "excerpt": "Infiltration facilities such as infiltration basins, infiltration trenches, dry wells, and permeable pavements may be considered where site conditions allow.",
+      "page_or_section": "PDF p. 8 (printed 7), Section D"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "This group of water quality control facilities includes wet and dry conveyance swales, as well as bioretention facilities.",
+      "page_or_section": "PDF p. 9 (printed 8), Section E"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Filtering systems include sand filters, compost or peat/sand filters, and manufactured filtering devices.",
+      "page_or_section": "PDF p. 10 (printed 9), Section F"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Wet extended detention basins are generally preferable to dry detention basins, since they hold stormwater longer, allow more particulates to settle out, and remove some soluble pollutants.",
+      "page_or_section": "PDF p. 5 (printed 4), Section A.2.b"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The stormwater conveyance systems under the jurisdiction of the City shall have the minimum capacity of the 10-",
+      "page_or_section": "PDF p. 14 (printed 13), Section H.4"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Safe conveyance of the 100-year, 24-hr storm must be provided from the site or through the detention basin with one (1’) foot of freeboard.",
+      "page_or_section": "PDF p. 14 (printed 13), Section H.4"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The extended detention requirement effectively maintains the 2-year pre-development peak flow rates, to the MEP, for new developments and reduces the existing 2-year peak flow rates for redevelopments.",
+      "page_or_section": "PDF p. 14 (printed 13), Section H.3"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event, as described in the following section, titled “10 Percent Exceedance Precipitation Events”. A conservative alternative is treatment of 1.0 inches of runoff over the entire site.",
-      "page_or_section": "PDF p. 17 (printed Page 17 of 31)"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "mitigation (by interception, detention, retention, treatment, and/or controlled release) of runoff from 90 percent of all runoff producing events",
-      "page_or_section": "Page 17, 10 Percent Exceedance Precipitation Events"
+      "excerpt": "The Water Quality Volume (VWQ) is the runoff volume from a site, based on post-development site conditions of a 1.0-inch rainfall event.",
+      "page_or_section": "PDF p. 11 (printed 10), Section H.1"
     },
     {
       "field": "design_parameters.wqv_basis",
-      "excerpt": "Water Quality Volume - Also referred to as the \"first flush\" volume. Treatment of runoff produced by all storm events up to and including the 10 percent exceedance runoff-generating storm event, as described in the following section, titled “10 Percent Exceedance Precipitation",
-      "page_or_section": "PDF p. 17"
+      "excerpt": "VWQ=3,630 x 1.0 x C x A",
+      "page_or_section": "PDF p. 11 (printed 10), Section H.1"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Infiltration BMP’s shall completely dewater in less than 72-hours, consisting of 24-hour dewatering for the surface volume, and 48-hour dewatering of the void space (soil storage) volume.",
+      "page_or_section": "PDF p. 13 (printed 12), Section H.2.c.4"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "This Extended Detention Volume (VED) shall be dewatered in 48-hours.",
+      "page_or_section": "PDF p. 14 (printed 13), Section H.3.a"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "The bottom of infiltration facilities shall be a minimum of two (2’) feet from the seasonal high water table.",
+      "page_or_section": "PDF p. 9 (printed 8), Section D.6"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "The minimum infiltration rate for infiltration practices is 0.5 in/hr as verified by soils analysis or field infiltration testing.",
+      "page_or_section": "PDF p. 8 (printed 7), Section D.1"
+    },
+    {
+      "field": "design_parameters.mtd_verification_program",
+      "excerpt": "If mechanical separators are to be used, attach the NJDEP certification letter including all NJDEP unit sizing and TSS removal efficiencies.",
+      "page_or_section": "PDF p. 23 (printed 22), Section 3.1.6.d"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "City of Sterling Heights coverage via Michigan Nonpoint Source Best Management Practices Manual (Rev 2017.6.27); values copied from michigan-manual. Basis: stand_in. Placeholder only: the place has its own manual, City of Sterling Heights Stormwater Management Standards (per City Code Chapter 53, Article VIII) (Effective May 17, 2023), https://www.sterlingheights.gov/DocumentCenter/View/13209/City-of-Sterling-Heights-Stormwater-Management-Standards-eff-5-17-2023, not yet in the atlas (December 2026 gap fill).",
+    "review_notes": "City of Sterling Heights Stormwater Management Standards, effective May 17, 2023 (accepted per City Code Chapter 53, Article VIII), 59-page PDF; all pages PDF p. 1-59 from that single file. Replaces the earlier stand-in (Michigan NPS BMP Manual). Practice-level details (bioretention media, ponding, swale geometry, wet pond pool depth) defer to USEPA 2004 and Claytor & Schueler 1996 guidance and are not stated. Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.last_revised_date",
-      "design_criteria.approved_bmp_categories"
+      "design_parameters.bioretention_media_depth_min_inches",
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.permanent_pool_depth_inches",
+      "design_parameters.length_to_width_ratio",
+      "design_parameters.wetland_detention_hours",
+      "design_parameters.swale_bottom_width_inches",
+      "design_parameters.swale_longitudinal_slope_percent",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent"
     ]
   },
   "source": {
-    "document_url": "https://www.kalcounty.gov/DocumentCenter/View/2059/EGLE-Nonpoint-Source-Best-Management-Practices-Manual-PDF",
-    "landing_page_url": "https://www.michigan.gov/egle/about/organization/water-resources/stormwater/municipal",
-    "retrieved_at": "2026-12-15T20:42:39.000Z",
+    "document_url": "https://www.sterlingheights.gov/DocumentCenter/View/13209/City-of-Sterling-Heights-Stormwater-Management-Standards-eff-5-17-2023",
+    "landing_page_url": "https://www.sterlingheights.gov/169/Engineering-Documents-Forms",
+    "retrieved_at": "2026-12-16T00:32:33Z",
     "original_filename": "sterling-heights-mi.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": 1,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 24,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
     "permanent_pool_depth_inches": null,
-    "ed_drain_time_hours": null,
+    "ed_drain_time_hours": 48,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
-    "mtd_verification_program": null,
+    "mtd_verification_program": "NJDEP",
+    "value_qualifiers": {
+      "design_infiltration_rate_in_per_hr": "min",
+      "ed_drain_time_hours": "design",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": "The extended detention requirement effectively maintains the 2-year pre-development peak flow rates, to the MEP, for new developments and reduces the existing 2-year peak flow rates for redevelopments.",
+        "page": 14
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "All three channel designs also safely convey the 2-yr storm at non-erosive conditions and have adequate capacity for the 10-yr, 24-hr storm with at least six (6”) inches of freeboard.",
+        "page": 9
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood",
+          "conveyance"
+        ],
+        "quote": "Detention and Flood Control (DFC) shall be implemented to manage the 100-year peak runoff rate for developed sites as outlined below.",
+        "page": 15
+      }
+    ],
     "practice_mentions": [
-      "bioretention",
-      "constructed_wetland",
       "infiltration_basin",
       "infiltration_trench",
       "permeable_pavement",
-      "wet_pond"
+      "wet_pond",
+      "extended_detention",
+      "swale",
+      "bioretention",
+      "sand_filter",
+      "manufactured_treatment",
+      "constructed_wetland",
+      "green_roof"
     ],
-    "enriched_at": "2026-08-13T09:11:35.984Z",
-    "enrich_model": "composer-2.5:run-fee8cab6-858b-4bfa-9fd3-77e8f4383cf1",
-    "enrich_notes": "Document is Part 1 (introductory, 31 pages); individual BMP design specifications are published separately on the MDEQ BMP web page. Unified sizing uses five criteria (infiltration, water quality volume, channel protection, overbank flooding, extreme flooding). Primary WQv is runoff from storms through the 10% exceedance runoff-generating event; Figure 9 gage 10% exceedance precipitation depths range 0.77–1.00 inches. Channel protection targets presettlement volume/rate through the 2-year, 24-hour event; if full volume control is infeasible, capture and release the 1-year, 24-hour storm over 24 hours.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "WQv = 1.0 in rainfall (VWQ = 3,630 x 1.0 x C x A); CPVC 1.20 in; ED volume 1.9 in dewatered in 48 h; infiltration BMPs dewater <72 h (24 h surface, 48 h void space); infiltration facilities store and infiltrate WQv within 48 h; min infiltration 0.5 in/hr; 2 ft to SHWT; forebay 15% of VWQ; 100-yr release 1.0 cfs/ac (<=2 ac), VRR formula, 0.15 cfs/ac (>100 ac).",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
-      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
-      "green_roof_slope_percent",
-      "mtd_verification_program"
-    ],
-    "wqv_basis": "runoff",
-    "value_qualifiers": {
-      "wqv_depth_inches": "design"
-    },
-    "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "channel_protection"
-        ],
-        "quote": "In cases where site constraints prevent control of the full channel protection volume, volume control should still be maximized, and the 1-year, 24-hour storm should be captured and released over a 24-hour period.",
-        "page": 17
-      },
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "conveyance"
-        ],
-        "quote": "Over bank Flooding - The design storm for overbank flooding is based on local design standards and storm sewer or drain capacity, and is typically a 10- to 25-year, 24-hour event.",
-        "page": 17
-      },
-      {
-        "years": 50,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
+      "green_roof_slope_percent"
     ]
   }
 }
