@@ -3,133 +3,151 @@
     "jurisdiction_name": "Orange County",
     "jurisdiction_level": "county",
     "state_code": "FL",
-    "document_title": "Environmental Resource Permit Applicant's Handbook Volume II (St. Johns River Water Management District)",
-    "version_or_edition": "June 28, 2024",
+    "document_title": "Orange County Stormwater Low Impact Development Manual, Volumes 1 and 2",
+    "version_or_edition": "Final, December 28, 2023 (Draft 02/07/2023); prepared by Geosyntec Consultants",
     "adoption_or_effective_date": null,
-    "last_revised_date": null,
-    "relationship_to_state_manual": "unknown"
+    "last_revised_date": "2023-12-28",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      10,
       25,
       100
     ],
-    "water_quality_volume_method": "Minimum state water quality treatment and performance standards are those in statewide ERP Applicant's Handbook Volume I; SJRWMD Volume II provides District-specific design/performance standards for water quality and quantity, erosion/sediment control, and BMP criteria within SJRWMD geographic limits (Part IV Stormwater Quality).",
+    "water_quality_volume_method": "Treatment volume follows the governing water management district (SJRWMD or SFWMD ERP Applicant's Handbook Vol. II) criteria, with the manual requiring an additional 50% treatment volume in all basins in Orange County; Orange County criteria in Table 3-1 add positive bleed-down treatment of the first 0.5 in of runoff or the runoff from the first 1.0 in of rainfall, whichever is greater. LID practices are sized to the required water quality treatment volume (storage = layer depth x area x porosity plus ponding volume); water quality benefit is shown with long-term continuous simulation or the Harper and Baker (2007) method.",
     "peak_flow_calculation_method": [
-      "NRCS / SCS Curve Number",
-      "Modified Rational Method"
+      "Long-term continuous simulation H&H modeling (Green-Ampt or similar runoff estimation)",
+      "Harper and Baker (2007) average annual runoff method"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "ICPR4",
+      "SWMM",
+      "Equivalent modeling software subject to County approval"
+    ],
     "approved_bmp_categories": [
-      "Wet Pond",
-      "Vegetated Swale",
-      "Detention Basin",
-      "Retention Basin"
+      "Bioretention / rain gardens",
+      "BAM (biosorption activated media) enhancements",
+      "Tree box filters",
+      "Infiltration planter boxes"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "St. Johns River Water Management District",
-      "page_or_section": "Title / header"
+      "excerpt": "The Orange County Stormwater Low Impact Development Manual consists of two volumes.",
+      "page_or_section": "PDF p. 11 (printed 1-1), Vol. 1 Section 1"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "The Orange County Stormwater Low Impact Development Manual consists of two volumes.",
+      "page_or_section": "PDF p. 11 (printed 1-1), Vol. 1 Section 1"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Final 12/28/2023",
+      "page_or_section": "PDF p. 3 (printed ii), Vol. 1 revision table"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "Final 12/28/2023",
+      "page_or_section": "PDF p. 3 (printed ii), Vol. 1 revision table"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "Applicable criteria for the governing water management district are to be applied on a site by site basis.",
+      "page_or_section": "PDF p. 154 (printed 1-6), Vol. 2 Attachment 1, Section 1.5"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The post-development peak rate of discharge must not exceed the pre-development peak rate of discharge for the 25-year frequency, 24-hour duration storm for all areas of the District except:",
-      "page_or_section": "PDF p. 28 (printed 3-2)"
+      "excerpt": "Post-development peak discharge rate is equal to pre-development for 25-year, 24-hour storm event.",
+      "page_or_section": "PDF p. 35 (printed 3-9), Vol. 1 Table 3-1, Orange County column (Flood Attenuation)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "A system will not cause a net reduction in flood storage within a 10-year floodplain if compensating storage is provided outside the 10-year floodplain.",
-      "page_or_section": "PDF p. 32"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Apopka or its tributaries for the 100-year, 24-hour storm event.",
-      "page_or_section": "PDF p. 96"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The Natural Resources Conservation Service (NRCS) Curve Number Method is an example of an accepted methodology",
-      "page_or_section": "PDF p. 29 (printed 3-3)"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "(b) The modified rational method (see Appendix C of this Volume, incorporated by reference in 40C-4.091(1)(a)) is a popular method for estimating peak runoff rates for small urban areas.",
-      "page_or_section": "PDF p. 30 (printed 3-4)"
+      "excerpt": "For other areas with no positive outfall, retain the 100-year, 24-hour storm.",
+      "page_or_section": "PDF p. 35 (printed 3-9), Vol. 1 Table 3-1, Orange County column (Treatment Volume)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "A showing by the applicant that a project complies with the applicable criteria in Part II and subsections 13.3.1, 13.3.3, and 13.5.3 and sections 13.6 through 13.7 of this Volume and in Parts II and IV of Volume I shall create a rebuttable presumption that the applicant has provided reasonable assurance",
-      "page_or_section": "PDF p. 36 (printed 4-1), 4.1.3; Introduction PDF p. 2-3 (printed 1-1 to 1-2)"
+      "excerpt": "first 0.5-inch of runoff from the developed portion of a site or the runoff generated from the first 1.0-inch of rainfall on developed sites, whichever is greater.",
+      "page_or_section": "PDF p. 35 (printed 3-9), Vol. 1 Table 3-1, Orange County column"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The retention system must provide the capacity for the appropriate treatment volume of stormwater specified in section 5.2 within 72 hours following a storm event assuming average antecedent moisture conditions.",
-      "page_or_section": "PDF p. 40 (printed 5-3)"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "manual requires the criteria be provided in all basins in Orange County, in addition to the relevant water management district requirements.",
+      "page_or_section": "PDF p. 155 (printed 1-7), Vol. 2 Attachment 1, Section 1.5"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The system should be designed to provide for the drawdown of the appropriate treatment volume specified in section 6.2 within 72 hours following a storm event.",
-      "page_or_section": "6.3 Recovery Time, page 42"
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "LID practices are one way to ensure that 50% additional treatment volume is being provided across the County.",
+      "page_or_section": "PDF p. 84 (printed 5-42), Vol. 1 Section 5.3"
     },
     {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Swale systems must provide the capacity for the specified treatment volume of stormwater and contain no contiguous areas of standing or flowing water within 72 hours following the storm event",
-      "page_or_section": "9.3 Recovery Time, page 59"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "It is recommended to use a runoff estimation method, such as the Green-Ampt or similar method, that allows for long-term tracking of soil moisture",
+      "page_or_section": "PDF p. 36 (printed 4-1), Vol. 1 Section 4.2"
     },
     {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The exfiltration trench system must be designed so that the invert elevation of the trench is at least two feet above the seasonal high ground water table elevation unless the applicant affirmatively demonstrates based on plans, test results, calculations or other information that an alternative design is appropriate",
-      "page_or_section": "PDF p. 51"
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Alternatively, the methods presented by Harper and Baker (2007) can be used to evaluate the pollutant loading from a watershed or area of interest.",
+      "page_or_section": "PDF p. 37 (printed 4-2), Vol. 1 Section 4.2"
     },
     {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "Examples of retention systems include: ... Pervious concrete with continuous curb",
-      "page_or_section": "5.1 Description, page 38"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "7.0 Exfiltration Trench Design and Performance Criteria",
-      "page_or_section": "Part V, page 47"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "9.0 Swale Systems Design and Performance Criteria",
-      "page_or_section": "Part V, page 57"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "8.0 Wet Detention Design and Performance Criteria ... permanently wet ponds",
-      "page_or_section": "8.1 Description, page 52"
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The long-term continuous simulation model can be done using the Interconnected Channel and Pond Routing Model (ICPR4), Storm Water Management Model (SWMM), or equivalent modeling software, subject to County approval.",
+      "page_or_section": "PDF p. 36 (printed 4-1), Vol. 1 Section 4.2"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Unlike detention basins, the treatment volume for retention systems is not discharged to surface waters.",
-      "page_or_section": "PDF p. 38"
+      "excerpt": "The County has selected four practices which appear to be most applicable for use throughout Orange County.",
+      "page_or_section": "PDF p. 83 (printed 5-41), Vol. 1 Section 5.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Attachment 1: Bioretention Design Details, Operation, and Maintenance Attachment 2: BAM Enhancements Design Details, Operation, and Maintenance Attachment 3: Tree Box Filters Design Details, Operation, and Maintenance Attachment 4: Infiltration Planter Boxes Design Details, Operation, and Maintenance",
+      "page_or_section": "PDF p. 135 (printed iv), Vol. 2 List of Attachments"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Bioretention in areas that incorporate an underdrain into the design must ensure that sufficient underdrains be provided to drain the treatment volume within 72 hours",
+      "page_or_section": "PDF p. 153 (printed 1-5), Vol. 2 Attachment 1, Section 1.2"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "For a bioretention system that does not have 3 feet of separation between the bottom of the basin and the SHGWT, or has poor infiltrating soils, an underdrain is required to provide recovery for the system.",
+      "page_or_section": "PDF p. 150 (printed 1-2), Vol. 2 Attachment 1, Section 1.1"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "GROWTH MEDIA SHALL BE A MINIMUM OF 6 INCHES IN DEPTH",
+      "page_or_section": "PDF p. 157, Vol. 2 Attachment 1, Figure 1-2 note 4 (same note on Figure 1-1, PDF p. 156)"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Bioretention systems should accommodate a maximum ponding depth of approximately 1 foot and freeboard depth of approximately 1 foot.",
+      "page_or_section": "PDF p. 151 (printed 1-3), Vol. 2 Attachment 1, Section 1.1"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Orange County coverage via Environmental Resource Permit Applicant's Handbook Volume II (St. Johns River Water Management District) (June 28, 2024); values copied from fl-sjrwmd-erp-ah2. Basis: stand_in. Placeholder only: the place has its own manual, Orange County Stormwater Low Impact Development Manual, Volumes 1 and 2 (Final, December 28, 2023), https://www.ocfl.net/Portals/0/Library/Development-Planning/docs/Orange%20County%20Low%20Impact%20Development%20Manual%20Volume%201%20-%20Geosyntec%20-%2020231228-CMcert.pdf, not yet in the atlas (December 2026 gap fill).",
+    "review_notes": "Orange County Stormwater Low Impact Development Manual (Geosyntec, Final 12/28/2023), two PDFs from ocfl.net: corpus PDF pp. 1-129 = Volume 1 (overview, regulatory summary Table 3-1, 19 Florida LID practices, Section 5.3 criteria), PDF pp. 130-305 = Volume 2 (Attachments 1-4: bioretention, BAM enhancements, tree box filters, infiltration planter boxes with design details). The manual defers flood and treatment criteria to SJRWMD/SFWMD ERP handbooks and requires an extra 50% treatment volume in all basins; design storms recorded are the Orange County column of Table 3-1 (25-yr 24-hr post=pre; 100-yr 24-hr retention with no positive outfall). Drawdown 72 h is for underdrained bioretention (same for BAM, PDF p. 197). SHGWT 3 ft is the separation below which an underdrain is required. Media depth is the 6-inch minimum growth media (BAM layer 12 in is separate/optional where no underdrain). Media infiltration rate (>2 in/hr) is a media spec, not a design in-situ rate, so not recorded. Replaces the stand-in record (SJRWMD Applicant's Handbook Vol. II). Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.required_hydrologic_hydraulic_software"
+      "document_metadata.adoption_or_effective_date"
     ]
   },
   "source": {
-    "document_url": "https://aws.sjrwmd.com/SJRWMD/permitting/SJRWMD_Applicants_Handbook_Volume_II_6-28-24.pdf",
-    "landing_page_url": "https://www.sjrwmd.com/",
-    "retrieved_at": "2026-12-15T20:42:39.000Z",
+    "document_url": "https://www.ocfl.net/Portals/0/Library/Development-Planning/docs/Orange%20County%20Low%20Impact%20Development%20Manual%20Volume%201%20-%20Geosyntec%20-%2020231228-CMcert.pdf",
+    "landing_page_url": "https://www.ocfl.net/PlanningDevelopment/LowImpactDevelopment.aspx",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "orange-county-fl.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
     "max_drawdown_hours": 72,
-    "shwt_separation_inches": 24,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "shwt_separation_inches": 36,
+    "bioretention_media_depth_min_inches": 6,
+    "bioretention_ponding_depth_inches": 12,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
@@ -141,21 +159,46 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "max",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min"
+    },
+    "design_storms": [
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharge rate is equal to pre-development for 25-year, 24-hour storm event.",
+        "page": 35
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "For other areas with no positive outfall, retain the 100-year, 24-hour storm.",
+        "page": 35
+      }
+    ],
     "practice_mentions": [
+      "bioretention",
+      "swale",
+      "permeable_pavement",
+      "green_roof",
+      "wet_pond",
       "infiltration_basin",
       "infiltration_trench",
-      "permeable_pavement",
-      "swale",
-      "wet_pond"
+      "constructed_wetland",
+      "manufactured_treatment"
     ],
-    "enriched_at": "2026-08-13T08:16:47.297Z",
-    "enrich_model": "composer-2.5:run-f201dab4-bdc0-4801-9cec-2ac943bd093d",
-    "enrich_notes": "Treatment volume sizing references ERP Applicant's Handbook Volume I (sections 8.3 and 9.0); no WQv depth in inches in Vol II excerpts. Retention, underdrain, exfiltration trench, and swale share 72-hour treatment-volume recovery under average AMC; optional safety factor example uses 36-hour drawdown. System-wide quantity recovery for detention/retention storage is 14 days (3.2.7); wet detention draws down volume above permanent pool within 14 days. Exfiltration trench invert must be at least 2 ft above seasonal high groundwater (7.8). Swale geometry: top width-to-depth ≥ 6:1 or side slopes ≥ 3:1 (H:V).",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "December 2026 gap fill from the Orange County LID Manual Vols. 1-2 (Dec 2023).",
     "fields_not_found": [
       "wqv_depth_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
@@ -167,36 +210,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min"
-    },
-    "design_storms": [
-      {
-        "years": 10,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "It is presumed a system will meet this criterion if the following are met: (a) A system may not cause a net reduction in flood storage within a 10-year floodplain except for structures elevated on pilings or traversing works.",
-        "page": 32
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "(c) The post-development volume of direct runoff must not exceed the pre-development volume of direct runoff for the 25-year frequency, 96-hour duration storm for systems discharging to land-",
-        "page": 28
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "13.5.2 Floodplain Storage Criteria Systems constructed in the 100-year floodplain have the potential to increase flood stages on adjacent property.",
-        "page": 86
-      }
     ]
   }
 }

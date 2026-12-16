@@ -2,6 +2,15 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.52 — 2026-12-16: stand-ins replaced, adoptions confirmed, newer editions
+
+- **Own manuals now shown instead of stand-ins (13 places, 54 values):** Los Angeles (LID Handbook 2016), Albuquerque (Development Process Manual 2020, Ch. 6), Billings (2018 manual with 2025 addendum), Bakersfield (Design Manual Division 3, 2021; scanned, OCR text checked against page images), El Monte (LID ordinance; OCR), Sterling Heights (2023 standards), Montgomery County MD (DPS design specifications), Boston (BWSC 2013 guidance), Orange County FL (LID Manual 2023), Tarrant County (Engineering Standards Manual 2023), Salt Lake City (2012 design manual), Concord NH (Subdivision Regulations Sec. 23), and a new Macomb County record (2024 stormwater standards) that Warren adopts by code.
+- **Adoption confirmed from the place's own code:** Irving (NCTCOG iSWM), Henderson (Clark County regional manual), Lee County (SFWMD), Jersey City (NJ BMP Manual), Warren (Macomb County). These are now regional or state links instead of stand-ins.
+- **Relinks:** Scranton and Harrisburg now point to the 2006 Pennsylvania BMP Manual that their ordinances name.
+- **Newer editions:** Colorado Springs adds the July 2025 Chapter 8 (4-Step Process); the Central Oregon manual adds its Chapter 2.
+- **Still stand-ins (19):** places whose code names no manual already in the Atlas, or whose code or manual sites block downloads (list kept for a later pass). Glendale CA stays a stand-in because its code only says the LA County manual "may" be referenced.
+- Every new quote was checked against its source text; new records are marked for review.
+
 ## 2026.12.51 — 2026-12-15: Brownsville's own drainage policy
 
 - **Brownsville** now shows its own Drainage Policy (Engineering Department; approved by the City Commission on June 20, 2023) instead of the San Antonio stand-in. It sets detention for the 2-, 10-, 25- and 50-year storms (release at the 10-year pre-development rate), storm sewers for the 10-year storm checked at the 50-year, and the Rational / SCS unit hydrograph methods. It has no water-quality volume or practice design values, so no numeric parameters are recorded. Every quote was checked against the PDF and the record is marked for review.

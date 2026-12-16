@@ -1,199 +1,236 @@
 {
   "document_metadata": {
-    "jurisdiction_name": "Boston Water and Sewer Commission",
+    "jurisdiction_name": "City of Boston",
     "jurisdiction_level": "municipality",
     "state_code": "MA",
-    "document_title": "2024 Stormwater Management Report",
-    "version_or_edition": "2024",
+    "document_title": "Boston Water and Sewer Commission Stormwater Best Management Practices: Guidance Document, with BWSC Sewer/Stormwater Requirements and Site Plan Requirements",
+    "version_or_edition": "January 2013 (revised by BWSC from the October 2011 Geosyntec proposal)",
     "adoption_or_effective_date": null,
-    "last_revised_date": "2024",
-    "relationship_to_state_manual": "independent"
+    "last_revised_date": "2013-01",
+    "relationship_to_state_manual": "adopts_state_manual_directly"
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [],
-    "water_quality_volume_method": "On-site retention/infiltration mandatory for all development or redevelopment: infiltrate a volume equal to 1 inch of rainfall × total impervious area for projects under 100,000 sf floor area; 1.25 inches of rainfall × total impervious area for projects at or above 100,000 sf floor area, prior to discharge to storm drain or combined sewer. Report states on-site infiltration removes total suspended solids but does not specify a TSS percent-removal target. Consent Decree BMP Recommendations Report also continues requiring priority BMPs to treat 1-inch of runoff from the site before MS4 discharge.",
+    "design_storm_return_periods_years": [
+      2,
+      10,
+      100
+    ],
+    "water_quality_volume_method": "BWSC site plan rule: infiltrate on site the first 1 inch of rainfall times the impervious area before discharge to a storm drain or combined sewer (the current BWSC web page raises this to 1.25 inches for projects of 100,000 sq ft of floor area or more). The guidance also incorporates MassDEP Standard 4: WQv = D x impervious area, D = 1.0 inch for higher-pollutant land uses, rapid-infiltration soils, Zone II/IWPA or critical areas, else 0.5 inch, with 80% TSS removal and 44% pretreatment before infiltration.",
     "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "On-site retention / infiltration devices",
-      "Particle separators / grit separators (parking and paved outdoor areas)",
-      "Green infrastructure / LID (bioretention, vegetative swales, infiltration basins, permeable pavers)",
-      "Subsurface gravel filters",
-      "Construction site structural and non-structural BMPs (SWPPP)"
+      "Vegetated filter strips",
+      "Hydrodynamic separators",
+      "Baffle boxes",
+      "Bioretention",
+      "Planter boxes",
+      "Tree box filters",
+      "Constructed stormwater wetlands",
+      "Sand filters",
+      "Gravel (infiltration) trenches",
+      "Dry wells",
+      "Subsurface infiltration systems",
+      "Dry water quality swales",
+      "Porous pavement",
+      "Impervious surface disconnection",
+      "Cisterns and rain barrels",
+      "Green roofs",
+      "Infiltration basins"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "Boston Water & Sewer Commission 2024 Stormwater Management Report",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Discharges to the Boston Water and Sewer Commission’s (Commission) municipal separate storm sewer system (MS4)",
-      "page_or_section": "Section 1.1, Page 1-1"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "Massachusetts Department of Environmental Protection (DEP)",
-      "page_or_section": "Section 1.1, Page 1-1"
+      "excerpt": "Given the many constraints an ultra-urban environment like the City of Boston presents; managing stormwater with redevelopment BMPs is the most feasible option for BWSC.",
+      "page_or_section": "PDF p. 13 (printed 13), Section 3.2"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "2024 Stormwater Management Report",
-      "page_or_section": "Title Page"
+      "excerpt": "Stormwater Best Management Practices: Guidance Document",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "2024 Stormwater Management Report",
-      "page_or_section": "Title Page"
-    },
-    {
-      "field": "document_metadata.last_revised_date",
-      "excerpt": "2024 Stormwater Management Report",
-      "page_or_section": "Title Page"
+      "excerpt": "This document was originally prepared by Geosyntec in October 2011, but was revised and updated by the BWSC in January 2013.",
+      "page_or_section": "PDF p. 4 (printed 4), Section 1.1"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "This requirement is consistent with the Department of Environmental Protection’s Stormwater Management Policy which establishes standards for stormwater management for development, and the Commission’s Stormwater BMP Guidance document.",
-      "page_or_section": "Section 3.5 / Section 7.5"
+      "excerpt": "This document will also incorporate the standards found in Volume 2, Chapter 2 of the “Massachusetts Stormwater Handbook” (2008)",
+      "page_or_section": "PDF p. 4 (printed 4), Section 1.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Post-development peak rates for the 2-year and 10-year design storm events must be controlled to be less than or equal to the pre-development condition.",
+      "page_or_section": "PDF p. 14 (printed 14), Section 3.2 Standard 2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Evaluate the 100-year design storm event to demonstrate that there will be no increased flooding impacts off-site.",
+      "page_or_section": "PDF p. 14 (printed 14), Section 3.2 Standard 2"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "A volume of runoff equal to one inch of rainfall multiplied by the total impervious area on site must be infiltrated prior to discharge to a storm drain or a combined sewer system for projects less than 100,000 square feet of floor area. For all projects which are at or above 100,000 square feet of floor area, the project must use a volume of runoff equal to 1.25 inches",
-      "page_or_section": "PDF p. 27 (Section 3.5); repeated PDF p. 53"
+      "excerpt": "At a minimum must infiltrate the first inch of stormwater times the impervious area on site.",
+      "page_or_section": "PDF p. 642, Sewer/Stormwater Requirements item 10"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "On-site infiltration of stormwater serves to limit peak discharge rates, recharge groundwater, and remove total suspended solids in the flow.",
-      "page_or_section": "Section 3.5, Page 3-8"
-    },
-    {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "continue to require new development and redevelopment projects to incorporate priority BMPs with high pollutant removal rates to treat 1-inch of runoff from the site prior to discharging into the Commission’s MS4.",
-      "page_or_section": "Section 4.3 BMP Recommendations Report, Page 4-2"
+      "excerpt": "where D is the water quality depth in inches (use 1.0 for land uses with a higher pollutant load potential, within an area of rapid infiltration (> 2.4 in/hour), within Zone II or the interim wellhead protection area or discharging to a critical area or 0.50 for all other land uses)",
+      "page_or_section": "PDF p. 15 (printed 15), Section 3.2 Standard 4"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "In 2024, the Commission approved installations of 301 infiltration devices.",
-      "page_or_section": "Section 3.5 / Table 3-4"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "the Commission may require developers to install particle separators on newly constructed storm drains that serve large outdoor parking areas.",
-      "page_or_section": "Section 3.5 Controls for New Parking Lots, Page 3-8"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The Commission requires that developers install grit separators on all newly constructed storm drains that serve outdoor paved areas of 7,500 square feet in size or greater.",
-      "page_or_section": "Section 7.5.b, Page 7-4"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "design of bioretention and subservice infiltration along Coolidge Road in Brighton",
-      "page_or_section": "Section 4.6, Page 4-3"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "construction site operators, where applicable, are required to use and maintain appropriate structural and non-structural BMPs to minimize the discharge of pollutants from construction sites to the Commission’s MS4.",
-      "page_or_section": "Section 3.5, Page 3-6"
+      "excerpt": "BMP Fact Sheets are attached hereto and incorporated as Appendix B to this Proposal and Guidance Document and include a fact sheet for each of the BMPs listed in Table 1.",
+      "page_or_section": "PDF p. 9 (printed 9), Section 2.0; fact sheets PDF pp. 29-65"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "A volume of runoff equal to one inch of rainfall multiplied by the total impervious area on site must be infiltrated prior to discharge to a storm drain or a combined sewer system for projects less than 100,000 square feet of floor area. For all projects which are at or above 100,000 square feet of floor area, the project must use a volume of runoff equal to 1.25 inches of rainfall multiplied by the total impervious area on site.",
-      "page_or_section": "PDF p. 27 (printed 3-7); repeated PDF p. 53"
+      "excerpt": "It is however, mandatory to retain stormwater on site. The first one inch of rainfall, times the impervious area on site, must be infiltrated prior to discharge to a storm drain or a combined sewer system.",
+      "page_or_section": "PDF p. 647, Site Plan Requirements (January 2013), Sewer/Storm Drain Connections"
     },
     {
-      "field": "design_parameters.practice_mentions.bioretention",
-      "excerpt": "rain gardens and vegetative swales, infiltration basins, and paving materials and permeable surfaces",
-      "page_or_section": "4.9 BOSTON COMPLETE STREETS INITIATIVE, page 45"
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "At a minimum must infiltrate the first inch of stormwater times the impervious area on site.",
+      "page_or_section": "PDF p. 642, Sewer/Stormwater Requirements item 10"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "rain gardens and vegetative swales, infiltration basins, and paving materials and permeable surfaces",
-      "page_or_section": "4.9 BOSTON COMPLETE STREETS INITIATIVE, page 45"
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "The first one inch of rainfall, times the impervious area on site, must be infiltrated",
+      "page_or_section": "PDF p. 647, Site Plan Requirements"
     },
     {
-      "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "rain gardens and vegetative swales, infiltration basins, and paving materials and permeable surfaces",
-      "page_or_section": "4.9 BOSTON COMPLETE STREETS INITIATIVE, page 45"
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Design to drain within 72 hours (to prevent breeding of mosquitoes design to drain within 24 hours)",
+      "page_or_section": "PDF p. 36 (printed B-8), Bioretention fact sheet"
     },
     {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "rain gardens and vegetative swales, infiltration basins, and paving materials and permeable surfaces",
-      "page_or_section": "4.9 BOSTON COMPLETE STREETS INITIATIVE, page 45"
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Design basin to drain entire volume in 72 hours",
+      "page_or_section": "PDF p. 65 (printed B-37), Infiltration basin fact sheet"
     },
     {
-      "field": "design_parameters.practice_mentions.manufactured_treatment",
-      "excerpt": "the Commission may require developers to install particle separators on newly constructed storm drains that serve large outdoor parking areas",
-      "page_or_section": "3.2 SEWER SYSTEM OVERFLOW CONTROL AND RESPONSE, page 27"
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Requires depth to groundwater be greater than 2 feet from bottom of trench",
+      "page_or_section": "PDF p. 47 (printed B-19), Gravel trench fact sheet"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Between 2 to 4 feet of bioretention soil media (see specification below)",
+      "page_or_section": "PDF p. 36 (printed B-8), Bioretention fact sheet"
+    },
+    {
+      "field": "design_parameters.bioretention_ponding_depth_inches",
+      "excerpt": "Provide at a minimum 6 to 9 inches of ponding depth (varies with site conditions)",
+      "page_or_section": "PDF p. 36 (printed B-8), Bioretention fact sheet"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Soils shall have a minimum infiltration rate of 0.50 inches per hour",
+      "page_or_section": "PDF p. 65 (printed B-37), Infiltration basin fact sheet"
+    },
+    {
+      "field": "design_parameters.green_roof_media_depth_inches",
+      "excerpt": "Soil Media (2-6 inches for extensive green roof)",
+      "page_or_section": "PDF p. 63 (printed B-35), Green roof fact sheet"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "This is an annual MS4/Consent Decree program report, not a design criteria manual. On-site retention inches (1.0 / 1.25 in × impervious) and TSS removal as a stated benefit are reported from Site Plan Requirements / Sewer Use Regulations as summarized herein; no design-storm return periods, hydrologic peak-flow methods, required software, or numeric TSS % removal target appear in this document. Prefer BWSC Requirements for Site Plans / Stormwater BMP Guidance for engineering criteria.",
+    "review_notes": "Boston Water and Sewer Commission sources (City of Boston). Corpus = three BWSC PDFs, numbered continuously: PDF pp. 1-640 = Stormwater Best Management Practices: Guidance Document, January 2013 (stormwater_bmp_guidance_2013.pdf; BWSC text pp. 1-24, Appendix A matrix p. 27, Appendix B BWSC fact sheets pp. 29-65, Appendix C Massachusetts Stormwater Handbook 2008 Vol. 1-2 pp. 67-407, Appendix D EPA Region 1 BMP Performance Analysis pp. 408-640); PDF pp. 641-644 = BWSC Sewer/Stormwater Requirements (sewer_stormwater_requirements.pdf); PDF pp. 645-647 = BWSC Site Plan Requirements, January 2013 (site_plan_requirements.pdf). The guidance incorporates the 2008 MassDEP Stormwater Standards and Handbook, so relationship is set to adopts_state_manual_directly. Numeric values are taken from BWSC's own text and fact sheets, not from the appended state handbook. The current BWSC Storm Drain Requirements web page (https://www.bwsc.org/builders-contractors/site-plan-requirements/storm-drain-requirements) states 1 inch for projects under 100,000 sq ft of floor area and 1.25 inches at or above 100,000 sq ft; the 1.25-inch tier is not in these PDFs. Replaces the BWSC 2024 Stormwater Management Report stand-in. No peak-flow method or software is named by BWSC (drainage analysis per the MA Stormwater Handbook). Added in the December 2026 gap fill.",
     "fields_not_found": [
       "document_metadata.adoption_or_effective_date",
-      "design_criteria.design_storm_return_periods_years",
       "design_criteria.peak_flow_calculation_method",
       "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.bwsc.org/sites/default/files/2025-02/Stormwater%20Management%20Report%202024.pdf",
+    "document_url": "https://www.bwsc.org/sites/default/files/2019-01/stormwater_bmp_guidance_2013.pdf",
     "landing_page_url": "https://www.bwsc.org/builders-contractors/site-plan-requirements/storm-drain-requirements",
-    "retrieved_at": "2026-08-08T11:41:31.164Z",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
     "original_filename": "boston-ma.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": 1,
-    "max_drawdown_hours": null,
-    "shwt_separation_inches": null,
-    "bioretention_media_depth_min_inches": null,
-    "bioretention_ponding_depth_inches": null,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 24,
+    "bioretention_media_depth_min_inches": 24,
+    "bioretention_ponding_depth_inches": 6,
     "permeable_pavement_storage_depth_inches": null,
-    "design_infiltration_rate_in_per_hr": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
-    "green_roof_media_depth_inches": null,
+    "green_roof_media_depth_inches": 2,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
       "bioretention",
+      "swale",
+      "constructed_wetland",
+      "sand_filter",
+      "infiltration_trench",
       "infiltration_basin",
-      "manufactured_treatment",
       "permeable_pavement",
-      "swale"
+      "green_roof",
+      "manufactured_treatment"
     ],
-    "enriched_at": "2026-08-13T07:39:27.762Z",
-    "enrich_model": "composer-2.5:run-cb177b5b-866b-4b57-9187-933d1f1801f6",
-    "enrich_notes": "2024 MS4 annual report, not a design manual; references Site Plan Requirements, Sewer Use Regulations, and Stormwater BMP Guidance for engineering criteria. On-site retention uses rainfall depth × impervious area: 1.0 in (<100,000 sf floor area) and 1.25 in (≥100,000 sf)—both explicit on page 27; scalar wqv_depth_inches set to 1.0 as the stated base requirement. No numeric TSS removal target, drawdown, infiltration rate, or SCM sizing dimensions in corpus. Consent Decree context cites treating 1-inch runoff before MS4 discharge (atlas summary).",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill-mg-5",
+    "enrich_notes": "Retention/WQ depth: first 1 inch of rainfall x impervious area infiltrated on site (BWSC site plan rule; 1.25 in for >=100,000 sq ft per current web page, not in corpus). Drawdown 72 h for bioretention, infiltration basins, dry wells, subsurface systems, swales. Gravel trench: groundwater >2 ft below trench bottom; bioretention not suitable where groundwater within 6 ft of surface. Bioretention media 2-4 ft, ponding at a minimum 6-9 in; planter boxes max 6 in ponding, 2-3 ft media. Infiltration basin soils min 0.50 in/hr; subsurface structures infiltrate at least 0.17 in/hr. Extensive green roof media 2-6 in. Dry swale soil bed >=18 in, HRT >=9 min.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "max_drawdown_hours",
-      "shwt_separation_inches",
-      "bioretention_media_depth_min_inches",
-      "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
-      "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
       "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
-      "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
     "wqv_basis": "rainfall",
     "value_qualifiers": {
-      "wqv_depth_inches": "design"
-    }
+      "bioretention_media_depth_min_inches": "min",
+      "bioretention_ponding_depth_inches": "min",
+      "design_infiltration_rate_in_per_hr": "min",
+      "green_roof_media_depth_inches": "range",
+      "max_drawdown_hours": "max",
+      "shwt_separation_inches": "min",
+      "wqv_depth_inches": "min"
+    },
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control",
+          "channel_protection"
+        ],
+        "quote": "Post-development peak rates for the 2-year and 10-year design storm events must be controlled to be less than or equal to the pre-development condition.",
+        "page": 14
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Post-development peak rates for the 2-year and 10-year design storm events must be controlled to be less than or equal to the pre-development condition.",
+        "page": 14
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "Evaluate the 100-year design storm event to demonstrate that there will be no increased flooding impacts off-site.",
+        "page": 14
+      }
+    ]
   }
 }

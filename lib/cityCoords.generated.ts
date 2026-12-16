@@ -559,4 +559,5 @@ export const GENERATED_CITY_CENTERS: Record<string, [number, number]> = {
   "nctcog-iswm-tx": [-97.1081, 32.7357],
   "oceanside-ca": [-117.3063, 33.2246],
   "central-oregon-cosm": [-121.2256, 43.9151],
+  "macomb-county-mi": [-82.9115, 42.6716],
 };

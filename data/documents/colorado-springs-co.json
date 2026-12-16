@@ -3,18 +3,19 @@
     "jurisdiction_name": "City of Colorado Springs",
     "jurisdiction_level": "municipality",
     "state_code": "CO",
-    "document_title": "City of Colorado Springs Drainage Criteria Manual, Volume 1 and Volume 2 (Stormwater Quality Policies, Procedures and Best Management Practices)",
-    "version_or_edition": "Volume 1: May 2014, revised January 2021 (Table 8-2 updated August 2025); Volume 2: May 2014, revised December 2020",
+    "document_title": "City of Colorado Springs Drainage Criteria Manual, Volume 1 and Volume 2, with DCM Update Chapter 8 (4 Step Process and Detention Principles)",
+    "version_or_edition": "Volume 1: May 2014, revised January 2021 (Table 8-2 updated August 2025); Volume 2: May 2014, revised December 2020; DCM Update Chapter 8: July 2025 (Final; supersedes Vol. 2 Chapters 1 and 5)",
     "adoption_or_effective_date": "2014-05",
-    "last_revised_date": "2021-01",
+    "last_revised_date": "2025-07",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
       5,
       100
     ],
-    "water_quality_volume_method": "Water Quality Capture Volume (WQCV) per Volume 2 Chapter 3 (MHFD method): WQCV in watershed inches from the imperviousness equation with a drain-time coefficient (40 h = 1.0, 24 h = 0.9, 12 h = 0.8), based on the 0.6-inch, 80th percentile runoff-producing event; storage volume V = WQCV/12 x A. Full Spectrum Detention also captures the Excess Urban Runoff Volume (EURV) released over 72 hours, with the WQCV released over 40 hours in extended detention basins. Treatment BMP design criteria are incorporated by reference from MHFD USDCM Volume 3 Chapter 4.",
+    "water_quality_volume_method": "4 Step Process (DCM Update Chapter 8, July 2025) for sites disturbing 1 acre or more: Step 1 volume reduction of at least 4% of the 2-year runoff volume or 10% of the WQSV by infiltration/evapotranspiration (MHFD-BMP Runoff Reduction tab or SWMM cascading planes); Step 2 treatment of at least 95% of the site by one of three standards: Volume Reduction (75% of the WQSV infiltrated), Water Quality Storage Volume (PCM treats/infiltrates the WQSV), or Pollutant Removal (treat the 80th percentile storm, about 1/3 of the 5-year, to a TSS median of 30 mg/L or less); Step 3 channel stabilization; Step 4 source control. The WQSV is the runoff from the water quality storm; the WQCV is computed per Volume 2 Chapter 3 (MHFD method: imperviousness equation with drain-time coefficient, based on the 0.6-inch, 80th percentile event). Detention is Full Spectrum Detention (EURV released over 72 hours, WQCV over 40 hours in extended detention basins). Treatment BMP design criteria are incorporated by reference from MHFD USDCM Volume 3 Chapter 4.",
     "peak_flow_calculation_method": [
       "Rational Method",
       "NRCS Curve Number Loss Method and Unit Hydrograph (HEC-HMS)",
@@ -23,7 +24,9 @@
     ],
     "required_hydrologic_hydraulic_software": [
       "HEC-HMS",
-      "EPA SWMM"
+      "EPA SWMM",
+      "MHFD-BMP workbook (Runoff Reduction tab)",
+      "HEC-RAS (or approved equivalent) for channel stability analysis"
     ],
     "approved_bmp_categories": [
       "Grass swale",
@@ -94,12 +97,72 @@
       "field": "design_parameters.ed_drain_time_hours",
       "excerpt": "WQCV: The WQCV release rate is determined based on a 40-hour drain time for extended detention basins.",
       "page_or_section": "PDF p. 257 (Vol. 1 Chapter 13 Storage, Full Spectrum Detention)"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "CHAPTER 8 4 STEP PROCESS AND DETENTION PRINCIPLES",
+      "page_or_section": "PDF p. 356 (Ch. 8 printed 7-i), DCM Update Chapter 8 table of contents"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Drainage Criteria Manual July 2025",
+      "page_or_section": "PDF p. 356 (Ch. 8 printed 7-i), DCM Update Chapter 8 page header"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "Drainage Criteria Manual July 2025",
+      "page_or_section": "PDF p. 356 (Ch. 8 printed 7-i), DCM Update Chapter 8 page header"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All development sites are required to provide a minimum volume reduction through infiltration, evaporation, and evapotranspiration of 4% of the runoff volume for the 2-year rainfall event, or 10% of the WQSV unless the project meet one of the following exceptions.",
+      "page_or_section": "PDF p. 365 (Ch. 8 printed 7-8), DCM Update Chapter 8 (July 2025), Section 4.2 Infiltration Requirements"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "All development sites are required to provide a minimum volume reduction through infiltration, evaporation, and evapotranspiration of 4% of the runoff volume for the 2-year rainfall event, or 10% of the WQSV unless the project meet one of the following exceptions.",
+      "page_or_section": "PDF p. 365 (Ch. 8 printed 7-8), DCM Update Chapter 8 (July 2025), Section 4.2 Infiltration Requirements"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "At least 95% of the development site must be treated using one or more of the treatment options described below.",
+      "page_or_section": "PDF p. 366 (Ch. 8 printed 7-9), DCM Update Chapter 8 (July 2025), Section 5.2 Treatment Coverage"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Pollutant Removal Standard: The PCM is designed to treat at a minimum the 80th percentile storm event (approximately 1/3 of the 5-year storm event).",
+      "page_or_section": "PDF p. 366 (Ch. 8 printed 7-9), DCM Update Chapter 8 (July 2025), Section 5.3 Treatment Options"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Volume Reduction Standard: The site is designed such that 75% of the WQSV is infiltrated.",
+      "page_or_section": "PDF p. 366 (Ch. 8 printed 7-9), DCM Update Chapter 8 (July 2025), Section 5.3 Treatment Options"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "All development sites are required to use the Runoff Reduction tab of the MHFD-BMP workbook or SWMM modeling using cascading planes for tracking and submittals.",
+      "page_or_section": "PDF p. 365 (Ch. 8 printed 7-8), DCM Update Chapter 8 (July 2025), Section 4.2 Infiltration Requirements"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "The analysis must utilize HEC-RAS or an approved equivalent software",
+      "page_or_section": "PDF p. 370 (Ch. 8 printed 7-13), DCM Update Chapter 8 (July 2025), Section 6.5 Channel Stabilization Scope"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The use of underground, storage-based control measures is generally prohibited.",
+      "page_or_section": "PDF p. 364 (Ch. 8 printed 7-7), DCM Update Chapter 8 (July 2025), Section 3.1.7 Underground PCMs"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "Water Quality Capture Volume (WQCV): A volume of water generated by the 80th percentile runoff event, in watershed inches. In the Colorado Springs area this volume is 0.6 inches.",
+      "page_or_section": "PDF p. 359 (Ch. 8 printed 7-2), DCM Update Chapter 8 (July 2025), Section 1.0 Definitions"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Files: DCM Volume 1 (Current DCM_Volume_1.pdf, May 2014 rev. January 2021, PDF pp. 1-304) and Volume 2 (Current DCM_Volume_2.pdf, May 2014 rev. December 2020, PDF pp. 305-355), posted 2025-08 on the Stormwater Criteria page. Volume 2 Chapter 1 and Chapter 5 are superseded by the separate DCM Update Chapter 8 (4-Step Process), which was not ingested; Volume 1 Chapter 4 is superseded by DCM Update Chapter 3. Treatment BMP design criteria (bioretention media, ponding, etc.) are incorporated by reference from MHFD USDCM Volume 3 and are not restated in these volumes, so those parameters are null. The 0.6 in value is the precipitation event behind the WQCV (80th percentile), applied to Fountain Creek per Chapter 3. Replaces the MHFD Vol. 3 placeholder. Added in the December 2026 gap fill.",
+    "review_notes": "Files: DCM Volume 1 (Current DCM_Volume_1.pdf, May 2014 rev. January 2021, PDF pp. 1-304), Volume 2 (Current DCM_Volume_2.pdf, May 2014 rev. December 2020, PDF pp. 305-355), both posted 2025-08 on the Stormwater Criteria page, and DCM Update Chapter 8 '4 Step Process and Detention Principles' (Final, July 2025; DCM Chapter 8 4 Step Process and Detention_Final.pdf, PDF pp. 356-371), which per the City's DCM Update page replaces Vol. 2 Chapter 1 (Stormwater Management and Planning) and Chapter 5 (Source Control BMPs). Chapter 8 was added in the December 2026 gap fill (batch G update): it sets the 4 Step Process triggers (1 acre), Step 1 volume reduction (4% of the 2-year runoff volume or 10% of WQSV), 95% treatment coverage, the three treatment standards and Full Spectrum Detention; the 2-year storm was added to the design storms. The draft DCM Update Chapter 9 (Volume Reduction, October 2026, marked DRAFT) was not ingested. Volume 1 Chapter 4 is superseded by DCM Update Chapter 3 (not ingested). Treatment BMP design criteria (bioretention media, ponding, etc.) are incorporated by reference from MHFD USDCM Volume 3 and are not restated, so those parameters are null. The 0.6 in value is the 80th percentile event behind the WQCV; Vol. 2 Ch. 3 calls it a precipitation event while the Ch. 8 definition calls it the runoff event 'in watershed inches', so the basis is kept as rainfall per the Vol. 2 derivation (needs review). Replaces the MHFD Vol. 3 placeholder. Added in the December 2026 gap fill.",
     "fields_not_found": [
       "design_parameters.max_drawdown_hours",
       "design_parameters.shwt_separation_inches",
@@ -120,7 +183,7 @@
   "source": {
     "document_url": "https://coloradosprings.gov/system/files/2025-08/Current%20DCM_Volume_1.pdf",
     "landing_page_url": "https://coloradosprings.gov/stormwater-enterprise/page/stormwater-criteria",
-    "retrieved_at": "2026-12-15T16:55:00.000Z",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
     "original_filename": "colorado-springs-co.pdf"
   },
   "design_parameters": {
@@ -146,6 +209,14 @@
       "wqv_depth_inches": "design"
     },
     "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "water_quality"
+        ],
+        "quote": "All development sites are required to provide a minimum volume reduction through infiltration, evaporation, and evapotranspiration of 4% of the runoff volume for the 2-year rainfall event, or 10% of the WQSV unless the project meet one of the following exceptions.",
+        "page": 365
+      },
       {
         "years": 5,
         "purposes": [
@@ -177,7 +248,7 @@
     ],
     "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
-    "enrich_notes": "WQCV based on the 0.6 in (80th percentile) event; EDB WQCV drain time 40 h, EURV 72 h (Full Spectrum Detention); minimum 12 h drain for non-sedimentation measures. BMP-specific criteria come from MHFD USDCM Vol. 3 by reference.",
+    "enrich_notes": "WQCV based on the 0.6 in (80th percentile) event (Vol. 2 Ch. 3; restated in DCM Update Ch. 8 definitions, July 2025); EDB WQCV drain time 40 h, EURV 72 h (Full Spectrum Detention); 4 Step Process per DCM Update Ch. 8 (Step 1 volume reduction 4% of 2-yr runoff or 10% WQSV; 75% WQSV infiltrated meets Step 2). BMP-specific criteria come from MHFD USDCM Vol. 3 by reference.",
     "fields_not_found": [
       "max_drawdown_hours",
       "shwt_separation_inches",

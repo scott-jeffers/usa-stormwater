@@ -3,142 +3,151 @@
     "jurisdiction_name": "Salt Lake City",
     "jurisdiction_level": "municipality",
     "state_code": "UT",
-    "document_title": "Salt Lake City Municipal Separate Storm Sewer System (MS4) Storm Water Management Plan",
-    "version_or_edition": "December 2021, Version 2024.1",
-    "adoption_or_effective_date": "2021-12",
-    "last_revised_date": "2024",
+    "document_title": "SLC Building Design & Processes Manual (Part 2, Section 2.2.2 Storm Water)",
+    "version_or_edition": "Last Revised 10-2012",
+    "adoption_or_effective_date": null,
+    "last_revised_date": "2012-10",
     "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      10,
+      50,
       100
     ],
-    "water_quality_volume_method": "Retain on site less than or equal to the 80th percentile storm event (or predevelopment hydrologic condition, whichever is less) for new development ≥1 acre (or common plan ≥1 acre). Redevelopment that increases impervious area by more than 10% must retain the net increase in volume for events ≤ the 80th percentile storm. Detention: limit discharge to 0.2 cfs/acre during the 100-year storm for sites with >15,000 sq ft impervious.",
+    "water_quality_volume_method": "No water quality volume is set in this manual. Restrictive Discharge Policy limits site discharge to 0.20 cfs/acre with on-site storage; detention outlets must carry a water quality device; oil and grease treatment is required for sites with more than 6 parking stalls; GI volume reduction is encouraged. (The city's 2024 SWMP adds an 80th percentile retention standard not stated in this 2012 manual.)",
     "peak_flow_calculation_method": [
-      "Rational Method (projects <1 acre)",
-      "SCS Curve Number method (projects ≥1 acre)"
+      "Rational Method (single sub-basin under one acre)",
+      "NRCS (SCS) Curve Number method",
+      "SCS Unit Hydrograph",
+      "Farmer Fletcher 3-hour storm distribution (NOAA Atlas 14 depths)"
     ],
-    "required_hydrologic_hydraulic_software": [],
+    "required_hydrologic_hydraulic_software": [
+      "SWMM 5",
+      "HEC-HMS (version 1.1 and later)"
+    ],
     "approved_bmp_categories": [
-      "On-site Detention Facilities",
-      "Retention / Volume Reduction",
-      "Low Impact Development (LID)",
-      "Green Infrastructure (GI)",
-      "Structural Water Quality BMPs",
-      "Construction Site Erosion and Sediment Controls",
-      "Pollution Prevention / Good Housekeeping SOPs"
+      "Surface detention basins",
+      "Underground detention",
+      "Retention systems (no offsite discharge)",
+      "Detention outlet water quality devices",
+      "Oil and grease pretreatment for parking areas"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "SALT LAKE CITY MUNICIPAL SEPARATE STORM SEWER SYSTEM (MS4)",
-      "page_or_section": "Cover, Page 1"
-    },
-    {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Permit for Discharge from Salt Lake City's Separate Storm Sewer System (MS4) Permit Number UTS000002",
-      "page_or_section": "Introduction"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "Utah Pollutant Discharge Elimination System (UPDES) Permit... Utah Department of Environmental Quality (DEQ), Division of Water Quality (DWQ)",
-      "page_or_section": "Section 1.0"
+      "excerpt": "Salt Lake City has adopted a Riparian Corridor Overlay (RCO) district",
+      "page_or_section": "PDF p. 60, Section 2.2.2 Storm Water"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "STORM WATER MANAGEMENT PLAN",
-      "page_or_section": "Cover, Page 1"
+      "excerpt": "Building Design & Processes Manual",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "December 2021, Version 2024.1",
-      "page_or_section": "Cover, Page 1"
-    },
-    {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "December 2021, Version 2024.1",
-      "page_or_section": "Cover, Page 1"
+      "excerpt": "Last Revised 10-2012",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.last_revised_date",
-      "excerpt": "Version 2024.1",
-      "page_or_section": "Cover, Page 1"
+      "excerpt": "Last Revised 10-2012",
+      "page_or_section": "PDF p. 1 (cover)"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "The City's Storm Water Management Plan (SWMP) was developed to comply with the 2021 Municipal Separate Storm Sewer System (MS4) Utah Pollutant Discharge Elimination System (UPDES) Permit",
-      "page_or_section": "Section 1.0"
+      "excerpt": "This document is meant to clarify the City's design standards, referred to in the city ordinance for the purpose of obtaining a mitigation credit for storm drain fees.",
+      "page_or_section": "PDF p. 51, Section 2.2.2 Storm Water"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Salt Lake City requires all commercial, industrial, and residential developments with impervious areas greater than 15,000 square feet to provide onsite detention facilities to limit the discharge to a pre-development rate of 0.2 cubic feet per second per acre during the 100-year storm.",
-      "page_or_section": "PDF p. 11 (printed 11); also PDF p. 50"
+      "excerpt": "For Technical Drainage Studies in Salt Lake City, the data that should be entered into the precipitation model should come from the 3 hour storm event for the 10 and the 100 year recurrence interval.",
+      "page_or_section": "PDF p. 55, Section 2.2.2 Storm Water, Rainfall"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Inlet spacing and configuration shall be designed to collect runoff from the 10 year (or minor) storm event.",
+      "page_or_section": "PDF p. 58, Section 2.2.2 Storm Water, Manageability of Storm Water"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Sag Point 50-year",
+      "page_or_section": "PDF p. 59, Section 2.2.2 Storm Water, Design Gutter Spread table"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "requiring new and redevelopment sites greater than 1-acre (or part of a common plan of development collectively disturbing greater than or equal to 1-acre) to retain less than or equal to the 80th Percentile storm event, or a predevelopment hydrologic condition, whichever is less.",
-      "page_or_section": "PDF p. 11 (printed 11); redevelopment >10% and 0.2 cfs/acre 100-year detention on PDF p. 50"
+      "excerpt": "Detention systems shall include a water quality device on the outlet pipes.",
+      "page_or_section": "PDF p. 59, Section 2.2.2 Storm Water, Detention & Retention"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "If the redevelopment project increases the impervious area by more than 10%, the project will be required to manage rainfall on-site and retain the net increase in volume associated with the precipitation from all rainfall events less than or equal to the 80th percentile storm event.",
-      "page_or_section": "Section 7.1.2, Page 51"
+      "excerpt": "Stormwater treatment for oil and grease shall be provided for all sites in Salt Lake City with more than 6 parking stalls.",
+      "page_or_section": "PDF p. 60, Section 2.2.2 Storm Water"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "restricts the eventual discharge of this runoff to a maximum allowable discharge rate of (1/5 ft3 /sec) / acre or 0.20 cfs / acre of development.",
+      "page_or_section": "PDF p. 51, Section 2.2.2 Storm Water, Restrictive Discharge Policy"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The SLC Design and Process Manual provides specific hydrologic methods (Rational Method for <1-acre projects and SCS Curve Number for all others) for calculating runoff volumes, and for determining the 80th Percentile Storm depth and associated water quality volume.",
-      "page_or_section": "PDF p. 51 (printed 51), Section 7.1.2"
+      "excerpt": "the Rational Method is being limited to projects that contain a single hydrologic sub-basin that has a total project size of less than one-acre. Projects more than one-acre should use the NRCS (SCS) Curve Number method along with the unit hydrograph described in the Rainfall Chapter of this manual.",
+      "page_or_section": "PDF p. 56, Section 2.2.2 Storm Water, Runoff"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The SCS Unit Hydrograph transform method shall be used in hydrologic modeling.",
+      "page_or_section": "PDF p. 58, Section 2.2.2 Storm Water, Lag Time"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Farmer Fletcher Unit Hydrograph",
+      "page_or_section": "PDF p. 55, Section 2.2.2 Storm Water, Rainfall"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Salt Lake City accepts the following 3 hydrologic models. More models may be added in the future. SWMM 5 HEC-HMS, version 1.1 and later Rational Method",
+      "page_or_section": "PDF p. 56, Section 2.2.2 Storm Water"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Salt Lake City will implement requirements for structural BMPs for on-site detention, retention, and water quality improvement, where applicable, as part of the construction review process. ... The City requires the evaluation and inclusion of GI or LID control BMPs to meet these goals, where feasible.",
-      "page_or_section": "PDF p. 50-51 (printed 50-51), Section 7.1.2"
+      "excerpt": "Salt Lake City relies heavily on individual storm detention systems (controlled offsite discharge) and retention systems (no offsite discharge) to control flooding within the City.",
+      "page_or_section": "PDF p. 59, Section 2.2.2 Storm Water, Detention & Retention"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The City allows for the use of any suitable BMP from the DWQ LID guidance manual (A Guide to Low Impact Development in Utah).",
-      "page_or_section": "Section 7.1.2, Page 51"
+      "excerpt": "Underground detention basins that includes the voids in gravel or crushed rock as a storage area cannot use a void ratio greater than .30.",
+      "page_or_section": "PDF p. 59, Section 2.2.2 Storm Water, Detention & Retention"
     },
     {
-      "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "site-specific calculations of the design storm runoff volumes for the 80th percentile storm event depth",
-      "page_or_section": "salt-lake-city-ut-c0070, page 51 (ENFORCEMENT)"
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Surface detention and retention systems shall be designed to discharge or infiltrate the detention system contents within 72 hours following the end of the storm event.",
+      "page_or_section": "PDF p. 59, Section 2.2.2 Storm Water, Detention & Retention"
     },
     {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "limit the discharge to a pre-development rate of 0.2 cubic feet per second per acre during the 100-year storm",
-      "page_or_section": "salt-lake-city-ut-c0024, page 11 (Long-Term Storm Water Management)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "structural BMPs such as grass swales and detention basins",
-      "page_or_section": "salt-lake-city-ut-c0073, page 54 (BMP 18)"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "provide onsite detention facilities to limit the discharge to a pre-development rate of 0.2 cubic feet per second per acre during the 100-year storm",
-      "page_or_section": "salt-lake-city-ut-c0024, page 11"
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "Some of these practices include sheet-flow runoff from impervious areas onto pervious areas, such as parking into landscape, filter strips, infiltration basins, design of small-scale wetlands, perforated pipes or cisterns, green roofs and vegetated swales.",
+      "page_or_section": "PDF p. 52, Section 2.2.2 Storm Water, Reduce Stormwater Runoff Volume"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Program plan (MS4 SWMP), not a full drainage design manual. Design criteria summarized from post-construction program text and references to the separate SLC Building Process & Design Manual / DWQ LID guide; numeric 80th-percentile rainfall depth and full BMP design specs live in those companion documents.",
+    "review_notes": "Salt Lake City's own design manual: SLC Building Design & Processes Manual, Last Revised 10-2012 (101 PDF pages; stormwater Section 2.2.2 on PDF pp. 50-62), posted by SLC Public Utilities on slcdocs.com. Replaces the stand-in (the city's MS4 Storm Water Management Plan v2024.1), which says this 2012 manual is the governing post-construction design manual and is under revision; check for a newer edition before use. Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.required_hydrologic_hydraulic_software",
-      "design_criteria.design_storm_return_periods_years (only 100-year detention criterion stated; 80th percentile is a percentile storm, not a return-period year)"
+      "document_metadata.adoption_or_effective_date"
     ]
   },
   "source": {
-    "document_url": "https://www.slcdocs.com/utilities/Stormwater/SaltLakeCity_MS4_UTS000002_SWMP_v2024.1.pdf",
-    "landing_page_url": "https://www.slc.gov/utilities/",
-    "retrieved_at": "2026-08-08T11:41:33.902Z",
-    "original_filename": "SaltLakeCity_MS4_UTS000002_SWMP_v2024.1.pdf"
+    "document_url": "https://www.slcdocs.com/utilities/PDF%20Files/SLC%20Design%20Process%20Manual.pdf",
+    "landing_page_url": "https://www.slc.gov/utilities/stormwater-and-flood-control/",
+    "retrieved_at": "2026-12-15T12:00:00.000Z",
+    "original_filename": "salt-lake-city-ut.pdf"
   },
   "design_parameters": {
     "wqv_depth_inches": null,
-    "max_drawdown_hours": null,
+    "max_drawdown_hours": 72,
     "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
@@ -154,16 +163,16 @@
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
     "practice_mentions": [
-      "extended_detention",
+      "infiltration_basin",
+      "constructed_wetland",
+      "green_roof",
       "swale"
     ],
-    "enriched_at": "2026-08-13T10:01:06.618Z",
-    "enrich_model": "composer-2.5:run-c39dbd46-b73d-460f-887f-e0477e6d7675",
-    "enrich_notes": "Corpus is the MS4 SWMP, not the SLC Building Process & Design Manual or DWQ LID guide. Retention is tied to the 80th-percentile storm depth and WQV methods are delegated to the Design Manual; no inch-depth for that storm appears here. Detention applies above 15,000 sq ft impervious at 0.2 cfs/acre (100-year). LID/GI from DWQ manual when feasible; no SCM sizing tables in excerpts.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_notes": "Detention/retention must discharge or infiltrate within 72 h after the storm; 1 ft freeboard; parking-lot detention max 12 in deep; side slopes no steeper than 1:3; gravel storage void ratio max 0.30; release limit 0.20 cfs/acre. GI practices only listed, no design standards.",
     "enrich_schema_version": 2,
     "fields_not_found": [
       "wqv_depth_inches",
-      "max_drawdown_hours",
       "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
@@ -179,14 +188,34 @@
       "green_roof_slope_percent",
       "mtd_verification_program"
     ],
+    "value_qualifiers": {
+      "max_drawdown_hours": "max"
+    },
     "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Inlet spacing and configuration shall be designed to collect runoff from the 10 year (or minor) storm event.",
+        "page": 58
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Sag Point 50-year",
+        "page": 59
+      },
       {
         "years": 100,
         "purposes": [
-          "peak_control"
+          "flood",
+          "conveyance"
         ],
-        "quote": "Salt Lake City requires all commercial, industrial, and residential developments with impervious areas greater than 15,000 square feet to provide onsite detention facilities to limit the discharge to a pre-development rate of 0.2 cubic feet per second per acre during the 100-year storm.",
-        "page": 11
+        "quote": "Hereafter, in this manual, the Major Event refers to the 100 year flood event.",
+        "page": 55
       }
     ]
   }
