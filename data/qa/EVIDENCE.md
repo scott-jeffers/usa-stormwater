@@ -1,25 +1,25 @@
 # Evidence QA report
 
-Generated: 2026-12-16T00:48:36.895Z by `npm run qa:evidence`
+Generated: 2026-12-16T01:15:31.789Z by `npm run qa:evidence`
 
 Strict check: each excerpt must appear in the source manual (exact, or a close
 in-order match with **every number identical**), and each extracted number must
 be stated in its own excerpt.
 
-## Records (442)
+## Records (444)
 
 | Status | Count |
 |--------|------:|
-| Passed | 327 |
-| Warnings only | 115 |
+| Passed | 328 |
+| Warnings only | 116 |
 | Failed (excerpt not in source) | 0 |
 
-## Excerpts (8022)
+## Excerpts (8080)
 
 | Result | Count | Share |
 |--------|------:|------:|
-| Exact | 7642 | 95.3% |
-| Close match, numbers identical | 362 | 4.5% |
+| Exact | 7705 | 95.4% |
+| Close match, numbers identical | 357 | 4.4% |
 | Can't check: PDF text lost the numbers | 18 | 0.2% |
 | … of which checked by eye on the page image (`data/qa/visual-checks.json`) | 5 | 0.1% |
 | Not found in source / different number | 0 | 0.0% |
@@ -29,7 +29,7 @@ be stated in its own excerpt.
 | Kind | Count |
 |------|------:|
 | no_evidence | 77 |
-| value_not_in_excerpt | 75 |
+| value_not_in_excerpt | 76 |
 
 ## National drafts and practice pages
 

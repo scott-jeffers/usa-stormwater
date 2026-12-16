@@ -454,12 +454,6 @@
    "value": 1.2,
    "basis": "rainfall"
   },
-  "nashua-nh|wqv_depth_inches": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 1,
-   "basis": "rainfall"
-  },
   "nc-state|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "weak",
@@ -1483,11 +1477,6 @@
    "value": 48,
    "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (2026 SWMM (cover: July 2026 Edition)), PDF p. 369 (printed 4-86), 10.1.4.1.2 Drawdown Time"
   },
-  "tallahassee-fl|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 72
-  },
   "tn-state|max_drawdown_hours": {
    "qualifier": "max",
    "verdict": "weak",
@@ -2156,11 +2145,6 @@
    "qualifier": "min",
    "verdict": "ok",
    "value": 12
-  },
-  "tallahassee-fl|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 24
   },
   "tn-state|shwt_separation_inches": {
    "qualifier": "min",
@@ -4496,11 +4480,6 @@
    "verdict": "ok",
    "value": 1.5
   },
-  "tallahassee-fl|length_to_width_ratio": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 2
-  },
   "tn-state|length_to_width_ratio": {
    "qualifier": "min",
    "verdict": "removed",
@@ -4775,12 +4754,6 @@
    "qualifier": "max",
    "verdict": "ok",
    "value": 2
-  },
-  "broward-county-fl|swale_longitudinal_slope_percent": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 0.3,
-   "note": "Roadway swales"
   },
   "charleston-wv|swale_longitudinal_slope_percent": {
    "qualifier": "max",
@@ -5527,30 +5500,6 @@
    "value": 24,
    "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
   },
-  "polk-county-fl|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 72,
-   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.c.2 / 4.1.d.2"
-  },
-  "polk-county-fl|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 12,
-   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 24 (printed 21), 4.1.e.3"
-  },
-  "polk-county-fl|permanent_pool_depth_inches": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 96,
-   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
-  },
-  "polk-county-fl|ed_drain_time_hours": {
-   "qualifier": "design",
-   "verdict": "ok",
-   "value": 24,
-   "note": "Dec 2026 full review, read against the PDF: unchanged in the new edition (Effective October 31, 2025 (with appendices, as adopted)), PDF p. 22 (printed 19), 4.1.a.3"
-  },
   "clayton-county-ga|wqv_depth_inches": {
    "qualifier": "design",
    "verdict": "ok",
@@ -5735,35 +5684,6 @@
    "verdict": "ok",
    "value": 48,
    "note": "Dec 2026 full review, read against the PDF: 48 h is the default hydraulic residence time for sizing"
-  },
-  "gary-in|wqv_depth_inches": {
-   "qualifier": "min",
-   "verdict": "corrected",
-   "value": 1,
-   "basis": "runoff",
-   "corrected_value": 0.5,
-   "note": "Dec 2026 full review, read against the PDF: treat at least one-half inch of runoff from impervious surfaces"
-  },
-  "gary-in|max_drawdown_hours": {
-   "qualifier": "typical",
-   "verdict": "ok",
-   "value": 24
-  },
-  "gary-in|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 36
-  },
-  "gary-in|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 48
-  },
-  "gary-in|length_to_width_ratio": {
-   "qualifier": "min",
-   "verdict": "removed",
-   "value": 2,
-   "note": "Construction sediment trap"
   },
   "portsmouth-va|design_infiltration_rate_in_per_hr": {
    "qualifier": "min",
@@ -7310,114 +7230,6 @@
    "verdict": "ok",
    "value": 4,
    "note": "Dec 2026 gap fill, read against the PDF p. 175: Appendix A water quality swale, longitudinal slope generally 1-2% and should not exceed 4%; maximum"
-  },
-  "contra-costa-c3|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 72,
-   "note": "Dec 2026 gap fill, read against the PDF p. 98: design criterion for dry wells and infiltration basins that a full basin drain completely within 72 hours (repeated in Appendix E p. 182)."
-  },
-  "contra-costa-c3|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 120,
-   "note": "Dec 2026 gap fill, read against the PDF p. 98: dry well/infiltration basin criterion, bottom of facility to seasonally high groundwater >= 10 ft (Appendix E p. 182: 'shall be at least 10 feet' for any infiltration device)."
-  },
-  "contra-costa-c3|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 18,
-   "note": "Dec 2026 gap fill, read against the PDF p. 80: Bioretention dimensions table for treatment-only projects, soil mix depth 18-inch minimum (checklist p. 88 repeats 18-inch)."
-  },
-  "contra-costa-c3|bioretention_ponding_depth_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 6,
-   "note": "Dec 2026 gap fill, read against the PDF p. 80: Bioretention dimensions table, surface reservoir mean depth 6-inch minimum (a minimum, not a cap)."
-  },
-  "contra-costa-c3|permeable_pavement_storage_depth_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 3,
-   "note": "Dec 2026 gap fill, read against the PDF p. 77: Pervious Pavements design sheet, base course is a minimum 3-inch depth for runoff retention (deeper typically needed for structure)."
-  },
-  "contra-costa-c3|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 5,
-   "note": "Dec 2026 gap fill, read against the PDF p. 83: bioretention soil mix must maintain a minimum percolation rate of 5 in/hr for the life of the facility (media rate, not native-soil rate)."
-  },
-  "concord-ca|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 72,
-   "note": "Dec 2026 gap fill, read against the PDF p. 98: design criterion for dry wells and infiltration basins that a full basin drain completely within 72 hours (repeated in Appendix E p. 182)."
-  },
-  "concord-ca|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 120,
-   "note": "Dec 2026 gap fill, read against the PDF p. 98: dry well/infiltration basin criterion, bottom of facility to seasonally high groundwater >= 10 ft (Appendix E p. 182: 'shall be at least 10 feet' for any infiltration device)."
-  },
-  "concord-ca|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 18,
-   "note": "Dec 2026 gap fill, read against the PDF p. 80: Bioretention dimensions table for treatment-only projects, soil mix depth 18-inch minimum (checklist p. 88 repeats 18-inch)."
-  },
-  "concord-ca|bioretention_ponding_depth_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 6,
-   "note": "Dec 2026 gap fill, read against the PDF p. 80: Bioretention dimensions table, surface reservoir mean depth 6-inch minimum (a minimum, not a cap)."
-  },
-  "concord-ca|permeable_pavement_storage_depth_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 3,
-   "note": "Dec 2026 gap fill, read against the PDF p. 77: Pervious Pavements design sheet, base course is a minimum 3-inch depth for runoff retention (deeper typically needed for structure)."
-  },
-  "concord-ca|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 5,
-   "note": "Dec 2026 gap fill, read against the PDF p. 83: bioretention soil mix must maintain a minimum percolation rate of 5 in/hr for the life of the facility (media rate, not native-soil rate)."
-  },
-  "contra-costa-county-ca|max_drawdown_hours": {
-   "qualifier": "max",
-   "verdict": "ok",
-   "value": 72,
-   "note": "Dec 2026 gap fill, read against the PDF p. 98: design criterion for dry wells and infiltration basins that a full basin drain completely within 72 hours (repeated in Appendix E p. 182)."
-  },
-  "contra-costa-county-ca|shwt_separation_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 120,
-   "note": "Dec 2026 gap fill, read against the PDF p. 98: dry well/infiltration basin criterion, bottom of facility to seasonally high groundwater >= 10 ft (Appendix E p. 182: 'shall be at least 10 feet' for any infiltration device)."
-  },
-  "contra-costa-county-ca|bioretention_media_depth_min_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 18,
-   "note": "Dec 2026 gap fill, read against the PDF p. 80: Bioretention dimensions table for treatment-only projects, soil mix depth 18-inch minimum (checklist p. 88 repeats 18-inch)."
-  },
-  "contra-costa-county-ca|bioretention_ponding_depth_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 6,
-   "note": "Dec 2026 gap fill, read against the PDF p. 80: Bioretention dimensions table, surface reservoir mean depth 6-inch minimum (a minimum, not a cap)."
-  },
-  "contra-costa-county-ca|permeable_pavement_storage_depth_inches": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 3,
-   "note": "Dec 2026 gap fill, read against the PDF p. 77: Pervious Pavements design sheet, base course is a minimum 3-inch depth for runoff retention (deeper typically needed for structure)."
-  },
-  "contra-costa-county-ca|design_infiltration_rate_in_per_hr": {
-   "qualifier": "min",
-   "verdict": "ok",
-   "value": 5,
-   "note": "Dec 2026 gap fill, read against the PDF p. 83: bioretention soil mix must maintain a minimum percolation rate of 5 in/hr for the life of the facility (media rate, not native-soil rate)."
   },
   "co-cdot-drainage|max_drawdown_hours": {
    "qualifier": "max",
@@ -9368,6 +9180,280 @@
    "verdict": "ok",
    "value": 48,
    "note": "Dec 2026 gap fill, read against the PDF p. 73: wet/permanent pool detention basins: permanent pool depth minimum 4 feet"
+  },
+  "nh-nhdes-manual|wqv_depth_inches": {
+   "qualifier": "design",
+   "basis": "rainfall",
+   "verdict": "ok",
+   "value": 1,
+   "note": "Dec 2026 gap fill, read against the PDF p. 48 (printed 39): Table 4-1 Design Criteria Summary defines WQV = (P)(Rv)(A) with P = 1-inch of rainfall; same P in Section 4.2.2 (PDF p. 50). Rainfall depth, converted to runoff by Rv."
+  },
+  "nh-nhdes-manual|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 50 (printed 41): infiltrating SCMs 'must be designed to drain the WQV within at least 72 hours' (24-48 h is only 'should'); PDF p. 60 Step 3: infiltration practices 'must be designed to completely drain the DSV within 72 hours'. Fact sheets repeat 'less than 72 hours'."
+  },
+  "nh-nhdes-manual|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36,
+   "note": "Dec 2026 gap fill, read against the PDF pp. 171 and 177 (printed A-49, A-55): infiltration basin and infiltration trench design-parameter tables, depth to bedrock and SHWT 'greater than or equal to 3 feet from bottom of SCM' (4 ft in groundwater/water supply intake protection areas; 1 ft if runoff pre-treated). Bioretention/permeable pavement with filter course use 1 ft."
+  },
+  "nh-nhdes-manual|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 gap fill, read against the PDF p. 159 (printed A-37): Bioretention Systems design parameters, Depth of Bioretention Soil Mixture 'Greater than or equal to 12 inches'. Post-construction design value, not an example."
+  },
+  "nh-nhdes-manual|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 63 (printed 54): Section 4.5.2 Step 1, the site evaluation must ensure infiltration practices are not installed 'within areas where the design infiltration rate is less than 0.50 inches per hour' (filtering practices with daylighting underdrain exempt). Minimum design infiltration rate for infiltration SCMs."
+  },
+  "nh-nhdes-manual|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 gap fill, read against the PDF p. 233 (printed A-111): Wet Pond design parameters, Permanent Pool Depth 'Average depth of 3 to 6 feet; no greater than 8 feet'. 8 ft = 96 in recorded as the maximum."
+  },
+  "nh-nhdes-manual|ed_drain_time_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 213 (printed A-91): Extended Dry Detention Pond design parameters, Extended Detention Drawdown '24-hour minimum' (outlet sized Qmax <= 2*Qavg, Qavg = EDV/24 h)."
+  },
+  "nh-nhdes-manual|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF pp. 233 and 205 (printed A-111, A-83): wet pond 'Length to Width Ratio 3:1 minimum'; stormwater wetland and gravel wetland 3:1 minimum per cell."
+  },
+  "nh-nhdes-manual|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 205 (printed A-83): Stormwater Wetland design parameters, Extended Detention Drawdown (if applicable) '24-hour minimum'. Applies only where an extended detention volume is provided."
+  },
+  "nh-nhdes-manual|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 218 (printed A-96): Flow-Through Treatment Swale design parameters, Bottom Width '4 to 8 feet' (up to 16 ft with a dividing berm). 4 ft = 48 in is the lower bound."
+  },
+  "nh-nhdes-manual|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 218 (printed A-96): Flow-Through Treatment Swale, Longitudinal Slope '0.5 percent to 2 percent without check dams. 2 percent to 5 percent with check dams.' 5% is the maximum with check dams."
+  },
+  "gary-in|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 434: 7.5.1.1 item 2 is a 'shall' requirement for all detention basins: storage duration not in excess of 48 hours from the start of the storm."
+  },
+  "gary-in|permanent_pool_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 120,
+   "note": "Dec 2026 gap fill, read against the PDF p. 436: 7.5.1.3 item 2, wet bottom basins 'shall' have a minimum normal depth of 10 ft at the deepest point (also Table 7-1 'Minimum pool 10', p. 434); deepest-point depth, not average."
+  },
+  "polk-county-fl|wqv_depth_inches": {
+   "qualifier": "design",
+   "verdict": "ok",
+   "value": 1,
+   "basis": "rainfall",
+   "note": "Dec 2026 gap fill, read against the PDF p. 102: LDC Section 740 C.13 requires retention of the runoff from the first one inch of rainfall (option for drainage areas under 100 acres: retention of the first one half inch of runoff); a mandatory 'shall' requirement for all applicable development."
+  },
+  "tallahassee-fl|wqv_depth_inches": {
+   "qualifier": "min",
+   "basis": "runoff",
+   "verdict": "ok",
+   "value": 1.125,
+   "note": "Dec 2026 gap fill, read against the PDF p. 97: Sec. 5-86(c)(2)c requires on-line retention or detention with underdrain filtration to treat at least the first 1.125 inches of runoff; (c)(2)d sets the same minimum for any director-approved alternative. Off-line retention (0.75 in.) and wet detention (3 in. rainfall / 1.5 in. runoff) noted in enrich_notes."
+  },
+  "tallahassee-fl|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 97: Sec. 5-86(c)(2)b-c require the treatment volume of off-line retention, retention basins and filtration detention to be available again within 72 hours following a storm event (mandatory 'shall')."
+  },
+  "contra-costa-c3|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 18,
+   "note": "Dec 2026 gap fill, read against the PDF p. 88: bioretention Dimensions table for treatment-only projects, 'Soil mix depth 18-inch minimum' (Revised 9th Ed., June 2025)"
+  },
+  "contra-costa-c3|bioretention_ponding_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 6,
+   "note": "Dec 2026 gap fill, read against the PDF p. 88: bioretention Dimensions table, 'Surface reservoir mean depth 6-inch minimum' required for treatment-only facilities"
+  },
+  "contra-costa-c3|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 90: bioretention planting soil mix 'must maintain a minimum percolation rate of 5 inches per hour' (media rate, not native soil)"
+  },
+  "contra-costa-c3|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 120,
+   "note": "Dec 2026 gap fill, read against the PDF p. 106: dry well/infiltration basin criteria require >=10 ft to seasonally high groundwater; Appendix E p. 183 'shall be at least 10 feet'"
+  },
+  "contra-costa-c3|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 106: dry well/infiltration basin criterion: full basin drains completely within 72 hours"
+  },
+  "contra-costa-c3|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF p. 86: pervious pavement base course 'a minimum 3-inch depth for runoff retention'"
+  },
+  "concord-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 18,
+   "note": "Dec 2026 gap fill, read against the PDF p. 88: bioretention Dimensions table for treatment-only projects, 'Soil mix depth 18-inch minimum' (Revised 9th Ed., June 2025)"
+  },
+  "concord-ca|bioretention_ponding_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 6,
+   "note": "Dec 2026 gap fill, read against the PDF p. 88: bioretention Dimensions table, 'Surface reservoir mean depth 6-inch minimum' required for treatment-only facilities"
+  },
+  "concord-ca|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 90: bioretention planting soil mix 'must maintain a minimum percolation rate of 5 inches per hour' (media rate, not native soil)"
+  },
+  "concord-ca|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 120,
+   "note": "Dec 2026 gap fill, read against the PDF p. 106: dry well/infiltration basin criteria require >=10 ft to seasonally high groundwater; Appendix E p. 183 'shall be at least 10 feet'"
+  },
+  "concord-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 106: dry well/infiltration basin criterion: full basin drains completely within 72 hours"
+  },
+  "concord-ca|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF p. 86: pervious pavement base course 'a minimum 3-inch depth for runoff retention'"
+  },
+  "contra-costa-county-ca|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 18,
+   "note": "Dec 2026 gap fill, read against the PDF p. 88: bioretention Dimensions table for treatment-only projects, 'Soil mix depth 18-inch minimum' (Revised 9th Ed., June 2025)"
+  },
+  "contra-costa-county-ca|bioretention_ponding_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 6,
+   "note": "Dec 2026 gap fill, read against the PDF p. 88: bioretention Dimensions table, 'Surface reservoir mean depth 6-inch minimum' required for treatment-only facilities"
+  },
+  "contra-costa-county-ca|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 90: bioretention planting soil mix 'must maintain a minimum percolation rate of 5 inches per hour' (media rate, not native soil)"
+  },
+  "contra-costa-county-ca|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 120,
+   "note": "Dec 2026 gap fill, read against the PDF p. 106: dry well/infiltration basin criteria require >=10 ft to seasonally high groundwater; Appendix E p. 183 'shall be at least 10 feet'"
+  },
+  "contra-costa-county-ca|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 106: dry well/infiltration basin criterion: full basin drains completely within 72 hours"
+  },
+  "contra-costa-county-ca|permeable_pavement_storage_depth_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF p. 86: pervious pavement base course 'a minimum 3-inch depth for runoff retention'"
+  },
+  "nashua-nh|wqv_depth_inches": {
+   "qualifier": "design",
+   "basis": "rainfall",
+   "verdict": "ok",
+   "value": 1,
+   "note": "Dec 2026 gap fill, read against the PDF p. 48 (printed 39): Table 4-1 Design Criteria Summary defines WQV = (P)(Rv)(A) with P = 1-inch of rainfall; same P in Section 4.2.2 (PDF p. 50). Rainfall depth, converted to runoff by Rv."
+  },
+  "nashua-nh|max_drawdown_hours": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 72,
+   "note": "Dec 2026 gap fill, read against the PDF p. 50 (printed 41): infiltrating SCMs 'must be designed to drain the WQV within at least 72 hours' (24-48 h is only 'should'); PDF p. 60 Step 3: infiltration practices 'must be designed to completely drain the DSV within 72 hours'. Fact sheets repeat 'less than 72 hours'."
+  },
+  "nashua-nh|shwt_separation_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 36,
+   "note": "Dec 2026 gap fill, read against the PDF pp. 171 and 177 (printed A-49, A-55): infiltration basin and infiltration trench design-parameter tables, depth to bedrock and SHWT 'greater than or equal to 3 feet from bottom of SCM' (4 ft in groundwater/water supply intake protection areas; 1 ft if runoff pre-treated). Bioretention/permeable pavement with filter course use 1 ft."
+  },
+  "nashua-nh|bioretention_media_depth_min_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 12,
+   "note": "Dec 2026 gap fill, read against the PDF p. 159 (printed A-37): Bioretention Systems design parameters, Depth of Bioretention Soil Mixture 'Greater than or equal to 12 inches'. Post-construction design value, not an example."
+  },
+  "nashua-nh|design_infiltration_rate_in_per_hr": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 0.5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 63 (printed 54): Section 4.5.2 Step 1, the site evaluation must ensure infiltration practices are not installed 'within areas where the design infiltration rate is less than 0.50 inches per hour' (filtering practices with daylighting underdrain exempt). Minimum design infiltration rate for infiltration SCMs."
+  },
+  "nashua-nh|permanent_pool_depth_inches": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 96,
+   "note": "Dec 2026 gap fill, read against the PDF p. 233 (printed A-111): Wet Pond design parameters, Permanent Pool Depth 'Average depth of 3 to 6 feet; no greater than 8 feet'. 8 ft = 96 in recorded as the maximum."
+  },
+  "nashua-nh|ed_drain_time_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 213 (printed A-91): Extended Dry Detention Pond design parameters, Extended Detention Drawdown '24-hour minimum' (outlet sized Qmax <= 2*Qavg, Qavg = EDV/24 h)."
+  },
+  "nashua-nh|length_to_width_ratio": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 3,
+   "note": "Dec 2026 gap fill, read against the PDF pp. 233 and 205 (printed A-111, A-83): wet pond 'Length to Width Ratio 3:1 minimum'; stormwater wetland and gravel wetland 3:1 minimum per cell."
+  },
+  "nashua-nh|wetland_detention_hours": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 24,
+   "note": "Dec 2026 gap fill, read against the PDF p. 205 (printed A-83): Stormwater Wetland design parameters, Extended Detention Drawdown (if applicable) '24-hour minimum'. Applies only where an extended detention volume is provided."
+  },
+  "nashua-nh|swale_bottom_width_inches": {
+   "qualifier": "min",
+   "verdict": "ok",
+   "value": 48,
+   "note": "Dec 2026 gap fill, read against the PDF p. 218 (printed A-96): Flow-Through Treatment Swale design parameters, Bottom Width '4 to 8 feet' (up to 16 ft with a dividing berm). 4 ft = 48 in is the lower bound."
+  },
+  "nashua-nh|swale_longitudinal_slope_percent": {
+   "qualifier": "max",
+   "verdict": "ok",
+   "value": 5,
+   "note": "Dec 2026 gap fill, read against the PDF p. 218 (printed A-96): Flow-Through Treatment Swale, Longitudinal Slope '0.5 percent to 2 percent without check dams. 2 percent to 5 percent with check dams.' 5% is the maximum with check dams."
   }
  }
 }

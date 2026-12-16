@@ -1,0 +1,346 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "New Hampshire Department of Environmental Services",
+    "jurisdiction_level": "state",
+    "state_code": "NH",
+    "document_title": "New Hampshire Stormwater Manual",
+    "version_or_edition": "February 2025 (2025 Edition)",
+    "adoption_or_effective_date": null,
+    "last_revised_date": "2025-02",
+    "relationship_to_state_manual": "independent",
+    "issuing_agency_category": "dep_deq"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [
+      1,
+      2,
+      10,
+      50
+    ],
+    "water_quality_volume_method": "WQV = (P)(Rv)(A) with P = 1 inch of rainfall and Rv = 0.05 + 0.9(I) (Method 1), or size the Design Storage Volume from EPA Performance Curves for pollutant removal (Method 2); 90% TSS / 60% TP / 50% TN removal is recommended. Redevelopment: treat 30% or more of the WQV/WQF for existing impervious cover (Env-Wq). The preferred Watershed Protection Standard sizes retention with the UNHSC tool. Flow-based practices use WQF = (qu)(WQV) from TR-55. Groundwater recharge volume GRV = AI x Rd (0.40/0.25/0.10/0 in for HSG A/B/C/D).",
+    "peak_flow_calculation_method": [
+      "NRCS TR-20",
+      "NRCS TR-55",
+      "TR-55 Graphical Peak Discharge Method (Water Quality Flow)"
+    ],
+    "required_hydrologic_hydraulic_software": [
+      "WinTR-20",
+      "WinTR-55"
+    ],
+    "approved_bmp_categories": [
+      "Bioretention systems (infiltrating, filtering, with internal storage reservoir)",
+      "Infiltration basins and subsurface infiltration chambers",
+      "Infiltration trenches and roof drip edges",
+      "Permeable pavement",
+      "Dry wells and leaching catch basins",
+      "Gravel wetlands",
+      "Impervious area disconnection",
+      "Stormwater wetlands",
+      "Tree box filters",
+      "Extended dry detention ponds",
+      "Flow-through treatment swales",
+      "Green roofs",
+      "Rain barrels/cisterns (with reuse)",
+      "Sand filters",
+      "Wet ponds",
+      "Pre-treatment: deep sump catch basins, pre-treatment swales, flow-through devices, sediment forebays, vegetated filter strips"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "The Manual was developed by the New Hampshire Department of Environmental Services (NHDES) with the goal of providing a reference guide for the selection, design, and application of measures to manage stormwater from newly developed and redeveloped properties",
+      "page_or_section": "PDF p. 10 (printed 1), Section 1.1"
+    },
+    {
+      "field": "document_metadata.jurisdiction_level",
+      "excerpt": "while meeting environmental objectives of New Hampshire regulations.",
+      "page_or_section": "PDF p. 10 (printed 1), Section 1.1"
+    },
+    {
+      "field": "document_metadata.state_code",
+      "excerpt": "NEW HAMPSHIRE STORMWATER MANUAL",
+      "page_or_section": "PDF p. 1 (printed -8), Cover"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "NEW HAMPSHIRE STORMWATER MANUAL",
+      "page_or_section": "PDF p. 1 (printed -8), Cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "February 2025",
+      "page_or_section": "PDF p. 1 (printed -8), Cover"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Appendix A of the New Hampshire Stormwater Manual [2025 Edition]",
+      "page_or_section": "PDF p. 6 (printed -3), Definitions"
+    },
+    {
+      "field": "document_metadata.last_revised_date",
+      "excerpt": "February 2025",
+      "page_or_section": "PDF p. 1 (printed -8), Cover"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "As this Manual is a non-regulatory guidance document, it is the responsibility of individuals to ensure that all applicable regulations are met.",
+      "page_or_section": "PDF p. 11 (printed 2), Section 1.2"
+    },
+    {
+      "field": "document_metadata.issuing_agency_category",
+      "excerpt": "This Manual was funded in part through a Clean Water Act grant from the U.S. Environmental Protection Agency and the Clean Water State Revolving Fund through the New Hampshire Department of Environmental Services.",
+      "page_or_section": "PDF p. 8 (printed -1), Funding"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "2-year, 24-hour post-development peak flow ≤ 1-year, 24-hour pre-development peak flow.",
+      "page_or_section": "PDF p. 49 (printed 40), Table 4-1 Design Criteria Summary, Channel Protection"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Post-development peak discharge rates cannot exceed pre-development peak discharge rates for the 10- and 50-year, 24-hour storm events.",
+      "page_or_section": "PDF p. 49 (printed 40), Table 4-1 Design Criteria Summary, Peak Discharge Control"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "WQV = (P)(Rv)(A) • P = 1-inch of rainfall • Rv = unitless runoff coefficient, Rv = 0.05 + 0.9(I)",
+      "page_or_section": "PDF p. 48 (printed 39), Table 4-1 Design Criteria Summary"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Method 1: Calculate the 1-inch WQV • Method 2: Calculate percent pollutant removals using the EPA Performance Curves.",
+      "page_or_section": "PDF p. 50 (printed 41), Section 4.2.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Use NRCS methods (TR-20 or TR-55) to develop hydrographs and peak flow rates for the proposed development site.",
+      "page_or_section": "PDF p. 69 (printed 60), Section 4.8.2"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "The WQF is calculated using the WQV and the Natural Resource Conservation Service (NRCS), TR-55 Graphical Peak Discharge Method.",
+      "page_or_section": "PDF p. 55 (printed 46), Section 4.3.1"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Version 3.20 and later of the Project Formulation Hydrology computer program (WinTR-20) allow users to import a downloaded NOAA Atlas 14 data file directly into TR-20.",
+      "page_or_section": "PDF p. 69 (printed 60), Section 4.8.2"
+    },
+    {
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Note that proprietary versions of WinTR-55 may also be used to obtain NRCC or NRCS distributions.",
+      "page_or_section": "PDF p. 69 (printed 60), Section 4.8.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Bioretention System (Infiltrating) 1 “Hybrid” Bioretention System 1 Infiltration Basin 1 Infiltration Trench 1 Permeable Pavement (Infiltrating) 1 Subsurface Infiltration Chamber 1",
+      "page_or_section": "PDF p. 125 (printed A-3), Table of SCM Fact Sheets"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Gravel Wetland 2 Impervious Area Disconnection 2 Leaching Catch Basin 2 Roof Drip Edge (Infiltrating) 2 Roof Drip Edge (Filtering) 2 Stormwater Wetland 2",
+      "page_or_section": "PDF p. 125 (printed A-3), Table of SCM Fact Sheets"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Extended Dry Detention Pond 3 Flow-Through Treatment Swale 3 Green Roof 3 Rain Barrel/ Cistern (with reuse) 3 Sand Filter 3 Wet Pond 3",
+      "page_or_section": "PDF p. 125 (printed A-3), Table of SCM Fact Sheets"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "WQV = (P)(Rv)(A) • P = 1-inch of rainfall",
+      "page_or_section": "PDF p. 48 (printed 39), Table 4-1 Design Criteria Summary"
+    },
+    {
+      "field": "design_parameters.wqv_basis",
+      "excerpt": "Water Quality Volume (WQV) and Pollutant Removal7 WQV = (P)(Rv)(A) • P = 1-inch of rainfall",
+      "page_or_section": "PDF p. 48 (printed 39), Table 4-1 Design Criteria Summary"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Infiltrating SCMs should be designed to drain the WQV within 24 to 48 hours, but must be designed to drain the WQV within at least 72 hours.",
+      "page_or_section": "PDF p. 50 (printed 41), Section 4.2.2 note"
+    },
+    {
+      "field": "design_parameters.max_drawdown_hours",
+      "excerpt": "Infiltration practices must be designed to completely drain the DSV within 72 hours.",
+      "page_or_section": "PDF p. 60 (printed 51), Section 4.4.2 Step 3"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Depth to Bedrock and to Seasonal High-Water Table Elevation Greater than or equal to 3 feet from bottom of SCM, except:",
+      "page_or_section": "PDF p. 171 (printed A-49), Infiltration Basin fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.shwt_separation_inches",
+      "excerpt": "Depth to Bedrock and Seasonal High-Water Table Elevation Greater than or equal to 3 feet from bottom of SCM, except:",
+      "page_or_section": "PDF p. 177 (printed A-55), Infiltration Trench fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.design_infiltration_rate_in_per_hr",
+      "excerpt": "Within areas where the design infiltration rate is less than 0.50 inches per hour.",
+      "page_or_section": "PDF p. 63 (printed 54), Section 4.5.2 Step 1 (Site Evaluation)"
+    },
+    {
+      "field": "design_parameters.bioretention_media_depth_min_inches",
+      "excerpt": "Depth of Bioretention Soil Mixture Greater than or equal to 12 inches based on planned vegetation survival.",
+      "page_or_section": "PDF p. 159 (printed A-37), Bioretention Systems fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.permanent_pool_depth_inches",
+      "excerpt": "Permanent Pool Depth Average depth of 3 to 6 feet; no greater than 8 feet.",
+      "page_or_section": "PDF p. 233 (printed A-111), Wet Pond fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.ed_drain_time_hours",
+      "excerpt": "Extended Detention Drawdown 24-hour minimum.",
+      "page_or_section": "PDF p. 213 (printed A-91), Extended Dry Detention Pond fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Length to Width Ratio 3:1 minimum.",
+      "page_or_section": "PDF p. 233 (printed A-111), Wet Pond fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.length_to_width_ratio",
+      "excerpt": "Length to Width Ratio 3:1 minimum, applicable to each pond cell.",
+      "page_or_section": "PDF p. 205 (printed A-83), Stormwater Wetland fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.wetland_detention_hours",
+      "excerpt": "Extended Detention Drawdown (if applicable) 24-hour minimum.",
+      "page_or_section": "PDF p. 205 (printed A-83), Stormwater Wetland fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.swale_bottom_width_inches",
+      "excerpt": "Bottom Width 4 to 8 feet (widths up to 16 feet are allowable with dividing berm/ structure such that neither channel width exceeds 8 feet).",
+      "page_or_section": "PDF p. 218 (printed A-96), Flow-Through Treatment Swale fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_parameters.swale_longitudinal_slope_percent",
+      "excerpt": "Longitudinal Slope 0.5 percent to 2 percent without check dams. 2 percent to 5 percent with check dams.",
+      "page_or_section": "PDF p. 218 (printed A-96), Flow-Through Treatment Swale fact sheet, Design Parameters"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "The 2-year, 24-hour post-development peak flow rate is less than or equal to 50 percent of the 2-year, 24-hour pre-development peak flow rate.",
+      "page_or_section": "PDF p. 66 (printed 57), Section 4.7.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Overflow Discharge Capacity 10-year, 24-hour storm.",
+      "page_or_section": "PDF p. 177 (printed A-55), Infiltration Trench fact sheet, Design Parameters"
+    }
+  ],
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "New state record. Source file: 'NH Stormwater Manual 2025.pdf' (365 PDF pages, text layer), New Hampshire Stormwater Manual, February 2025 (NHDES with UNH Stormwater Center), downloaded by the owner from the UNH Scholars Repository (https://scholars.unh.edu/stormwater/126/). Printed body page = PDF page - 9 for chapters 1-6 (PDF pp. 10-121); Appendix A SCM fact sheets printed A-N = PDF page N+122 (PDF pp. 123-260). The Manual calls itself a non-regulatory guidance document; the Alteration of Terrain rules (Env-Wq 1500) take precedence. Only 'shall/must/cannot' criteria and fact-sheet design-parameter table values were recorded; 'should/recommended/typically' items were left out (bioretention ponding 'generally less than 12 inches', permeable pavement 'recommended drain time 24 to 48 hours', 100-year storm 'consider'). SHWT separation 3 ft is the infiltration basin/trench value (4 ft in groundwater or water supply intake protection areas; 1 ft if runoff is pre-treated; bioretention and permeable pavement with a filter course 1 ft). Swale slope 5% is the check-dam maximum (2% without check dams). Permanent pool 8 ft is the wet pond maximum (average 3-6 ft). Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_parameters.bioretention_ponding_depth_inches",
+      "design_parameters.permeable_pavement_storage_depth_inches",
+      "design_parameters.green_roof_media_depth_inches",
+      "design_parameters.green_roof_slope_percent",
+      "design_parameters.mtd_verification_program",
+      "document_metadata.adoption_or_effective_date"
+    ]
+  },
+  "source": {
+    "document_url": "https://scholars.unh.edu/cgi/viewcontent.cgi?article=1113&context=stormwater",
+    "landing_page_url": "https://scholars.unh.edu/stormwater/126/",
+    "retrieved_at": "2026-12-15T00:00:00.000Z",
+    "original_filename": "nh-nhdes-manual.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": 1,
+    "max_drawdown_hours": 72,
+    "shwt_separation_inches": 36,
+    "bioretention_media_depth_min_inches": 12,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": 0.5,
+    "permanent_pool_depth_inches": 96,
+    "ed_drain_time_hours": 24,
+    "length_to_width_ratio": 3,
+    "wetland_detention_hours": 24,
+    "swale_bottom_width_inches": 48,
+    "swale_longitudinal_slope_percent": 5,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "value_qualifiers": {
+      "bioretention_media_depth_min_inches": "min",
+      "design_infiltration_rate_in_per_hr": "min",
+      "ed_drain_time_hours": "min",
+      "length_to_width_ratio": "min",
+      "max_drawdown_hours": "max",
+      "permanent_pool_depth_inches": "max",
+      "shwt_separation_inches": "min",
+      "swale_bottom_width_inches": "min",
+      "swale_longitudinal_slope_percent": "max",
+      "wetland_detention_hours": "min",
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 1,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": "The 2-year, 24-hour post-development peak flow rate is less than or equal to the 1-year, 24-hour pre-development peak flow rate.",
+        "page": 66
+      },
+      {
+        "years": 2,
+        "purposes": [
+          "channel_protection"
+        ],
+        "quote": "The 2-year, 24-hour post-development peak flow rate is less than or equal to 50 percent of the 2-year, 24-hour pre-development peak flow rate.",
+        "page": 66
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "Post-development peak discharge rates cannot exceed pre-development peak discharge rates for the 10- and 50-year, 24-hour storm events.",
+        "page": 49
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Post-development peak discharge rates cannot exceed pre-development peak discharge rates for the 10- and 50-year, 24-hour storm events.",
+        "page": 49
+      }
+    ],
+    "practice_mentions": [
+      "bioretention",
+      "infiltration_basin",
+      "infiltration_trench",
+      "permeable_pavement",
+      "constructed_wetland",
+      "extended_detention",
+      "swale",
+      "green_roof",
+      "sand_filter",
+      "wet_pond",
+      "manufactured_treatment"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": null,
+    "enrich_notes": "WQV P = 1 in rainfall (Table 4-1). Infiltrating SCMs must drain WQV/DSV within 72 h (4.2.2, 4.4.2). Infiltration not sited where design rate < 0.50 in/hr (4.5.2). SHWT/bedrock >= 3 ft below infiltration basin/trench (4 ft in protection areas, 1 ft if pre-treated). Bioretention soil mix >= 12 in. Wet pond pool no greater than 8 ft (average 3-6 ft), L:W 3:1 min. Extended dry detention and stormwater wetland ED drawdown 24 h minimum. Flow-through treatment swale bottom 4-8 ft, slope 0.5-2% (2-5% with check dams). Channel protection 2-yr/1-yr, peak control 10- and 50-yr 24-h.",
+    "enrich_schema_version": 2,
+    "fields_not_found": [
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ]
+  }
+}

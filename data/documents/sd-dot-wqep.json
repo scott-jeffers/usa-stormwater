@@ -1,0 +1,142 @@
+{
+  "document_metadata": {
+    "jurisdiction_name": "South Dakota Department of Transportation",
+    "jurisdiction_level": "state",
+    "state_code": "SD",
+    "document_title": "Water Quality Enhancement Program Design Manual",
+    "version_or_edition": "Undated web edition (full-manual PDF assembled 2022-05-19 per file metadata; cites the SD DANR General Permit of April 1, 2018)",
+    "adoption_or_effective_date": null,
+    "last_revised_date": null,
+    "relationship_to_state_manual": "independent",
+    "issuing_agency_category": "dot"
+  },
+  "design_criteria": {
+    "design_storm_return_periods_years": [],
+    "water_quality_volume_method": null,
+    "peak_flow_calculation_method": [],
+    "required_hydrologic_hydraulic_software": [],
+    "approved_bmp_categories": [
+      "Sediment basins",
+      "Silt fence (perimeter protection)",
+      "Erosion control blankets",
+      "Turf reinforcement mats",
+      "Seeding and sodding",
+      "Rock check dams and riprap",
+      "Perimeter protection",
+      "In-channel detention",
+      "In-stream detention",
+      "Drainage inlet protection",
+      "Drainage outlet protection"
+    ]
+  },
+  "evidence": [
+    {
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "South Dakota Department of Transportation 700 East Broadway Avenue Pierre, South Dakota 57501-2586",
+      "page_or_section": "PDF p. 1, cover"
+    },
+    {
+      "field": "document_metadata.document_title",
+      "excerpt": "South Dakota Department of Transportation (SDDOT) Water Quality Enhancement Program",
+      "page_or_section": "PDF p. 5 (printed 2), Section 1.1"
+    },
+    {
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "SDDOT has adopted policies and conventions to be used in the preparation of the SWPPP.",
+      "page_or_section": "PDF p. 41 (printed 38), Section 5.2"
+    },
+    {
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Discharges Associated with Construction Activities (April 1, 2018).",
+      "page_or_section": "PDF p. 40 (printed 37), Section 4.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Guidelines for Sediment Basin Design 51 6.2 Guidelines for Silt Fence Used for Perimeter Protection 52 6.3 Guidelines for Erosion Control Blanket Design 53 6.4 Guidelines for Turf Reinforcement Mat Design 54 6.5 Seeding vs Sodding Design Decision",
+      "page_or_section": "PDF p. 3, contents (Section 6)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "grouped into five broad categories: - Perimeter protection - In-channel detention materials and methods - In-stream detention materials - Drainage inlet - Drainage outlet protections",
+      "page_or_section": "PDF p. 27 (printed 24), Section 3.7"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "These include a wide range of structural types such as: extended detention ponds, wet ponds, constructed wetlands, bio-retention areas, porous pavements, filters, etc.",
+      "page_or_section": "PDF p. 22 (printed 19), Section 3.2"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "facilities, such as vegetated swales, filter strips, or infiltration devices which are dependent on sheet flow to operate efficiently.",
+      "page_or_section": "PDF p. 19 (printed 16), Section 2.4.1"
+    }
+  ],
+  "source": {
+    "document_url": "https://dotfiles.sd.gov/wqep/WQEPM.pdf",
+    "landing_page_url": "https://dot.sd.gov/doing-business/engineering-design-services/forms-manuals/",
+    "retrieved_at": "2026-12-15T18:00:00.000Z",
+    "original_filename": "sd-dot-wqep.pdf"
+  },
+  "design_parameters": {
+    "wqv_depth_inches": null,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": null,
+    "bioretention_media_depth_min_inches": null,
+    "bioretention_ponding_depth_inches": null,
+    "permeable_pavement_storage_depth_inches": null,
+    "design_infiltration_rate_in_per_hr": null,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
+    "length_to_width_ratio": null,
+    "wetland_detention_hours": null,
+    "swale_bottom_width_inches": null,
+    "swale_longitudinal_slope_percent": null,
+    "green_roof_media_depth_inches": null,
+    "green_roof_slope_percent": null,
+    "mtd_verification_program": null,
+    "value_qualifiers": {},
+    "design_storms": [],
+    "practice_mentions": [
+      "extended_detention",
+      "wet_pond",
+      "constructed_wetland",
+      "bioretention",
+      "permeable_pavement",
+      "swale"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_schema_version": 2,
+    "enrich_notes": "Construction-phase erosion and sediment control manual. Practice mentions are passing references to permanent controls (no design standards given). The only numeric requirement found is the construction sediment capture volume (3,600 cf / one acre-inch per disturbed acre, PDF p. 27), which is not a post-construction water quality volume and is not recorded as wqv_depth_inches. Sediment basin 4:1 length-to-width and 2 ft depth are advisory ('should') and not recorded.",
+    "fields_not_found": [
+      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "shwt_separation_inches",
+      "bioretention_media_depth_min_inches",
+      "bioretention_ponding_depth_inches",
+      "permeable_pavement_storage_depth_inches",
+      "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
+      "length_to_width_ratio",
+      "wetland_detention_hours",
+      "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
+      "green_roof_media_depth_inches",
+      "green_roof_slope_percent",
+      "mtd_verification_program"
+    ]
+  },
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "Source: SDDOT Water Quality Enhancement Program Design Manual, full-manual PDF WQEPM.pdf (96 PDF pages, Sections 1-8; printed page = PDF page - 3), linked from SDDOT Forms & Manuals page; undated, PDF assembled 2022-05-19. Pierre Code 4-6-603 requires all temporary and permanent BMPs to conform to this manual. The manual covers construction-phase erosion and sediment control (SWPPP, temporary BMPs, sediment basins, silt fence, ECB/TRM); it sets no design storms, no post-construction water quality volume, and no numeric post-construction BMP criteria. Construction sediment capture volume requirement: 3,600 cf (one acre-inch) per disturbed acre (PDF pp. 19 and 27). Added in the December 2026 gap fill.",
+    "fields_not_found": [
+      "design_criteria.design_storm_return_periods_years",
+      "design_criteria.water_quality_volume_method",
+      "design_criteria.peak_flow_calculation_method",
+      "design_criteria.required_hydrologic_hydraulic_software",
+      "document_metadata.adoption_or_effective_date",
+      "document_metadata.last_revised_date"
+    ]
+  }
+}

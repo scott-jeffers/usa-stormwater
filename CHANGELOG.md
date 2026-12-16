@@ -2,6 +2,21 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.54 — 2026-12-16: hand-downloaded files; NH state manual
+
+- **Own standards now shown instead of stand-ins:** Gary (2004 City Infrastructure Standards and Specifications Manual, storm water Section 2; 2 values), Polk County (Land Development Code Ch. 7, Sec. 740; 1 value), Broward County (Code Ch. 27 Art. V, Sec. 27-200; design storms only) and Tallahassee (LDC Ch. 5, Sec. 5-86; 2 values). The city and county code prints came from Municode.
+- **New state records:** the New Hampshire Stormwater Manual (NHDES, February 2025; 11 values). Nashua is now linked to it, since its Land Use Code names that manual. The SDDOT Water Quality Enhancement Program Design Manual is also new, with no post-construction values because it covers construction-phase controls only. Pierre's code requires it, so Pierre now links to it.
+- **Adoption confirmed:** Hollywood FL's zoning code requires drainage reports to comply with SFWMD criteria, so it is now a regional link.
+- **Newer edition:** the Contra Costa C.3 Guidebook record is rebuilt from the June 2025 revision of the 9th Edition. Its values are unchanged and now cite the new pages. The Concord CA and Contra Costa County member records follow it.
+- **Checked, not changed:**
+  - Pearland: the 2021 council packet is a discussion item, not the adopted amendment.
+  - Laredo: the compare report is between two drafts.
+  - Augusta: the file is the ordinance, not the Technical Standards Handbook.
+  - Flint: the stormwater program document has no numbers.
+  - Cheyenne: neither file has design criteria.
+  - New Haven: the permit application names no manual.
+- **Stand-ins left: 13.**
+
 ## 2026.12.53 — 2026-12-16: Tennessee and Utah training links
 
 - **TNEPSC (`tn-tnepsc`):** the program link now goes to https://tnepsc.org/, run by the Tennessee Water Resources Research Center at the University of Tennessee, instead of the stale tnstormwatertraining.org portal.

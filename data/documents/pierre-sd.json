@@ -3,85 +3,78 @@
     "jurisdiction_name": "City of Pierre",
     "jurisdiction_level": "municipality",
     "state_code": "SD",
-    "document_title": "SDDOT Erosion and Sediment Control and Stormwater Management Course Manual (partial)",
-    "version_or_edition": "Revised October 2024",
+    "document_title": "Water Quality Enhancement Program Design Manual",
+    "version_or_edition": "Undated web edition (full-manual PDF assembled 2022-05-19 per file metadata; cites the SD DANR General Permit of April 1, 2018)",
     "adoption_or_effective_date": null,
-    "last_revised_date": "2024-10",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "last_revised_date": null,
+    "relationship_to_state_manual": "adopts_state_manual_directly",
+    "issuing_agency_category": null
   },
   "design_criteria": {
-    "design_storm_return_periods_years": [
-      2
-    ],
+    "design_storm_return_periods_years": [],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Erosion Control BMPs",
-      "Sediment Control BMPs",
-      "Slope / channel velocity controls",
-      "Stabilized construction entrance"
+      "Sediment basins",
+      "Silt fence (perimeter protection)",
+      "Erosion control blankets",
+      "Turf reinforcement mats",
+      "Seeding and sodding",
+      "Rock check dams and riprap",
+      "Perimeter protection",
+      "In-channel detention",
+      "In-stream detention",
+      "Drainage inlet protection",
+      "Drainage outlet protection"
     ]
   },
   "evidence": [
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "they improve the efficiency of other sediment controls, such as vegetated swales, filter strips, or infiltration devices",
-      "page_or_section": "page 16, Slope Flow Control/Stormwater Runoff Management"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "South Dakota Department of Transportation 700 East Broadway Avenue Pierre, South Dakota 57501-2586",
+      "page_or_section": "PDF p. 1, cover"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Check Dams – are small dams constructed in an open channel, swale, or ditch.",
-      "page_or_section": "page 17, Channel Velocity Control"
+      "field": "document_metadata.document_title",
+      "excerpt": "South Dakota Department of Transportation (SDDOT) Water Quality Enhancement Program",
+      "page_or_section": "PDF p. 5 (printed 2), Section 1.1"
     },
     {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "structural stormwater management practices such as stormwater ponds, open vegetated swales, natural depressions to allow infiltration of runoff onsite",
-      "page_or_section": "page 95, 5.3 SWPPP Contents – Post-Construction Stormwater Management"
+      "field": "document_metadata.relationship_to_state_manual",
+      "excerpt": "SDDOT has adopted policies and conventions to be used in the preparation of the SWPPP.",
+      "page_or_section": "PDF p. 41 (printed 38), Section 5.2"
     },
     {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "A diversion ditch is constructed to divert the stormwater runoff away from a slope or active construction area and into a stabilized outlet or a sediment trap or pond.",
-      "page_or_section": "page 16"
-    },
-    {
-      "field": "design_parameters.practice_mentions.wet_pond",
-      "excerpt": "structural stormwater management practices such as stormwater ponds, open vegetated swales",
-      "page_or_section": "page 95, Post-Construction Stormwater Management"
-    },
-    {
-      "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "vegetated swales, filter strips, or infiltration devices, which depend on sheet flow to operate properly",
-      "page_or_section": "page 16, Level Spreader"
-    },
-    {
-      "field": "design_parameters.practice_mentions.infiltration_basin",
-      "excerpt": "natural depressions to allow infiltration of runoff onsite",
-      "page_or_section": "page 95, Post-Construction Stormwater Management"
-    },
-    {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "All sediment and erosion controls shall be selected, designed, and installed to function properly and withstand a 2 year/24-hour rain event.",
-      "page_or_section": "PDF p. 8 (printed 4)"
+      "field": "document_metadata.version_or_edition",
+      "excerpt": "Discharges Associated with Construction Activities (April 1, 2018).",
+      "page_or_section": "PDF p. 40 (printed 37), Section 4.2"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Erosion Control for Bridge: The Department will not measure for erosion and sediment control for bridge.",
-      "page_or_section": "PDF p. 217 · found by QA search"
+      "excerpt": "Guidelines for Sediment Basin Design 51 6.2 Guidelines for Silt Fence Used for Perimeter Protection 52 6.3 Guidelines for Erosion Control Blanket Design 53 6.4 Guidelines for Turf Reinforcement Mat Design 54 6.5 Seeding vs Sodding Design Decision",
+      "page_or_section": "PDF p. 3, contents (Section 6)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "grouped into five broad categories: - Perimeter protection - In-channel detention materials and methods - In-stream detention materials - Drainage inlet - Drainage outlet protections",
+      "page_or_section": "PDF p. 27 (printed 24), Section 3.7"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "These include a wide range of structural types such as: extended detention ponds, wet ponds, constructed wetlands, bio-retention areas, porous pavements, filters, etc.",
+      "page_or_section": "PDF p. 22 (printed 19), Section 3.2"
+    },
+    {
+      "field": "design_parameters.practice_mentions",
+      "excerpt": "facilities, such as vegetated swales, filter strips, or infiltration devices which are dependent on sheet flow to operate efficiently.",
+      "page_or_section": "PDF p. 19 (printed 16), Section 2.4.1"
     }
   ],
-  "extraction_quality": {
-    "confidence": "low",
-    "needs_human_review": true,
-    "review_notes": "ESC-focused state course manual — not a full municipal post-construction design manual. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 1 removed because no supporting text was found (jurisdiction_name).",
-    "fields_not_found": [
-      "design_criteria.water_quality_volume_method"
-    ]
-  },
   "source": {
-    "document_url": "https://dot.sd.gov/media/kywakwy4/escontrolsw.pdf",
-    "landing_page_url": "https://danr.sd.gov/",
-    "retrieved_at": "2026-08-10T10:35:05.250Z",
+    "document_url": "https://dotfiles.sd.gov/wqep/WQEPM.pdf",
+    "landing_page_url": "https://dot.sd.gov/doing-business/engineering-design-services/forms-manuals/",
+    "retrieved_at": "2026-12-16T01:14:56.000Z",
     "original_filename": "pierre-sd.pdf"
   },
   "design_parameters": {
@@ -101,15 +94,19 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {},
+    "design_storms": [],
     "practice_mentions": [
-      "infiltration_basin",
-      "swale",
-      "wet_pond"
+      "extended_detention",
+      "wet_pond",
+      "constructed_wetland",
+      "bioretention",
+      "permeable_pavement",
+      "swale"
     ],
-    "enriched_at": "2026-08-13T09:46:34.505Z",
-    "enrich_model": "composer-2.5:run-e4658f2d-c0cb-422c-95df-e34e9efc12b9",
-    "enrich_notes": "SDDOT/DANR construction ESC and SWPPP course material tied to the South Dakota construction general permit. Excerpts cover erosion/sediment BMPs, SWPPP, inspection, dewatering (53 mg/L TSS limit), and post-construction narrative (ponds, vegetated swales, onsite infiltration) without numeric SCM sizing, WQv depth, drawdown, or media dimensions.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "Construction-phase erosion and sediment control manual. Practice mentions are passing references to permanent controls (no design standards given). The only numeric requirement found is the construction sediment capture volume (3,600 cf / one acre-inch per disturbed acre, PDF p. 27), which is not a post-construction water quality volume and is not recorded as wqv_depth_inches. Sediment basin 4:1 length-to-width and 2 ft depth are advisory ('should') and not recorded.",
     "fields_not_found": [
       "wqv_depth_inches",
       "max_drawdown_hours",
@@ -127,16 +124,19 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "design_storms": [
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
+    ]
+  },
+  "extraction_quality": {
+    "confidence": "medium",
+    "needs_human_review": true,
+    "review_notes": "City of Pierre coverage via Water Quality Enhancement Program Design Manual; values copied from sd-dot-wqep. Basis: state_manual. Adoption confirmed (Dec 2026): \"The design and application or utilization of all temporary and permanent BMPs shall conform to the SDDOT Water Quality Enhancement Program Design Manual, which can be downloaded from the SDDOT website at www.sddot.com/pe/roaddesign/plans.asp.\" (https://www.cityofpierre.org/DocumentCenter/View/174/Article-6---Storm-Drainage-PDF).",
+    "fields_not_found": [
+      "design_criteria.design_storm_return_periods_years",
+      "design_criteria.water_quality_volume_method",
+      "design_criteria.peak_flow_calculation_method",
+      "design_criteria.required_hydrologic_hydraulic_software",
+      "document_metadata.adoption_or_effective_date",
+      "document_metadata.last_revised_date"
     ]
   }
 }
