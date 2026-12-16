@@ -2,7 +2,7 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
-## 2026.12.53 — 2026-12-16: files Scott downloaded; NH state manual
+## 2026.12.54 — 2026-12-16: hand-downloaded files; NH state manual
 
 - **Own standards now shown instead of stand-ins:** Gary (2004 City Infrastructure Standards and Specifications Manual, storm water Section 2; 2 values), Polk County (Land Development Code Ch. 7, Sec. 740; 1 value), Broward County (Code Ch. 27 Art. V, Sec. 27-200; design storms only) and Tallahassee (LDC Ch. 5, Sec. 5-86; 2 values). The city and county code prints came from Municode.
 - **New state records:** the New Hampshire Stormwater Manual (NHDES, February 2025; 11 values). Nashua is now linked to it, since its Land Use Code names that manual. The SDDOT Water Quality Enhancement Program Design Manual is also new, with no post-construction values because it covers construction-phase controls only. Pierre's code requires it, so Pierre now links to it.
@@ -16,6 +16,11 @@ Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest versi
   - Cheyenne: neither file has design criteria.
   - New Haven: the permit application names no manual.
 - **Stand-ins left: 13.**
+
+## 2026.12.53 — 2026-12-16: Tennessee and Utah training links
+
+- **TNEPSC (`tn-tnepsc`):** the program link now goes to https://tnepsc.org/, run by the Tennessee Water Resources Research Center at the University of Tennessee, instead of the stale tnstormwatertraining.org portal.
+- **Utah RSI (`ut-rsi`):** the program link now goes to USU LTAP's page on the Registered Stormwater Inspector requirements instead of the list of registered inspectors, and the provider reads "Utah State University LTAP".
 
 ## 2026.12.52 — 2026-12-16: stand-ins replaced, adoptions confirmed, newer editions
 
