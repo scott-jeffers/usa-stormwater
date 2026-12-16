@@ -380,10 +380,10 @@ export default function AboutPage() {
           </a>
           , or email{" "}
           <a
-            href="mailto:contact@stormwateratlas.com"
+            href="mailto:scott@stormwateratlas.com"
             className="font-medium text-water-link hover:underline"
           >
-            contact@stormwateratlas.com
+            scott@stormwateratlas.com
           </a>{" "}
           with the manual, the field and the correct page or excerpt from the
           official document.
@@ -400,10 +400,10 @@ export default function AboutPage() {
           Questions, corrections, a manual we should add, or an idea that would
           make the Atlas more useful? Email{" "}
           <a
-            href="mailto:contact@stormwateratlas.com"
+            href="mailto:scott@stormwateratlas.com"
             className="font-medium text-water-link hover:underline"
           >
-            contact@stormwateratlas.com
+            scott@stormwateratlas.com
           </a>
           . We especially want to hear from agencies whose manuals are missing or
           out of date, and from anyone using the data, the API or the MCP server
