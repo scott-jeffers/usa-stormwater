@@ -3,156 +3,124 @@
     "jurisdiction_name": "City of Brownsville",
     "jurisdiction_level": "municipality",
     "state_code": "TX",
-    "document_title": "Storm Water Design Criteria Manual",
-    "version_or_edition": "April 2019",
-    "adoption_or_effective_date": "2019-04",
-    "last_revised_date": "2019-04",
-    "relationship_to_state_manual": "unknown"
+    "document_title": "Drainage Policy for City of Brownsville, Texas (Engineering Department)",
+    "version_or_edition": "Undated in the document; PDF produced 2023-06-22 (City website lists City Commission approval June 20, 2023); file COB-EPW-Drainage_Policy_202507071408164755.pdf",
+    "adoption_or_effective_date": null,
+    "last_revised_date": null,
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      1,
       2,
-      5,
       10,
       25,
-      50,
-      100,
-      500
+      50
     ],
     "water_quality_volume_method": null,
     "peak_flow_calculation_method": [
-      "Rational Method (Q = CIA) for drainage areas less than 200 acres",
-      "Modified Rational Method for detention ponds with drainage areas of 20 acres or less",
-      "Unit hydrograph method (preferably SCS Dimensionless Unit Hydrograph in HEC-HMS) for drainage areas 200 acres or greater and for detention ponds greater than 20 acres",
-      "Snyder Unit Hydrograph",
-      "Clark Unit Hydrograph",
-      "NOAA Atlas 14 Volume 11 rainfall intensities / depths for San Antonio and ETJ"
+      "Rational Method (Q = CiA) for areas less than 100 acres, with Cameron County IDF coefficients (Table 1-1)",
+      "SCS Unit Hydrograph (Type III rainfall distribution) for areas greater than 100 acres",
+      "Modified Rational Method for detention storage, developments less than 100 acres",
+      "Manning's Equation for channel and conduit velocities"
     ],
-    "required_hydrologic_hydraulic_software": [
-      "HEC-HMS (preferred for SCS Dimensionless Unit Hydrograph / unit hydrograph modeling)"
-    ],
+    "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Onsite detention facilities (Regional Storm Water Management Program option)",
-      "Fee in-lieu-of (FILO) detention participation",
-      "Low Impact Development (LID) planning referenced in manual TOC"
+      "On-site detention facilities (2-, 10-, 25-, 50-year mitigation; release at the 10-year pre-development rate)",
+      "Grease trap for trash enclosure drainage (minimum 35 gallons per minute)"
     ]
   },
   "evidence": [
     {
       "field": "document_metadata.jurisdiction_name",
-      "excerpt": "City of San Antonio Texas Unified Development Code",
-      "page_or_section": "Chapter 3 / Local Codes"
+      "excerpt": "Drainage Policy For City of Brownsville, Texas Engineering Department",
+      "page_or_section": "PDF p. 1 (printed 1), cover"
     },
     {
       "field": "document_metadata.jurisdiction_level",
-      "excerpt": "The purpose of this Storm Water Design Criteria Manual (SWDCM) is to provide the design engineer with the criteria necessary to design drainage facilities in and around the San Antonio area.",
-      "page_or_section": "Chapter 1 Preface"
+      "excerpt": "All Development within the City of Brownsville shall include planning, design and construction of storm drainage systems in accordance with this manual.",
+      "page_or_section": "PDF p. 4 (printed 4), Section 1.2.A.1"
     },
     {
       "field": "document_metadata.state_code",
-      "excerpt": "Texas Water Code – Section 11.086",
-      "page_or_section": "Chapter 3 State Statutes"
+      "excerpt": "Drainage reports and drainage improvements shall be performed and designed by a Professional Engineer licensed to practice in the State of Texas",
+      "page_or_section": "PDF p. 4 (printed 4), Section 1.2.A.2"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "Storm Water Design Criteria Manual",
-      "page_or_section": "Title / Header"
-    },
-    {
-      "field": "document_metadata.version_or_edition",
-      "excerpt": "Revised April 2019 / Storm Water Design Criteria Manual — April 2019",
-      "page_or_section": "Cover / running header"
-    },
-    {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "Revised April 2019",
-      "page_or_section": "Cover"
+      "excerpt": "Drainage Policy For City of Brownsville, Texas Engineering Department",
+      "page_or_section": "PDF p. 1 (printed 1), cover"
     },
     {
       "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "The purpose of this Storm Water Design Criteria Manual (SWDCM) is to provide the design engineer with the criteria necessary to design drainage facilities in and around the San Antonio area.",
-      "page_or_section": "Chapter 1 Preface"
+      "excerpt": "All Development within the City of Brownsville shall include planning, design and construction of storm drainage systems in accordance with this manual.",
+      "page_or_section": "PDF p. 4 (printed 4), Section 1.2.A.1"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "Table 5.5.2.1 – Design Storm Frequency vs. Annual Exceedance Probability (AEP) Design Storm Frequency 1-year 2-year 5-year 10-year 25-year 50-year 100-year 500-year",
-      "page_or_section": "PDF p. 42 (printed 5.16), Sec. 5.5.2.1"
+      "excerpt": "Storm water runoff increases resulting from development shall be mitigated on-site for the 2, 10, 25, 50 -year meteorological events.",
+      "page_or_section": "PDF p. 21 (printed 21), Section 3.0.1.a"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "1-year 2-year 5-year 10-year 25-year 50-year 100-year 500-year — Atlas 14, Volume 11 Adjusted Rainfall Values",
-      "page_or_section": "Chapter 5 / Atlas 14 depth tables"
+      "excerpt": "Storm sewer systems shall be designed to convey runoff from a 10-year frequency storm event and checked for a 50 year frequency storm event",
+      "page_or_section": "PDF p. 22 (printed 22), Section 4.0.A.1"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Storm water runoff shall be released from the detention area into a receiving system at a maximum pre-development rate of 10-year frequency storm events.",
+      "page_or_section": "PDF p. 21 (printed 21), Section 3.0.1.b"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Hydrologic and hydraulic analyses shall include flows generated for existing conditions and future fully developed conditions for the 2-, 10-, 25-, and 50-year storm events.",
+      "page_or_section": "PDF p. 45 (printed 45), Section 8.1.A"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "For drainage areas less than 200 hundred (200) acres, the basis for computing runoff shall be the rational formula (as defined in Section 5.3) or some other method provided it is acceptable to the Director of TCI. For drainage areas 200 hundred (200) acres or greater, the basis for computing runoff shall be a unit hydrograph method (as defined in Section 5.6), preferably the Soil Conservation Service (SCS) Dimensionless Unit Hydrograph method",
-      "page_or_section": "PDF p. 28 (printed 5.2), Sec. 5.2.2-5.2.3; Snyder/Clark PDF pp. 49-50 (printed 5.23-5.24); Atlas 14 Vol. 11 PDF pp. 37-44"
+      "excerpt": "Peak flows may be estimated with use of the Rational Method for areas less than 100 acres.",
+      "page_or_section": "PDF p. 7 (printed 7), Section 1.3.A"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "For drainage areas 200 hundred (200) acres or greater, the basis for computing runoff shall be a unit hydrograph method (as defined in Section 5.6), preferably the Soil Conservation Service (SCS) Dimensionless Unit Hydrograph method as contained in the U.S. Army Corps of Engineers Hydrologic Engineering Center HEC-HMS \"Hydrologic Modeling Systems\".",
-      "page_or_section": "Section 5.2.2"
+      "excerpt": "For areas greater than 100-acres, SCS Unit Hydrograph (Ty III rainfall distribution) methodology shall be utilized.",
+      "page_or_section": "PDF p. 10 (printed 10), Section 1.3, SCS Unit Hydrograph"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "For detention ponds with drainage areas of twenty (20) acres or less, the basis for computing runoff shall be the modified rational method.",
-      "page_or_section": "Section 5.2.3"
+      "excerpt": "The Modified Rational Method is to be used for determination of storm water storage requirements for developments less than 100 acres.",
+      "page_or_section": "PDF p. 21 (printed 21), Section 3.0.1.a"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Rainfall data in this section is based on NOAA Atlas 14, Volume 11 (A14) precipitation",
-      "page_or_section": "Chapter 5 Hydrology"
-    },
-    {
-      "field": "design_criteria.required_hydrologic_hydraulic_software",
-      "excerpt": "preferably the Soil Conservation Service (SCS) Dimensionless Unit Hydrograph method as contained in the U.S. Army Corps of Engineers Hydrologic Engineering Center HEC-HMS \"Hydrologic Modeling Systems\".",
-      "page_or_section": "PDF p. 28 (printed 5.2), Sec. 5.2.2"
+      "excerpt": "Manning’s Equation shall be used to estimate average flow velocities in channels and conduits.",
+      "page_or_section": "PDF p. 9 (printed 9), Section 1.3.E"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Therefore, the owner requests to participate in the Regional Storm Water Management Program by paying a fee- in-lieu-of onsite detention.",
-      "page_or_section": "PDF p. 16 (TOC of appendices); TOC PDF p. 3-4: 4.3 Regional Storm Water Management Program (RSWMP), 4.3.1D Fee In Lieu Of, 4.3.9 Low Impact Development, 4.10 Planning For LID"
+      "excerpt": "Storm water runoff shall be released from the detention area into a receiving system at a maximum pre-development rate of 10-year frequency storm events.",
+      "page_or_section": "PDF p. 21 (printed 21), Section 3.0.1.b"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "principles and practices for the planning, design, construction, maintenance, and management of drainage facilities. It is not the intent of this SWDCM to limit the design capabilities or engineering judgment of the design engineer. Should an error be found within the manu",
-      "page_or_section": "p. 24"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "13.3 Detention Basins ... 13.4 Retention Basins",
-      "page_or_section": "Chapter 13 STORAGE FACILITIES (TOC)"
-    },
-    {
-      "field": "design_parameters.enrich_notes",
-      "excerpt": "Provide required storage for the 5, 25, and 100 yr (proposed, ultimate)",
-      "page_or_section": "Appendix A checklist"
-    },
-    {
-      "field": "design_parameters.enrich_notes",
-      "excerpt": "LID Low Impact Development",
-      "page_or_section": "Chapter 1.2 Acronyms"
-    },
-    {
-      "field": "design_parameters.enrich_notes",
-      "excerpt": "FILO Fee in Lieu of Detention",
-      "page_or_section": "Chapter 1.2 Acronyms"
+      "excerpt": "a minimum capacity of 35 gallons per minute (70 pounds)",
+      "page_or_section": "PDF p. 43 (printed 43), Section 7.2.6"
     }
   ],
   "extraction_quality": {
-    "confidence": "medium",
+    "confidence": "high",
     "needs_human_review": true,
-    "review_notes": "Placeholder only: shows the City of San Antonio Storm Water Design Criteria Manual as a stand-in. Brownsville has its own 2023 Drainage Policy (not yet in the Atlas). Placeholder only (December 2026 recheck; was stand_in). The place has its own manual, not yet in the Atlas: {\"title\": \"City of Brownsville Drainage Policy (Engineering Department), with Construction Details\", \"edition\": \"2023 (approved by City Commission June 20, 2023)\", \"url\": \"https://pateichler.github.io/brownsville-epw-web/attachments/COB-EPW-Drainage_. Evidence: \"City news release: 'The Commission also approved the 2023 Drainage Policy and Construction Details for the City of Brownsville.' The policy moves the design standard from a 5-year to a 50-year storm.\" (https://www.brownsvilletx.gov/m/newsflash/home/detail/1531).",
+    "review_notes": "Replaces the San Antonio Storm Water Design Criteria Manual stand-in previously shown for Brownsville. Source: City of Brownsville Engineering Department Drainage Policy, file COB-EPW-Drainage_Policy_202507071408164755.pdf (49 PDF pages; PDF p. 1-48 policy text, printed page numbers equal PDF page numbers; PDF p. 49 is a 'Dumpster Enclosure with Internal Drain' construction detail with no text layer). No edition or approval date is printed in the document; PDF metadata creation date is 2023-06-22 and the City lists City Commission approval on June 20, 2023, so adoption_or_effective_date is left null. The policy is a conveyance/detention/floodplain document: it has no water-quality volume, no post-construction BMP design standards (bioretention, permeable pavement, etc.), and names no required software (hydrologic software only 'with approval from the City Engineer'). Design storms: 2/10/25/50-year detention mitigation and floodplain H&H; 10-year storm sewer design with 50-year check; 10-year pre-development release rate and 10-year HGL. The IDF table (Table 1-1) also lists 5- and 100-year coefficients, and a 5-year event is used only in the time-of-concentration rule; these were not counted as required design storms. Section 7.1 lists construction-phase sediment and erosion controls only. Added in the December 2026 gap fill.",
     "fields_not_found": [
+      "document_metadata.adoption_or_effective_date",
+      "document_metadata.last_revised_date",
       "design_criteria.water_quality_volume_method",
-      "document_metadata.last_revised_date"
+      "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://www.sa.gov/files/assets/main/v/1/pwd/documents/stormwater/udc-amendment-drainage-manual.pdf",
-    "landing_page_url": "https://www.sa.gov/Directory/Departments/PWD/Storm-Water/Plan-Review",
-    "retrieved_at": "2026-12-15T22:47:18.000Z",
+    "document_url": "https://www.brownsvilletx.gov/DocumentCenter/View/16475/COB-EPW-Drainage_Policypdf",
+    "landing_page_url": null,
+    "retrieved_at": "2026-12-15T18:45:00.000Z",
     "original_filename": "brownsville-tx.pdf"
   },
   "design_parameters": {
@@ -172,11 +140,53 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [],
-    "enriched_at": "2026-08-13T10:01:34.196Z",
-    "enrich_model": "composer-2.5:run-244b2094-9da4-4fab-8a48-ebb3df48a6a8",
-    "enrich_notes": "Ingested excerpts are largely TOC, appendices, and Hydrology Ch.5 intro; Ch.13 lists detention and retention basins but no numeric SCM design criteria. Atlas notes WQv method and LID/BMP detail may be in missing chapters. FILO and LID appear as acronyms only (Ch.1). Checklist references 5-, 25-, and 100-year storage requirements without WQv depth or drawdown times.",
+    "value_qualifiers": {},
+    "wqv_basis": null,
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Storm water runoff increases resulting from development shall be mitigated on-site for the 2, 10, 25, 50 -year meteorological events.",
+        "page": 21
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance",
+          "peak_control"
+        ],
+        "quote": "Storm sewer systems shall be designed to convey runoff from a 10-year frequency storm event and checked for a 50 year frequency storm event",
+        "page": 22
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Storm water runoff increases resulting from development shall be mitigated on-site for the 2, 10, 25, 50 -year meteorological events.",
+        "page": 21
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance",
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Storm sewer systems shall be designed to convey runoff from a 10-year frequency storm event and checked for a 50 year frequency storm event",
+        "page": 22
+      }
+    ],
+    "practice_mentions": [
+      "swale"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
     "enrich_schema_version": 2,
+    "enrich_notes": "Drainage policy only: no stormwater-quality practice design parameters are stated. 'swale' from 'property line swales' storage (Section 1.2.A.7). Detention: 2/10/25/50-year mitigation, release at 10-year pre-development rate; fill adds 70% of volume to required detention.",
     "fields_not_found": [
       "wqv_depth_inches",
       "max_drawdown_hours",
@@ -194,72 +204,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "design_storms": [
-      {
-        "years": 1,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 2,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 5,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 50,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 500,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      }
     ]
   }
 }
