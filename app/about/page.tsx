@@ -370,21 +370,44 @@ export default function AboutPage() {
           </li>
         </ol>
         <p className="mt-3">
-          There is no in-site correction form yet. To report a fix, open an
-          issue on{" "}
+          To report a fix, use the <strong>Report an error</strong> link on any
+          record page, which opens a prefilled issue on{" "}
           <a
-            href="https://github.com/scott-jeffers/usa-stormwater"
+            href="https://github.com/scott-jeffers/usa-stormwater/issues"
             className="font-medium text-water-link hover:underline"
           >
             GitHub
+          </a>
+          , or email{" "}
+          <a
+            href="mailto:contact@stormwateratlas.com"
+            className="font-medium text-water-link hover:underline"
+          >
+            contact@stormwateratlas.com
           </a>{" "}
-          with the manual slug, field name, and the correct excerpt or page
-          reference from the official document.
+          with the manual, the field and the correct page or excerpt from the
+          official document.
         </p>
         <p className="mt-3 text-sm text-fg-muted">
           Use the homepage filter <strong>Needs review only</strong> to browse
           flagged records, or filter by <strong>Confidence: High</strong> for
           extractions that passed without the review flag.
+        </p>
+      </Section>
+
+      <Section title="Contact">
+        <p>
+          Questions, corrections, a manual we should add, or an idea that would
+          make the Atlas more useful? Email{" "}
+          <a
+            href="mailto:contact@stormwateratlas.com"
+            className="font-medium text-water-link hover:underline"
+          >
+            contact@stormwateratlas.com
+          </a>
+          . We especially want to hear from agencies whose manuals are missing or
+          out of date, and from anyone using the data, the API or the MCP server
+          in their own work.
         </p>
       </Section>
 
