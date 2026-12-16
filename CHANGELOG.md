@@ -2,6 +2,11 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.53 — 2026-12-16: Tennessee and Utah training links
+
+- **TNEPSC (`tn-tnepsc`):** the program link now goes to https://tnepsc.org/, run by the Tennessee Water Resources Research Center at the University of Tennessee, instead of the stale tnstormwatertraining.org portal.
+- **Utah RSI (`ut-rsi`):** the program link now goes to USU LTAP's page on the Registered Stormwater Inspector requirements instead of the list of registered inspectors, and the provider reads "Utah State University LTAP".
+
 ## 2026.12.52 — 2026-12-16: stand-ins replaced, adoptions confirmed, newer editions
 
 - **Own manuals now shown instead of stand-ins (13 places, 54 values):** Los Angeles (LID Handbook 2016), Albuquerque (Development Process Manual 2020, Ch. 6), Billings (2018 manual with 2025 addendum), Bakersfield (Design Manual Division 3, 2021; scanned, OCR text checked against page images), El Monte (LID ordinance; OCR), Sterling Heights (2023 standards), Montgomery County MD (DPS design specifications), Boston (BWSC 2013 guidance), Orange County FL (LID Manual 2023), Tarrant County (Engineering Standards Manual 2023), Salt Lake City (2012 design manual), Concord NH (Subdivision Regulations Sec. 23), and a new Macomb County record (2024 stormwater standards) that Warren adopts by code.
