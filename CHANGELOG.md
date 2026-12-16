@@ -2,6 +2,13 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.57 — 2026-12-16: clearer names for AI-reviewed values
+
+- **`ai_reviewed_only` replaces `hand_checked_only`** in the MCP tool `search_requirements`. The filter returns values that a second AI pass re-read against their source quote; no person checked them, so the old name misled. `hand_checked_only` still works as an alias.
+- **`/data/ai-reviews.csv` replaces `/data/hand-checks.csv`** (same content). The old file name is still written so existing links keep working. `dataset.json` gains `ai_reviewed_values`; `hand_checked_values` stays as an alias.
+- **Model manual, grade E1:** now defined as the most common value among the state manuals reviewed, not "the value most states use". The count printed beside each E1 value shows how many states use it, and for several criteria that is fewer than half.
+- No values changed.
+
 ## 2026.12.56 — 2026-12-16: permits being reissued
 
 - **New page, [What's changing](https://www.stormwateratlas.com/changes/):** EPA's proposed 2027 Construction General Permit (key dates, what the proposal would change, which records depend on it) and 10 state construction permits that are in draft, about to expire or administratively continued (FL, ID, IN, MO, MS, NE, NJ, NV, WI, WY). The list is in `data/regulatory/tracker.json`.

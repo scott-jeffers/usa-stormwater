@@ -3,7 +3,8 @@
  *
  *   public/data/manuals.csv       one row per manual record
  *   public/data/values.csv        long format: one row per extracted value, with quote, page, check
- *   public/data/hand-checks.csv   values reviewed by AI for the model manual
+ *   public/data/ai-reviews.csv    values reviewed by AI for the model manual
+ *   public/data/hand-checks.csv   the same file under its old name (kept for existing links)
  *   public/data/criteria.json     criterion keys used in the *-checks.csv files: label, unit, model-manual clause
  *   public/data/dictionary.json   every field: meaning, unit, type, fill rate
  *   public/data/dataset.json      dataset version, counts, citation
@@ -92,6 +93,8 @@ function main() {
     hcN = hc.length;
     const h = [row(["n", "criterion", "state", "slug", "value", "verdict", "source", "page", "quote", "note"])];
     for (const v of hc) h.push(row([v.n, v.param, v.state, v.slug, v.value, v.verdict, v.source ?? "record", v.page, v.quote, v.note ?? v.reason]));
+    writeFileSync(path.join(PUB, "ai-reviews.csv"), h.join("\n") + "\n");
+    // Old name, kept so existing links and scripts keep working. "Hand" meant a second AI pass, not a person.
     writeFileSync(path.join(PUB, "hand-checks.csv"), h.join("\n") + "\n");
   }
 
@@ -228,12 +231,13 @@ function main() {
     records: recs.length,
     records_with_own_rules: own,
     values: vRows.length - 1,
-    hand_checked_values: hcN,
+    ai_reviewed_values: hcN,
+    hand_checked_values: hcN, // deprecated alias of ai_reviewed_values (AI review, not a person)
     license: "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for the original structured data and the draft model manual; code is MIT. Quoted excerpts and the source manuals remain the copyright of their issuing agencies (see NOTICE).",
     license_spdx: "CC-BY-4.0",
     citation: `Stormwater Atlas (${DATASET_VERSION}). U.S. stormwater design manual database. https://www.stormwateratlas.com/data/`,
     changelog: "https://github.com/scott-jeffers/usa-stormwater/blob/main/CHANGELOG.md",
-    files: ["/data/manuals.csv", "/data/values.csv", "/data/design-storms.csv", "/data/hand-checks.csv", "/data/esc-checks.csv", "/data/det-checks.csv", "/data/conv-checks.csv", "/data/hyd-checks.csv", "/data/sd-checks.csv", "/data/pt-checks.csv", "/data/fp-checks.csv", "/data/criteria.json", "/data/details-catalog.csv", "/data/details-sources.json", "/data/dictionary.json", "/data/manuals.json", "/data/schema.json"],
+    files: ["/data/manuals.csv", "/data/values.csv", "/data/design-storms.csv", "/data/ai-reviews.csv", "/data/esc-checks.csv", "/data/det-checks.csv", "/data/conv-checks.csv", "/data/hyd-checks.csv", "/data/sd-checks.csv", "/data/pt-checks.csv", "/data/fp-checks.csv", "/data/criteria.json", "/data/details-catalog.csv", "/data/details-sources.json", "/data/dictionary.json", "/data/manuals.json", "/data/schema.json"],
   };
   writeFileSync(path.join(PUB, "dataset.json"), JSON.stringify(dataset, null, 2) + "\n");
 

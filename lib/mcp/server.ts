@@ -368,7 +368,8 @@ export const TOOLS: ToolDef[] = [
         state: stateProp,
         slug: { type: "string", description: "Limit to one record." },
         level: levelProp,
-        hand_checked_only: { type: "boolean", description: "Only values a second AI review pass re-read against the quote (every row from the reviewed criterion tables counts)." },
+        ai_reviewed_only: { type: "boolean", description: "Only values a second AI review pass re-read against the quote (every row from the reviewed criterion tables counts). No person checked these; it is an AI review." },
+        hand_checked_only: { type: "boolean", description: "Deprecated old name for ai_reviewed_only (same filter: AI-reviewed, not checked by a person). Kept so existing calls still work." },
         include_stand_ins: { type: "boolean", description: "Include placeholder records (default false)." },
         limit: limitProp,
       },
@@ -378,7 +379,7 @@ export const TOOLS: ToolDef[] = [
       const state = stateOf(args);
       const slug = str(args, "slug") ? slugOf(str(args, "slug")) : undefined;
       const level = levelOf(args);
-      const handOnly = bool(args, "hand_checked_only");
+      const handOnly = bool(args, "ai_reviewed_only") || bool(args, "hand_checked_only");
       const standIns = bool(args, "include_stand_ins");
       const [rows, reviewed] = await Promise.all([data.csv("/data/values.csv"), reviewedValues(data)]);
       const keep = (r: Partial<Record<"coverage_basis" | "state" | "slug" | "level", string>>) =>
