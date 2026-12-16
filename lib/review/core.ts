@@ -9,10 +9,14 @@
  * Served by worker/review.ts (Cloudflare Worker) at /api/review.
  */
 import sample from "./sample.json";
+import sample2 from "./sample2.json";
 
 export type SampleItem = (typeof sample.items)[number];
+/** First 100-value check, after the first AI pass (ids S001–S100). */
 export const SAMPLE = sample;
-export const ITEM_IDS = new Set(sample.items.map((i) => i.id));
+/** Second 100-value check, after the December 2026 full review (ids R001–R100). */
+export const SAMPLE2: { title: string; dataset: string; drawn: string; seed: number; analyzed: number; note: string; items: SampleItem[] } = sample2;
+export const ITEM_IDS = new Set([...sample.items, ...sample2.items].map((i) => i.id));
 
 export const VERDICTS = ["correct", "partly", "wrong", "not_found"] as const;
 export type Verdict = (typeof VERDICTS)[number];
@@ -188,14 +192,14 @@ export async function handleReview(req: Request, store: ReviewStore, now = () =>
 }
 
 /** CSV of the sample joined with every reviewer's answers: one row per answer, one per unanswered item. */
-export function answersCsv(answers: Answer[], reviewers = REVIEWERS): string {
+export function answersCsv(answers: Answer[], reviewers = REVIEWERS, items: SampleItem[] = SAMPLE.items): string {
   const cols = ["id", "param", "jurisdiction", "state", "manual", "value", "unit", "qualifier", "reviewer", "verdict", "actual", "notes", "seconds", "saved_at", "pdf_url"];
   const esc = (v: unknown) => {
     const s = v === undefined || v === null ? "" : String(v);
     return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   };
   const lines = [cols.join(",")];
-  for (const i of SAMPLE.items) {
+  for (const i of items) {
     const mine = answers.filter((a) => a.id === i.id);
     const rows = mine.length ? mine : [null];
     for (const a of rows) {

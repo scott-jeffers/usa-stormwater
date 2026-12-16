@@ -2,10 +2,9 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { BlindReview } from "@/components/BlindReview";
-import { answersCsv, reviewerName, SAMPLE, VERDICT_LABEL, VERDICTS, type Answer, type SampleItem, type Verdict } from "@/lib/review/core";
+import { answersCsv, reviewerName, SAMPLE, SAMPLE2, VERDICT_LABEL, VERDICTS, type Answer, type SampleItem, type Verdict } from "@/lib/review/core";
 
 const STORAGE_KEY = "atlas-review-key";
-const ITEMS: SampleItem[] = SAMPLE.items;
 
 const QUALIFIER: Record<string, string> = { max: "maximum", min: "minimum", design: "design value", typical: "typical", range: "range", average: "average" };
 
@@ -78,8 +77,14 @@ export function HumanReview() {
   const [all, setAll] = useState<Answer[]>([]);
   const [you, setYou] = useState<Reviewer>({ id: "", name: "" });
   const [index, setIndex] = useState(0);
-  // ?blind in the link opens the blind inter-rater check.
-  const [tab, setTab] = useState<"sample" | "blind">(() => (typeof window !== "undefined" && new URLSearchParams(window.location.search).has("blind") ? "blind" : "sample"));
+  // ?blind opens the blind inter-rater check; ?second opens the second 100-value check.
+  const [tab, setTab] = useState<"sample" | "second" | "blind">(() => {
+    if (typeof window === "undefined") return "sample";
+    const q = new URLSearchParams(window.location.search);
+    return q.has("blind") ? "blind" : q.has("second") ? "second" : "sample";
+  });
+  const SET = tab === "second" ? SAMPLE2 : SAMPLE;
+  const ITEMS: SampleItem[] = SET.items;
   const tried = useRef("");
   // The review store can take a few seconds to wake up; after 3 s say so and offer the key form.
   const [slow, setSlow] = useState(false);
@@ -105,7 +110,7 @@ export function HumanReview() {
     setIndex(firstOpen === -1 ? 0 : firstOpen);
     storeKey(k);
     setKey(k);
-  }, []);
+  }, [ITEMS]);
 
   // Pick up the other reviewer's work every so often, so you skip what they have done.
   const refresh = useCallback(async () => {
@@ -155,7 +160,7 @@ export function HumanReview() {
 
   // ← → step through items when not typing.
   useEffect(() => {
-    if (status !== "ready" || tab !== "sample") return;
+    if (status !== "ready" || tab === "blind") return;
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
       if (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -164,7 +169,7 @@ export function HumanReview() {
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [status, tab]);
+  }, [status, tab, ITEMS]);
 
   // One verdict per item for the tallies: yours where you gave one, else the other reviewer's.
   const verdictFor = useCallback((id: string) => answers.get(id) ?? others.get(id)?.[0], [answers, others]);
@@ -180,7 +185,7 @@ export function HumanReview() {
     const byReviewer = new Map<string, number>();
     for (const a of all) byReviewer.set(a.reviewer, (byReviewer.get(a.reviewer) ?? 0) + 1);
     return { ...t, seconds, byReviewer };
-  }, [answers, all, verdictFor]);
+  }, [answers, all, verdictFor, ITEMS]);
 
   const byParam = useMemo(() => {
     const rows = new Map<string, { n: number } & Record<Verdict, number>>();
@@ -192,14 +197,14 @@ export function HumanReview() {
       rows.set(i.param, r);
     }
     return [...rows.entries()].sort((a, b) => a[0].localeCompare(b[0]));
-  }, [verdictFor]);
+  }, [verdictFor, ITEMS]);
 
   const download = () => {
-    const blob = new Blob([answersCsv(all)], { type: "text/csv" });
+    const blob = new Blob([answersCsv(all, undefined, ITEMS)], { type: "text/csv" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `human-review-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.download = `human-review-${tab === "second" ? "second-" : ""}${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -256,6 +261,7 @@ export function HumanReview() {
         [
           ["sample", `100-value check`],
           ["blind", `Blind check (20)`],
+          ["second", `Second check (100)`],
         ] as const
       ).map(([t, label]) => (
         <button
@@ -263,7 +269,10 @@ export function HumanReview() {
           type="button"
           onClick={() => {
             setTab(t);
-            history.replaceState(null, "", window.location.pathname + (t === "blind" ? "?blind" : ""));
+            const items = t === "second" ? SAMPLE2.items : SAMPLE.items;
+            const firstOpen = items.findIndex((i) => !isDone(i.id));
+            setIndex(firstOpen === -1 ? 0 : firstOpen);
+            history.replaceState(null, "", window.location.pathname + (t === "blind" ? "?blind" : t === "second" ? "?second" : ""));
           }}
           aria-current={tab === t ? "page" : undefined}
           className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${tab === t ? "border-water text-ink" : "border-transparent text-fg-muted hover:text-foreground"}`}
@@ -298,7 +307,7 @@ export function HumanReview() {
     <div className="space-y-6">
       <header className="space-y-3">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h1 className="text-2xl font-semibold text-ink">Human review</h1>
+          <h1 className="text-2xl font-semibold text-ink">{tab === "second" ? "Second human check" : "Human review"}</h1>
           <p className="text-sm text-fg-secondary">
             Signed in as <span className="font-semibold text-foreground">{you.name}</span> · <span className="font-semibold text-foreground">{done}</span> of {ITEMS.length} done
             {otherIds.length ? ` (${split})` : ""} · your time {formatMinutes(tally.seconds)}
@@ -313,7 +322,7 @@ export function HumanReview() {
         </p>
       </header>
 
-      <ItemCard key={item.id} item={item} index={index} answer={answers.get(item.id)} others={others.get(item.id) ?? []} reviewKey={key} onSaved={onSaved} onStep={(d) => setIndex((i) => Math.min(Math.max(i + d, 0), ITEMS.length - 1))} />
+      <ItemCard key={item.id} item={item} index={index} total={ITEMS.length} answer={answers.get(item.id)} others={others.get(item.id) ?? []} reviewKey={key} onSaved={onSaved} onStep={(d) => setIndex((i) => Math.min(Math.max(i + d, 0), ITEMS.length - 1))} />
 
       <section className="space-y-3" aria-label="All items">
         <h2 className="text-lg font-semibold text-ink">All items</h2>
@@ -384,7 +393,10 @@ export function HumanReview() {
           </table>
         </div>
         <p className="text-sm text-fg-muted">
-          Sample: {ITEMS.length} of the 436 values analyzed in the paper, drawn at random in proportion to each parameter (dataset {SAMPLE.dataset}, seed {SAMPLE.seed}). The AI&rsquo;s own verdicts are not shown, so they cannot influence yours.
+          {tab === "second"
+            ? `Sample: ${ITEMS.length} of the ${SAMPLE2.analyzed} values analyzed in dataset ${SAMPLE2.dataset}, after the December 2026 full review, drawn at random in proportion to each parameter (seed ${SAMPLE2.seed}). Values you already checked in the first or blind check are left out. Same steps as the first check.`
+            : `Sample: ${ITEMS.length} of the 436 values analyzed in the paper, drawn at random in proportion to each parameter (dataset ${SAMPLE.dataset}, seed ${SAMPLE.seed}).`}{" "}
+          The AI&rsquo;s own verdicts are not shown, so they cannot influence yours.
         </p>
       </section>
     </div>
@@ -395,6 +407,7 @@ export function HumanReview() {
 function ItemCard({
   item,
   index,
+  total,
   answer,
   others,
   reviewKey,
@@ -403,6 +416,7 @@ function ItemCard({
 }: {
   item: SampleItem;
   index: number;
+  total: number;
   answer: Answer | undefined;
   others: Answer[];
   reviewKey: string;
@@ -488,7 +502,7 @@ function ItemCard({
           {item.id} · {item.param}
         </p>
         <p className="text-sm text-fg-muted">
-          {index + 1} / {ITEMS.length}
+          {index + 1} / {total}
         </p>
       </div>
       <div className="space-y-4 px-5 py-5">
@@ -565,7 +579,7 @@ function ItemCard({
           <button type="button" onClick={() => onStep(-1)} disabled={index === 0} className="h-10 rounded-[10px] border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
             ← Previous
           </button>
-          <button type="button" onClick={() => onStep(1)} disabled={index === ITEMS.length - 1} className="h-10 rounded-[10px] border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
+          <button type="button" onClick={() => onStep(1)} disabled={index === total - 1} className="h-10 rounded-[10px] border border-edge-strong px-4 text-sm text-foreground disabled:opacity-40">
             Skip →
           </button>
           <span className="text-sm" aria-live="polite">
