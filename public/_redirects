@@ -1,7 +1,72 @@
-# Redirects for Workers static assets (mirrors netlify.toml). Copied into ./out by the build.
+# Redirects for Workers static assets. Copied into ./out by the build.
+# Every URL in urls/published.txt must keep working: when a page moves, add a rule here.
+# `npm run urls:check` (CI and deploy) fails on any published URL that breaks.
+# Cloudflare limits: 2,000 static + 100 dynamic rules.
 # Unknown paths fall through to /404.html automatically.
 
 # Retired pages (2026-11 redesign): send old links somewhere useful.
+# Each old practice and section page goes to the matching part of the model manual (2026-12-16).
+# Specific rules must stay above the /national/* catch-alls: the first match wins.
+/national/practices/bioretention/            /manual/#c-6-1          301
+/national/practices/bioretention             /manual/#c-6-1          301
+/national/practices/permeable_pavement/      /manual/#c-6-2          301
+/national/practices/permeable_pavement       /manual/#c-6-2          301
+/national/practices/infiltration_trench/     /manual/#c-6-3          301
+/national/practices/infiltration_trench      /manual/#c-6-3          301
+/national/practices/infiltration_basin/      /manual/#c-6-3          301
+/national/practices/infiltration_basin       /manual/#c-6-3          301
+/national/practices/swale/                   /manual/#c-6-4          301
+/national/practices/swale                    /manual/#c-6-4          301
+/national/practices/wet_pond/                /manual/#c-6-5          301
+/national/practices/wet_pond                 /manual/#c-6-5          301
+/national/practices/extended_detention/      /manual/#c-6-6          301
+/national/practices/extended_detention       /manual/#c-6-6          301
+/national/practices/constructed_wetland/     /manual/#c-6-7          301
+/national/practices/constructed_wetland      /manual/#c-6-7          301
+/national/practices/sand_filter/             /manual/#c-6-8          301
+/national/practices/sand_filter              /manual/#c-6-8          301
+/national/practices/green_roof/              /manual/#c-6-9          301
+/national/practices/green_roof               /manual/#c-6-9          301
+/national/practices/manufactured_treatment/  /manual/#c-6-11         301
+/national/practices/manufactured_treatment   /manual/#c-6-11         301
+/national/intro/                             /manual/#s-1            301
+/national/intro                              /manual/#s-1            301
+/national/applicability/                     /manual/#s-1            301
+/national/applicability                      /manual/#s-1            301
+/national/hydrology/                         /manual/#s-4            301
+/national/hydrology                          /manual/#s-4            301
+/national/hydrology.design-storms/           /manual/#s-4            301
+/national/hydrology.design-storms            /manual/#s-4            301
+/national/hydrology.methods/                 /manual/#s-4            301
+/national/hydrology.methods                  /manual/#s-4            301
+/national/hydrology.software/                /manual/#s-4            301
+/national/hydrology.software                 /manual/#s-4            301
+/national/water-quality/                     /manual/#s-3            301
+/national/water-quality                      /manual/#s-3            301
+/national/water-quality.sizing/              /manual/#s-3            301
+/national/water-quality.sizing               /manual/#s-3            301
+/national/channel-flood/                     /manual/#s-7            301
+/national/channel-flood                      /manual/#s-7            301
+/national/channel-flood.release/             /manual/#s-7            301
+/national/channel-flood.release              /manual/#s-7            301
+/national/bmps/                              /manual/#s-6            301
+/national/bmps                               /manual/#s-6            301
+/national/bmps.selection/                    /manual/#s-6            301
+/national/bmps.selection                     /manual/#s-6            301
+/national/bmps.sizing/                       /manual/#s-6            301
+/national/bmps.sizing                        /manual/#s-6            301
+/national/bmps.manufactured/                 /manual/#c-6-11         301
+/national/bmps.manufactured                  /manual/#c-6-11         301
+/national/construction-esc/                  /manual/#s-13           301
+/national/construction-esc                   /manual/#s-13           301
+/national/om/                                /manual/#s-9            301
+/national/om                                 /manual/#s-9            301
+/national/regional/                          /manual/#s-11           301
+/national/regional                           /manual/#s-11           301
+/national/submittals/                        /manual/#s-10           301
+/national/submittals                         /manual/#s-10           301
+
+# Everything else under /national/.
 /national/model-manual/*  /manual/evidence/  301
 /national/practices/*     /requirements/     301
 /national/*               /manual/           301
@@ -12,9 +77,25 @@
 /archive                  /details/          301
 
 # Calculators removed as out of scope (2026-12-03).
+# Each calculator goes to the manual appendix with the worked example it reproduced (2026-12-16).
+/tools/detention/     /manual/#appendix-c-worked-example-detention-basin                          301
+/tools/detention      /manual/#appendix-c-worked-example-detention-basin                          301
+/tools/hydraulics/    /manual/#appendix-d-worked-example-storm-drain-culvert-and-channel          301
+/tools/hydraulics     /manual/#appendix-d-worked-example-storm-drain-culvert-and-channel          301
+/tools/hydrology/     /manual/#appendix-e-worked-example-site-hydrology                           301
+/tools/hydrology      /manual/#appendix-e-worked-example-site-hydrology                           301
+/tools/compliance/    /manual/#appendix-f-worked-example-site-design-and-volume-credits           301
+/tools/compliance     /manual/#appendix-f-worked-example-site-design-and-volume-credits           301
+/tools/bioretention/  /manual/#appendix-g-worked-example-bioretention-and-phosphorus              301
+/tools/bioretention   /manual/#appendix-g-worked-example-bioretention-and-phosphorus              301
+/tools/floodplain/    /manual/#appendix-i-worked-example-floodplain-bridge-and-tidal-outfall      301
+/tools/floodplain     /manual/#appendix-i-worked-example-floodplain-bridge-and-tidal-outfall      301
 /tools/*                  /manual/           301
 /tools                    /manual/           301
 
 # Federal page folded into the Jurisdictions filter (2026-12-03).
 /federal/*                /jurisdictions/?level=federal  301
 /federal                  /jurisdictions/?level=federal  301
+
+# The model manual's Markdown source moved to /data/ (2026-11-19).
+/manual/model-manual.md   /data/model-manual.md   301

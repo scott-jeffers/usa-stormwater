@@ -49,7 +49,8 @@ export default function DetailsPage() {
   return (
     <main className="w-data mx-auto space-y-8">
       <SearchMeta type="Resource" />
-      <header className="w-read space-y-3">
+      {/* id="drawings": old /archive/#drawings links redirect here (urls/published.txt). */}
+      <header id="drawings" className="w-read scroll-mt-24 space-y-3">
         <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Design library</h1>
         <p className="text-fg-secondary">
           Stormwater drawings in one search: {details.length.toLocaleString()} standard detail sheets from {used.length} publishers, and{" "}

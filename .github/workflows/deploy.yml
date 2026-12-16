@@ -46,6 +46,11 @@ jobs:
       # prebuild runs export:data; postbuild builds the Pagefind search index.
       - run: npm run build
 
+      # Every URL the site ever published (urls/published.txt) must still load, so a
+      # change that would break a shared link can't go live. See urls/README.md.
+      - name: Check that old links still work
+        run: npm run urls:check
+
       - name: Check the file count
         run: |
           files=$(find out -type f | wc -l)

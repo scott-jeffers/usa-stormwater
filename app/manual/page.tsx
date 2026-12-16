@@ -5,6 +5,8 @@ import { loadManual, clauseId } from "@/lib/manual/parse";
 import { GRADE_MEANING, ManualBlock } from "@/components/ManualText";
 import { ManualTools } from "@/components/ManualTools";
 import { SearchMeta } from "@/components/SiteSearch";
+import { AnchorAliases } from "@/components/AnchorAliases";
+import anchorAliases from "@/urls/manual-anchor-aliases.json";
 
 const manual = loadManual();
 
@@ -93,6 +95,7 @@ export default function ManualPage() {
           </details>
         </header>
 
+        <AnchorAliases aliases={anchorAliases as Record<string, string>} />
         {manual.sections.map((s) => (
           <section key={s.id} id={s.id} className="scroll-mt-24 border-b border-edge py-10 last:border-0">
             <h2 className="text-[1.75rem] font-extrabold tracking-tight text-ink">
