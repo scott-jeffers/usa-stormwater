@@ -1,0 +1,41 @@
+name: Report a permit change
+description: A stormwater permit the Atlas cites has a new final version, a draft, a hearing or a date we have wrong.
+title: "Permit change: "
+labels: ["permit-change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks. The permits we track are listed at https://www.stormwateratlas.com/changes/.
+        A person reads the permit before any record changes; nothing is updated automatically.
+  - type: input
+    id: permit
+    attributes:
+      label: Permit
+      description: Name or number, e.g. `EPA 2027 CGP` or `Idaho IDR100000`.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - Final permit issued
+        - Draft or proposed permit posted
+        - Comment period, hearing or webinar
+        - Effective or expiration date changed
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official notice or document
+      description: The agency page, Federal Register notice or permit PDF.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What changed, and which Atlas pages or records it affects if you know.

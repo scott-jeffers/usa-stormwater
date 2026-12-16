@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/programs/compare/",
     "/details/",
     "/training/",
+    "/changes/",
     "/about/",
   ].map((p) => ({ url: `${BASE}${p}` }));
   for (const p of loadPrograms()) pages.push({ url: `${BASE}/programs/${p.id}/` });

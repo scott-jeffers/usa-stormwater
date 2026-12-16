@@ -1,0 +1,158 @@
+{
+  "checked": "2026-12-16",
+  "note": "Permits the Atlas cites that are being reissued. Each item's id is the tag that records carry in depends_on, so when a permit is final the records to recheck are a search, not a review. The weekly regulatory watch (.github/workflows/regulatory-watch.yml) watches each item's watch URLs and opens a GitHub issue when they change; it never edits this file or the dataset.",
+  "items": [
+    {
+      "id": "epa-cgp-2022",
+      "title": "EPA Construction General Permit (CGP)",
+      "authority": "U.S. EPA (all 10 regions)",
+      "scope": "Construction sites where EPA is the permitting authority: Massachusetts, New Hampshire, New Mexico, the District of Columbia, Puerto Rico and the Pacific Island territories, most Indian country, and federal lands and facilities named in the permit's Appendix B.",
+      "status": "proposed",
+      "status_text": "The 2027 CGP is proposed, not final. The 2022 CGP stays in force until it expires.",
+      "current": { "name": "2022 CGP (as modified April 2025)", "url": "https://www.epa.gov/npdes/2022-construction-general-permit-cgp" },
+      "next": { "name": "Proposed 2027 CGP", "url": "https://www.epa.gov/npdes/proposed-2027-construction-general-permit-cgp-and-related-documents" },
+      "dates": [
+        { "date": "2026-08-03", "what": "EPA published the proposed 2027 CGP (91 FR 48862).", "source": "https://www.federalregister.gov/documents/2026/08/03/2026-15656/national-pollutant-discharge-elimination-system-npdes-2027-issuance-of-general-permit-for-stormwater" },
+        { "date": "2026-09-17", "what": "Public comment period closed (extended from September 2).", "source": "https://www.epa.gov/npdes/proposed-2027-construction-general-permit-cgp-and-related-documents" },
+        { "date": "2026-12-18", "what": "Comments due on EPA's Clean Water Act Section 401 certification for federal lands and tribes without their own certification authority.", "source": "https://www.epa.gov/npdes/proposed-2027-construction-general-permit-cgp-and-related-documents" },
+        { "date": "2027-02-16", "what": "The 2022 CGP expires (EPA's permit pages give February 16; the proposal notice says February 17). EPA intends to issue the final permit before then.", "source": "https://www.epa.gov/npdes/stormwater-discharges-construction-activities", "expected": true }
+      ],
+      "changes": [
+        "Replaces the narrative limit that discharges be \"controlled as necessary to meet applicable water quality standards\" with specific indicator conditions, following the Supreme Court's 2025 San Francisco v. EPA decision.",
+        "The Notice of Intent (NOI) would include the SWPPP, a link to it, or the SWPPP site map and signed certification.",
+        "Sediment basins: the embankment, side slopes, conveyances and outlets must be stabilized before the basin is first used.",
+        "Perimeter controls are needed only where stormwater from disturbed areas can reach them.",
+        "Simpler stabilization deadlines for arid, semi-arid and drought-stricken areas, and relief from stabilization deadlines during unforeseeable snow or frozen ground.",
+        "The Notice of Termination would need only post-stabilization photos, not before-and-after photos.",
+        "EPA asked for comment on weekly instead of daily turbidity monitoring for long continuous dewatering, and on lighter reporting when operators share monitoring.",
+        "Sites already covered under the 2022 CGP keep coverage for a limited time and then file a new NOI.",
+        "Inspector qualifications (Part 6.3): the proposal keeps the same two options as the 2022 CGP, by the Atlas's reading."
+      ],
+      "changes_source": "https://www.federalregister.gov/documents/2026/08/03/2026-15656/national-pollutant-discharge-elimination-system-npdes-2027-issuance-of-general-permit-for-stormwater",
+      "also_affects": [
+        { "label": "Model manual, Part B (construction controls)", "href": "/manual/", "why": "Its controls are written as additions to the EPA CGP and the federal construction and development rule." }
+      ],
+      "watch": [
+        { "label": "EPA construction stormwater page", "url": "https://www.epa.gov/npdes/stormwater-discharges-construction-activities" },
+        { "label": "EPA proposed 2027 CGP page", "url": "https://www.epa.gov/npdes/proposed-2027-construction-general-permit-cgp-and-related-documents" },
+        { "label": "EPA 2022 CGP page", "url": "https://www.epa.gov/npdes/2022-construction-general-permit-cgp" },
+        { "label": "EPA CGP inspector training", "url": "https://www.epa.gov/npdes/construction-inspection-training-course" }
+      ],
+      "federal_register": { "term": "\"construction general permit\"", "agency": "environmental-protection-agency" }
+    },
+    {
+      "id": "epa-cgp-inspector-course",
+      "title": "EPA CGP inspector training course",
+      "authority": "U.S. EPA",
+      "scope": "Named as an accepted inspector credential in several state permits, and as one of the two inspector options in EPA's own CGP.",
+      "status": "watch",
+      "status_text": "No change announced. EPA may update the course for the 2027 CGP; state permits that name it would then point to the new version.",
+      "current": { "name": "Construction General Permit Inspector Training", "url": "https://www.epa.gov/npdes/construction-inspection-training-course" },
+      "dates": [],
+      "changes": [],
+      "watch": [
+        { "label": "EPA CGP inspector training", "url": "https://www.epa.gov/npdes/construction-inspection-training-course" }
+      ]
+    },
+    {
+      "id": "id-cgp-idr100000",
+      "title": "Idaho Construction General Permit IDR100000",
+      "authority": "Idaho DEQ",
+      "state": "ID",
+      "status": "expiring",
+      "status_text": "Reissue in progress; the current permit expires February 9, 2027.",
+      "dates": [{ "date": "2027-02-09", "what": "IDR100000 expires.", "expected": true }],
+      "changes": []
+    },
+    {
+      "id": "mo-cgp-mora00000",
+      "title": "Missouri Land Disturbance Master General Permit MORA00000",
+      "authority": "Missouri DNR",
+      "state": "MO",
+      "status": "expiring",
+      "status_text": "DNR is renewing the master permit; the current one expires February 7, 2027.",
+      "dates": [{ "date": "2027-02-07", "what": "MORA00000 expires.", "expected": true }],
+      "changes": []
+    },
+    {
+      "id": "ms-cgp-msr10",
+      "title": "Mississippi Large Construction General Permit MSR10",
+      "authority": "Mississippi DEQ",
+      "state": "MS",
+      "status": "expiring",
+      "status_text": "The current permit expires January 31, 2027.",
+      "dates": [{ "date": "2027-01-31", "what": "MSR10 expires.", "expected": true }],
+      "changes": []
+    },
+    {
+      "id": "in-cgp-inra00000",
+      "title": "Indiana Construction Stormwater General Permit INRA00000",
+      "authority": "Indiana DEM",
+      "state": "IN",
+      "status": "draft",
+      "status_text": "Draft public-noticed October 26, 2026. The Atlas quotes the draft until the final permit is issued.",
+      "dates": [{ "date": "2026-10-26", "what": "Draft permit public-noticed." }],
+      "changes": []
+    },
+    {
+      "id": "nj-cgp-5g3",
+      "title": "New Jersey Construction Activity Stormwater General Permit 5G3",
+      "authority": "New Jersey DEP",
+      "state": "NJ",
+      "status": "draft",
+      "status_text": "A draft 2027 renewal would require stormwater coordinators and site inspectors to be trained on listed topics.",
+      "dates": [],
+      "changes": ["Training for stormwater coordinators and site inspectors (draft Part R)."]
+    },
+    {
+      "id": "wi-cgp-s067831",
+      "title": "Wisconsin Construction Site Storm Water General Permit WI-S067831",
+      "authority": "Wisconsin DNR",
+      "state": "WI",
+      "status": "continued",
+      "status_text": "WI-S067831-6 expired September 30, 2026; a reissued WI-S067831-7 was drafted in October 2026 but is not final.",
+      "dates": [{ "date": "2026-09-30", "what": "WI-S067831-6 expired." }],
+      "changes": []
+    },
+    {
+      "id": "wy-cgp-wyr10",
+      "title": "Wyoming Construction General Permits",
+      "authority": "Wyoming DEQ",
+      "state": "WY",
+      "status": "draft",
+      "status_text": "The Large and Small CGPs are administratively continued; a single new CGP replacing both was public-noticed May 15, 2026 and has not been issued.",
+      "dates": [{ "date": "2026-05-15", "what": "Combined CGP public-noticed." }],
+      "changes": ["One permit would replace the separate Large and Small CGPs."]
+    },
+    {
+      "id": "ne-cgp-ner210000",
+      "title": "Nebraska Construction Stormwater General Permit NER210000",
+      "authority": "Nebraska DWEE",
+      "state": "NE",
+      "status": "continued",
+      "status_text": "Expired November 30, 2026 and administratively continued; no reissued permit found.",
+      "dates": [{ "date": "2026-11-30", "what": "NER210000 expired (administratively continued)." }],
+      "changes": []
+    },
+    {
+      "id": "nv-cgp-nvr100000",
+      "title": "Nevada Construction Stormwater General Permit NVR100000",
+      "authority": "Nevada DEP",
+      "state": "NV",
+      "status": "continued",
+      "status_text": "The 2015 permit is administratively continued while NDEP drafts a renewal.",
+      "dates": [],
+      "changes": []
+    },
+    {
+      "id": "fl-cgp-generic",
+      "title": "Florida NPDES Construction Generic Permit",
+      "authority": "Florida DEP",
+      "state": "FL",
+      "status": "draft",
+      "status_text": "DEP is rewriting the generic permit (rulemaking drafts posted 2025).",
+      "dates": [],
+      "changes": []
+    }
+  ]
+}

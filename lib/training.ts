@@ -41,6 +41,8 @@ export interface StateTraining {
   roles: TrainingRequirement[];
   notes: string | null;
   checked: string | null;
+  /** Tracker ids (data/regulatory/tracker.json) of permits this record cites that are being reissued. */
+  depends_on?: string[];
 }
 
 export interface TrainingProgram {
@@ -55,6 +57,8 @@ export interface TrainingProgram {
   free?: boolean;
   /** "post_construction" for credentials to inspect and maintain permanent practices; construction phase when absent. */
   phase?: "post_construction";
+  /** Tracker ids (data/regulatory/tracker.json) of permits this record cites that are being reissued. */
+  depends_on?: string[];
 }
 
 export interface TrainingMaterial {
@@ -73,6 +77,8 @@ export interface TrainingMaterial {
   terms_checked: string;
   free?: boolean;
   summary: string;
+  /** Tracker ids (data/regulatory/tracker.json) of permits this record cites that are being reissued. */
+  depends_on?: string[];
 }
 
 export interface LocalRequirement extends TrainingRequirement {
