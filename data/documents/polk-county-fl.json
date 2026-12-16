@@ -3,203 +3,153 @@
     "jurisdiction_name": "Polk County",
     "jurisdiction_level": "county",
     "state_code": "FL",
-    "document_title": "SWFWMD Environmental Resource Permit Applicant's Handbook Volume II - Design Requirements for Stormwater Treatment and Management Systems, Water Quality and Water Quantity",
-    "version_or_edition": "Effective October 31, 2025 (with appendices, as adopted)",
-    "adoption_or_effective_date": "2025-10-31",
-    "last_revised_date": "2025-10-31",
-    "relationship_to_state_manual": "unknown"
+    "document_title": "Polk County Land Development Code, Chapter 7 - Site Development Standards (Section 740 Storm Water Management and Appendix A - Polk County Technical Standards Manual)",
+    "version_or_edition": "Chapter 7 as published in the online code, current through Ord. No. 2026-015/2026-016 (3-17-2026); Section 740 design criteria Rev. 8/28/02 (Ord. 02-56); Appendix A Section A102 Rev. 10/07/09 (Ord. 09-061)",
+    "adoption_or_effective_date": "2002-08-28",
+    "last_revised_date": "2026-03-17",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      10,
       25,
+      50,
       100
     ],
-    "water_quality_volume_method": "Treatment volume is set by the Vol. I performance standard (nutrient load reduction per Vol. I Sections 8.3 and 9), determined by the type of treatment system and its treatment efficiency; Vol. II no longer prescribes 1-inch / 1/2-inch volumes or the OFW 50% increase.",
+    "water_quality_volume_method": "Retention of the runoff from the first 1 inch of rainfall or, as an option for projects or project sub-units with drainage areas under 100 acres, retention of the first 1/2 inch of runoff (LDC Section 740 C.13). Stormwater must also be treated per Chapter 62-25, F.A.C., before discharge to water bodies.",
     "peak_flow_calculation_method": [
-      "Historic peak discharge or legally allowable discharge (open basins)",
-      "NRCS Type II Florida Modified 24-hour rainfall distribution with AMC II on SWFWMD 24-hour/25-year (open) or 24-hour/100-year (closed) rainfall maps",
-      "Soil Conservation Service / NRCS National Engineering Handbook Section 4 hydrology methods",
-      "Rainfall minus losses and storage",
-      "Rational method (projects less than 10 acres total contributing area)",
-      "USDA-SCS TR-55 Urban Hydrology for Small Watersheds / Technical Paper No. 149 (infiltration)"
+      "NRCS TR-55 (Urban Hydrology for Small Watersheds)",
+      "SCS National Engineering Handbook Section 4 (NEH-4)",
+      "SCS Runoff Curve Number Method",
+      "Rational Method (projects under 10 acres; storm sewers and small culverts)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Wet detention systems",
-      "Detention with effluent filtration (manmade underdrains)",
-      "On-line retention treatment systems",
-      "Off-line retention treatment systems",
-      "Underground exfiltration treatment systems",
-      "Dry grassed swales / sediment-oil-grease pretreatment",
-      "Sensitive karst area stormwater systems"
+      "Retention ponds",
+      "Detention ponds",
+      "Swales and roadside ditches",
+      "Storm sewers",
+      "Roadway underdrains"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_level",
-      "excerpt": "Florida water management district (ERP Applicant's Handbook Volume II)",
-      "page_or_section": "Chapter 62-330, F.A.C. / district handbook"
-    },
-    {
-      "field": "document_metadata.state_code",
-      "excerpt": "administration of Chapter 62-330, Florida Administrative Code (F.A.C.).",
-      "page_or_section": "Section 1.0 Introduction"
+      "field": "document_metadata.document_title",
+      "excerpt": "APPENDIX A - POLK COUNTY TECHNICAL STANDARDS MANUAL",
+      "page_or_section": "PDF p. 126, Appendix A"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "ENVIRONMENTAL RESOURCE PERMIT APPLICANT'S HANDBOOK VOLUME II DESIGN REQUIREMENTS FOR STORMWATER TREATMENT AND MANAGEMENT SYSTEMS WATER QUALITY AND WATER QUANTITY",
-      "page_or_section": "Title Page"
+      "excerpt": "Section 740 - Storm Water Management",
+      "page_or_section": "PDF p. 97, Section 740"
     },
     {
       "field": "document_metadata.version_or_edition",
-      "excerpt": "WITHIN THE GEOGRAPHIC LIMITS OF THE SOUTHWEST FLORIDA WATER MANAGEMENT DISTRICT EFFECTIVE October 31, 2025 Volume II is incorporated by reference in Rule 40D-1.660, F.A.C.",
-      "page_or_section": "PDF p. 1, Title Page"
-    },
-    {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "EFFECTIVE October 31, 2025",
-      "page_or_section": "PDF p. 1, Title Page"
+      "excerpt": "Water Management Design Criteria (Rev. 8/28/02 - Ord. 02-56)",
+      "page_or_section": "PDF p. 99, Section 740 B"
     },
     {
       "field": "document_metadata.last_revised_date",
-      "excerpt": "EFFECTIVE October 31, 2025",
-      "page_or_section": "PDF p. 1, Title Page"
-    },
-    {
-      "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "Each Water Management District has adopted an ERP Applicant's Handbook Volume II ... District-specific design and performance criteria for stormwater quantity or, flood control systems, design criteria for stormwater quality systems",
-      "page_or_section": "Section 1.0 Introduction"
+      "excerpt": "Ord. No. 2026-015, § 6, 3-17-2026; Ord. No. 2026-016, § 7, 3-17-2026",
+      "page_or_section": "PDF p. 72, Section 708 history note (latest amendment shown in Chapter 7)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "the proposed stormwater management system shall not be required to account for storm events less frequent than the 25-year event for the rate of discharge in an open basin or the 100-year event for the volume of discharge in a closed basin.",
-      "page_or_section": "PDF p. 18 (printed 15), 3.1.e"
+      "excerpt": "The hydrograph for the developed or redeveloped site shall not exceed the volume and rate of flow of runoff produced by conditions existing before development or redevelopment for the 25 year, 24 hour storm.",
+      "page_or_section": "PDF p. 100, Section 740 C.1"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "the required retention volume shall be the post-development runoff volume less the pre-development runoff volume computed using the Southwest Florida Water Management District's 24-hour/100-year rainfall map",
-      "page_or_section": "Section 3.1 Discharges (closed basin)"
+      "excerpt": "Project areas located in closed drainage basins shall be designed wherein the hydro graph for the developed or redeveloped site shall not exceed the volume and rate of flow of runoff produced by conditions existing before development or redevelopment for the 100 year, 24 hour storm.",
+      "page_or_section": "PDF p. 100, Section 740 C.1"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "the proposed stormwater management system shall not be required to account for storm events less frequent than the 25-year event for the rate of discharge in an open basin or the 100-year event for the volume of discharge in a closed basin.",
-      "page_or_section": "Section 3.1.e"
+      "excerpt": "New and reconstructed storm water facilities in open drainage basins (i.e., ditches, canals, detention/retention ponds) shall be designed and constructed to meet Level-of-Service III.",
+      "page_or_section": "PDF p. 20, Section 703 H (Storm Water Management concurrency) and Table 7.3"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "New and reconstructed drainage structures (e.g., culverts and bridges) which are related to arterial, urban collector roads, and rural major collector roads, shall meet Level-of-Service II.",
+      "page_or_section": "PDF p. 19, Section 703 H; Table 7.3 LOS II = 50 year, 24 hour storm with 1 foot freeboard (PDF p. 20)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "New and reconstructed drainage structures related to rural collector and local roads shall meet Level-of-Service IV.",
+      "page_or_section": "PDF p. 20, Section 703 H; Table 7.3 LOS IV = 10 year, 24 hour storm with 1 foot freeboard (PDF p. 21)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "The required water quality system must have treatment capacity for the volume of runoff necessary to meet the performance standard specified in Part II of Volume I. ... will be determined by the applicable performance standard as set forth in Section 8.3. of Volume I and methodology described in Section 9 of Volume I. Treatment volume shall be determined by the treatment efficiency.",
-      "page_or_section": "PDF p. 20 (printed 17), 3.5.a; PDF p. 22 (printed 19), 4.1.a.2"
+      "excerpt": "The applicant shall provide retention of the runoff from the first one inch of rainfall, or as an option, for projects or project sub-units with drainage areas less than 100 acres, facilities which provide retention of the first one half inch of runoff.",
+      "page_or_section": "PDF p. 102, Section 740 C.13"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Total treatment volume shall again be available within 72 hours, however, only that volume which can again be available within 36 hours may be counted as part of the volume required for water quantity storage",
-      "page_or_section": "Section 4.1.c On-line Retention"
+      "excerpt": "Storm water shall be treated in accordance with the provisions of Chapter 62-25, Florida Administrative Code, prior to discharge to water bodies.",
+      "page_or_section": "PDF p. 102, Section 740 C.10"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "off-site discharges and peak stages for the existing and developed conditions shall be computed using the Southwest Florida Water Management District's 24-hour, 25-year rainfall maps and the Natural Resources Conservation Service type II Florida Modified 24-hour rainfall distribution with an antecedent moisture condition II.",
-      "page_or_section": "PDF p. 17 (printed 14), 3.1.b; runoff methods 6.7 PDF p. 31 (printed 28); infiltration references 6.5 PDF p. 30 (printed 27)"
+      "excerpt": "The hydrological requirements mandated by this Section shall be developed in accordance with the latest releases and revisions of the U.S. Department of Agriculture, Natural Resources Conservation Service's Technical Release Number 55 entitled, \"Urban Hydrology for Small Watersheds\" and SCS National Engineering Handbook, Section 4, \"Hydrology.\" The Rational Method may be used for systems serving projects of less than ten acres total land area.",
+      "page_or_section": "PDF p. 99, Section 740 B.1"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "The Natural Resource Conservation Service Type II Florida Modified rainfall distribution will be used unless the applicant demonstrates that a different distribution better characterizes the actual rainfall distribution",
-      "page_or_section": "Section 6.3 Rainfall Distribution"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Soil Conservation Service design methods (see, for example, U.S. Department of Agriculture, Soil Conservation Service, \"National Engineering Handbook, Section 4, Hydrology.\"",
-      "page_or_section": "Section 6.7 Runoff"
-    },
-    {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Rational method, for systems serving projects of less than 10 acres total contributing area.",
-      "page_or_section": "Section 6.7.c"
+      "excerpt": "The Rational Method of analysis shall be used in the design of storm sewer systems and small culverts.",
+      "page_or_section": "PDF p. 128, Appendix A Section A102 A.7"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "c. On-line Retention Treatment Systems.",
-      "page_or_section": "PDF p. 3 (printed iii), Table of Contents 4.1 a-e; heading at PDF p. 24 (printed 21); dry grassed swale PDF p. 23 (printed 20); 5.10 Sensitive Karst Areas PDF p. 29 (printed 26)"
+      "excerpt": "Runoff shall be routed through swales or other systems designed to increase time of concentration, decrease velocity, increase infiltration, allow suspended solids to settle and remove pollutants.",
+      "page_or_section": "PDF p. 102, Section 740 C.10"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Normally, a dry grassed swale system designed for detention of the first one-fourth inch of runoff with an overall depth of no more than 4 inches will satisfy the requirement for prior removal of sediment, oils and greases.",
-      "page_or_section": "Section 4.1.a.3"
+      "excerpt": "The design high water elevation from runoff associated with the 100 year, 24 hour event shall be calculated through a detention/retention pond to establish the minimum residential finished floor elevation and flood proofing elevation for commercial sites.",
+      "page_or_section": "PDF p. 100, Section 740 B.8"
     },
     {
       "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Especially iIn sensitive karst areas, stormwater management systems must be designed and",
-      "page_or_section": "Section 5.10 Sensitive Karst Areas"
+      "excerpt": "Manning's equation will be used for storm sewer design with coefficient of roughness (n) of 0.012 for concrete pipes and 0.012 for smooth lined corrugated metal pipes.",
+      "page_or_section": "PDF p. 127, Appendix A Section A102 A.1"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "The underdrain systems shall be designed by the engineer using the",
+      "page_or_section": "PDF p. 137, Appendix A Section A102 E"
     },
     {
       "field": "design_parameters.wqv_depth_inches",
-      "excerpt": "The volume of runoff to be treated from a site shall be determined by the type of treatment system, i.e., wet detention, detention with effluent filtration, on-line retention treatment system, or off-line retention treatment system.",
-      "page_or_section": "PDF p. 22 (printed 19), 4.1 Retention and Detention Criteria"
-    },
-    {
-      "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "Total treatment volume shall again be available within 72 hours, however, only that volume which can again be available within 36 hours may be counted as part of the volume required for water quantity storage under Part III of this Volume II.",
-      "page_or_section": "PDF p. 24 (printed 21), 4.1.c.2 (also 4.1.d / 4.1.e.6)"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The seasonal high water level must be at least one foot below the bottom of the exfiltration pipe.",
-      "page_or_section": "PDF p. 24 (printed 21), 4.1.e.3"
-    },
-    {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The seasonal high water level must be at least one foot below the center line of the perforated pipe",
-      "page_or_section": "4.1.b.2, page 25"
-    },
-    {
-      "field": "design_parameters.permanent_pool_depth_inches",
-      "excerpt": "Credit for the PPV is limited to a maximum depth of 8 feet since stratification and low light penetration m",
-      "page_or_section": "PDF p. 22 (printed 19), 4.1.a"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "first having a “v”-notch or other gravity drawdown control device sized to discharge ½ inch of detention runoff (mixing volume) from the contributing area in 24 hours with 10-inches maximum head;",
-      "page_or_section": "PDF p. 22 (printed 19), 4.1.a.3"
-    },
-    {
-      "field": "design_parameters.ed_drain_time_hours",
-      "excerpt": "discharge ½ inch of detention runoff (mixing volume) from the contributing area in 24 hours",
-      "page_or_section": "4.1.a.3, page 24"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "dry grassed swale system designed for detention of the first one-fourth inch of runoff with an overall depth of no more than 4 inches",
-      "page_or_section": "4.1.a.3(c), page 25"
-    },
-    {
-      "field": "design_parameters.practice_mentions",
-      "excerpt": "Normally, a dry grassed swale system designed for detention of the first one-fourth inch of runoff with an overall depth of no more than 4 inches will satisfy the requirement for prior removal of sediment, oils and greases.",
-      "page_or_section": "PDF p. 23 (printed 20), 4.1.a.4(c)"
+      "excerpt": "The applicant shall provide retention of the runoff from the first one inch of rainfall, or as an option, for projects or project sub-units with drainage areas less than 100 acres, facilities which provide retention of the first one half inch of runoff.",
+      "page_or_section": "PDF p. 102, Section 740 C.13"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Polk County coverage via SWFWMD Environmental Resource Permit Applicant's Handbook Volume II - Design Requirements for Stormwater Treatment and Management Systems, Water Quality and Water Quantity (Effective October 31, 2025 (with appendices, as adopted)); values copied from fl-swfwmd-erp-ah2. Basis: stand_in. Placeholder only: the place has its own manual, Polk County Land Development Code Section 740 (Storm Water Management) and LDC Appendix A Technical Standards Manual (current LDC (date not confirmed)), https://www.zoneomics.com/code/polk-county-unincorporated-FL/chapter_9, not yet in the atlas (December 2026 gap fill). Adoption of this manual is likely (https://www.zoneomics.com/code/polk-county-unincorporated-FL/chapter_9) but the place's own text could not be read; marked stand_in until it is.",
+    "review_notes": "Source: owner-supplied print of Polk County Land Development Code Chapter 7 (Site Development Standards), 187 PDF pages, from the county's online code; latest amendment shown Ord. No. 2026-015/016 (3-17-2026). Stormwater content: Section 703 H concurrency and Table 7.3 drainage Levels of Service (PDF pp. 19-21); Section 740 Storm Water Management (PDF pp. 97-102); Appendix A Polk County Technical Standards Manual, Section A102 Drainage Design Requirements (PDF pp. 126-139). Replaces the SWFWMD ERP Applicant's Handbook Vol. II stand-in: the county code sets its own numeric criteria (25-yr/24-hr pre/post volume and rate match, 100-yr/24-hr for closed basins, retention of the first 1 inch of rainfall or 1/2 inch of runoff). Section 740 A.1 says a FDEP or water management district stormwater permit constitutes full compliance with Section 740 C except the pre/post runoff volume match and items (2)-(6), (10), (12), (13), so the county volume match and the 1-inch retention rule (C.13) still apply on top of the district permit. Not stated: drawdown/recovery time, SHWT separation for ponds, BMP-specific design values. Added in the December 2026 gap fill.",
     "fields_not_found": [
-      "design_criteria.required_hydrologic_hydraulic_software"
+      "design_criteria.required_hydrologic_hydraulic_software",
+      "design_parameters.max_drawdown_hours",
+      "design_parameters.shwt_separation_inches"
     ]
   },
   "source": {
-    "document_url": "https://www.swfwmd.state.fl.us/sites/default/files/medias/documents/SWFWMD%20AHVII%20with%20Appendices-Adopted%20on%2010-31-25.pdf",
-    "landing_page_url": "https://www.swfwmd.state.fl.us/business/epermitting/rules",
-    "retrieved_at": "2026-12-15T20:42:39.000Z",
+    "document_url": "https://library.municode.com/fl/polk_county/codes/land_development_code",
+    "landing_page_url": "https://library.municode.com/fl/polk_county/codes/land_development_code",
+    "retrieved_at": "2026-12-16T00:57:52.000Z",
     "original_filename": "polk-county-fl.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
-    "max_drawdown_hours": 72,
-    "shwt_separation_inches": 12,
+    "wqv_depth_inches": 1,
+    "max_drawdown_hours": null,
+    "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
-    "permanent_pool_depth_inches": 96,
-    "ed_drain_time_hours": 24,
+    "permanent_pool_depth_inches": null,
+    "ed_drain_time_hours": null,
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
@@ -207,22 +157,62 @@
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
-    "practice_mentions": [
-      "infiltration_trench",
-      "sand_filter",
-      "swale",
-      "wet_pond"
+    "value_qualifiers": {
+      "wqv_depth_inches": "design"
+    },
+    "wqv_basis": "rainfall",
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "New and reconstructed drainage structures related to rural collector and local roads shall meet Level-of-Service IV.",
+        "page": 20
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance"
+        ],
+        "quote": "The hydrograph for the developed or redeveloped site shall not exceed the volume and rate of flow of runoff produced by conditions existing before development or redevelopment for the 25 year, 24 hour storm.",
+        "page": 100
+      },
+      {
+        "years": 50,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "New and reconstructed drainage structures (e.g., culverts and bridges) which are related to arterial, urban collector roads, and rural major collector roads, shall meet Level-of-Service II.",
+        "page": 19
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "The design high water elevation from runoff associated with the 100 year, 24 hour event shall be calculated through a detention/retention pond to establish the minimum residential finished floor elevation and flood proofing elevation for commercial sites.",
+        "page": 100
+      }
     ],
-    "enriched_at": "2026-08-13T08:18:18.691Z",
-    "enrich_model": "composer-2.5:run-a0c7497e-4ed2-4221-a85c-dc2adc0f51bb",
-    "enrich_notes": "WQ treatment depth is BMP-specific in Vol. II: wet detention sized for 1.0 inch of runoff from the contributing area; retention, detention with effluent filtration, and exfiltration treat the first 1.0 inch of rainfall (or 0.5 inch runoff option for drainage areas under 100 acres). Wet detention treatment volume must discharge over no less than 120 hours (max one-half volume in first 60 hours); mixing volume drawdown via v-notch is 24 hours for 0.5 inch runoff. Exfiltration design applies safety factor 2.0 to rate (no numeric in/hr in excerpt). Dry grassed swale pretreatment: first 0.25 inch runoff, overall depth max 4 inches. Filter media minimum vertical path 24 inches (2 feet) before perforated pipe.",
+    "practice_mentions": [
+      "swale"
+    ],
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": null,
+    "enrich_notes": "Water quality: retain runoff from the first 1 inch of rainfall, or (drainage areas under 100 acres) the first 1/2 inch of runoff (Sec. 740 C.13). Quantity: post <= pre volume and rate for the 25-yr/24-hr storm; 100-yr/24-hr in closed basins (Sec. 740 C.1). Table 7.3 Levels of Service: new pond/ditch facilities in open basins LOS III (25-yr at top of bank), closed basins LOS I (100-yr); new storm sewers LOS III (25-yr); arterial/collector culverts LOS II (50-yr with 1 ft freeboard); local road culverts LOS IV (10-yr with 1 ft freeboard). Storm sewer: min Tc 10 min, min velocity 2.5 fps, HGL 1 ft below gutter, sump inlet max 12 cfs; min culvert 18 in, side drains 15 in local residential (Appendix A A102). Pond easement slopes no steeper than 4:1.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
+      "max_drawdown_hours",
+      "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
+      "permanent_pool_depth_inches",
+      "ed_drain_time_hours",
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
@@ -230,30 +220,6 @@
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "ed_drain_time_hours": "design",
-      "max_drawdown_hours": "max",
-      "permanent_pool_depth_inches": "max",
-      "shwt_separation_inches": "min"
-    },
-    "design_storms": [
-      {
-        "years": 25,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": "(10) All terminal discharge structures are designed to withstand the 25-year, 24-hour postdevelopment discharge without functional failure.",
-        "page": 36
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "(b) Industrial, commercial or other non-residential buildings susceptible to flood damage should have the lowest floor elevated above the 100-year flood elevation.",
-        "page": 20
-      }
     ]
   }
 }

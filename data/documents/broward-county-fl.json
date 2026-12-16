@@ -3,130 +3,129 @@
     "jurisdiction_name": "Broward County",
     "jurisdiction_level": "county",
     "state_code": "FL",
-    "document_title": "Stormwater Management Regulations, Standards, Procedures and Design Criteria Manual",
-    "version_or_edition": "March 26, 2015 (Latest Revision February 2015)",
-    "adoption_or_effective_date": "2015-03-26",
-    "last_revised_date": "2015-02-01",
-    "relationship_to_state_manual": "unknown"
+    "document_title": "Broward County Code of Ordinances, Chapter 27 - Pollution Control (Natural Resource Protection Code), Article V - Water Resource Management, Sec. 27-200 Surface Water Management Criteria",
+    "version_or_edition": "Chapter 27 as published in the online code, current through Ord. No. 2026-16 (5-12-26); Sec. 27-200 last amended Ord. No. 2026-16, § 10, 5-12-26",
+    "adoption_or_effective_date": "1996-06-11",
+    "last_revised_date": "2026-05-12",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
-      3,
       10,
+      25,
       100
     ],
-    "water_quality_volume_method": "Meet SFWMD minimum stormwater quality requirements; commercial and industrial properties, roadway projects and projects over 60% impervious must also provide dry pretreatment equivalent to 1/2 inch over the total project area.",
-    "peak_flow_calculation_method": [],
+    "water_quality_volume_method": "Projects are designed to Sections 8.3 and 9.0 of the state ERP Applicant's Handbook Volume I (incorporated by reference) and must meet state and county water quality standards; every project provides at least 20% of the required load reduction in a retention BMP (or a separate containment system that prevents discharge). Underground exfiltration systems are sized for the retention water quality requirement exfiltrated over 1 hour with a safety factor of 2 or more.",
+    "peak_flow_calculation_method": [
+      "Flood routing of 3-day design storms (10-, 25- and 100-year rainfall plates WM 1.3-1.5)"
+    ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Dry retention / detention",
-      "Wet retention / detention",
-      "Control structures / weirs",
-      "Swales and conveyance systems",
-      "Exfiltration systems / trenches",
-      "Pollution retardant basins (PRBs) and baffles"
+      "Wet retention/detention areas",
+      "Dry retention/detention areas",
+      "Underground exfiltration systems (exfiltration trenches)",
+      "Detention control devices / bleed-down structures",
+      "Pervious nutrient berms",
+      "Swales"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.jurisdiction_name",
-      "excerpt": "SOUTH BROWARD DRAINAGE DISTRICT",
-      "page_or_section": "Cover"
+      "field": "document_metadata.document_title",
+      "excerpt": "This chapter shall be known and cited as the \"Broward County Natural Resource Protection Code.\"",
+      "page_or_section": "PDF p. 1, Sec. 27-1"
     },
     {
       "field": "document_metadata.document_title",
-      "excerpt": "STORMWATER MANAGEMENT REGULATIONS, STANDARDS, PROCEDURES AND DESIGN CRITERIA MANUAL",
-      "page_or_section": "Cover"
-    },
-    {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "March 26, 2015",
-      "page_or_section": "Cover"
+      "excerpt": "ARTICLE V. - WATER RESOURCE MANAGEMENT",
+      "page_or_section": "PDF p. 74, Article V"
     },
     {
       "field": "document_metadata.last_revised_date",
-      "excerpt": "Latest Revision February 2015",
-      "page_or_section": "Cover"
-    },
-    {
-      "field": "document_metadata.relationship_to_state_manual",
-      "excerpt": "supplement the established rules ... South Florida Water Management District (SFWMD)",
-      "page_or_section": "Purpose"
-    },
-    {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "All new development and redevelopment projects shall be required to meet the minimum requirements of SFWMD for stormwater quality. All commercial and industrial properties shall provide dry, pretreatment water quality equivalent to",
-      "page_or_section": "PDF p. 24 (printed 3-2), 3.3"
-    },
-    {
-      "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "roadway projects and development/re-development projects with over 60% impervious area shall be required to provide",
-      "page_or_section": "PDF p. 25 (printed 3-3), 3.3"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "the requirements of SFWMD as it relates to wet and dry retention/detention areas. ... Discharge from detention areas shall be achieved through an appropriate discharge control structure.",
-      "page_or_section": "PDF p. 28 (printed 3-6), 3.7.3"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Refer to Exhibit 28, Pollution Retardant Baffle Detail for additional information on PRBs and Baffles. ... All exfiltration trench systems shall be designed based on an actual field test that is performed on the specific site in question.",
-      "page_or_section": "PDF p. 31 (printed 3-9), 3.7.5-3.7.6"
-    },
-    {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "The minimum longitudinal slope for roadways and roadway swales shall be 0.3% or 0.003 feet per foot.",
-      "page_or_section": "PDF p. 27 (printed 3-5), 3.7.1"
-    },
-    {
-      "field": "design_parameters.swale_longitudinal_slope_percent",
-      "excerpt": "3.7.1 ROADWAY AND SWALE GRADING The minimum longitudinal slope for roadways and roadway swales shall be 0.3% or 0.003 feet per foot.",
-      "page_or_section": "PDF p. 27"
-    },
-    {
-      "field": "design_parameters.practice_mentions.swale",
-      "excerpt": "Swale means a man-made trench that: (a) Has a top width-to-depth ratio of the cross-section equal to or greater than 6:1...",
-      "page_or_section": "2.2 DEFINITIONS, page 19"
-    },
-    {
-      "field": "design_parameters.practice_mentions.infiltration_trench",
-      "excerpt": "Exfiltration Trench means an underground drainage system that has the capacity to store and percolate stormwater runoff into the ground water.",
-      "page_or_section": "2.2 DEFINITIONS, page 15"
-    },
-    {
-      "field": "design_parameters.practice_mentions.extended_detention",
-      "excerpt": "Detention means a system designed to store and retain stormwater with controlled discharge to a lake or receiving body of water.",
-      "page_or_section": "2.2 DEFINITIONS, page 14"
-    },
-    {
-      "field": "design_parameters.practice_mentions.permeable_pavement",
-      "excerpt": "Semi-impervious means land surfaces that partially restrict the penetration of water; such as porous concrete and asphalt pavements, gravel, limerock, and certain compacted soils.",
-      "page_or_section": "2.2 DEFINITIONS, page 19"
+      "excerpt": "Ord. No. 2025-39, § 1, 11-13-25; Ord. No. 2026-16, § 10, 5-12-26)",
+      "page_or_section": "PDF p. 154, Sec. 27-200 history note"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "The calculations and modeling shall be performed for a 10-year, 3-day storm event and a 100-year, 3-day storm event.",
-      "page_or_section": "PDF p. 51 · found by QA search"
+      "excerpt": "Designs shall include flood routing calculations based upon the 3-day duration, 10-year return frequency storm event, plate WM 1.3, for establishing minimum road elevations, when applicable, the 3-day duration, 25-year frequency storm event, plate WM 1.4, and the 3-day duration 100- year return frequency storm event, plate WM 1.5.",
+      "page_or_section": "PDF p. 136, Sec. 27-200(b)(5)a.3.a)"
     },
     {
       "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "3.7.4 SECOND-ORDER DRAINAGE SYSTEM The second-order drainage system of each project shall be designed by using the 3-year rainfall intensity as indicated on the State of Florida Department of Transportation (FDOT) rainfall curve for Zone 10 as shown on Exhibit 41, Florida Department of Transportation Zone 10 - 3-Year Rainfall Data.",
-      "page_or_section": "PDF p. 28 · found by QA search"
+      "excerpt": "Unless otherwise specified, a storm event of 3-day duration and 25-year return frequency shall be used in computing off- site discharge rate.",
+      "page_or_section": "PDF p. 136, Sec. 27-200(b)(5)a.2"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Flood protection: The lowest habitable building finished floor elevation shall be above the 100-year flood elevations",
+      "page_or_section": "PDF p. 137, Sec. 27-200(b)(5)a.3.c)"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Standards: Projects shall be designed in accordance with Sections 8.3 and 9.0 of the ERP AH, Volume I, and operated so that off-site discharges will meet State of Florida water quality standards, as set forth in Chapter 62-302, F.A.C., and water quality standards as set forth in this chapter.",
+      "page_or_section": "PDF p. 140, Sec. 27-200(b)(5)b.1"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "All projects shall provide a minimum of twenty percent (20%) of the load reduction in a retention BMP for stormwater treatment or a separate containment system designed to prevent discharge.",
+      "page_or_section": "PDF p. 141, Sec. 27-200(b)(5)b.2"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Systems shall be designed for the water quality requirements specified in Section 27- 200(b)(5)b.2. for retention systems, exfiltrated over one (1) hour for retention purposes, prior to overflow, and based on test data for the site.",
+      "page_or_section": "PDF p. 143, Sec. 27-200(b)(5)b.7.a)"
+    },
+    {
+      "field": "design_criteria.peak_flow_calculation_method",
+      "excerpt": "Designs shall include flood routing calculations based upon the 3-day duration, 10-year return frequency storm event",
+      "page_or_section": "PDF p. 136, Sec. 27-200(b)(5)a.3.a)"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Retention and/or detention in an overall system, including swales, lakes, canals, greenways, etc., shall be provided for.",
+      "page_or_section": "PDF p. 141, Sec. 27-200(b)(5)b.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Underground exfiltration systems:",
+      "page_or_section": "PDF p. 143, Sec. 27-200(b)(5)b.7"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "A pervious nutrient berm along top of bank (see plates WM 6.1 and WM 6.2); or",
+      "page_or_section": "PDF p. 143, Sec. 27-200(b)(5)b.8"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Control devices/bleed-down mechanisms for detention systems:",
+      "page_or_section": "PDF p. 146, Sec. 27-200(b)(5)d.2"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Dry retention/detention areas (not applicable to wetlands):",
+      "page_or_section": "PDF p. 146, Sec. 27-200(b)(5)d.3"
+    },
+    {
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Wet retention/detention areas:",
+      "page_or_section": "PDF p. 146, Sec. 27-200(b)(5)d.4"
     }
   ],
   "extraction_quality": {
-    "confidence": "high",
+    "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "This page shows South Broward Drainage District's manual (south-broward-drainage-district-fl) as a stand-in. Placeholder only: Broward County licenses surface water management under its Code Ch. 27 Art. V, with the SFWMD Applicant's Handbook applying by state rule; this is the South Broward Drainage District manual (December 2026 gap fill). SBDD criteria cover southern Broward; Central Broward WCD has separate manual. Pipeline excerpt repair removed 1 unlocated citation(s). Citation QA 2026-11-18: 1 quote(s) replaced with verbatim source text; 3 removed because no supporting text was found (jurisdiction_level, version_or_edition, design_storm_return_periods_years).",
+    "review_notes": "Source: owner-supplied print of Broward County Code of Ordinances Chapter 27 (Pollution Control), 393 PDF pages, from the county's online code, current through Ord. No. 2026-16 (5-12-26). Stormwater design criteria are in Article V, Sec. 27-200(b) Surface water management (PDF pp. 130-153): water quantity (design storms, flood protection, minimum drainage), water quality (b), construction criteria (d: control devices, wet/dry retention, exfiltration). Replaces the South Broward Drainage District criteria manual stand-in (a separate district body with its own Atlas record). Water quality treatment volume is set by reference to the state ERP Applicant's Handbook Volume I Sections 8.3 and 9.0 (incorporated by reference), so no county water quality depth is recorded. Numeric items in the code that have no Atlas field: wet retention area min 1/2 acre and 100 ft width; exfiltration pipe min 12 in, trench width 3-10 ft; gravity bleeder sized for 1/2 inch of detention volume in 24 hours (orifice min 6 sq in, 2 in dimension); residential minimum drainage 3/8 inch per day with recovery in 12 days or less; wet pond side slopes 4:1 ('should', advisory, not recorded). The 1-foot separation for 'dry' exfiltration trenches and dry retention areas is a definition applied only in wellfield zones, not recorded. Plates WM 1.1-14.1 are not in the code text. Added in the December 2026 gap fill.",
     "fields_not_found": [
       "design_criteria.required_hydrologic_hydraulic_software",
-      "document_metadata.state_code"
+      "design_parameters.wqv_depth_inches",
+      "design_parameters.max_drawdown_hours",
+      "design_parameters.shwt_separation_inches"
     ]
   },
   "source": {
-    "document_url": "https://www.sbdd.org/pdfs/Criteria%20Manual%202015/Criteria%20Manual-March2015.pdf",
-    "landing_page_url": "https://www.sbdd.org/development-projects/resources/standard-details-pdf/",
-    "retrieved_at": "2026-08-10T08:45:22.876Z",
+    "document_url": "https://library.municode.com/fl/broward_county/codes/code_of_ordinances",
+    "landing_page_url": "https://library.municode.com/fl/broward_county/codes/code_of_ordinances",
+    "retrieved_at": "2026-12-16T00:58:25.000Z",
     "original_filename": "broward-county-fl.pdf"
   },
   "design_parameters": {
@@ -142,19 +141,46 @@
     "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
-    "swale_longitudinal_slope_percent": 0.3,
+    "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {},
+    "design_storms": [
+      {
+        "years": 10,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "Designs shall include flood routing calculations based upon the 3-day duration, 10-year return frequency storm event, plate WM 1.3, for establishing minimum road elevations",
+        "page": 136
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "flood"
+        ],
+        "quote": "Unless otherwise specified, a storm event of 3-day duration and 25-year return frequency shall be used in computing off- site discharge rate.",
+        "page": 136
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood"
+        ],
+        "quote": "Flood protection: The lowest habitable building finished floor elevation shall be above the 100-year flood elevations",
+        "page": 137
+      }
+    ],
     "practice_mentions": [
-      "extended_detention",
+      "wet_pond",
       "infiltration_trench",
-      "permeable_pavement",
       "swale"
     ],
-    "enriched_at": "2026-08-13T07:40:30.836Z",
-    "enrich_model": "composer-2.5:run-2238f9bb-3751-4faa-bf28-93d062aaadfa",
-    "enrich_notes": "SBDD defers soil storage and water-quality computations to SFWMD Environmental Resource Permit Applicant's Handbook; excerpt cites percolation/K-factor for exfiltration trenches but no numeric in/hr design rate. Dry detention/retention and swale inverts must be at least 1 ft above basin control elevation (CWE), not stated as seasonal high water table separation. Level of service: 10-year 3-day for roads/parking; 100-year 3-day for building finished floors.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": null,
+    "enrich_notes": "Sec. 27-200(b)(5): off-site discharge computed for the 3-day 25-year storm; flood routing for 3-day 10-yr (road elevations), 25-yr and 100-yr storms; finished floors above the 100-year flood elevation. Water quality per ERP AH Vol. I Secs. 8.3 and 9.0, with at least 20% of load reduction in a retention BMP. Exfiltration systems sized for the retention requirement exfiltrated over 1 hour, safety factor 2 or more. Gravity bleeders sized for 1/2 inch of detention volume in 24 h; pumped 20% of detention volume per day. Wet retention min 1/2 acre, 100 ft width. Exfiltration pipe min 12 in. Residential minimum drainage 3/8 in/day, recovery in 12 days or less. Western C-9 Basin: 100/25/10-yr stages 7.3/6.8/6.5 ft MSL.",
     "enrich_schema_version": 2,
     "fields_not_found": [
       "wqv_depth_inches",
@@ -169,38 +195,10 @@
       "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
+      "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "swale_longitudinal_slope_percent": "min"
-    },
-    "design_storms": [
-      {
-        "years": 3,
-        "purposes": [
-          "other"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 10,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "The calculations and modeling shall be performed for a 10-year, 3-day storm event and a 100-year, 3-day storm event.",
-        "page": 51
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "Chapter 3 DESIGNCRITERIAFORDEVELOPMENT PROJECTSAND REDEVELOPMENT 3.1 FLOOD CRITERIA 3.1.1 FLOOD CRITERIA - BUILDINGS The first floor elevations of all structures within the District shall be set such that the structure is protected from a 100-year, 3-day storm event, as indicated in the District's F",
-        "page": 23
-      }
     ]
   }
 }

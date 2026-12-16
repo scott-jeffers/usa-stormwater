@@ -1,223 +1,266 @@
 {
   "document_metadata": {
-    "jurisdiction_name": "City of Tallahassee (NWFWMD criteria)",
+    "jurisdiction_name": "City of Tallahassee",
     "jurisdiction_level": "municipality",
     "state_code": "FL",
-    "document_title": "NWFWMD Environmental Resource Permit Applicant’s Handbook Volume II (design standards)",
-    "version_or_edition": "June 28, 2024",
-    "adoption_or_effective_date": "2024-06-28",
-    "last_revised_date": "2024-06-28",
-    "relationship_to_state_manual": "adopts_state_manual_directly"
+    "document_title": "Tallahassee Land Development Code, Chapter 5 - Environmental Management (Sec. 5-86 Stormwater management design standards)",
+    "version_or_edition": "Municode current through Ord. No. 25-O-25AA (adopted 11-19-2025)",
+    "adoption_or_effective_date": "2004-03-31",
+    "last_revised_date": "2025-11-19",
+    "relationship_to_state_manual": "independent"
   },
   "design_criteria": {
     "design_storm_return_periods_years": [
+      2,
+      5,
       10,
       25,
       100
     ],
-    "water_quality_volume_method": "NWFWMD ERP AH Vol II stormwater quality criteria (Parts II/IV/V) including retention system treatment volume and additional quality standards. Quantity/flood criteria include 10-year floodplain storage and 100-year floodway conveyance limits.",
+    "water_quality_volume_method": "Sec. 5-86(c): treatment volume depends on system type: wet detention = runoff from the first 3 in. of rainfall (or, for drainage areas under 100 acres, the first 1.5 in. of runoff), no more than half discharged in the first 60 hours; off-line retention = first 0.75 in. of runoff, recovered within 72 hours; on-line retention or detention with underdrain filtration = first 1.125 in. of runoff, recovered within 72 hours; other methods approved by the director must treat at least the first 1.125 in. of runoff. Drainage area includes all on-site and off-site areas draining to the facility. Systems designed per the latest FDEP Florida Development Manual or other director-approved methods.",
     "peak_flow_calculation_method": [
-      "NRCS / SCS method (TR-55 / TR-20)",
-      "Santa Barbara Urban Hydrograph Method",
-      "HEC-HMS",
-      "SWMM",
-      "ICPR",
-      "PONDS"
+      "Critical duration storm analysis (post- vs pre-development peak rates, all durations up to 25-year)"
     ],
     "required_hydrologic_hydraulic_software": [],
     "approved_bmp_categories": [
-      "Retention systems",
-      "Detention systems",
-      "On-line and off-line stormwater systems",
-      "Stormwater quantity / flood control facilities",
-      "Exfiltration trenches",
       "Wet detention",
-      "Swale systems",
-      "Wetlands stormwater management systems",
-      "Vegetated natural buffers",
-      "Stormwater harvesting"
+      "Off-line retention",
+      "On-line retention",
+      "Detention with underdrain filtration (side bank filters)",
+      "Runoff buffers",
+      "Underground stormwater management facilities",
+      "Regional stormwater management facilities",
+      "Ditches / open channel conveyance"
     ]
   },
   "evidence": [
     {
-      "field": "document_metadata.state_code",
-      "excerpt": "Northwest Florida Water Management District",
-      "page_or_section": "Title"
-    },
-    {
       "field": "document_metadata.document_title",
-      "excerpt": "ENVIRONMENTAL RESOURCE PERMIT APPLICANT’S HANDBOOK VOLUME II",
-      "page_or_section": "Title"
+      "excerpt": "This chapter shall constitute and be known as the \"Tallahassee Environmental Management Regulations\" and designated in the Tallahassee Code as chapter 5, Land Development Code.",
+      "page_or_section": "PDF p. 1 (Municode print, no printed page numbers), Sec. 5-1"
     },
     {
-      "field": "document_metadata.version_or_edition",
-      "excerpt": "June 28, 2024",
-      "page_or_section": "Footer"
-    },
-    {
-      "field": "document_metadata.adoption_or_effective_date",
-      "excerpt": "June 28, 2024",
-      "page_or_section": "Footer"
+      "field": "document_metadata.jurisdiction_name",
+      "excerpt": "All property located within the corporate limits of the city shall be subject to the provisions of this chapter",
+      "page_or_section": "PDF p. 1 (Municode print, no printed page numbers), Sec. 5-3"
     },
     {
       "field": "document_metadata.last_revised_date",
-      "excerpt": "June 28, 2024",
-      "page_or_section": "Footer"
+      "excerpt": "Ord. No. 25-O-25AA, § 1, 11-19-2025",
+      "page_or_section": "PDF p. 111 (Municode print, no printed page numbers), Sec. 5-86 history note"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "All treatment facilities shall be designed and constructed so as to remain completely functional for the intended treatment purposes during a 25-year return frequency storm.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(1)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "On-site peak post-development stormwater discharge rates shall not exceed the peak predevelopment discharge rates for all intensities, durations, and return frequencies up to and including the 25-year storm period.",
+      "page_or_section": "PDF p. 98 (Municode print, no printed page numbers), Sec. 5-86(d)(1)"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Two-year critical storm event. The post-development discharge rate from the site shall not exceed the predevelopment discharge rate.",
+      "page_or_section": "PDF p. 100 (Municode print, no printed page numbers), Sec. 5-86(d)(5)e"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "There shall be at least one foot of freeboard above the peak stage of the 100-year critical storm event and below the top of the pond.",
+      "page_or_section": "PDF p. 103 (Municode print, no printed page numbers), Sec. 5-86(f)(4)"
     },
     {
       "field": "design_criteria.water_quality_volume_method",
-      "excerpt": "Design Criteria and Guidelines for Retention Systems ... Treatment Volume",
-      "page_or_section": "Part V §5.0"
+      "excerpt": "Wet detention. The wet detention treatment volumes shall be, at a minimum, the runoff from the first three inches of rainfall, or as option, for sites with drainage areas less than 100 acres, the first 1.5 inches of runoff.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(2)a"
+    },
+    {
+      "field": "design_criteria.water_quality_volume_method",
+      "excerpt": "Off-line retention. Off-line retention treatment volume shall be at least the first 0.75 inch of runoff.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(2)b"
     },
     {
       "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "Examples of accepted methodologies for computing runoff are: (a) Soil Conservation Service Method [see U.S. Department of Agriculture, Soil Conservation Service “National Engineering Handbook, Section 4, Hydrology,” TR-55 (\"Urban Hydrology for Small Watershed\") or TR-20 User’s Manuals]. (b) Santa Barbara Urban Hydrograph Method.",
-      "page_or_section": "PDF p. 21 (printed 3-5), 3.3.2"
+      "excerpt": "The critical duration storm shall be considered that duration storm that produces maximum rates for any given frequency.",
+      "page_or_section": "PDF p. 98 (Municode print, no printed page numbers), Sec. 5-86(d)(1)"
     },
     {
-      "field": "design_criteria.peak_flow_calculation_method",
-      "excerpt": "(c) U.S. Army Corps of Engineers HEC-HMS Computer Programs. (d) Storm Water Management Model (SWMM) 5 or higher (e) Interconnected Channel and Pond Routing Model (ICPR) (f) PONDS",
-      "page_or_section": "PDF p. 21 (printed 3-5), 3.3.2"
+      "field": "design_criteria.required_hydrologic_hydraulic_software",
+      "excerpt": "Stormwater software models shall be acceptable to the director.",
+      "page_or_section": "PDF p. 98 (Municode print, no printed page numbers), Sec. 5-86(d)(1)"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "detention systems must be installed such that the peak rate of post-development runoff will not exceed the pre-development peak-rate of runoff for the 25-year, 24-hour design storm event",
-      "page_or_section": "PDF p. 18 (printed 3-2), 3.3"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "On-line retention or detention with filtration. For on-line retention, or detention with under-drain filtration, the treatment volume shall be at least the first 1.125 inches of runoff.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(2)c"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "A system shall not cause a net reduction in flood storage within a 10-year floodplain except for structures elevated on pilings or traversing works.",
-      "page_or_section": "PDF p. 23, 3.4"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Underground stormwater management facilities. Underground stormwater management facilities shall be authorized by the director",
+      "page_or_section": "PDF p. 111 (Municode print, no printed page numbers), Sec. 5-86(m)(1)"
     },
     {
-      "field": "design_criteria.design_storm_return_periods_years",
-      "excerpt": "For the purposes of this section, the design storm for determining the 100-year flood elevations shall be the 100-year, 24-hour event.",
-      "page_or_section": "PDF p. 24, 3.6"
+      "field": "design_criteria.approved_bmp_categories",
+      "excerpt": "Runoff buffers are alternatives to stormwater treatment facilities. They shall utilize landscaped buffers or urban forest areas as a means of treating runoff.",
+      "page_or_section": "PDF p. 98 (Municode print, no printed page numbers), Sec. 5-86(c)(4)"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "For on-line retention, or detention with under-drain filtration, the treatment volume shall be at least the first 1.125 inches of runoff.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(2)c"
+    },
+    {
+      "field": "design_parameters.wqv_depth_inches",
+      "excerpt": "If site constraints require another method of water quality treatment, such other method may be approved by the director if it provides treatment of at least the first 1.125 inches of runoff.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(2)d"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The retention system must provide the capacity for the appropriate treatment volume of stormwater specified in Section 5.2 of this Volume within 72 hours following a storm event",
-      "page_or_section": "5.0.3 Recovery Time"
+      "excerpt": "Retention basins shall again provide the capacity for the required treatment volume of stormwater within 72 hours following the storm event.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(2)c"
     },
     {
       "field": "design_parameters.max_drawdown_hours",
-      "excerpt": "The system shall be designed to recover the required treatment volume of stormwater runoff within 72 hours following a storm event assuming average antecedent moisture conditions.",
-      "page_or_section": "5.1.3 Recovery Time"
+      "excerpt": "The treatment volume shall again be available within 72 hours following a storm event.",
+      "page_or_section": "PDF p. 97 (Municode print, no printed page numbers), Sec. 5-86(c)(2)b"
     },
     {
-      "field": "design_parameters.shwt_separation_inches",
-      "excerpt": "The exfiltration trench system shall be designed so that the invert elevation of the trench is at least two feet above the seasonal high ground water table elevation unless the applicant affirmatively demonstrates ... that an alternative design is appropriate",
-      "page_or_section": "PDF p. 42 (printed Vol II 5-9)"
+      "field": "design_parameters.practice_mentions.wet_pond",
+      "excerpt": "Wet detention ponds. A credit in the amount of 100 percent of the pond area",
+      "page_or_section": "PDF p. 104 (Municode print, no printed page numbers), Sec. 5-86(f)(10)"
     },
     {
-      "field": "design_parameters.length_to_width_ratio",
-      "excerpt": "The average length to width ratio of the pond must be at least 2:1.",
-      "page_or_section": "PDF p. 50 (printed 5-17)"
+      "field": "design_parameters.practice_mentions.infiltration_basin",
+      "excerpt": "It shall be demonstrated that the total required retention volume shall be available within 90 hours following a rainfall event.",
+      "page_or_section": "PDF p. 101 (Municode print, no printed page numbers), Sec. 5-86(f)(1)"
     },
     {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Stormwater retention and detention systems are classified as moderate sanitary hazards with respect to public and private drinking water wells.",
-      "page_or_section": "PDF p. 27 (Part IV)"
+      "field": "design_parameters.practice_mentions.swale",
+      "excerpt": "All swales and berms shall be sodded.",
+      "page_or_section": "PDF p. 104 (Municode print, no printed page numbers), Sec. 5-86(f)(11)b"
     },
     {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "Vegetated swales with swale blocks or raised inlets; Exfiltration systems or underground vaults; and Pervious concrete or pavement with continuous curb.",
-      "page_or_section": "PDF p. 34 (printed 5-1), 5.0.1"
+      "field": "design_parameters.practice_mentions.permeable_pavement",
+      "excerpt": "For calculating the treatment volume required for pervious pavements and graveled areas",
+      "page_or_section": "PDF p. 120 (Municode print, no printed page numbers), Sec. 5-89 / Leon County Sec. 10-4.382 (Bradfordville Study Area only)"
     },
     {
-      "field": "design_criteria.approved_bmp_categories",
-      "excerpt": "A stormwater harvesting pond is similar to a wet detention system described in Section 85.2 of this Volume except for the drawdown of the treatment volume storage.",
-      "page_or_section": "PDF p. 62 (printed 5-29), 5.6.1"
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Five-year or less critical storm event.",
+      "page_or_section": "PDF p. 100 (Municode print, no printed page numbers), Sec. 5-86(d)(5)d"
+    },
+    {
+      "field": "design_criteria.design_storm_return_periods_years",
+      "excerpt": "Ten-year or less critical storm event.",
+      "page_or_section": "PDF p. 99 (Municode print, no printed page numbers), Sec. 5-86(d)(5)c"
     }
   ],
   "extraction_quality": {
     "confidence": "medium",
     "needs_human_review": true,
-    "review_notes": "Municipal map coverage via NWFWMD ERP AH Vol II. Canonical special_district record: fl-nwfwmd-erp-ah2. Capital coverage via NWFWMD ERP AH Vol II (regional design criteria). City operating-permit checklists not separately ingested. Citation QA 2026-11-18: 0 quote(s) replaced with verbatim source text; 4 removed because no supporting text was found (jurisdiction_name, jurisdiction_level, relationship_to_state_manual, approved_bmp_categories).",
+    "review_notes": "Source: Municode print of Tallahassee Land Development Code Chapter 5 Environmental Management (owner-downloaded file 'Tallahassee, FL Land Development Code.pdf', 144 PDF pages, printed 2026-12-16; no printed page numbers). Stormwater design standards are Sec. 5-86 (PDF pp. 96-111), last amended Ord. No. 25-O-25AA 11-19-2025. Bradfordville Study Area (Sec. 5-89, reproducing Leon County Sec. 10-4.382, PDF pp. 118-122) and Lake Jackson Basin (Sec. 5-90, PDF pp. 127-128) have stricter sub-area standards not recorded as citywide values. Replaces the previous placeholder record that showed the NWFWMD ERP Applicant's Handbook. Added in the December 2026 gap fill.",
     "fields_not_found": [
       "design_criteria.required_hydrologic_hydraulic_software"
     ]
   },
   "source": {
-    "document_url": "https://nwfwater.com/wp-content/uploads/2024/07/AHII-nwfwmd-FINAL-2024.pdf",
-    "landing_page_url": "https://nwfwater.com/",
-    "retrieved_at": "2026-08-10T09:29:55.327Z",
+    "document_url": "https://library.municode.com/fl/tallahassee/codes/land_development_code?nodeId=CH5ENMA",
+    "landing_page_url": "https://library.municode.com/fl/tallahassee/codes/land_development_code",
+    "retrieved_at": "2026-12-16T00:58:50.000Z",
     "original_filename": "tallahassee-fl.pdf"
   },
   "design_parameters": {
-    "wqv_depth_inches": null,
+    "wqv_depth_inches": 1.125,
     "max_drawdown_hours": 72,
-    "shwt_separation_inches": 24,
+    "shwt_separation_inches": null,
     "bioretention_media_depth_min_inches": null,
     "bioretention_ponding_depth_inches": null,
     "permeable_pavement_storage_depth_inches": null,
     "design_infiltration_rate_in_per_hr": null,
     "permanent_pool_depth_inches": null,
     "ed_drain_time_hours": null,
-    "length_to_width_ratio": 2,
+    "length_to_width_ratio": null,
     "wetland_detention_hours": null,
     "swale_bottom_width_inches": null,
     "swale_longitudinal_slope_percent": null,
     "green_roof_media_depth_inches": null,
     "green_roof_slope_percent": null,
     "mtd_verification_program": null,
+    "value_qualifiers": {
+      "max_drawdown_hours": "max",
+      "wqv_depth_inches": "min"
+    },
+    "wqv_basis": "runoff",
+    "design_storms": [
+      {
+        "years": 2,
+        "purposes": [
+          "peak_control"
+        ],
+        "quote": "Two-year critical storm event. The post-development discharge rate from the site shall not exceed the predevelopment discharge rate.",
+        "page": 100
+      },
+      {
+        "years": 5,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Five-year or less critical storm event.",
+        "page": 100
+      },
+      {
+        "years": 10,
+        "purposes": [
+          "conveyance"
+        ],
+        "quote": "Ten-year or less critical storm event.",
+        "page": 99
+      },
+      {
+        "years": 25,
+        "purposes": [
+          "peak_control",
+          "conveyance",
+          "water_quality"
+        ],
+        "quote": "On-site peak post-development stormwater discharge rates shall not exceed the peak predevelopment discharge rates for all intensities, durations, and return frequencies up to and including the 25-year storm period.",
+        "page": 98
+      },
+      {
+        "years": 100,
+        "purposes": [
+          "flood",
+          "conveyance"
+        ],
+        "quote": "There shall be at least one foot of freeboard above the peak stage of the 100-year critical storm event and below the top of the pond.",
+        "page": 103
+      }
+    ],
     "practice_mentions": [
       "infiltration_basin",
-      "infiltration_trench",
       "permeable_pavement",
-      "sand_filter",
       "swale",
       "wet_pond"
     ],
-    "enriched_at": "2026-08-13T10:18:56.770Z",
-    "enrich_model": "composer-2.5:run-4f3460c6-ebdc-4a08-8551-b9ef40332a87",
-    "enrich_notes": "Treatment volume sizing references NWFWMD ERP Vol I Sections 8.3 and 9 (nutrient performance), not a fixed inch WQv depth in these excerpts. Retention and exfiltration share 72-hour recovery at average AMC; exfiltration optional safety factor includes 36-hour drawdown design. Wet detention requires half of treatment volume drawdown in 48–60 hours and minimum L:W 2:1; max pond depth 12 ft. Exfiltration trench invert minimum 2 ft above seasonal high groundwater (24 in). Swales sized for 3-year, 1-hour storm infiltration on HSG A/B; cross-section top width:depth ≥6:1. Appendix B-2 cites detention-with-filtration checklist (FDM 1988), not a standalone sand filter depth standard in Part V.",
+    "enriched_at": "2026-12-15T00:00:00.000Z",
+    "enrich_model": "claude-opus-5-5:dec-2026-gap-fill",
+    "enrich_notes": "WQv recorded as the on-line retention / detention-with-filtration standard (at least first 1.125 in. of runoff; also the minimum for director-approved alternative methods). Other system types: off-line retention 0.75 in. runoff; wet detention runoff from 3 in. rainfall or 1.5 in. runoff (<100 ac), no more than half discharged in first 60 h. Treatment volume recovery 72 h; total retention volume recovery 90 h (Sec. 5-86(f)(1)); restricted-discharge detention volume recovery 90 h. Ditch side slopes 3:1 max unpaved; ditch velocity checked on 25-yr critical storm; 1 ft freeboard above 100-yr stage. Retention infiltration-rate table by USDA soil texture is an analysis input, not a single required rate. Bradfordville sub-area (Leon County 10-4.382) has its own volumes, 2:1 flow-path ratio, 1 ft SHWT separation for dry detention - not recorded as citywide values.",
     "enrich_schema_version": 2,
     "fields_not_found": [
-      "wqv_depth_inches",
+      "shwt_separation_inches",
       "bioretention_media_depth_min_inches",
       "bioretention_ponding_depth_inches",
       "permeable_pavement_storage_depth_inches",
       "design_infiltration_rate_in_per_hr",
       "permanent_pool_depth_inches",
       "ed_drain_time_hours",
+      "length_to_width_ratio",
       "wetland_detention_hours",
       "swale_bottom_width_inches",
       "swale_longitudinal_slope_percent",
       "green_roof_media_depth_inches",
       "green_roof_slope_percent",
       "mtd_verification_program"
-    ],
-    "value_qualifiers": {
-      "length_to_width_ratio": "min",
-      "max_drawdown_hours": "max",
-      "shwt_separation_inches": "min"
-    },
-    "design_storms": [
-      {
-        "years": 10,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "(a) A system shall not cause a net reduction in flood storage within a 10-year floodplain except for structures elevated on pilings or traversing works.",
-        "page": 23
-      },
-      {
-        "years": 25,
-        "purposes": [
-          "peak_control"
-        ],
-        "quote": null,
-        "page": null
-      },
-      {
-        "years": 100,
-        "purposes": [
-          "flood"
-        ],
-        "quote": "3.6 Flood Damage For the purposes of this section, the design storm for determining the 100-year flood elevations shall be the 100-year, 24-hour event.",
-        "page": 24
-      }
     ]
   }
 }
