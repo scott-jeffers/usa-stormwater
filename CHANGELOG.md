@@ -2,6 +2,10 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.55 — 2026-12-16: Tennessee training link
+
+- **TNEPSC (`tn-tnepsc`):** the program link now goes to https://tnepsc.org/index.asp?vp=1. The bare tnepsc.org address set in 2026.12.53 redirects to the old tnstormwatertraining.org portal.
+
 ## 2026.12.54 — 2026-12-16: hand-downloaded files; NH state manual
 
 - **Own standards now shown instead of stand-ins:** Gary (2004 City Infrastructure Standards and Specifications Manual, storm water Section 2; 2 values), Polk County (Land Development Code Ch. 7, Sec. 740; 1 value), Broward County (Code Ch. 27 Art. V, Sec. 27-200; design storms only) and Tallahassee (LDC Ch. 5, Sec. 5-86; 2 values). The city and county code prints came from Municode.
