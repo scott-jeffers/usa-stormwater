@@ -25,7 +25,7 @@ const FILES = [
   { href: "/data/values.csv", name: "values.csv", what: "One row per extracted value: manual, state, field, value, unit, whether it is a minimum, maximum or design value, the hand-review verdict, source quote, page and citation-check result. The main research table." },
   { href: "/data/design-storms.csv", name: "design-storms.csv", what: "One row per design storm per manual, with what it is used for (water quality, channel protection, peak control, conveyance, flood) and the source sentence." },
   { href: "/data/manuals.csv", name: "manuals.csv", what: "One row per manual record: jurisdiction, level, edition, whose rules apply (coverage basis), quote-check counts and source links." },
-  { href: "/data/hand-checks.csv", name: "hand-checks.csv", what: "Values reviewed by AI against their source text for the model manual, with verdict, page and quote." },
+  { href: "/data/ai-reviews.csv", name: "ai-reviews.csv", what: "Values reviewed by AI against their source text for the model manual, with verdict, page and quote. No person checked these. Also served under its old name, hand-checks.csv." },
   { href: "/data/esc-checks.csv", name: "esc-checks.csv", what: "Construction erosion and sediment control values reviewed by AI against state and local manuals (Part B of the model manual), with page and quote." },
   { href: "/downloads/model-manual.pdf", name: "model-manual.pdf", what: "The draft model manual as a paginated PDF (Letter), with contents, running heads and page numbers. Rebuilt with npm run manual:pdf." },
   { href: "/data/det-checks.csv", name: "det-checks.csv", what: "Detention, outlet and spillway values reviewed by AI against state, local and federal manuals (Section 7 of the model manual): spillway storm, freeboard, orifice size and coefficient, downstream analysis, pre-development baseline and more, with page and quote." },
@@ -52,7 +52,7 @@ const FILES = [
 
 export default function DataPage() {
   const dict = readJson<{ records_with_own_rules: number; fields: Array<{ field: string; filled: number; fill_rate: number }> }>("dictionary.json");
-  const ds = readJson<{ records: number; values: number; hand_checked_values: number; citation: string }>("dataset.json");
+  const ds = readJson<{ records: number; values: number; ai_reviewed_values?: number; hand_checked_values?: number; citation: string }>("dataset.json");
   const fill = new Map((dict?.fields ?? []).map((f) => [f.field, f]));
   return (
     <main className="w-data mx-auto space-y-10">
@@ -61,7 +61,7 @@ export default function DataPage() {
         <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">Data</h1>
         <p className="text-base leading-relaxed text-fg-secondary">
           The whole atlas is open for research: {ds?.records ?? "—"} manual records, {ds?.values.toLocaleString() ?? "—"} extracted
-          values each with its source quote, and {ds?.hand_checked_values ?? "—"} values reviewed in a second AI pass against their source text. Dataset version{" "}
+          values each with its source quote, and {ds?.ai_reviewed_values ?? ds?.hand_checked_values ?? "—"} values reviewed in a second AI pass against their source text. Dataset version{" "}
           <span className="font-semibold text-foreground">{DATASET_VERSION}</span>.
         </p>
         <p className="draft-note">

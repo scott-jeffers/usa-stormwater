@@ -17,7 +17,7 @@ Each provision is numbered (for example **3.2.1**) and tagged with what kind of 
 
 Each provision also carries an evidence grade, explained in Appendix A:
 
-- **E1** the value most states use, from state manuals, each value reviewed by AI against the source text.
+- **E1** the most common value among the state manuals reviewed, each value reviewed by AI against the source text. The count beside each E1 value shows how many states use it; for several criteria that is fewer than half.
 - **E2** the value most manuals use, from Stormwater Atlas records whose quotes were machine-checked against the source PDF.
 - **E3** the share of manuals that state the rule at all, from a text search of 253 manuals.
 - **E0** common engineering practice with no atlas evidence yet. Treat these as placeholders.

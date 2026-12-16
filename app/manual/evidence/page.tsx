@@ -271,7 +271,7 @@ export default function ModelManualPage() {
         {" · "}
         <a href="/data/national/esc-classification.json" className="text-water-link hover:underline">esc-classification.json</a>
         {" · "}
-        <a href="/data/hand-checks.csv" className="text-water-link hover:underline">hand-checks.csv</a>
+        <a href="/data/ai-reviews.csv" className="text-water-link hover:underline">ai-reviews.csv</a>
         {" · "}
         <a href="/data/esc-checks.csv" className="text-water-link hover:underline">esc-checks.csv</a>
         {" · "}
