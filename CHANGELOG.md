@@ -2,6 +2,12 @@
 
 Dataset versions use `YEAR.MONTH.PATCH`. The site always serves the latest version; the files listed on [/data/](https://www.stormwateratlas.com/data/) are rebuilt on every deploy.
 
+## 2026.12.56 — 2026-12-16: permits being reissued
+
+- **New page, [What's changing](https://www.stormwateratlas.com/changes/):** EPA's proposed 2027 Construction General Permit (key dates, what the proposal would change, which records depend on it) and 10 state construction permits that are in draft, about to expire or administratively continued (FL, ID, IN, MO, MS, NE, NJ, NV, WI, WY). The list is in `data/regulatory/tracker.json`.
+- **`depends_on` tags:** training records that rely on a permit being reissued now name it. DC, MA, NH and NM (which quote the EPA 2022 CGP) and the EPA inspector course carry `epa-cgp-2022`; CT, ID, IL, TN and UT, whose permits accept the EPA course, carry `epa-cgp-inspector-course`. No values changed.
+- **Weekly regulatory watch** (`.github/workflows/regulatory-watch.yml`): checks the EPA and state permit pages and the Federal Register, and opens a `regulatory-watch` issue when something changes. It never edits data.
+
 ## 2026.12.55 — 2026-12-16: Tennessee training link
 
 - **TNEPSC (`tn-tnepsc`):** the program link now goes to https://tnepsc.org/index.asp?vp=1. The bare tnepsc.org address set in 2026.12.53 redirects to the old tnstormwatertraining.org portal.

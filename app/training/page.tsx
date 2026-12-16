@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/site";
 import { SearchMeta } from "@/components/SiteSearch";
 import { STATE_CODE_TO_NAME } from "@/lib/usStates";
 import { DETAIL_TYPE_LABEL } from "@/lib/details";
+import { loadTracker } from "@/lib/regulatory";
 import { STATUS_LABEL, STATUS_ORDER, loadTrainingMaterials, loadTrainingRequirements, type TrainingStatus } from "@/lib/training";
 
 export const metadata: Metadata = pageMeta(
@@ -36,6 +37,7 @@ export default function TrainingPage() {
   const req = loadTrainingRequirements();
   const mat = loadTrainingMaterials();
   const programs = new Map(req.programs.map((p) => [p.id, p]));
+  const tracked = new Map(loadTracker().items.map((i) => [i.id, i.title]));
   const counts = STATUS_ORDER.map((s) => [s, req.states.filter((x) => x.status === s).length] as const);
   const checked = req.states.filter((s) => s.status !== "not_checked");
   const name = (code: string) => STATE_CODE_TO_NAME[code] ?? code;
@@ -65,7 +67,8 @@ export default function TrainingPage() {
         </p>
         <p className="draft-note">
           Version 0. The status for each state covers the construction phase; requirements for inspecting finished practices are in their own section below. A permit can change at reissuance, so open the
-          source before relying on an answer. Local programs and state DOT projects often add their own requirements; a first set of <a href="#local" className="text-water-link underline">local requirements</a> is listed below.
+          source before relying on an answer; permits being reissued now, including EPA&rsquo;s 2027 CGP, are tracked on{" "}
+          <Link href="/changes/" className="text-water-link underline">What&rsquo;s changing</Link>. Local programs and state DOT projects often add their own requirements; a first set of <a href="#local" className="text-water-link underline">local requirements</a> is listed below.
         </p>
       </header>
 
@@ -84,6 +87,12 @@ export default function TrainingPage() {
                   </h3>
                   <div className="min-w-0 space-y-2">
                     {s.headline ? <p className="text-ink">{s.headline}</p> : <p className="text-fg-muted">Not yet checked. Source: <a href={s.permit.url} className="text-water-link underline">{s.permit.name}</a>.</p>}
+                    {(s.depends_on ?? []).filter((t) => tracked.has(t)).map((t) => (
+                      <p key={t} className="text-xs text-fg-muted">
+                        Depends on a permit being reissued:{" "}
+                        <Link href={`/changes/#${t}`} className="text-water-link underline">{tracked.get(t)}</Link>
+                      </p>
+                    ))}
                     {s.roles.length > 0 && (
                       <details className="group">
                         <summary className="cursor-pointer text-water-link">Quotes and credentials</summary>

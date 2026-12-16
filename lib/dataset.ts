@@ -1,5 +1,5 @@
 /** Dataset version and research field dictionary (used by export-research and /data/). */
-export const DATASET_VERSION = "2026.12.55";
+export const DATASET_VERSION = "2026.12.56";
 
 /** Field dictionary: the research-facing meaning of every value field. */
 export const FIELDS: Record<string, { label: string; unit: string; type: "number" | "list" | "text"; meaning: string }> = {

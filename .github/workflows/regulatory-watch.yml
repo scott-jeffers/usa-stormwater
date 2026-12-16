@@ -1,0 +1,74 @@
+name: Regulatory watch
+
+# Weekly: has EPA or a state posted anything new for the permits on /changes/
+# (data/regulatory/tracker.json)? Checks each watched agency page for new or
+# removed documents, searches the Federal Register for new CGP notices, and
+# flags scheduled dates that are near or just passed. When something changed
+# it opens a GitHub issue (label regulatory-watch) for a person to read.
+#
+# It never edits the tracker or the dataset, and it doesn't touch main or
+# trigger a deploy: the comparison baseline lives on the
+# regulatory-watch-state branch. Agency sites that refuse GitHub's servers
+# are listed as "could not check", never as a failed run. Costs nothing on
+# Cloudflare.
+on:
+  schedule:
+    - cron: "41 12 * * 2" # Tuesdays 12:41 UTC (7:41 AM Eastern in winter)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: regulatory-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+
+      - name: Load last week's baseline
+        run: |
+          mkdir -p .regulatory-watch
+          if git fetch --depth=1 origin regulatory-watch-state:refs/remotes/origin/regulatory-watch-state 2>/dev/null; then
+            git show origin/regulatory-watch-state:state.json > .regulatory-watch/state.json || rm -f .regulatory-watch/state.json
+          fi
+
+      - id: watch
+        run: npm run -s qa:regulatory -- --state=.regulatory-watch/state.json --body=.regulatory-watch/report.md
+
+      - name: Save the new baseline
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ws=$(mktemp -d)
+          if git rev-parse -q --verify origin/regulatory-watch-state >/dev/null; then
+            git worktree add --detach "$ws" origin/regulatory-watch-state
+          else
+            git worktree add --detach "$ws" HEAD
+            (cd "$ws" && git checkout -q --orphan regulatory-watch-state && git rm -rfq .)
+          fi
+          cp .regulatory-watch/state.json "$ws/state.json"
+          printf '# Regulatory watch baseline\n\nWritten by .github/workflows/regulatory-watch.yml on main. Not site data; do not merge.\n' > "$ws/README.md"
+          cd "$ws"
+          git add state.json README.md
+          git diff --cached --quiet || git commit -qm "Regulatory watch baseline ($(date -u +%Y-%m-%d))"
+          git push -q origin HEAD:refs/heads/regulatory-watch-state
+
+      - name: Open an issue for a person to review
+        if: steps.watch.outputs.changes != '0' && steps.watch.outputs.changes != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ steps.watch.outputs.title }}
+        run: |
+          gh label create regulatory-watch --color 1d76db --description "Weekly check of permits being reissued (/changes/)" 2>/dev/null || true
+          gh issue create --title "$TITLE" --label regulatory-watch --body-file .regulatory-watch/report.md
