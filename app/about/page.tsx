@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { loadEvidenceQa } from "@/lib/qa/load";
 import { buildCoverageReport } from "@/lib/coverage";
+import { CONTACT_EMAIL, CONTACT_MAILTO } from "@/lib/contact";
 
 export const metadata: Metadata = pageMeta("/about/", "About", "How Stormwater Atlas works — and how people, tools, and AIs can fetch the open JSON data.");
 
@@ -370,16 +371,24 @@ export default function AboutPage() {
           </li>
         </ol>
         <p className="mt-3">
-          There is no in-site correction form yet. To report a fix, open an
-          issue on{" "}
+          Corrections and ideas are welcome. If you find a value that is wrong, a
+          manual that has a newer edition, a place we are missing, or a feature
+          that would help your work, email{" "}
           <a
-            href="https://github.com/scott-jeffers/usa-stormwater"
+            href={CONTACT_MAILTO}
+            className="font-medium text-water-link hover:underline"
+          >
+            {CONTACT_EMAIL}
+          </a>{" "}
+          or open an issue on{" "}
+          <a
+            href="https://github.com/scott-jeffers/usa-stormwater/issues"
             className="font-medium text-water-link hover:underline"
           >
             GitHub
-          </a>{" "}
-          with the manual slug, field name, and the correct excerpt or page
-          reference from the official document.
+          </a>
+          . For a correction, include the manual slug, the field name, and the
+          correct excerpt or page from the official document.
         </p>
         <p className="mt-3 text-sm text-fg-muted">
           Use the homepage filter <strong>Needs review only</strong> to browse

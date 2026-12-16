@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CONTACT_EMAIL, CONTACT_MAILTO } from "@/lib/contact";
 import { IBM_Plex_Mono, Public_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
@@ -89,6 +90,13 @@ function Footer() {
             Dataset version {DATASET_VERSION}
           </Link>
           , CC BY 4.0
+        </p>
+        <p className="w-full max-w-[70ch] leading-relaxed">
+          Spot a wrong value, a newer manual, a broken link, or something you wish the Atlas did? Please write to{" "}
+          <a href={CONTACT_MAILTO} className="text-water-link">
+            {CONTACT_EMAIL}
+          </a>
+          . Every message is read.
         </p>
       </div>
     </footer>
