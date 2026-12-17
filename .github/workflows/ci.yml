@@ -22,4 +22,6 @@ jobs:
       - run: npm run qa:apply-review -- --check
       # prebuild runs export:data (tsx) — exercises the Linux script toolchain too
       - run: npm run build
+      # Old links still work, and new pages are recorded in urls/published.txt.
+      - run: npm run urls:check -- --strict
       - run: npm run national:smoke
