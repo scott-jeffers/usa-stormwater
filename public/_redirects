@@ -4,9 +4,12 @@
 # Cloudflare limits: 2,000 static + 100 dynamic rules.
 # Unknown paths fall through to /404.html automatically.
 
+# Exact-path rules first. Cloudflare requires every static rule above the wildcard (*) rules;
+# a static rule placed below one is not applied. tests/urls.test.ts checks this.
+
 # Retired pages (2026-11 redesign): send old links somewhere useful.
 # Each old practice and section page goes to the matching part of the model manual (2026-12-16).
-# Specific rules must stay above the /national/* catch-alls: the first match wins.
+
 /national/practices/bioretention/            /manual/#c-6-1          301
 /national/practices/bioretention             /manual/#c-6-1          301
 /national/practices/permeable_pavement/      /manual/#c-6-2          301
@@ -67,13 +70,9 @@
 /national/submittals                         /manual/#s-10           301
 
 # Everything else under /national/.
-/national/model-manual/*  /manual/evidence/  301
-/national/practices/*     /requirements/     301
-/national/*               /manual/           301
 /national                 /manual/           301
 
 # Design archive merged into the design library and worked examples (2026-12-02).
-/archive/*                /details/          301
 /archive                  /details/          301
 
 # Calculators removed as out of scope (2026-12-03).
@@ -90,12 +89,26 @@
 /tools/bioretention   /manual/#appendix-g-worked-example-bioretention-and-phosphorus              301
 /tools/floodplain/    /manual/#appendix-i-worked-example-floodplain-bridge-and-tidal-outfall      301
 /tools/floodplain     /manual/#appendix-i-worked-example-floodplain-bridge-and-tidal-outfall      301
-/tools/*                  /manual/           301
 /tools                    /manual/           301
 
 # Federal page folded into the Jurisdictions filter (2026-12-03).
-/federal/*                /jurisdictions/?level=federal  301
 /federal                  /jurisdictions/?level=federal  301
 
 # The model manual's Markdown source moved to /data/ (2026-11-19).
 /manual/model-manual.md   /data/model-manual.md   301
+
+# Wildcard rules (catch-alls) below this line only.
+
+# Everything else under /national/.
+/national/model-manual/*  /manual/evidence/  301
+/national/practices/*     /requirements/     301
+/national/*               /manual/           301
+
+# Design archive merged into the design library and worked examples (2026-12-02).
+/archive/*                /details/          301
+
+# Calculators removed as out of scope (2026-12-03).
+/tools/*                  /manual/           301
+
+# Federal page folded into the Jurisdictions filter (2026-12-03).
+/federal/*                /jurisdictions/?level=federal  301
