@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { clauseId, loadManual } from "../lib/manual/parse";
-import { builtUrls, matchRedirect, parseRedirects } from "../lib/urls/resolve";
+import { builtUrls, matchRedirect, misplacedStaticRules, parseRedirects } from "../lib/urls/resolve";
 
 const recorded = JSON.parse(readFileSync("urls/manual-anchors.json", "utf-8")) as Record<string, string>;
 const aliases = JSON.parse(readFileSync("urls/manual-anchor-aliases.json", "utf-8")) as Record<string, string>;
@@ -54,4 +54,15 @@ test("the old Markdown link to the manual source redirects", () => {
   assert.equal(matchRedirect("/tools/detention/", rules)?.to, "/manual/#appendix-c-worked-example-detention-basin");
   assert.equal(matchRedirect("/national/practices/bioretention/", rules)?.to, "/manual/#c-6-1");
   assert.equal(matchRedirect("/national/anything-else/", rules)?.to, "/manual/");
+});
+
+test("public/_redirects lists every exact-path rule above the wildcard rules (Cloudflare ignores them otherwise)", () => {
+  const rules = parseRedirects(readFileSync("public/_redirects", "utf-8"));
+  assert.deepEqual(misplacedStaticRules(rules).map((r) => r.from), []);
+});
+
+test("a static rule below a wildcard rule loses to it, but still applies where no wildcard matches", () => {
+  const rules = parseRedirects("/a/*  /z/  301\n/a/b/  /x/  301\n/q/  /r/  301\n");
+  assert.equal(matchRedirect("/a/b/", rules)?.to, "/z/");
+  assert.equal(matchRedirect("/q/", rules)?.to, "/r/");
 });

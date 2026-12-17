@@ -20,9 +20,20 @@ export function parseRedirects(src: string): Redirect[] {
     });
 }
 
-/** First matching rule wins, as on Cloudflare. `*` matches the rest of the path; `:splat` in the target is replaced. */
+const isDynamic = (r: Redirect) => r.from.includes("*") || r.from.includes(":");
+
+/** Static (exact-path) rules that sit below a wildcard rule. Cloudflare checks these only after every wildcard rule. */
+export function misplacedStaticRules(rules: Redirect[]): Redirect[] {
+  const firstDyn = rules.findIndex(isDynamic);
+  return firstDyn < 0 ? [] : rules.slice(firstDyn).filter((r) => !isDynamic(r));
+}
+
+/** First matching rule wins, as on Cloudflare. `*` matches the rest of the path; `:splat` in the target is replaced.
+ *  A static rule below a wildcard rule loses to every wildcard rule, as seen live on Cloudflare (2026-12-17). */
 export function matchRedirect(p: string, rules: Redirect[]): Redirect | undefined {
-  for (const r of rules) {
+  const late = misplacedStaticRules(rules);
+  const lateSet = new Set(late);
+  for (const r of [...rules.filter((x) => !lateSet.has(x)), ...late]) {
     if (r.from.endsWith("*")) {
       const base = r.from.slice(0, -1);
       if (p.startsWith(base)) return { ...r, to: r.to.replace(":splat", p.slice(base.length)) };
