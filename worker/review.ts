@@ -5,6 +5,8 @@
  */
 import { handleBlind } from "../lib/review/blind-server";
 import { handleReview } from "../lib/review/core";
+import { handleFull, type FullStore } from "../lib/review/full-server";
+import type { FullAnswer, FullMeta } from "../lib/review/full";
 import type { Env, KVNamespace } from "./types";
 
 const PRODUCTION_HOSTS = new Set(["www.stormwateratlas.com", "stormwateratlas.com"]);
@@ -35,6 +37,27 @@ function storeFor<T>(req: Request, kv: KVNamespace) {
   };
 }
 
+/** Store for the full-Atlas check: like storeFor, but each key carries a small metadata summary. */
+function fullStoreFor(req: Request, kv: KVNamespace): FullStore {
+  const prefix = PRODUCTION_HOSTS.has(new URL(req.url).hostname) ? "" : PREVIEW_PREFIX;
+  return {
+    get: async (key) => ((await kv.get(prefix + key, "json")) as FullAnswer | null) ?? null,
+    set: async (key, value, metadata) => {
+      await kv.put(prefix + key, JSON.stringify(value), { metadata });
+    },
+    listMeta: async (under) => {
+      const out: { name: string; metadata: FullMeta | null }[] = [];
+      let cursor: string | undefined;
+      do {
+        const page = await kv.list({ prefix: prefix + under, cursor });
+        for (const k of page.keys) out.push({ name: k.name.slice(prefix.length), metadata: (k.metadata as FullMeta | undefined) ?? null });
+        cursor = page.list_complete ? undefined : page.cursor;
+      } while (cursor);
+      return out;
+    },
+  };
+}
+
 function unavailable(): Response {
   return new Response(JSON.stringify({ error: "Could not reach the review store. Try again." }), {
     status: 503,
@@ -49,6 +72,8 @@ export async function review(request: Request, env: Env): Promise<Response> {
   }
   try {
     // The blind inter-rater check (?set=blind) keeps its answers under "blind/".
+    // The full-Atlas check (?set=full) keeps its answers under "full/".
+    if (new URL(request.url).searchParams.get("set") === "full") return await handleFull(request, fullStoreFor(request, env.REVIEW));
     if (new URL(request.url).searchParams.get("set") === "blind") return await handleBlind(request, storeFor(request, env.REVIEW));
     return await handleReview(request, storeFor(request, env.REVIEW));
   } catch (err) {
