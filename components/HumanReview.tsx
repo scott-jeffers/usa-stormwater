@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { BlindReview } from "@/components/BlindReview";
+import { FullReview } from "@/components/FullReview";
+import { FULL } from "@/lib/review/full";
 import { answersCsv, reviewerName, SAMPLE, SAMPLE2, VERDICT_LABEL, VERDICTS, type Answer, type SampleItem, type Verdict } from "@/lib/review/core";
 
 const STORAGE_KEY = "atlas-review-key";
@@ -77,11 +79,11 @@ export function HumanReview() {
   const [all, setAll] = useState<Answer[]>([]);
   const [you, setYou] = useState<Reviewer>({ id: "", name: "" });
   const [index, setIndex] = useState(0);
-  // ?blind opens the blind inter-rater check; ?second opens the second 100-value check.
-  const [tab, setTab] = useState<"sample" | "second" | "blind">(() => {
+  // ?blind opens the blind inter-rater check; ?second the second 100-value check; ?full the full-Atlas check.
+  const [tab, setTab] = useState<"sample" | "second" | "blind" | "full">(() => {
     if (typeof window === "undefined") return "sample";
     const q = new URLSearchParams(window.location.search);
-    return q.has("blind") ? "blind" : q.has("second") ? "second" : "sample";
+    return q.has("full") ? "full" : q.has("blind") ? "blind" : q.has("second") ? "second" : "sample";
   });
   const SET = tab === "second" ? SAMPLE2 : SAMPLE;
   const ITEMS: SampleItem[] = SET.items;
@@ -160,7 +162,7 @@ export function HumanReview() {
 
   // ← → step through items when not typing.
   useEffect(() => {
-    if (status !== "ready" || tab === "blind") return;
+    if (status !== "ready" || tab === "blind" || tab === "full") return;
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
       if (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -262,6 +264,7 @@ export function HumanReview() {
           ["sample", `100-value check`],
           ["blind", `Blind check (20)`],
           ["second", `Second check (100)`],
+          ["full", `Full Atlas check (${FULL.items.length})`],
         ] as const
       ).map(([t, label]) => (
         <button
@@ -272,7 +275,7 @@ export function HumanReview() {
             const items = t === "second" ? SAMPLE2.items : SAMPLE.items;
             const firstOpen = items.findIndex((i) => !isDone(i.id));
             setIndex(firstOpen === -1 ? 0 : firstOpen);
-            history.replaceState(null, "", window.location.pathname + (t === "blind" ? "?blind" : t === "second" ? "?second" : ""));
+            history.replaceState(null, "", window.location.pathname + (t === "sample" ? "" : `?${t}`));
           }}
           aria-current={tab === t ? "page" : undefined}
           className={`-mb-px border-b-2 px-3 py-2 text-sm font-medium ${tab === t ? "border-water text-ink" : "border-transparent text-fg-muted hover:text-foreground"}`}
@@ -282,6 +285,21 @@ export function HumanReview() {
       ))}
     </nav>
   );
+
+  if (tab === "full") {
+    return (
+      <div className="space-y-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h1 className="text-2xl font-semibold text-ink">Full Atlas check</h1>
+          <p className="text-sm text-fg-secondary">
+            Signed in as <span className="font-semibold text-foreground">{you.name}</span>
+          </p>
+        </div>
+        {tabs}
+        <FullReview reviewKey={key} />
+      </div>
+    );
+  }
 
   if (tab === "blind") {
     return (
