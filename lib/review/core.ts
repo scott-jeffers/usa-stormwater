@@ -48,7 +48,7 @@ export type Answer = {
  */
 export const REVIEWERS: Record<string, { id: string; name: string }> = {
   "e967ab7b4fc102bd795fe8d761f1889176da4a4867ffba54a65c87759091cf83": { id: "scott", name: "Scott" },
-  "8fe29c21e923adc74bfe99049c979e0142e07b36bbc1d03537ffe0e52c937dab": { id: "reviewer2", name: "Reviewer 2" },
+  "1e716cbe470ca8f24b4d0087ceffaa10056e98e7c13726d3074c6ddff796aa9d": { id: "reviewer2", name: "Reviewer 2" },
 };
 
 /** Answers saved before reviewers were added (stored as plain "S001") belong to this reviewer. */
