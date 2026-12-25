@@ -25,7 +25,7 @@ export default function ManualPage() {
   return (
     <main className="lg:grid lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-16">
       <nav aria-label="Contents" className="no-print hidden lg:block">
-        <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pb-6 text-sm">
+        <div className="sticky top-24 max-h-[calc(100vh/var(--k,1)-7rem)] overflow-y-auto pb-6 text-sm">
           <p className="mb-2 px-2.5 text-sm font-semibold text-fg-subtle">Contents</p>
           <ol className="space-y-0.5">
             {manual.sections.map((s) => (

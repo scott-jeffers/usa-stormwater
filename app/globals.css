@@ -287,3 +287,36 @@ main header:has(> h1) { display: flex; flex-direction: column; gap: 0.875rem; }
   select,
   textarea { font-size: 16px !important; }
 }
+
+/* ---- Smaller screens (2026-12-25): the whole page shrinks to --k, 80% on most laptops.
+   lib/scale.ts sets --k and .shrunk. zoom does not shrink vh and svh, so sizes taken from
+   the window's height are divided by --k where they are used. Text that would fall under
+   12 px on the glass is set larger here; a new small size needs a line below. ---- */
+.shrunk {
+  --floor: calc(12px / var(--k));
+  --text-xs: max(0.75rem, var(--floor));
+  --text-sm: max(0.875rem, var(--floor));
+}
+.shrunk body { zoom: var(--k); }
+/* The print edition lays out real Letter pages, and the PDF is made from it: never shrink it or resize its text. */
+.shrunk:has(.pm-main) { --k: 1 !important; }
+@media print { .shrunk { --k: 1 !important; } }
+@media screen {
+  .shrunk:not(:has(.pm-main)) :is(.text-\[10px\], .text-\[11px\]) { font-size: var(--floor); }
+  .shrunk:not(:has(.pm-main)) .text-\[13px\] { font-size: max(13px, var(--floor)); }
+  .shrunk:not(:has(.pm-main)) .text-\[0\.9em\] { font-size: max(0.9em, var(--floor)); }
+  .shrunk:not(:has(.pm-main)) .status-chip { font-size: max(0.72rem, var(--floor)); }
+  .shrunk:not(:has(.pm-main)) :is(.draft-marker, .manual .why-label) { font-size: max(0.8rem, var(--floor)); }
+  .shrunk:not(:has(.pm-main)) .manual .why { font-size: max(0.925rem, var(--floor)); }
+  .shrunk:not(:has(.pm-main)) .data-table { font-size: max(0.875rem, var(--floor)); }
+  .shrunk:not(:has(.pm-main)) .data-table th { font-size: max(0.8125rem, var(--floor)); }
+  .shrunk:not(:has(.pm-main)) .manual .data-table th { white-space: normal; }
+  /* Four jurisdictions and the national column fit side by side. */
+  .shrunk:not(:has(.pm-main)) .compare-table thead th { min-width: 0; }
+  /* Numbers inside a drawing scale with its width: 640 units across a box of at most 42rem.
+     tan(atan2(a, b)) is a / b as a plain number. Labels with no room at this size step aside. */
+  .shrunk:not(:has(.pm-main)) .value-strip { container-type: inline-size; }
+  .shrunk:not(:has(.pm-main)) .value-strip svg { overflow: visible; }
+  .shrunk:not(:has(.pm-main)) .value-strip text { font-size: max(12px, var(--floor) * tan(atan2(640px, min(100cqw, 42rem)))); }
+  .shrunk:not(:has(.pm-main)) .value-strip text[data-tight] { display: none; }
+}

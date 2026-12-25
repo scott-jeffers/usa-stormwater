@@ -164,7 +164,7 @@ export function SiteSearch({ variant = "header", autoFocus = false }: { variant?
         <ul
           id={listId}
           role="listbox"
-          className="absolute left-0 right-0 top-full z-50 mt-1 max-h-[70vh] overflow-auto rounded-xl border border-edge shadow-[0_8px_24px_rgba(16,42,67,0.12)] bg-surface py-1 text-sm"
+          className="absolute left-0 right-0 top-full z-50 mt-1 max-h-[calc(70vh/var(--k,1))] overflow-auto rounded-xl border border-edge shadow-[0_8px_24px_rgba(16,42,67,0.12)] bg-surface py-1 text-sm"
         >
           {unavailable ? (
             <li className="px-3 py-2 text-fg-muted">Search is available on the published site.</li>
