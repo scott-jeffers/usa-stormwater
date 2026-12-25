@@ -183,7 +183,7 @@ export function CompareView({ params, national }: { params: Array<{ key: string;
         </div>
       ) : (
         <div className="overflow-x-auto rounded-[10px] border border-edge bg-surface">
-          <table className="w-full border-collapse text-sm">
+          <table className="compare-table w-full border-collapse text-sm">
             <thead>
               <tr className="border-b border-edge bg-mist text-left align-top">
                 <th scope="col" className="sticky left-0 z-10 w-28 bg-mist px-3 py-3 text-xs font-semibold text-fg-subtle sm:w-44 sm:px-4">

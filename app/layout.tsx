@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { IBM_Plex_Mono, Public_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SCALE_BOOT_SCRIPT } from "@/lib/scale";
 import { THEME_BOOT_SCRIPT } from "@/lib/theme";
 import { DATASET_VERSION } from "@/lib/dataset";
 import "./globals.css";
@@ -55,8 +56,9 @@ export default function RootLayout({
     <html lang="en" className={`${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: SCALE_BOOT_SCRIPT }} />
       </head>
-      <body className="min-h-screen font-sans text-foreground antialiased">
+      <body className="min-h-[calc(100vh/var(--k,1))] font-sans text-foreground antialiased">
         <a
           href="#content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-[10px] focus:bg-surface focus:px-3 focus:py-2 focus:text-sm focus:font-medium focus:text-water-link focus:shadow"
@@ -64,7 +66,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <SiteHeader />
-        <div className="page-wrap min-h-[calc(100svh-4.25rem)] pt-10 pb-20">
+        <div className="page-wrap min-h-[calc(100svh/var(--k,1)-4.25rem)] pt-10 pb-20">
           <div id="content" data-pagefind-body>{children}</div>
         </div>
         <Footer />
