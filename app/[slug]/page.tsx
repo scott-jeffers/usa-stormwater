@@ -218,7 +218,7 @@ export default async function ManualDetailPage({
         ) : null}
       </nav>
 
-      <header>
+      <header className="wrap-break-word">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
             <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem]">
